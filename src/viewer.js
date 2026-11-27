@@ -7746,7 +7746,12 @@ function renderGames(filter = "") {
 	el.count.textContent = String(buckets.length);
 }
 
+// Posisi scroll daftar game disimpan supaya kembali dari model tidak
+// melempar user ke atas daftar (68 game butuh scroll jauh).
+let gameListScrollTop = 0;
+
 function openGame(key) {
+	gameListScrollTop = el.sidebar?.scrollTop || 0;
 	browse.view = "models";
 	browse.game = key;
 	browse.page = 1;
@@ -7790,6 +7795,9 @@ function backToGames() {
 		el.playBtn.disabled = false;
 	}
 	renderLibrary();
+	// renderGames() mengisi ulang <ul>, jadi scroll harus dikembalikan
+	// SETELAH render (kalau sebelum, tinggi konten belum ada).
+	if (el.sidebar) el.sidebar.scrollTop = gameListScrollTop;
 }
 
 /** Models of the current game, filtered by the search box + CZN filters. */
