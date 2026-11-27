@@ -12939,18 +12939,82 @@ document.getElementById("ik-reset")?.addEventListener("click", () => {
  * Server does the work (Pillow); we just POST the model id and save the blob.
  */
 function initUnpackAtlas() {
-	const run = async (noOrig) => {
+	const modal = document.getElementById("unpack-modal");
+	const grid = document.getElementById("unpack-grid");
+	const note = document.getElementById("unpack-note");
+	const count = document.getElementById("unpack-count");
+	const runBtn = document.getElementById("unpack-run");
+	const rawBtn = document.getElementById("unpack-raw");
+	let regions = [];
+	let rawMode = false;
+	let loading = false;
+
+	const syncCount = () => {
+		const n = grid?.querySelectorAll(".unpack-item.is-on").length || 0;
+		if (count) count.textContent = n ? `${n} dipilih` : "semua region";
+	};
+
+	const openModal = async (noOrig) => {
 		const id = current?.id;
 		if (!id) { toast("Pilih model dulu sebelum membongkar atlas."); return; }
 		if (!modelHasAtlas()) { toast("Model ini tidak punya atlas Spine."); return; }
-		const btn = noOrig ? document.getElementById("unpack-atlas-raw-btn")
-			: document.getElementById("unpack-atlas-btn");
-		if (btn) { btn.disabled = true; btn.textContent = "Memongkar…"; }
+		rawMode = !!noOrig;
+		if (rawBtn) rawBtn.classList.toggle("is-on", rawMode);
+		if (modal) modal.hidden = false;
+		if (grid) grid.replaceChildren();
+		if (note) { note.hidden = true; note.textContent = ""; }
+		loading = true;
+		if (runBtn) runBtn.disabled = true;
+		syncCount();
+		try {
+			const res = await fetch("/api/atlas-regions?id=" + encodeURIComponent(id) +
+				(rawMode ? "&noOrig=1" : ""));
+			const data = await res.json();
+			if (!res.ok) throw new Error(data.error || `HTTP ${res.status}`);
+			regions = data.regions || [];
+			const frag = document.createDocumentFragment();
+			for (const r of regions) {
+				const item = document.createElement("button");
+				item.type = "button";
+				item.className = "unpack-item";
+				item.dataset.name = r.name;
+				item.innerHTML =
+					`<img src="${r.uri}" alt="" loading="lazy" decoding="async" />
+					<span class="unpack-check">✓</span>
+					<span class="unpack-name" title="${r.name}">${r.name}</span>
+					<span class="unpack-dim">${r.w}×${r.h}</span>`;
+				item.addEventListener("click", () => {
+					item.classList.toggle("is-on");
+					syncCount();
+				});
+				frag.appendChild(item);
+			}
+			grid?.replaceChildren(frag);
+			if (!regions.length && note) {
+				note.textContent = "Atlas ini tidak punya region yang bisa dibongkar.";
+				note.hidden = false;
+			}
+		} catch (err) {
+			if (note) {
+				note.textContent = "Gagal memuat region: " + (err?.message || err);
+				note.hidden = false;
+			}
+		} finally {
+			loading = false;
+			if (runBtn) runBtn.disabled = false;
+		}
+	};
+
+	const closeModal = () => { if (modal) modal.hidden = true; };
+	const download = async (selected) => {
+		const id = current?.id;
+		if (!id || loading) return;
+		if (runBtn) { runBtn.disabled = true; runBtn.textContent = "Memongkar…"; }
 		try {
 			const res = await fetch("/api/unpack-atlas", {
 				method: "POST",
 				headers: { "Content-Type": "application/json" },
-				body: JSON.stringify({ id, noOrig: !!noOrig }),
+				body: JSON.stringify({ id, noOrig: rawMode, regions: selected }),
 			});
 			if (!res.ok) {
 				const e = await res.json().catch(() => ({}));
@@ -12965,18 +13029,33 @@ function initUnpackAtlas() {
 			a.click();
 			a.remove();
 			setTimeout(() => URL.revokeObjectURL(url), 10000);
-			toast("Atlas selesai dibongkar — ZIP sedang diunduh.");
+			toast(`Atlas selesai — ${selected.length || "semua"} region diunduh.`);
+			closeModal();
 		} catch (err) {
 			toast("Gagal membongkar atlas: " + (err?.message || err));
 		} finally {
-			if (btn) {
-				btn.disabled = false;
-				btn.textContent = noOrig ? "Crop Mentah" : "Bongkar Atlas";
-			}
+			if (runBtn) runBtn.textContent = "Unduh ZIP";
 		}
 	};
-	document.getElementById("unpack-atlas-btn")?.addEventListener("click", () => run(false));
-	document.getElementById("unpack-atlas-raw-btn")?.addEventListener("click", () => run(true));
+
+	document.getElementById("unpack-atlas-btn")?.addEventListener("click", () => openModal(false));
+	document.getElementById("unpack-atlas-raw-btn")?.addEventListener("click", () => openModal(true));
+	document.getElementById("unpack-close")?.addEventListener("click", closeModal);
+	modal?.addEventListener("click", (e) => { if (e.target?.dataset?.close) closeModal(); });
+	document.getElementById("unpack-all")?.addEventListener("click", () => {
+		grid?.querySelectorAll(".unpack-item").forEach((n) => n.classList.add("is-on"));
+		syncCount();
+	});
+	document.getElementById("unpack-none")?.addEventListener("click", () => {
+		grid?.querySelectorAll(".unpack-item").forEach((n) => n.classList.remove("is-on"));
+		syncCount();
+	});
+	runBtn?.addEventListener("click", () => {
+		const selected = [...(grid?.querySelectorAll(".unpack-item.is-on") || [])]
+			.map((n) => n.dataset.name);
+		download(selected);
+	});
+	rawBtn?.addEventListener("click", () => openModal(!rawMode));
 }
 
 initFps();

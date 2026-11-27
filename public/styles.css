@@ -1799,6 +1799,55 @@ input:focus-visible {
  * Satu meja untuk semua pembaru. Lebar lebih besar dari modal biasa, tabel
  * scroll mandiri supaya header tetap terbaca saat ada ~30 baris. */
 .modal-card-lg { width: min(980px, 100%); }
+
+/* --- atlas region picker --- */
+.unpack-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(96px, 1fr));
+	gap: 8px;
+	max-height: min(60vh, 520px);
+	overflow-y: auto;
+	padding: 4px 2px 8px;
+}
+.unpack-item {
+	position: relative;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 4px;
+	padding: 6px 4px;
+	background: var(--ink-800);
+	border: 1px solid var(--line);
+	border-radius: var(--r-sm);
+	cursor: pointer;
+	user-select: none;
+	transition: border-color .14s var(--ease), background .14s var(--ease);
+}
+.unpack-item:hover { background: var(--ink-750); border-color: #383854; }
+.unpack-item.is-on { border-color: var(--spark); background: rgba(255, 176, 46, .10); }
+.unpack-item canvas,
+.unpack-item img {
+	width: 72px; height: 72px; object-fit: contain;
+	background:
+		linear-gradient(45deg, var(--ink-700) 25%, transparent 25%, transparent 75%, var(--ink-700) 75%),
+		linear-gradient(45deg, var(--ink-700) 25%, var(--ink-650) 25%, var(--ink-650) 75%, var(--ink-700) 75%);
+	background-size: 12px 12px; background-position: 0 0, 6px 6px;
+	border-radius: 4px;
+}
+.unpack-item .unpack-name {
+	font: 500 10px var(--font-mono); color: var(--fg-dim);
+	max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+}
+.unpack-item.is-on .unpack-name { color: var(--spark-hi); }
+.unpack-item .unpack-dim { font: 400 9px var(--font-mono); color: var(--fg-mute); }
+.unpack-check {
+	position: absolute; top: 4px; right: 4px;
+	width: 16px; height: 16px; border-radius: 4px;
+	border: 1px solid var(--line); background: var(--ink-900);
+	display: none; place-items: center;
+	font: 700 11px var(--font-body); color: #221703;
+}
+.unpack-item.is-on .unpack-check { display: grid; background: var(--spark); border-color: var(--spark); }
 #health-btn { position: relative; }
 .health-dot {
 	position: absolute; top: 3px; right: 3px;

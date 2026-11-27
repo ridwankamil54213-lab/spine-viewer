@@ -5508,22 +5508,56 @@ app.get("/api/export/capabilities", (req, res) => {
 const UNPACK_SCRIPT = path.join(ROOT, "tools", "unpack_atlas.py");
 const UNPACK_PY = process.env.UNPACK_PY || (fs.existsSync("/srv/venv-spine/bin/python")
 	? "/srv/venv-spine/bin/python" : "python3");
-app.post("/api/unpack-atlas", express.json({ limit: "8kb" }), (req, res) => {
-	const id = String((req.body && req.body.id) || "");
+
+/** Validate a model id and resolve its asset dir. Returns null after sending
+ *  a 4xx response, so both atlas endpoints share the same guard. */
+function atlasModelDir(id, res) {
 	// id = relative path under assets/, optionally #skeleton-stem. Only safe
 	// path characters — never allow '..' or absolute paths.
 	if (!id || !/^[A-Za-z0-9._\-/]+$/.test(id) || id.includes("..") || id.startsWith("/")) {
-		return res.status(400).json({ error: "Id model tidak valid." });
+		res.status(400).json({ error: "Id model tidak valid." });
+		return null;
 	}
 	const model = modelIndex(getModels(), cache.signature).get(id);
-	if (!model) return res.status(404).json({ error: "Model tidak ditemukan." });
+	if (!model) { res.status(404).json({ error: "Model tidak ditemukan." }); return null; }
 	const dir = path.join(ASSETS, id.split("#")[0]);
 	if (!fs.existsSync(dir) || !fs.statSync(dir).isDirectory()) {
-		return res.status(404).json({ error: "Folder aset model tidak ditemukan." });
+		res.status(404).json({ error: "Folder aset model tidak ditemukan." });
+		return null;
 	}
+	return dir;
+}
+
+/** Small JSON previews of every atlas region, for the picker modal. */
+app.get("/api/atlas-regions", (req, res) => {
+	const id = String(req.query.id || "");
+	const dir = atlasModelDir(id, res);
+	if (!dir) return;
+	const listArgs = [UNPACK_SCRIPT, dir, "--list"];
+	if (req.query.noOrig === "1") listArgs.push("--no-orig");
+	const r = spawnSync(UNPACK_PY, listArgs,
+		{ cwd: ROOT, timeout: 60000, encoding: "utf8", maxBuffer: 32 * 1024 * 1024 });
+	if (r.status !== 0 || !r.stdout || !r.stdout.trim().startsWith("[")) {
+		return res.status(500).json({ error: "Gagal membaca atlas (model ini mungkin Live2D tanpa .atlas)." });
+	}
+	try {
+		res.json({ id, regions: JSON.parse(r.stdout) });
+	} catch {
+		res.status(500).json({ error: "Output atlas tidak bisa dibaca." });
+	}
+});
+
+app.post("/api/unpack-atlas", express.json({ limit: "32kb" }), (req, res) => {
+	const id = String((req.body && req.body.id) || "");
+	const dir = atlasModelDir(id, res);
+	if (!dir) return;
 	const out = path.join(os.tmpdir(), `spine-unpack-${crypto.randomUUID ? crypto.randomUUID() : Date.now()}.zip`);
 	const args = [UNPACK_SCRIPT, dir, "-o", out];
 	if (req.body && req.body.noOrig) args.push("--no-orig");
+	if (req.body && Array.isArray(req.body.regions) && req.body.regions.length) {
+		const names = req.body.regions.filter((s) => typeof s === "string" && /^[A-Za-z0-9._\-]+$/.test(s));
+		if (names.length) args.push("--only", names.join(","));
+	}
 	spawnSync(UNPACK_PY, args, { cwd: ROOT, timeout: 120000, encoding: "utf8" });
 	// spawnSync result intentionally ignored — the zip file is the source of
 	// truth. A missing/empty zip becomes a clean 500 below.

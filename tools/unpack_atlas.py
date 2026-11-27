@@ -17,14 +17,24 @@ Rotation follows the Spine atlas convention:
                atlas). Page name is looked up from the atlas page list.
   whitespace -> strip blank lines; BOM tolerant; CRLF tolerant.
 
+Modes:
+  default   unpack all regions -> zip
+  --list    print JSON [{name,w,h,uri}, ...] of small previews for the picker
+  --only    comma-separated region names to include in the zip (with --list
+            preview names, duplicates disambiguated as name__2, name__3, ...)
+
 Usage:
   python tools/unpack_atlas.py <model-dir> [-o out.zip] [--no-orig]
+  python tools/unpack_atlas.py <model-dir> --list [--no-orig]
+  python tools/unpack_atlas.py <model-dir> -o out.zip --only arrow,car
 
 Exits non-zero with a clear message on bad input; caller (the HTTP endpoint)
 turns that into a JSON error. No network, no side effects outside `out`.
 """
 import argparse
+import base64
 import io
+import json
 import os
 import re
 import sys
@@ -46,7 +56,7 @@ def parse_atlas(path):
     """Return {pages:[{name,width,height}], regions:[{...}]}."""
     lines = read_lines(path)
     pages, regions = [], []
-    i, cur = 0, None
+    i = 0
 
     def kv(line):
         if ":" not in line:
@@ -54,17 +64,14 @@ def parse_atlas(path):
         k, v = line.split(":", 1)
         return k.strip(), v.strip()
 
-    # First page header is the first non-empty line; a region starts as soon as
-    # a bare name is followed by `bounds:`.
     while i < len(lines):
         line = lines[i]
         if not line:
             i += 1
             continue
         k, v = kv(line)
-        if k == "size" and cur is None:
+        if k == "size" and v:
             w, h = [int(x) for x in v.split(",")[:2]]
-            # page image name was the last bare line before `size:`
             pname = ""
             j = i - 1
             while j >= 0 and not lines[j]:
@@ -74,7 +81,6 @@ def parse_atlas(path):
             pages.append({"name": pname, "width": w, "height": h})
             i += 1
             continue
-        # A region block: bare name, then key:value lines until next bare name.
         if ":" not in line and i + 1 < len(lines) and lines[i + 1].startswith("bounds:"):
             name = line
             rec = {"name": name, "page": len(pages) - 1, "bounds": None,
@@ -107,7 +113,6 @@ def parse_atlas(path):
 
 def find_page_image(model_dir, page_name):
     if not page_name:
-        # Fallback: first image in the model dir.
         for f in sorted(os.listdir(model_dir)):
             if f.lower().endswith(PAGE_EXT):
                 return os.path.join(model_dir, f)
@@ -115,7 +120,6 @@ def find_page_image(model_dir, page_name):
     p = os.path.join(model_dir, page_name)
     if os.path.exists(p):
         return p
-    # Some packs store page under a slightly different case / extension.
     base = os.path.splitext(page_name)[0].lower()
     for f in os.listdir(model_dir):
         if f.lower().endswith(PAGE_EXT) and os.path.splitext(f)[0].lower() == base:
@@ -124,75 +128,94 @@ def find_page_image(model_dir, page_name):
 
 
 def safe_name(name):
-    # Region names can contain '/' or '\\' (rare); keep zip paths flat and safe.
     return re.sub(r"[^\w.\-]+", "_", str(name)).strip("._") or "region"
 
 
-def unpack(model_dir, out_zip, keep_orig=True):
-    atlases = []
-    for f in sorted(os.listdir(model_dir)):
-        if f.lower().endswith(ATLAS_EXT):
-            atlases.append(os.path.join(model_dir, f))
+def crop_region(page, r, keep_orig=True):
+    """Return the upright (and optionally orig-padded) RGBA crop."""
+    x, y, w, h = r["bounds"]
+    crop = page.crop((x, y, x + w, y + h))
+    rot = r["rotate"] % 360
+    if rot == 90:
+        crop = crop.rotate(90, expand=True)   # CCW: undo stored 90 CW
+    elif rot == 180:
+        crop = crop.rotate(180, expand=True)
+    elif rot == 270:
+        crop = crop.rotate(270, expand=True)
+    if keep_orig and r["orig"]:
+        ow, oh = r["orig"]
+        if ow > 0 and oh > 0:
+            canvas = Image.new("RGBA", (ow, oh), (0, 0, 0, 0))
+            ox = oy = 0
+            if r["offsets"]:
+                ox, oy = r["offsets"][0], r["offsets"][1]
+            canvas.paste(crop, (ox, oy))
+            crop = canvas
+    return crop
+
+
+def iter_regions(model_dir, keep_orig=True):
+    """Yield (unique_filename, PIL.Image) for every region of every atlas."""
+    atlases = [os.path.join(model_dir, f) for f in sorted(os.listdir(model_dir))
+               if f.lower().endswith(ATLAS_EXT)]
     if not atlases:
         raise ValueError("no .atlas found in model directory")
+    used = {}
+    for atlas in atlases:
+        pages, regions = parse_atlas(atlas)
+        images = {}  # page index -> PIL.Image (RGBA)
+        for pi, pg in enumerate(pages):
+            if pi not in images:
+                img_path = find_page_image(model_dir, pg["name"])
+                if not img_path:
+                    raise ValueError("page image not found: " + (pg["name"] or "?"))
+                images[pi] = Image.open(img_path).convert("RGBA")
+        for r in regions:
+            if r["bounds"] is None:
+                continue
+            pi = min(r["index"], len(pages) - 1) if pages else 0
+            page = images.get(pi)
+            if page is None:
+                continue
+            base = safe_name(r["name"])
+            n = used.get(base, 0) + 1
+            used[base] = n
+            filename = base + ".png" if n == 1 else f"{base}__{n}.png"
+            yield filename, crop_region(page, r, keep_orig), atlas
 
-    images = {}  # page index -> PIL.Image (RGBA)
+
+def unpack(model_dir, out_zip, keep_orig=True, only=None):
+    """Write selected (or all) regions to a zip. Returns region count."""
+    # Accept both 'arrow' and 'arrow.png' in the --only list.
+    only = {s if s.endswith(".png") else s + ".png" for s in only} if only else None
     made = 0
-    tmp = tempfile.mkdtemp(prefix="ss-unpack-")
-    try:
-        with zipfile.ZipFile(out_zip, "w", zipfile.ZIP_DEFLATED, compresslevel=6) as z:
-            for atlas in atlases:
-                pages, regions = parse_atlas(atlas)
-                for pi, pg in enumerate(pages):
-                    if pi not in images:
-                        img_path = find_page_image(model_dir, pg["name"])
-                        if not img_path:
-                            raise ValueError("page image not found: " + (pg["name"] or "?"))
-                        images[pi] = Image.open(img_path).convert("RGBA")
-                for r in regions:
-                    if r["bounds"] is None:
-                        continue
-                    x, y, w, h = r["bounds"]
-                    pi = min(r["index"], len(pages) - 1) if pages else 0
-                    page = images.get(pi)
-                    if page is None:
-                        continue
-                    crop = page.crop((x, y, x + w, y + h))
-                    # Recover the upright sprite.
-                    rot = r["rotate"] % 360
-                    if rot == 90:
-                        crop = crop.rotate(90, expand=True)   # CCW
-                    elif rot == 180:
-                        crop = crop.rotate(180, expand=True)
-                    elif rot == 270:
-                        crop = crop.rotate(270, expand=True)
-
-                    if keep_orig and r["orig"]:
-                        ow, oh = r["orig"]
-                        if ow > 0 and oh > 0:
-                            canvas = Image.new("RGBA", (ow, oh), (0, 0, 0, 0))
-                            ox = oy = 0
-                            if r["offsets"]:
-                                ox, oy = r["offsets"][0], r["offsets"][1]
-                            canvas.paste(crop, (ox, oy))
-                            crop = canvas
-
-                    buf = io.BytesIO()
-                    crop.save(buf, "PNG", optimize=True)
-                    name = safe_name(r["name"]) + ".png"
-                    # Disambiguate duplicate names (different skins/pages).
-                    final = name
-                    n = 2
-                    while final in z.namelist():
-                        final = f"{safe_name(r['name'])}_{n}.png"
-                        n += 1
-                    z.writestr(final, buf.getvalue())
-                    made += 1
+    with zipfile.ZipFile(out_zip, "w", zipfile.ZIP_DEFLATED, compresslevel=6) as z:
+        atlas_written = set()
+        for filename, img, atlas in iter_regions(model_dir, keep_orig):
+            if only is not None and filename not in only:
+                continue
+            buf = io.BytesIO()
+            img.save(buf, "PNG", optimize=True)
+            z.writestr(filename, buf.getvalue())
+            made += 1
+            if atlas not in atlas_written:
                 z.writestr("atlas.txt", open(atlas, "rb").read())
-        return made
-    finally:
-        import shutil
-        shutil.rmtree(tmp, ignore_errors=True)
+                atlas_written.add(atlas)
+    return made
+
+
+def list_regions(model_dir, keep_orig=True, thumb=128):
+    """Return JSON-ready list of regions with small data-URI previews."""
+    out = []
+    for filename, img, _ in iter_regions(model_dir, keep_orig):
+        w, h = img.size
+        prev = img.copy()
+        prev.thumbnail((thumb, thumb), Image.Resampling.LANCZOS)
+        buf = io.BytesIO()
+        prev.save(buf, "PNG", optimize=True)
+        uri = "data:image/png;base64," + base64.b64encode(buf.getvalue()).decode("ascii")
+        out.append({"name": filename, "w": w, "h": h, "uri": uri})
+    return out
 
 
 def main():
@@ -202,12 +225,21 @@ def main():
     ap.add_argument("-o", "--out", default="atlas.zip", help="output .zip path")
     ap.add_argument("--no-orig", action="store_true",
                     help="do not pad trimmed regions back to orig size")
+    ap.add_argument("--list", action="store_true",
+                    help="print JSON previews for the region picker")
+    ap.add_argument("--only", default="",
+                    help="comma-separated region filenames to include in zip")
     a = ap.parse_args()
     if not os.path.isdir(a.model_dir):
         print("model directory not found: " + a.model_dir, file=sys.stderr)
         return 1
     try:
-        n = unpack(a.model_dir, a.out, keep_orig=not a.no_orig)
+        if a.list:
+            print(json.dumps(list_regions(a.model_dir, keep_orig=not a.no_orig),
+                             ensure_ascii=False))
+            return 0
+        only = [s.strip() for s in a.only.split(",") if s.strip()] or None
+        n = unpack(a.model_dir, a.out, keep_orig=not a.no_orig, only=only)
     except Exception as e:  # noqa: BLE001
         print("unpack failed: " + str(e), file=sys.stderr)
         return 1
