@@ -3,6 +3,8 @@
 const path = require("path");
 const fs = require("fs");
 const fsp = require("fs/promises");
+const os = require("os");
+const crypto = require("crypto");
 const express = require("express");
 const multer = require("multer");
 const compression = require("compression");
@@ -5496,6 +5498,47 @@ function exportCapabilities() {
 
 app.get("/api/export/capabilities", (req, res) => {
 	res.json(exportCapabilities());
+});
+
+/* --- unpack atlas: crop every region into a transparent PNG zip --------
+ * Model id is a relative path under assets/ (see scanModels). We pass the
+ * resolved directory to tools/unpack_atlas.py (Pillow) which parses the
+ * atlas text, crops bounds, undoes rotation, pads back to `orig`, and writes
+ * a zip. Result is streamed straight to the browser — no job state needed. */
+const UNPACK_SCRIPT = path.join(ROOT, "tools", "unpack_atlas.py");
+const UNPACK_PY = process.env.UNPACK_PY || (fs.existsSync("/srv/venv-spine/bin/python")
+	? "/srv/venv-spine/bin/python" : "python3");
+app.post("/api/unpack-atlas", express.json({ limit: "8kb" }), (req, res) => {
+	const id = String((req.body && req.body.id) || "");
+	// id = relative path under assets/, optionally #skeleton-stem. Only safe
+	// path characters — never allow '..' or absolute paths.
+	if (!id || !/^[A-Za-z0-9._\-/]+$/.test(id) || id.includes("..") || id.startsWith("/")) {
+		return res.status(400).json({ error: "Id model tidak valid." });
+	}
+	const model = modelIndex(getModels(), cache.signature).get(id);
+	if (!model) return res.status(404).json({ error: "Model tidak ditemukan." });
+	const dir = path.join(ASSETS, id.split("#")[0]);
+	if (!fs.existsSync(dir) || !fs.statSync(dir).isDirectory()) {
+		return res.status(404).json({ error: "Folder aset model tidak ditemukan." });
+	}
+	const out = path.join(os.tmpdir(), `spine-unpack-${crypto.randomUUID ? crypto.randomUUID() : Date.now()}.zip`);
+	const args = [UNPACK_SCRIPT, dir, "-o", out];
+	if (req.body && req.body.noOrig) args.push("--no-orig");
+	spawnSync(UNPACK_PY, args, { cwd: ROOT, timeout: 120000, encoding: "utf8" });
+	// spawnSync result intentionally ignored — the zip file is the source of
+	// truth. A missing/empty zip becomes a clean 500 below.
+	if (!fs.existsSync(out) || fs.statSync(out).size === 0) {
+		try { fs.unlinkSync(out); } catch { /* ignore */ }
+		return res.status(500).json({ error: "Gagal membongkar atlas (model ini mungkin Live2D tanpa .atlas)." });
+	}
+	res.setHeader("Content-Type", "application/zip");
+	res.setHeader("Content-Disposition",
+		`attachment; filename="atlas-${path.basename(id).replace(/[^A-Za-z0-9._-]/g, "_")}.zip"`);
+	res.setHeader("Cache-Control", "no-store");
+	const stream = fs.createReadStream(out);
+	stream.on("end", () => { try { fs.unlinkSync(out); } catch { /* ignore */ } });
+	stream.on("error", () => { try { fs.unlinkSync(out); } catch { /* ignore */ } if (!res.headersSent) res.status(500).json({ error: "Gagal mengirim zip." }); });
+	stream.pipe(res);
 });
 
 /** Stream one frame to the job's temp dir. Frames arrive in order.

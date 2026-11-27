@@ -1639,6 +1639,14 @@ function canExportSkeleton() {
 	return /\.json$/i.test(n);
 }
 
+/** True when the open model is a Spine skeleton backed by a .atlas page. */
+function modelHasAtlas() {
+	if (!current) return false;
+	if (current.format === "live2d" || current.format === "image" || current.format === "3d") return false;
+	return /\.atlas(\.txt)?$/i.test(current.atlasFile || "") ||
+		(current.files || []).some((f) => /\.atlas(\.txt)?$/i.test(f));
+}
+
 async function exportSkeleton() {
 	if (!spine?.skeleton || !current) return;
 	if (!canExportSkeleton()) {
@@ -12926,9 +12934,55 @@ document.getElementById("ik-reset")?.addEventListener("click", () => {
 	ikSyncUI();
 });
 
+/* --- Unpack atlas --------------------------------------------------- *
+ * Crop every atlas region into its own transparent PNG and download a zip.
+ * Server does the work (Pillow); we just POST the model id and save the blob.
+ */
+function initUnpackAtlas() {
+	const run = async (noOrig) => {
+		const id = current?.id;
+		if (!id) { toast("Pilih model dulu sebelum membongkar atlas."); return; }
+		if (!modelHasAtlas()) { toast("Model ini tidak punya atlas Spine."); return; }
+		const btn = noOrig ? document.getElementById("unpack-atlas-raw-btn")
+			: document.getElementById("unpack-atlas-btn");
+		if (btn) { btn.disabled = true; btn.textContent = "Memongkar…"; }
+		try {
+			const res = await fetch("/api/unpack-atlas", {
+				method: "POST",
+				headers: { "Content-Type": "application/json" },
+				body: JSON.stringify({ id, noOrig: !!noOrig }),
+			});
+			if (!res.ok) {
+				const e = await res.json().catch(() => ({}));
+				throw new Error(e.error || `HTTP ${res.status}`);
+			}
+			const blob = await res.blob();
+			const url = URL.createObjectURL(blob);
+			const a = document.createElement("a");
+			a.href = url;
+			a.download = `atlas-${String(id).replace(/[^A-Za-z0-9._-]+/g, "_")}.zip`;
+			document.body.appendChild(a);
+			a.click();
+			a.remove();
+			setTimeout(() => URL.revokeObjectURL(url), 10000);
+			toast("Atlas selesai dibongkar — ZIP sedang diunduh.");
+		} catch (err) {
+			toast("Gagal membongkar atlas: " + (err?.message || err));
+		} finally {
+			if (btn) {
+				btn.disabled = false;
+				btn.textContent = noOrig ? "Crop Mentah" : "Bongkar Atlas";
+			}
+		}
+	};
+	document.getElementById("unpack-atlas-btn")?.addEventListener("click", () => run(false));
+	document.getElementById("unpack-atlas-raw-btn")?.addEventListener("click", () => run(true));
+}
+
 initFps();
 initParts();
 initPermalink();
+initUnpackAtlas();
 
 // Restore the saved backdrop, if any. setStageBg() would also persist it, so
 // only call it when we actually have a stored value.
