@@ -13,6 +13,7 @@
  */
 const fs = require("fs");
 const path = require("path");
+const crypto = require("crypto");
 const { chromium } = require("playwright-core");
 
 const ROOT = path.resolve(__dirname, "..");
@@ -22,6 +23,15 @@ const L2D = path.join(ROOT, "assets", "stellasora-l2d");
 const THUMBS = path.join(ROOT, "public", "thumbs", "stellasora");
 const UPDATER = path.join(ROOT, "tools", "stellasora", "update.py");
 const REFRESH = path.join(ROOT, "tools", "stellasora", "refresh.py");
+
+// Viewer ini password-gated — semua fetch/browser test butuh cookie auth.
+function token() {
+    const secret = fs.readFileSync(path.join(ROOT, "data", "auth-secret"), "utf8").trim();
+    const payload = Buffer.from(JSON.stringify({ u: "admin", t: Date.now() })).toString("base64url");
+    const sig = crypto.createHmac("sha256", secret).update(payload).digest("base64url");
+    return `${payload}.${sig}`;
+}
+const AUTH = { cookie: `spine_auth=${token()}` };
 
 const failed = [];
 const ok = (label, cond, extra = "") => {
@@ -57,8 +67,8 @@ const atlasPages = (p) => {
         fs.existsSync(REFRESH) && /--offline/.test(fs.readFileSync(REFRESH, "utf8")));
 
     // --- endpoint updater --------------------------------------------------
-    const chk = await fetch(`${BASE}/api/update/stellasora?mode=check`).then((r) => r.json());
-    const chk2 = await fetch(`${BASE}/api/update/stellasora?mode=check`).then((r) => r.json());
+    const chk = await fetch(`${BASE}/api/update/stellasora?mode=check`, { headers: AUTH }).then((r) => r.json());
+    const chk2 = await fetch(`${BASE}/api/update/stellasora?mode=check`, { headers: AUTH }).then((r) => r.json());
     ok("--check via HTTP ok:true", chk.ok === true && !chk.error, String(chk.error || ""));
     ok("dua --check identik", chk.version === chk2.version &&
         chk.changed === chk2.changed && chk.new === chk2.new &&
@@ -72,7 +82,7 @@ const atlasPages = (p) => {
             l2d: chk.l2dModels, cdn: chk.cdnSha }));
 
     // --- model --------------------------------------------------------------
-    const models = (await fetch(`${BASE}/api/models`).then((r) => r.json())).models || [];
+    const models = (await fetch(`${BASE}/api/models`, { headers: AUTH }).then((r) => r.json())).models || [];
     const sp = models.filter((m) => m.game === "stellasora");
     const l2 = models.filter((m) => m.game === "stellasora-l2d");
     ok(">= 30 model Spine Stella Sora", sp.length >= 30, String(sp.length));
@@ -143,14 +153,16 @@ const atlasPages = (p) => {
         Object.keys(man).every((k) => ids.has(k)) &&
         Object.values(man).every((f) => f.endsWith(".webp") &&
             fs.existsSync(path.join(THUMBS, f))));
-    const apiThumbs = (await fetch(`${BASE}/api/thumbnails`).then((r) => r.json())).thumbs || {};
+    const apiThumbs = (await fetch(`${BASE}/api/thumbnails`, { headers: AUTH }).then((r) => r.json())).thumbs || {};
     ok("/api/thumbnails memuat Stella Sora",
         Object.keys(apiThumbs).filter((k) => k.startsWith("stellasora")).length >= 100,
         String(Object.keys(apiThumbs).filter((k) => k.startsWith("stellasora")).length));
 
     // --- browser -----------------------------------------------------------
     const browser = await chromium.launch({ args: ["--no-sandbox"] });
-    const page = await browser.newPage({ viewport: { width: 1440, height: 900 } });
+    const ctx = await browser.newContext({ viewport: { width: 1440, height: 900 } });
+    await ctx.addCookies([{ name: "spine_auth", value: token(), domain: "127.0.0.1", path: "/" }]);
+    const page = await ctx.newPage();
     page.setDefaultTimeout(90000);
     const errors = [], missing = [];
     page.on("pageerror", (e) => errors.push(String(e)));

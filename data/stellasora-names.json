@@ -89,6 +89,84 @@
   "source": "StellaSora event spine",
   "variant": "BookScene"
  },
+ "400020_CoconutTree": {
+  "character": "Event 400020",
+  "name": "Event 400020 — CoconutTree",
+  "source": "StellaSora event spine",
+  "variant": "CoconutTree"
+ },
+ "400020_OctopusFoot1": {
+  "character": "Event 400020",
+  "name": "Event 400020 — OctopusFoot1",
+  "source": "StellaSora event spine",
+  "variant": "OctopusFoot1"
+ },
+ "400020_OctopusFoot2": {
+  "character": "Event 400020",
+  "name": "Event 400020 — OctopusFoot2",
+  "source": "StellaSora event spine",
+  "variant": "OctopusFoot2"
+ },
+ "400020_OctopusFoot3": {
+  "character": "Event 400020",
+  "name": "Event 400020 — OctopusFoot3",
+  "source": "StellaSora event spine",
+  "variant": "OctopusFoot3"
+ },
+ "400020_OctopusFoot4": {
+  "character": "Event 400020",
+  "name": "Event 400020 — OctopusFoot4",
+  "source": "StellaSora event spine",
+  "variant": "OctopusFoot4"
+ },
+ "400020_OctopusFoot5": {
+  "character": "Event 400020",
+  "name": "Event 400020 — OctopusFoot5",
+  "source": "StellaSora event spine",
+  "variant": "OctopusFoot5"
+ },
+ "400020_OctopusFoot6": {
+  "character": "Event 400020",
+  "name": "Event 400020 — OctopusFoot6",
+  "source": "StellaSora event spine",
+  "variant": "OctopusFoot6"
+ },
+ "400020_OctopusHead": {
+  "character": "Event 400020",
+  "name": "Event 400020 — OctopusHead",
+  "source": "StellaSora event spine",
+  "variant": "OctopusHead"
+ },
+ "400020_bg_Icecream_main": {
+  "character": "Event 400020",
+  "name": "Event 400020 — bg_Icecream_main",
+  "source": "StellaSora event spine",
+  "variant": "bg_Icecream_main"
+ },
+ "400020_btn_Icecream_level_island_1": {
+  "character": "Event 400020",
+  "name": "Event 400020 — btn_Icecream_level_island_1",
+  "source": "StellaSora event spine",
+  "variant": "btn_Icecream_level_island_1"
+ },
+ "400020_btn_Icecream_level_island_2": {
+  "character": "Event 400020",
+  "name": "Event 400020 — btn_Icecream_level_island_2",
+  "source": "StellaSora event spine",
+  "variant": "btn_Icecream_level_island_2"
+ },
+ "400020_btn_Icecream_level_island_3": {
+  "character": "Event 400020",
+  "name": "Event 400020 — btn_Icecream_level_island_3",
+  "source": "StellaSora event spine",
+  "variant": "btn_Icecream_level_island_3"
+ },
+ "400020_btn_Icecream_level_island_4": {
+  "character": "Event 400020",
+  "name": "Event 400020 — btn_Icecream_level_island_4",
+  "source": "StellaSora event spine",
+  "variant": "btn_Icecream_level_island_4"
+ },
  "510007_BOSS1": {
   "character": "Joint Drill S7 — Coppelius & Olympia",
   "name": "Joint Drill S7 — Coppelius & Olympia — BOSS1",
@@ -154,6 +232,12 @@
   "name": "Suntide Willow: Default (Spine) — 16001",
   "source": "StellaSora event spine",
   "variant": "16001"
+ },
+ "sp16101_16101": {
+  "character": "Leafia: Default (Spine)",
+  "name": "Leafia: Default (Spine) — 16101",
+  "source": "StellaSora event spine",
+  "variant": "16101"
  },
  "sp966001_966001": {
   "character": "Skin 966001 (Spine)",

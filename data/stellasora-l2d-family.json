@@ -77,6 +77,10 @@
     {
      "id": "stellasora-l2d/10802_l",
      "label": "Awakened"
+    },
+    {
+     "id": "stellasora-l2d/10803_l",
+     "label": "Fate's Final Draw"
     }
    ],
    "name": "Kasimira",
@@ -737,6 +741,10 @@
     {
      "id": "stellasora-l2d/14302_l",
      "label": "Awakened"
+    },
+    {
+     "id": "stellasora-l2d/14303_l",
+     "label": "Silver Wind Toward the Blue"
     }
    ],
    "name": "Wraith",
@@ -766,7 +774,7 @@
     },
     {
      "id": "stellasora-l2d/14404_l",
-     "label": "I Will Always... Stay by Your Side…"
+     "label": "Always By Your Side"
     }
    ],
    "name": "Chitose",
@@ -1007,6 +1015,28 @@
    ],
    "name": "Suntide Willow",
    "root": "stellasora-l2d/16001_l"
+  },
+  {
+   "members": [
+    {
+     "id": "stellasora-l2d/16101_l",
+     "label": "Default"
+    },
+    {
+     "id": "stellasora-l2d/16101_lf",
+     "label": "Memory Snapshot"
+    },
+    {
+     "id": "stellasora-l2d/16101_lt",
+     "label": "Talent"
+    },
+    {
+     "id": "stellasora-l2d/16102_l",
+     "label": "Awakened"
+    }
+   ],
+   "name": "Leafia",
+   "root": "stellasora-l2d/16101_l"
   },
   {
    "members": [

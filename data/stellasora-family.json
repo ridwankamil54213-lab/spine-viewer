@@ -33,6 +33,64 @@
   {
    "members": [
     {
+     "id": "stellasora/400020_CoconutTree",
+     "label": "CoconutTree"
+    },
+    {
+     "id": "stellasora/400020_OctopusFoot1",
+     "label": "OctopusFoot1"
+    },
+    {
+     "id": "stellasora/400020_OctopusFoot2",
+     "label": "OctopusFoot2"
+    },
+    {
+     "id": "stellasora/400020_OctopusFoot3",
+     "label": "OctopusFoot3"
+    },
+    {
+     "id": "stellasora/400020_OctopusFoot4",
+     "label": "OctopusFoot4"
+    },
+    {
+     "id": "stellasora/400020_OctopusFoot5",
+     "label": "OctopusFoot5"
+    },
+    {
+     "id": "stellasora/400020_OctopusFoot6",
+     "label": "OctopusFoot6"
+    },
+    {
+     "id": "stellasora/400020_OctopusHead",
+     "label": "OctopusHead"
+    },
+    {
+     "id": "stellasora/400020_bg_Icecream_main",
+     "label": "bg_Icecream_main"
+    },
+    {
+     "id": "stellasora/400020_btn_Icecream_level_island_1",
+     "label": "btn_Icecream_level_island_1"
+    },
+    {
+     "id": "stellasora/400020_btn_Icecream_level_island_2",
+     "label": "btn_Icecream_level_island_2"
+    },
+    {
+     "id": "stellasora/400020_btn_Icecream_level_island_3",
+     "label": "btn_Icecream_level_island_3"
+    },
+    {
+     "id": "stellasora/400020_btn_Icecream_level_island_4",
+     "label": "btn_Icecream_level_island_4"
+    }
+   ],
+   "name": "Event 400020",
+   "root": "stellasora/400020_CoconutTree"
+  },
+  {
+   "members": [
+    {
      "id": "stellasora/510007_BOSS1",
      "label": "BOSS1"
     },

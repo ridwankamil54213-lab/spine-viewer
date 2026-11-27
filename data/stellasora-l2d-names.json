@@ -101,6 +101,12 @@
   "source": "StellaSora Live2D R2",
   "variant": "Awakened"
  },
+ "10803_l": {
+  "character": "Kasimira",
+  "name": "Kasimira — Fate's Final Draw",
+  "source": "StellaSora Live2D R2",
+  "variant": "Fate's Final Draw"
+ },
  "109_l": {
   "character": "Aobelle",
   "name": "Aobelle — Unknown",
@@ -863,6 +869,12 @@
   "source": "StellaSora Live2D R2",
   "variant": "Awakened"
  },
+ "14303_l": {
+  "character": "Wraith",
+  "name": "Wraith — Silver Wind Toward the Blue",
+  "source": "StellaSora Live2D R2",
+  "variant": "Silver Wind Toward the Blue"
+ },
  "14401_l": {
   "character": "Chitose",
   "name": "Chitose — Default",
@@ -895,9 +907,9 @@
  },
  "14404_l": {
   "character": "Chitose",
-  "name": "Chitose — I Will Always... Stay by Your Side…",
+  "name": "Chitose — Always By Your Side",
   "source": "StellaSora Live2D R2",
-  "variant": "I Will Always... Stay by Your Side…"
+  "variant": "Always By Your Side"
  },
  "14501_l": {
   "character": "Otoha",
@@ -1163,6 +1175,30 @@
   "source": "StellaSora Live2D R2",
   "variant": "Awakened"
  },
+ "16101_l": {
+  "character": "Leafia",
+  "name": "Leafia — Default",
+  "source": "StellaSora Live2D R2",
+  "variant": "Default"
+ },
+ "16101_lf": {
+  "character": "Leafia",
+  "name": "Leafia — Memory Snapshot",
+  "source": "StellaSora Live2D R2",
+  "variant": "Memory Snapshot"
+ },
+ "16101_lt": {
+  "character": "Leafia",
+  "name": "Leafia — Talent",
+  "source": "StellaSora Live2D R2",
+  "variant": "Talent"
+ },
+ "16102_l": {
+  "character": "Leafia",
+  "name": "Leafia — Awakened",
+  "source": "StellaSora Live2D R2",
+  "variant": "Awakened"
+ },
  "16201_l": {
   "character": "Firstlight Noya",
   "name": "Firstlight Noya — Default",
@@ -1334,6 +1370,12 @@
  "4066_l": {
   "character": "My Guiding Star l2d",
   "name": "My Guiding Star l2d — Disc",
+  "source": "StellaSora Live2D R2",
+  "variant": "Disc"
+ },
+ "4068_l": {
+  "character": "Beneath Billowing Sails l2d",
+  "name": "Beneath Billowing Sails l2d — Disc",
   "source": "StellaSora Live2D R2",
   "variant": "Disc"
  },
