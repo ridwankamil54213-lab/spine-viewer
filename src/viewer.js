@@ -2221,10 +2221,13 @@ function boundsApply(patch) {
 BOUNDS.edits = {};
 
 /* --- sementara image replacement per attachment ---------------------- *
- * Key = attachment object. Value = { pixiTexture, u, v, u2, v2 } asli.
- * Kita ganti `region.texture.texture` (objek Pixi Texture) dan meromain UV
- * ke 0..1 supaya attachment menampilkan gambar utuh. Tidak ada file yang
- * ditulis — murni sesi ini, dan bisa dikembalikan lewat Reset Gambar. */
+ * Renderer PIXI/spine tidak membaca region.u/v secara live. Ia memakai
+ * attachment.uvs (array float) yang dihitung sekali oleh updateRegion().
+ * Jadi mengganti texture saja tidak cukup: kita HARUS update `page` agar
+ * ukurannya cocok dengan gambar baru, set u/v utuh, lalu panggil
+ * att.updateRegion() supaya `uvs` dihitung ulang ke 0..1. Semua state lama
+ * disimpan supaya Reset benar-benar memulihkan tampilan atlas asli.
+ */
 BOUNDS.replacements = new Map();
 let boundsImageUrl = null;
 
@@ -2233,22 +2236,25 @@ function boundsRestoreImages() {
 		const region = att?.region;
 		if (!region) continue;
 		const wrap = region.texture;
-		const pixi = wrap?.texture || wrap;
-		if (pixi && orig.pixiTexture) {
-			if (wrap && wrap.texture) wrap.texture = orig.pixiTexture;
-			else region.texture = orig.pixiTexture;
-		}
+		region.texture = orig.pixiTexture;
 		region.u = orig.u; region.v = orig.v;
 		region.u2 = orig.u2; region.v2 = orig.v2;
+		if (orig.page) region.page = orig.page;
+		if (orig.dims) {
+			region.width = orig.dims.w; region.height = orig.dims.h;
+			region.originalWidth = orig.dims.ow; region.originalHeight = orig.dims.oh;
+			region.degrees = orig.dims.deg;
+		}
+		if (orig.uvs) att.uvs?.set?.(orig.uvs);
+		if (orig.regionUVs && att.regionUVs?.set) att.regionUVs.set(orig.regionUVs);
+		try { att.updateRegion?.(); } catch { /* attachment tanpa region */ }
 	}
 	BOUNDS.replacements.clear();
 	if (boundsImageUrl) {
 		try { URL.revokeObjectURL(boundsImageUrl); } catch { /* ignore */ }
 		boundsImageUrl = null;
 	}
-	try {
-		spine?.skeleton?.updateWorldTransform?.();
-	} catch { /* ignore */ }
+	try { spine?.skeleton?.updateWorldTransform?.(); } catch { /* ignore */ }
 	return BOUNDS.replacements.size;
 }
 
@@ -2262,16 +2268,18 @@ async function boundsReplaceImage(file) {
 		toast("Format harus PNG, WebP, atau JPEG."); return;
 	}
 	try {
-		// Simpan state asli HANYA sekali per attachment.
 		if (!BOUNDS.replacements.has(att)) {
 			const wrap = region.texture;
-			const pixi = wrap?.texture || wrap;
 			BOUNDS.replacements.set(att, {
-				pixiTexture: pixi,
+				pixiTexture: wrap,
+				wrapped: !!(wrap && typeof wrap === "object" && "texture" in wrap),
 				u: region.u, v: region.v, u2: region.u2, v2: region.v2,
+				page: region.page || null,
+				dims: { w: region.width, h: region.height, ow: region.originalWidth, oh: region.originalHeight, deg: region.degrees },
+				uvs: att.uvs ? Float32Array.from(att.uvs) : null,
+				regionUVs: att.regionUVs ? Float32Array.from(att.regionUVs) : null,
 			});
 		}
-		// Muat gambar user -> Pixi BaseTexture (唯一的) -> Texture.
 		const url = URL.createObjectURL(file);
 		const img = new Image();
 		await new Promise((resolve, reject) => {
@@ -2279,20 +2287,45 @@ async function boundsReplaceImage(file) {
 		});
 		const tex = Texture.from(img);
 		tex.baseTexture.scaleMode = SCALE_MODES.LINEAR;
-		// Set ke region. Runtime 4.2/4.3 membaca `region.texture.texture`,
-		// pixi-spine lama membaca `region.texture` langsung — tangani keduanya.
-		const wrap = region.texture;
-		if (wrap && typeof wrap === "object" && "texture" in wrap) wrap.texture = tex;
-		else region.texture = tex;
+		// SpineTexture wrapper di-SHARE antar region dalam satu page. Jangan
+		// mutasi wrapper lama — beri attachment ini wrapper baru.
+		region.texture = { texture: tex, _image: tex.baseTexture?.image };
+		// UV penuh + page mengikuti ukuran gambar baru supaya updateRegion()
+		// menghitung att.uvs = 0..1 (bukan 0..1/2048 seperti sebelumnya).
 		region.u = 0; region.v = 0; region.u2 = 1; region.v2 = 1;
-		// regionUVs mesh sudah 0..1 relatif terhadap region — dengan u/v penuh,
-		// otomatis menunjuk seluruh gambar baru. Tidak perlu diubah.
+		const iw = img.naturalWidth || 1, ih = img.naturalHeight || 1;
+		// Jangan ubah page atlas yang di-share region lain — pakai page tiruan
+		// khusus attachment ini supaya yang lain tidak ikut berubah.
+		region.page = { ...(region.page || {}), width: iw, height: ih, name: region.page?.name };
+		region.width = iw; region.height = ih;
+		region.originalWidth = iw; region.originalHeight = ih;
+		region.degrees = 0; // gambar baru tidak dirotasi seperti atlas lama
+		// Normalisasi regionUVs mesh ke 0..1 agar gambar baru terpetakan penuh
+		// di atas bentuk mesh yang sudah ada (deform tetap terjaga).
+		if (att.regionUVs?.length >= 8) {
+			let mnU=Infinity,mxU=-Infinity,mnV=Infinity,mxV=-Infinity;
+			for (let i=0;i<att.regionUVs.length;i+=2){
+				mnU=Math.min(mnU,att.regionUVs[i]);mxU=Math.max(mxU,att.regionUVs[i]);
+				mnV=Math.min(mnV,att.regionUVs[i+1]);mxV=Math.max(mxV,att.regionUVs[i+1]);
+			}
+			const sU=mxU-mnU||1,sV=mxV-mnV||1;
+			for (let i=0;i<att.regionUVs.length;i+=2){
+				att.regionUVs[i]=(att.regionUVs[i]-mnU)/sU;
+				att.regionUVs[i+1]=(att.regionUVs[i+1]-mnV)/sV;
+			}
+		}
+		att.updateRegion?.();
+		// Renderer membaca att.uvs langsung. Paksa quad penuh 0..1 supaya
+		// gambar baru terlihat utuh, bukan cuma sepotong dari atlas lama.
+		if (att.uvs?.length >= 8) {
+			att.uvs[0]=0; att.uvs[1]=1;
+			att.uvs[2]=0; att.uvs[3]=0;
+			att.uvs[4]=1; att.uvs[5]=0;
+			att.uvs[6]=1; att.uvs[7]=1;
+		}
 		if (boundsImageUrl) try { URL.revokeObjectURL(boundsImageUrl); } catch { /* ignore */ }
 		boundsImageUrl = url;
-		// Jangan panggil att.updateOffset(): runtime 4.2 mengharapkan objek
-		// physics yang tidak tersedia di sini, dan melempar. Kita hanya
-		// mengganti texture + UV, geometri tidak berubah.
-		try { spine?.skeleton?.updateWorldTransform?.(); } catch { /* physics timeline bisa melempar; frame berikutnya yang benahi */ }
+		try { spine?.skeleton?.updateWorldTransform?.(); } catch { /* ignore */ }
 		toast(`Gambar “${att.name}” diganti (sementara).`);
 	} catch (err) {
 		toast("Gagal memuat gambar: " + (err?.message || err));
