@@ -2289,8 +2289,10 @@ async function boundsReplaceImage(file) {
 		// otomatis menunjuk seluruh gambar baru. Tidak perlu diubah.
 		if (boundsImageUrl) try { URL.revokeObjectURL(boundsImageUrl); } catch { /* ignore */ }
 		boundsImageUrl = url;
-		try { att.updateOffset?.(); } catch { /* mesh */ }
-		spine?.skeleton?.updateWorldTransform?.();
+		// Jangan panggil att.updateOffset(): runtime 4.2 mengharapkan objek
+		// physics yang tidak tersedia di sini, dan melempar. Kita hanya
+		// mengganti texture + UV, geometri tidak berubah.
+		try { spine?.skeleton?.updateWorldTransform?.(); } catch { /* physics timeline bisa melempar; frame berikutnya yang benahi */ }
 		toast(`Gambar “${att.name}” diganti (sementara).`);
 	} catch (err) {
 		toast("Gagal memuat gambar: " + (err?.message || err));
@@ -12914,7 +12916,11 @@ function initToolsMenu() {
 	pop.addEventListener("click", (ev) => {
 		const b = ev.target.closest("button");
 		if (!b) return;
-		if (b.id === "timeline-btn" || b.id === "inspector-btn") setToolsOpen(false);
+		// Panel yang tumbuh di bawah panggung (Waktu/Periksa/Bounds) akan
+		// tertutup popover — tutup menu saat tombol itu dinyalakan.
+		if (b.id === "timeline-btn" || b.id === "inspector-btn" || b.id === "bounds-btn") {
+			setToolsOpen(false);
+		}
 	});
 }
 
