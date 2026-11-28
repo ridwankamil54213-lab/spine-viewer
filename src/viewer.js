@@ -2220,6 +2220,83 @@ function boundsApply(patch) {
 
 BOUNDS.edits = {};
 
+/* --- sementara image replacement per attachment ---------------------- *
+ * Key = attachment object. Value = { pixiTexture, u, v, u2, v2 } asli.
+ * Kita ganti `region.texture.texture` (objek Pixi Texture) dan meromain UV
+ * ke 0..1 supaya attachment menampilkan gambar utuh. Tidak ada file yang
+ * ditulis — murni sesi ini, dan bisa dikembalikan lewat Reset Gambar. */
+BOUNDS.replacements = new Map();
+let boundsImageUrl = null;
+
+function boundsRestoreImages() {
+	for (const [att, orig] of BOUNDS.replacements) {
+		const region = att?.region;
+		if (!region) continue;
+		const wrap = region.texture;
+		const pixi = wrap?.texture || wrap;
+		if (pixi && orig.pixiTexture) {
+			if (wrap && wrap.texture) wrap.texture = orig.pixiTexture;
+			else region.texture = orig.pixiTexture;
+		}
+		region.u = orig.u; region.v = orig.v;
+		region.u2 = orig.u2; region.v2 = orig.v2;
+	}
+	BOUNDS.replacements.clear();
+	if (boundsImageUrl) {
+		try { URL.revokeObjectURL(boundsImageUrl); } catch { /* ignore */ }
+		boundsImageUrl = null;
+	}
+	try {
+		spine?.skeleton?.updateWorldTransform?.();
+	} catch { /* ignore */ }
+	return BOUNDS.replacements.size;
+}
+
+/** Ganti gambar attachment yang sedang dipilih di panel Bounds. */
+async function boundsReplaceImage(file) {
+	const att = BOUNDS.att;
+	const region = att?.region;
+	if (!att || !region) { toast("Pilih dulu attachment di panggung (mode Bounds).\n" +
+		"Klik model lalu pilih bagiannya."); return; }
+	if (!/^image\/(png|webp|jpeg)$/.test(file.type || "")) {
+		toast("Format harus PNG, WebP, atau JPEG."); return;
+	}
+	try {
+		// Simpan state asli HANYA sekali per attachment.
+		if (!BOUNDS.replacements.has(att)) {
+			const wrap = region.texture;
+			const pixi = wrap?.texture || wrap;
+			BOUNDS.replacements.set(att, {
+				pixiTexture: pixi,
+				u: region.u, v: region.v, u2: region.u2, v2: region.v2,
+			});
+		}
+		// Muat gambar user -> Pixi BaseTexture (唯一的) -> Texture.
+		const url = URL.createObjectURL(file);
+		const img = new Image();
+		await new Promise((resolve, reject) => {
+			img.onload = resolve; img.onerror = reject; img.src = url;
+		});
+		const tex = Texture.from(img);
+		tex.baseTexture.scaleMode = SCALE_MODES.LINEAR;
+		// Set ke region. Runtime 4.2/4.3 membaca `region.texture.texture`,
+		// pixi-spine lama membaca `region.texture` langsung — tangani keduanya.
+		const wrap = region.texture;
+		if (wrap && typeof wrap === "object" && "texture" in wrap) wrap.texture = tex;
+		else region.texture = tex;
+		region.u = 0; region.v = 0; region.u2 = 1; region.v2 = 1;
+		// regionUVs mesh sudah 0..1 relatif terhadap region — dengan u/v penuh,
+		// otomatis menunjuk seluruh gambar baru. Tidak perlu diubah.
+		if (boundsImageUrl) try { URL.revokeObjectURL(boundsImageUrl); } catch { /* ignore */ }
+		boundsImageUrl = url;
+		try { att.updateOffset?.(); } catch { /* mesh */ }
+		spine?.skeleton?.updateWorldTransform?.();
+		toast(`Gambar “${att.name}” diganti (sementara).`);
+	} catch (err) {
+		toast("Gagal memuat gambar: " + (err?.message || err));
+	}
+}
+
 /** Gambar kotak bounds + pegangan sudut. */
 function drawBoundsOverlay() {
 	const g = boundsGfx;
@@ -4294,6 +4371,7 @@ async function loadModelBody(model) {
 	pushBoneUndo();
 	boneTreeCache = null;
 	skeletonJsonCache = null;
+	boundsRestoreImages(); // kembalikan texture sebelum model lama dibuang
 	BOUNDS.edits = {};
 	VTX.edits.clear();
 	VTX.orig = new Map();
@@ -12932,6 +13010,23 @@ for (const [prop, id] of [
 		if (Number.isFinite(v)) boundsApply({ [prop]: v });
 	});
 }
+
+// Ganti gambar attachment (sementara) lewat panel Bounds.
+const boundsFile = document.getElementById("bounds-image-file");
+document.getElementById("bounds-replace-btn")?.addEventListener("click", () => {
+	if (!BOUNDS.att) { toast("Pilih dulu attachment di panggung."); return; }
+	boundsFile?.click();
+});
+boundsFile?.addEventListener("change", () => {
+	const f = boundsFile.files?.[0];
+	if (f) boundsReplaceImage(f);
+	boundsFile.value = "";
+});
+document.getElementById("bounds-reset-img-btn")?.addEventListener("click", () => {
+	const n = BOUNDS.replacements.size;
+	boundsRestoreImages();
+	toast(n ? `${n} gambar dikembalikan ke atlas asli.` : "Belum ada gambar yang diganti.");
+});
 
 /* --- IK ---------------------------------------------------------------- */
 el.ikBtn?.addEventListener("click", () => setIkMode(!IK.on));
