@@ -1,0 +1,3038 @@
+{
+ "fairy-1-form1": {
+  "character": "Warrior Fairy",
+  "name": "Warrior Fairy — FORM1",
+  "skin": "form1",
+  "source": "gfl-archive"
+ },
+ "fairy-1-form2": {
+  "character": "Warrior Fairy",
+  "name": "Warrior Fairy — FORM2",
+  "skin": "form2",
+  "source": "gfl-archive"
+ },
+ "fairy-1-form3": {
+  "character": "Warrior Fairy",
+  "name": "Warrior Fairy — FORM3",
+  "skin": "form3",
+  "source": "gfl-archive"
+ },
+ "fairy-11-form1": {
+  "character": "Parachute Fairy",
+  "name": "Parachute Fairy — FORM1",
+  "skin": "form1",
+  "source": "gfl-archive"
+ },
+ "fairy-11-form2": {
+  "character": "Parachute Fairy",
+  "name": "Parachute Fairy — FORM2",
+  "skin": "form2",
+  "source": "gfl-archive"
+ },
+ "fairy-11-form3": {
+  "character": "Parachute Fairy",
+  "name": "Parachute Fairy — FORM3",
+  "skin": "form3",
+  "source": "gfl-archive"
+ },
+ "fairy-14-form1": {
+  "character": "Construction Fairy",
+  "name": "Construction Fairy — FORM1",
+  "skin": "form1",
+  "source": "gfl-archive"
+ },
+ "fairy-14-form2": {
+  "character": "Construction Fairy",
+  "name": "Construction Fairy — FORM2",
+  "skin": "form2",
+  "source": "gfl-archive"
+ },
+ "fairy-14-form3": {
+  "character": "Construction Fairy",
+  "name": "Construction Fairy — FORM3",
+  "skin": "form3",
+  "source": "gfl-archive"
+ },
+ "fairy-15-form1": {
+  "character": "Command Fairy",
+  "name": "Command Fairy — FORM1",
+  "skin": "form1",
+  "source": "gfl-archive"
+ },
+ "fairy-15-form2": {
+  "character": "Command Fairy",
+  "name": "Command Fairy — FORM2",
+  "skin": "form2",
+  "source": "gfl-archive"
+ },
+ "fairy-15-form3": {
+  "character": "Command Fairy",
+  "name": "Command Fairy — FORM3",
+  "skin": "form3",
+  "source": "gfl-archive"
+ },
+ "fairy-18-form1": {
+  "character": "Golden Fairy",
+  "name": "Golden Fairy — FORM1",
+  "skin": "form1",
+  "source": "gfl-archive"
+ },
+ "fairy-18-form2": {
+  "character": "Golden Fairy",
+  "name": "Golden Fairy — FORM2",
+  "skin": "form2",
+  "source": "gfl-archive"
+ },
+ "fairy-18-form3": {
+  "character": "Golden Fairy",
+  "name": "Golden Fairy — FORM3",
+  "skin": "form3",
+  "source": "gfl-archive"
+ },
+ "fairy-3-form1": {
+  "character": "Armor Fairy",
+  "name": "Armor Fairy — FORM1",
+  "skin": "form1",
+  "source": "gfl-archive"
+ },
+ "fairy-3-form2": {
+  "character": "Armor Fairy",
+  "name": "Armor Fairy — FORM2",
+  "skin": "form2",
+  "source": "gfl-archive"
+ },
+ "fairy-3-form3": {
+  "character": "Armor Fairy",
+  "name": "Armor Fairy — FORM3",
+  "skin": "form3",
+  "source": "gfl-archive"
+ },
+ "fairy-4-form1": {
+  "character": "Shield Fairy",
+  "name": "Shield Fairy — FORM1",
+  "skin": "form1",
+  "source": "gfl-archive"
+ },
+ "fairy-4-form2": {
+  "character": "Shield Fairy",
+  "name": "Shield Fairy — FORM2",
+  "skin": "form2",
+  "source": "gfl-archive"
+ },
+ "fairy-4-form3": {
+  "character": "Shield Fairy",
+  "name": "Shield Fairy — FORM3",
+  "skin": "form3",
+  "source": "gfl-archive"
+ },
+ "fairy-6-form1": {
+  "character": "Taunt Fairy",
+  "name": "Taunt Fairy — FORM1",
+  "skin": "form1",
+  "source": "gfl-archive"
+ },
+ "fairy-6-form2": {
+  "character": "Taunt Fairy",
+  "name": "Taunt Fairy — FORM2",
+  "skin": "form2",
+  "source": "gfl-archive"
+ },
+ "fairy-6-form3": {
+  "character": "Taunt Fairy",
+  "name": "Taunt Fairy — FORM3",
+  "skin": "form3",
+  "source": "gfl-archive"
+ },
+ "fairy-9-form1": {
+  "character": "Airstrike Fairy",
+  "name": "Airstrike Fairy — FORM1",
+  "skin": "form1",
+  "source": "gfl-archive"
+ },
+ "fairy-9-form2": {
+  "character": "Airstrike Fairy",
+  "name": "Airstrike Fairy — FORM2",
+  "skin": "form2",
+  "source": "gfl-archive"
+ },
+ "fairy-9-form3": {
+  "character": "Airstrike Fairy",
+  "name": "Airstrike Fairy — FORM3",
+  "skin": "form3",
+  "source": "gfl-archive"
+ },
+ "hoc-1": {
+  "character": "BGM-71",
+  "name": "BGM-71",
+  "skin": null,
+  "source": "gfl-archive"
+ },
+ "hoc-2": {
+  "character": "AGS-30",
+  "name": "AGS-30",
+  "skin": null,
+  "source": "gfl-archive"
+ },
+ "hoc-5": {
+  "character": "AT4",
+  "name": "AT4",
+  "skin": null,
+  "source": "gfl-archive"
+ },
+ "tdoll-101-base-2106-damaged": {
+  "character": "UMP9 MOD",
+  "name": "UMP9 MOD — The World's Melody · Damaged",
+  "skin": "base · 2106 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-101-base-2106-normal": {
+  "character": "UMP9 MOD",
+  "name": "UMP9 MOD — The World's Melody · Normal",
+  "skin": "base · 2106 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-101-base-3404-damaged": {
+  "character": "UMP9 MOD",
+  "name": "UMP9 MOD — Shiba Investigator · Damaged",
+  "skin": "base · 3404 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-101-base-3404-normal": {
+  "character": "UMP9 MOD",
+  "name": "UMP9 MOD — Shiba Investigator · Normal",
+  "skin": "base · 3404 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-101-base-556-damaged": {
+  "character": "UMP9 MOD",
+  "name": "UMP9 MOD — Bolero Dance Bird · Damaged",
+  "skin": "base · 556 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-101-base-556-normal": {
+  "character": "UMP9 MOD",
+  "name": "UMP9 MOD — Bolero Dance Bird · Normal",
+  "skin": "base · 556 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-101-mod-2106-damaged": {
+  "character": "UMP9 MOD",
+  "name": "UMP9 MOD — The World's Melody · Damaged",
+  "skin": "mod · 2106 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-101-mod-2106-normal": {
+  "character": "UMP9 MOD",
+  "name": "UMP9 MOD — The World's Melody · Normal",
+  "skin": "mod · 2106 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-101-mod-3404-damaged": {
+  "character": "UMP9 MOD",
+  "name": "UMP9 MOD — Shiba Investigator · Damaged",
+  "skin": "mod · 3404 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-101-mod-3404-normal": {
+  "character": "UMP9 MOD",
+  "name": "UMP9 MOD — Shiba Investigator · Normal",
+  "skin": "mod · 3404 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-101-mod-556-damaged": {
+  "character": "UMP9 MOD",
+  "name": "UMP9 MOD — Bolero Dance Bird · Damaged",
+  "skin": "mod · 556 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-101-mod-556-normal": {
+  "character": "UMP9 MOD",
+  "name": "UMP9 MOD — Bolero Dance Bird · Normal",
+  "skin": "mod · 556 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-101-mod-base-damaged": {
+  "character": "UMP9 MOD",
+  "name": "UMP9 MOD — base · Damaged",
+  "skin": "mod · base · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-101-mod-base-normal": {
+  "character": "UMP9 MOD",
+  "name": "UMP9 MOD — base · Normal",
+  "skin": "mod · base · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-103-base-2107-damaged": {
+  "character": "UMP45 MOD",
+  "name": "UMP45 MOD — Diamond Flower · Damaged",
+  "skin": "base · 2107 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-103-base-2107-normal": {
+  "character": "UMP45 MOD",
+  "name": "UMP45 MOD — Diamond Flower · Normal",
+  "skin": "base · 2107 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-103-base-3403-damaged": {
+  "character": "UMP45 MOD",
+  "name": "UMP45 MOD — Agent Lop Rabbit · Damaged",
+  "skin": "base · 3403 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-103-base-3403-normal": {
+  "character": "UMP45 MOD",
+  "name": "UMP45 MOD — Agent Lop Rabbit · Normal",
+  "skin": "base · 3403 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-103-base-5405-damaged": {
+  "character": "UMP45 MOD",
+  "name": "UMP45 MOD — Lonely Traveler of Eternity · Damaged",
+  "skin": "base · 5405 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-103-base-5405-normal": {
+  "character": "UMP45 MOD",
+  "name": "UMP45 MOD — Lonely Traveler of Eternity · Normal",
+  "skin": "base · 5405 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-103-base-584-damaged": {
+  "character": "UMP45 MOD",
+  "name": "UMP45 MOD — Coronal Sunset · Damaged",
+  "skin": "base · 584 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-103-base-584-normal": {
+  "character": "UMP45 MOD",
+  "name": "UMP45 MOD — Coronal Sunset · Normal",
+  "skin": "base · 584 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-103-mod-2107-damaged": {
+  "character": "UMP45 MOD",
+  "name": "UMP45 MOD — Diamond Flower · Damaged",
+  "skin": "mod · 2107 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-103-mod-2107-normal": {
+  "character": "UMP45 MOD",
+  "name": "UMP45 MOD — Diamond Flower · Normal",
+  "skin": "mod · 2107 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-103-mod-3403-damaged": {
+  "character": "UMP45 MOD",
+  "name": "UMP45 MOD — Agent Lop Rabbit · Damaged",
+  "skin": "mod · 3403 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-103-mod-3403-normal": {
+  "character": "UMP45 MOD",
+  "name": "UMP45 MOD — Agent Lop Rabbit · Normal",
+  "skin": "mod · 3403 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-103-mod-5405-damaged": {
+  "character": "UMP45 MOD",
+  "name": "UMP45 MOD — Lonely Traveler of Eternity · Damaged",
+  "skin": "mod · 5405 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-103-mod-5405-normal": {
+  "character": "UMP45 MOD",
+  "name": "UMP45 MOD — Lonely Traveler of Eternity · Normal",
+  "skin": "mod · 5405 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-103-mod-584-damaged": {
+  "character": "UMP45 MOD",
+  "name": "UMP45 MOD — Coronal Sunset · Damaged",
+  "skin": "mod · 584 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-103-mod-584-normal": {
+  "character": "UMP45 MOD",
+  "name": "UMP45 MOD — Coronal Sunset · Normal",
+  "skin": "mod · 584 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-103-mod-base-damaged": {
+  "character": "UMP45 MOD",
+  "name": "UMP45 MOD — base · Damaged",
+  "skin": "mod · base · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-103-mod-base-normal": {
+  "character": "UMP45 MOD",
+  "name": "UMP45 MOD — base · Normal",
+  "skin": "mod · base · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-104-base-1202-damaged": {
+  "character": "Gr G36c MOD",
+  "name": "Gr G36c MOD — Ode to Summer · Damaged",
+  "skin": "base · 1202 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-104-base-1202-normal": {
+  "character": "Gr G36c MOD",
+  "name": "Gr G36c MOD — Ode to Summer · Normal",
+  "skin": "base · 1202 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-104-base-3103-damaged": {
+  "character": "Gr G36c MOD",
+  "name": "Gr G36c MOD — You Who Steps Up · Damaged",
+  "skin": "base · 3103 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-104-base-3103-normal": {
+  "character": "Gr G36c MOD",
+  "name": "Gr G36c MOD — You Who Steps Up · Normal",
+  "skin": "base · 3103 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-104-base-3802-damaged": {
+  "character": "Gr G36c MOD",
+  "name": "Gr G36c MOD — Burning-Eyed Gr G36c · Damaged",
+  "skin": "base · 3802 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-104-base-3802-normal": {
+  "character": "Gr G36c MOD",
+  "name": "Gr G36c MOD — Burning-Eyed Gr G36c · Normal",
+  "skin": "base · 3802 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-104-base-5201-damaged": {
+  "character": "Gr G36c MOD",
+  "name": "Gr G36c MOD — Red Beret · Damaged",
+  "skin": "base · 5201 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-104-base-5201-normal": {
+  "character": "Gr G36c MOD",
+  "name": "Gr G36c MOD — Red Beret · Normal",
+  "skin": "base · 5201 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-104-mod-1202-damaged": {
+  "character": "Gr G36c MOD",
+  "name": "Gr G36c MOD — Ode to Summer · Damaged",
+  "skin": "mod · 1202 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-104-mod-1202-normal": {
+  "character": "Gr G36c MOD",
+  "name": "Gr G36c MOD — Ode to Summer · Normal",
+  "skin": "mod · 1202 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-104-mod-3103-damaged": {
+  "character": "Gr G36c MOD",
+  "name": "Gr G36c MOD — You Who Steps Up · Damaged",
+  "skin": "mod · 3103 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-104-mod-3103-normal": {
+  "character": "Gr G36c MOD",
+  "name": "Gr G36c MOD — You Who Steps Up · Normal",
+  "skin": "mod · 3103 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-104-mod-3802-damaged": {
+  "character": "Gr G36c MOD",
+  "name": "Gr G36c MOD — Burning-Eyed Gr G36c · Damaged",
+  "skin": "mod · 3802 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-104-mod-3802-normal": {
+  "character": "Gr G36c MOD",
+  "name": "Gr G36c MOD — Burning-Eyed Gr G36c · Normal",
+  "skin": "mod · 3802 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-104-mod-5201-damaged": {
+  "character": "Gr G36c MOD",
+  "name": "Gr G36c MOD — Red Beret · Damaged",
+  "skin": "mod · 5201 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-104-mod-5201-normal": {
+  "character": "Gr G36c MOD",
+  "name": "Gr G36c MOD — Red Beret · Normal",
+  "skin": "mod · 5201 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-109-base-4902-damaged": {
+  "character": "Gr MG5",
+  "name": "Gr MG5 — Dark Blossom of the End · Damaged",
+  "skin": "base · 4902 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-109-base-4902-normal": {
+  "character": "Gr MG5",
+  "name": "Gr MG5 — Dark Blossom of the End · Normal",
+  "skin": "base · 4902 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-114-base-1401-damaged": {
+  "character": "Welrod MkⅡ MOD",
+  "name": "Welrod MkⅡ MOD — Lord of Shadow · Damaged",
+  "skin": "base · 1401 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-114-base-1401-normal": {
+  "character": "Welrod MkⅡ MOD",
+  "name": "Welrod MkⅡ MOD — Lord of Shadow · Normal",
+  "skin": "base · 1401 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-114-base-2103-damaged": {
+  "character": "Welrod MkⅡ MOD",
+  "name": "Welrod MkⅡ MOD — Nightfall Crisis · Damaged",
+  "skin": "base · 2103 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-114-base-2103-normal": {
+  "character": "Welrod MkⅡ MOD",
+  "name": "Welrod MkⅡ MOD — Nightfall Crisis · Normal",
+  "skin": "base · 2103 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-115-base-1103-damaged": {
+  "character": "Suomi MOD",
+  "name": "Suomi MOD — Midsummer Pixie · Damaged",
+  "skin": "base · 1103 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-115-base-1103-normal": {
+  "character": "Suomi MOD",
+  "name": "Suomi MOD — Midsummer Pixie · Normal",
+  "skin": "base · 1103 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-115-base-310-damaged": {
+  "character": "Suomi MOD",
+  "name": "Suomi MOD — Korvatunturi Pixie · Damaged",
+  "skin": "base · 310 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-115-base-310-normal": {
+  "character": "Suomi MOD",
+  "name": "Suomi MOD — Korvatunturi Pixie · Normal",
+  "skin": "base · 310 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-115-base-3101-damaged": {
+  "character": "Suomi MOD",
+  "name": "Suomi MOD — Blissful Mission · Damaged",
+  "skin": "base · 3101 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-115-base-3101-normal": {
+  "character": "Suomi MOD",
+  "name": "Suomi MOD — Blissful Mission · Normal",
+  "skin": "base · 3101 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-119-base-1203-damaged": {
+  "character": "OTs-14",
+  "name": "OTs-14 — Flurry of Petals · Damaged",
+  "skin": "base · 1203 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-119-base-1203-normal": {
+  "character": "OTs-14",
+  "name": "OTs-14 — Flurry of Petals · Normal",
+  "skin": "base · 1203 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-119-base-3001-damaged": {
+  "character": "OTs-14",
+  "name": "OTs-14 — Sangria Succulent · Damaged",
+  "skin": "base · 3001 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-119-base-3001-normal": {
+  "character": "OTs-14",
+  "name": "OTs-14 — Sangria Succulent · Normal",
+  "skin": "base · 3001 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-119-base-4501-damaged": {
+  "character": "OTs-14",
+  "name": "OTs-14 — Ruler of the Banquet · Damaged",
+  "skin": "base · 4501 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-119-base-4501-normal": {
+  "character": "OTs-14",
+  "name": "OTs-14 — Ruler of the Banquet · Normal",
+  "skin": "base · 4501 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-119-base-5602-damaged": {
+  "character": "OTs-14",
+  "name": "OTs-14 — Destined Love · Damaged",
+  "skin": "base · 5602 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-119-base-5602-normal": {
+  "character": "OTs-14",
+  "name": "OTs-14 — Destined Love · Normal",
+  "skin": "base · 5602 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-121-base-4804-damaged": {
+  "character": "Mk48",
+  "name": "Mk48 — Gunsmoke Decree · Damaged",
+  "skin": "base · 4804 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-121-base-4804-normal": {
+  "character": "Mk48",
+  "name": "Mk48 — Gunsmoke Decree · Normal",
+  "skin": "base · 4804 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-122-base-1602-damaged": {
+  "character": "Gr G11 MOD",
+  "name": "Gr G11 MOD — Schoenstes Geschenk · Damaged",
+  "skin": "base · 1602 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-122-base-1602-normal": {
+  "character": "Gr G11 MOD",
+  "name": "Gr G11 MOD — Schoenstes Geschenk · Normal",
+  "skin": "base · 1602 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-122-base-4102-damaged": {
+  "character": "Gr G11 MOD",
+  "name": "Gr G11 MOD — Lucky Rat's Lazy Spring · Damaged",
+  "skin": "base · 4102 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-122-base-4102-normal": {
+  "character": "Gr G11 MOD",
+  "name": "Gr G11 MOD — Lucky Rat's Lazy Spring · Normal",
+  "skin": "base · 4102 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-122-base-8401-damaged": {
+  "character": "Gr G11 MOD",
+  "name": "Gr G11 MOD — Fluffy Dumptruck · Damaged",
+  "skin": "base · 8401 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-122-base-8401-normal": {
+  "character": "Gr G11 MOD",
+  "name": "Gr G11 MOD — Fluffy Dumptruck · Normal",
+  "skin": "base · 8401 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-122-base-9-damaged": {
+  "character": "Gr G11 MOD",
+  "name": "Gr G11 MOD — Neet Zombie · Damaged",
+  "skin": "base · 9 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-122-base-9-normal": {
+  "character": "Gr G11 MOD",
+  "name": "Gr G11 MOD — Neet Zombie · Normal",
+  "skin": "base · 9 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-122-mod-1602-damaged": {
+  "character": "Gr G11 MOD",
+  "name": "Gr G11 MOD — Schoenstes Geschenk · Damaged",
+  "skin": "mod · 1602 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-122-mod-1602-normal": {
+  "character": "Gr G11 MOD",
+  "name": "Gr G11 MOD — Schoenstes Geschenk · Normal",
+  "skin": "mod · 1602 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-122-mod-4102-damaged": {
+  "character": "Gr G11 MOD",
+  "name": "Gr G11 MOD — Lucky Rat's Lazy Spring · Damaged",
+  "skin": "mod · 4102 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-122-mod-4102-normal": {
+  "character": "Gr G11 MOD",
+  "name": "Gr G11 MOD — Lucky Rat's Lazy Spring · Normal",
+  "skin": "mod · 4102 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-122-mod-8401-damaged": {
+  "character": "Gr G11 MOD",
+  "name": "Gr G11 MOD — Fluffy Dumptruck · Damaged",
+  "skin": "mod · 8401 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-122-mod-8401-normal": {
+  "character": "Gr G11 MOD",
+  "name": "Gr G11 MOD — Fluffy Dumptruck · Normal",
+  "skin": "mod · 8401 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-122-mod-9-damaged": {
+  "character": "Gr G11 MOD",
+  "name": "Gr G11 MOD — Neet Zombie · Damaged",
+  "skin": "mod · 9 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-122-mod-9-normal": {
+  "character": "Gr G11 MOD",
+  "name": "Gr G11 MOD — Neet Zombie · Normal",
+  "skin": "mod · 9 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-122-mod-base-damaged": {
+  "character": "Gr G11 MOD",
+  "name": "Gr G11 MOD — base · Damaged",
+  "skin": "mod · base · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-122-mod-base-normal": {
+  "character": "Gr G11 MOD",
+  "name": "Gr G11 MOD — base · Normal",
+  "skin": "mod · base · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-127-base-1402-damaged": {
+  "character": "Type79 MOD",
+  "name": "Type79 MOD — Nine-Tail Fox · Damaged",
+  "skin": "base · 1402 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-127-base-1402-normal": {
+  "character": "Type79 MOD",
+  "name": "Type79 MOD — Nine-Tail Fox · Normal",
+  "skin": "base · 1402 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-128-base-3304-damaged": {
+  "character": "M99",
+  "name": "M99 — White Rabbit Summer Banquet · Damaged",
+  "skin": "base · 3304 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-128-base-3304-normal": {
+  "character": "M99",
+  "name": "M99 — White Rabbit Summer Banquet · Normal",
+  "skin": "base · 3304 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-129-base-3702-damaged": {
+  "character": "Type95",
+  "name": "Type95 — Pure White Graduation · Damaged",
+  "skin": "base · 3702 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-129-base-3702-normal": {
+  "character": "Type95",
+  "name": "Type95 — Pure White Graduation · Normal",
+  "skin": "base · 3702 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-129-base-405-damaged": {
+  "character": "Type95",
+  "name": "Type95 — Narcissus · Damaged",
+  "skin": "base · 405 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-129-base-405-normal": {
+  "character": "Type95",
+  "name": "Type95 — Narcissus · Normal",
+  "skin": "base · 405 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-129-base-5604-damaged": {
+  "character": "Type95",
+  "name": "Type95 — Prairie Gentian and Her Season · Damaged",
+  "skin": "base · 5604 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-129-base-5604-normal": {
+  "character": "Type95",
+  "name": "Type95 — Prairie Gentian and Her Season · Normal",
+  "skin": "base · 5604 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-129-base-6401-damaged": {
+  "character": "Type95",
+  "name": "Type95 — White Lotus in Limpid Waters · Damaged",
+  "skin": "base · 6401 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-129-base-6401-normal": {
+  "character": "Type95",
+  "name": "Type95 — White Lotus in Limpid Waters · Normal",
+  "skin": "base · 6401 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-129-base-7202-damaged": {
+  "character": "Type95",
+  "name": "Type95 — Kite Flyer in Spring · Damaged",
+  "skin": "base · 7202 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-129-base-7202-normal": {
+  "character": "Type95",
+  "name": "Type95 — Kite Flyer in Spring · Normal",
+  "skin": "base · 7202 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-130-base-3703-damaged": {
+  "character": "Type97",
+  "name": "Type97 — Late for School · Damaged",
+  "skin": "base · 3703 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-130-base-3703-normal": {
+  "character": "Type97",
+  "name": "Type97 — Late for School · Normal",
+  "skin": "base · 3703 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-130-base-406-damaged": {
+  "character": "Type97",
+  "name": "Type97 — Peony · Damaged",
+  "skin": "base · 406 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-130-base-406-normal": {
+  "character": "Type97",
+  "name": "Type97 — Peony · Normal",
+  "skin": "base · 406 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-135-base-3704-damaged": {
+  "character": "SR-3MP",
+  "name": "SR-3MP — Commando Bunny · Damaged",
+  "skin": "base · 3704 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-135-base-3704-normal": {
+  "character": "SR-3MP",
+  "name": "SR-3MP — Commando Bunny · Normal",
+  "skin": "base · 3704 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-135-base-4101-damaged": {
+  "character": "SR-3MP",
+  "name": "SR-3MP — Shrine Maiden's Blessed Draw · Damaged",
+  "skin": "base · 4101 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-135-base-4101-normal": {
+  "character": "SR-3MP",
+  "name": "SR-3MP — Shrine Maiden's Blessed Draw · Normal",
+  "skin": "base · 4101 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-138-base-8610-damaged": {
+  "character": "6P62",
+  "name": "6P62 — 6P62's Offer · Damaged",
+  "skin": "base · 8610 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-138-base-8610-normal": {
+  "character": "6P62",
+  "name": "6P62 — 6P62's Offer · Normal",
+  "skin": "base · 8610 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-142-base-2203-damaged": {
+  "character": "Five-seven",
+  "name": "Five-seven — Adventures of Fenfen · Damaged",
+  "skin": "base · 2203 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-142-base-2203-normal": {
+  "character": "Five-seven",
+  "name": "Five-seven — Adventures of Fenfen · Normal",
+  "skin": "base · 2203 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-143-base-4504-damaged": {
+  "character": "RO635 MOD",
+  "name": "RO635 MOD — Enforcer of the Law · Damaged",
+  "skin": "base · 4504 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-143-base-4504-normal": {
+  "character": "RO635 MOD",
+  "name": "RO635 MOD — Enforcer of the Law · Normal",
+  "skin": "base · 4504 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-143-mod-4504-damaged": {
+  "character": "RO635 MOD",
+  "name": "RO635 MOD — Enforcer of the Law · Damaged",
+  "skin": "mod · 4504 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-143-mod-4504-normal": {
+  "character": "RO635 MOD",
+  "name": "RO635 MOD — Enforcer of the Law · Normal",
+  "skin": "mod · 4504 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-143-mod-base-damaged": {
+  "character": "RO635 MOD",
+  "name": "RO635 MOD — base · Damaged",
+  "skin": "mod · base · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-143-mod-base-normal": {
+  "character": "RO635 MOD",
+  "name": "RO635 MOD — base · Normal",
+  "skin": "mod · base · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-148-base-1403-damaged": {
+  "character": "IWS 2000",
+  "name": "IWS 2000 — The Seventh Sealer · Damaged",
+  "skin": "base · 1403 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-148-base-1403-normal": {
+  "character": "IWS 2000",
+  "name": "IWS 2000 — The Seventh Sealer · Normal",
+  "skin": "base · 1403 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-149-base-1505-damaged": {
+  "character": "AEK-999",
+  "name": "AEK-999 — Babe Driver · Damaged",
+  "skin": "base · 1505 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-149-base-1505-normal": {
+  "character": "AEK-999",
+  "name": "AEK-999 — Babe Driver · Normal",
+  "skin": "base · 1505 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-155-base-1806-damaged": {
+  "character": "M590",
+  "name": "M590 — Angel's Trumpet · Damaged",
+  "skin": "base · 1806 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-155-base-1806-normal": {
+  "character": "M590",
+  "name": "M590 — Angel's Trumpet · Normal",
+  "skin": "base · 1806 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-16-base-10703-damaged": {
+  "character": "Thompson",
+  "name": "Thompson — Peerless Chessmaster · Damaged",
+  "skin": "base · 10703 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-16-base-10703-normal": {
+  "character": "Thompson",
+  "name": "Thompson — Peerless Chessmaster · Normal",
+  "skin": "base · 10703 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-16-base-1501-damaged": {
+  "character": "Thompson",
+  "name": "Thompson — Demon Hunter · Damaged",
+  "skin": "base · 1501 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-16-base-1501-normal": {
+  "character": "Thompson",
+  "name": "Thompson — Demon Hunter · Normal",
+  "skin": "base · 1501 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-16-base-5703-damaged": {
+  "character": "Thompson",
+  "name": "Thompson — Infernal Hannya · Damaged",
+  "skin": "base · 5703 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-16-base-5703-normal": {
+  "character": "Thompson",
+  "name": "Thompson — Infernal Hannya · Normal",
+  "skin": "base · 5703 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-160-base-3901-damaged": {
+  "character": "Saiga-12",
+  "name": "Saiga-12 — Crimson Navigator · Damaged",
+  "skin": "base · 3901 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-160-base-3901-normal": {
+  "character": "Saiga-12",
+  "name": "Saiga-12 — Crimson Navigator · Normal",
+  "skin": "base · 3901 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-160-base-4510-damaged": {
+  "character": "Saiga-12",
+  "name": "Saiga-12 — Arbiter of Twilight · Damaged",
+  "skin": "base · 4510 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-160-base-4510-normal": {
+  "character": "Saiga-12",
+  "name": "Saiga-12 — Arbiter of Twilight · Normal",
+  "skin": "base · 4510 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-160-base-5402-damaged": {
+  "character": "Saiga-12",
+  "name": "Saiga-12 — Visitor of Bountiful Blossoms · Damaged",
+  "skin": "base · 5402 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-160-base-5402-normal": {
+  "character": "Saiga-12",
+  "name": "Saiga-12 — Visitor of Bountiful Blossoms · Normal",
+  "skin": "base · 5402 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-161-base-5805-damaged": {
+  "character": "Type97S MOD",
+  "name": "Type97S MOD — Drunken Petals · Damaged",
+  "skin": "base · 5805 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-161-base-5805-normal": {
+  "character": "Type97S MOD",
+  "name": "Type97S MOD — Drunken Petals · Normal",
+  "skin": "base · 5805 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-161-mod-5805-damaged": {
+  "character": "Type97S MOD",
+  "name": "Type97S MOD — Drunken Petals · Damaged",
+  "skin": "mod · 5805 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-161-mod-5805-normal": {
+  "character": "Type97S MOD",
+  "name": "Type97S MOD — Drunken Petals · Normal",
+  "skin": "mod · 5805 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-163-base-2403-damaged": {
+  "character": "AA-12",
+  "name": "AA-12 — The Sun Never Rises · Damaged",
+  "skin": "base · 2403 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-163-base-2403-normal": {
+  "character": "AA-12",
+  "name": "AA-12 — The Sun Never Rises · Normal",
+  "skin": "base · 2403 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-168-base-1405-damaged": {
+  "character": "Spitfire",
+  "name": "Spitfire — The Last Alice · Damaged",
+  "skin": "base · 1405 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-168-base-1405-normal": {
+  "character": "Spitfire",
+  "name": "Spitfire — The Last Alice · Normal",
+  "skin": "base · 1405 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-172-base-1601-damaged": {
+  "character": "Am RFB",
+  "name": "Am RFB — How RFB Stole Xmas · Damaged",
+  "skin": "base · 1601 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-172-base-1601-normal": {
+  "character": "Am RFB",
+  "name": "Am RFB — How RFB Stole Xmas · Normal",
+  "skin": "base · 1601 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-173-base-1201-damaged": {
+  "character": "PKP",
+  "name": "PKP — Flower and Water · Damaged",
+  "skin": "base · 1201 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-173-base-1201-normal": {
+  "character": "PKP",
+  "name": "PKP — Flower and Water · Normal",
+  "skin": "base · 1201 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-179-base-10501-damaged": {
+  "character": "Gd DSR-50",
+  "name": "Gd DSR-50 — Swan's-Down Phantom · Damaged",
+  "skin": "base · 10501 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-179-base-10501-normal": {
+  "character": "Gd DSR-50",
+  "name": "Gd DSR-50 — Swan's-Down Phantom · Normal",
+  "skin": "base · 10501 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-179-base-1801-damaged": {
+  "character": "Gd DSR-50",
+  "name": "Gd DSR-50 — Red Peony · Damaged",
+  "skin": "base · 1801 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-179-base-1801-normal": {
+  "character": "Gd DSR-50",
+  "name": "Gd DSR-50 — Red Peony · Normal",
+  "skin": "base · 1801 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-179-base-2101-damaged": {
+  "character": "Gd DSR-50",
+  "name": "Gd DSR-50 — Highest Bid · Damaged",
+  "skin": "base · 2101 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-179-base-2101-normal": {
+  "character": "Gd DSR-50",
+  "name": "Gd DSR-50 — Highest Bid · Normal",
+  "skin": "base · 2101 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-183-base-2302-damaged": {
+  "character": "Contender",
+  "name": "Contender — Flowerful Maid · Damaged",
+  "skin": "base · 2302 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-183-base-2302-normal": {
+  "character": "Contender",
+  "name": "Contender — Flowerful Maid · Normal",
+  "skin": "base · 2302 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-188-base-2601-damaged": {
+  "character": "S.A.T.8",
+  "name": "S.A.T.8 — Pumpkin Skewers · Damaged",
+  "skin": "base · 2601 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-188-base-2601-normal": {
+  "character": "S.A.T.8",
+  "name": "S.A.T.8 — Pumpkin Skewers · Normal",
+  "skin": "base · 2601 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-188-base-3602-damaged": {
+  "character": "S.A.T.8",
+  "name": "S.A.T.8 — Maiden's Secret · Damaged",
+  "skin": "base · 3602 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-188-base-3602-normal": {
+  "character": "S.A.T.8",
+  "name": "S.A.T.8 — Maiden's Secret · Normal",
+  "skin": "base · 3602 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-194-base-3301-damaged": {
+  "character": "K2",
+  "name": "K2 — Before Dawn · Damaged",
+  "skin": "base · 3301 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-194-base-3301-normal": {
+  "character": "K2",
+  "name": "K2 — Before Dawn · Normal",
+  "skin": "base · 3301 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-196-base-2104-damaged": {
+  "character": "Zas M21 MOD",
+  "name": "Zas M21 MOD — White Queen · Damaged",
+  "skin": "base · 2104 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-196-base-2104-normal": {
+  "character": "Zas M21 MOD",
+  "name": "Zas M21 MOD — White Queen · Normal",
+  "skin": "base · 2104 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-196-base-4304-damaged": {
+  "character": "Zas M21 MOD",
+  "name": "Zas M21 MOD — Affections Behind the Bouquet · Damaged",
+  "skin": "base · 4304 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-196-base-4304-normal": {
+  "character": "Zas M21 MOD",
+  "name": "Zas M21 MOD — Affections Behind the Bouquet · Normal",
+  "skin": "base · 4304 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-197-base-2201-damaged": {
+  "character": "Carcano M1891",
+  "name": "Carcano M1891 — Little Brave Cano · Damaged",
+  "skin": "base · 2201 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-197-base-2201-normal": {
+  "character": "Carcano M1891",
+  "name": "Carcano M1891 — Little Brave Cano · Normal",
+  "skin": "base · 2201 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-197-base-2905-damaged": {
+  "character": "Carcano M1891",
+  "name": "Carcano M1891 — Bells of Beginning · Damaged",
+  "skin": "base · 2905 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-197-base-2905-normal": {
+  "character": "Carcano M1891",
+  "name": "Carcano M1891 — Bells of Beginning · Normal",
+  "skin": "base · 2905 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-198-base-2202-damaged": {
+  "character": "Carcano M91/38",
+  "name": "Carcano M91/38 — Miss Pinocchio · Damaged",
+  "skin": "base · 2202 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-198-base-2202-normal": {
+  "character": "Carcano M91/38",
+  "name": "Carcano M91/38 — Miss Pinocchio · Normal",
+  "skin": "base · 2202 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-198-base-2904-damaged": {
+  "character": "Carcano M91/38",
+  "name": "Carcano M91/38 — Insegui l'aquilone · Damaged",
+  "skin": "base · 2904 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-198-base-2904-normal": {
+  "character": "Carcano M91/38",
+  "name": "Carcano M91/38 — Insegui l'aquilone · Normal",
+  "skin": "base · 2904 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-20-base-1901-damaged": {
+  "character": "Vector",
+  "name": "Vector — Ardent Devotion · Damaged",
+  "skin": "base · 1901 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-20-base-1901-normal": {
+  "character": "Vector",
+  "name": "Vector — Ardent Devotion · Normal",
+  "skin": "base · 1901 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-20-base-6701-damaged": {
+  "character": "Vector",
+  "name": "Vector — Sprig in the Snow · Damaged",
+  "skin": "base · 6701 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-20-base-6701-normal": {
+  "character": "Vector",
+  "name": "Vector — Sprig in the Snow · Normal",
+  "skin": "base · 6701 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-205-base-2404-damaged": {
+  "character": "AN-94 MOD",
+  "name": "AN-94 MOD — The Diving Bell and the Doll · Damaged",
+  "skin": "base · 2404 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-205-base-2404-normal": {
+  "character": "AN-94 MOD",
+  "name": "AN-94 MOD — The Diving Bell and the Doll · Normal",
+  "skin": "base · 2404 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-205-base-3303-damaged": {
+  "character": "AN-94 MOD",
+  "name": "AN-94 MOD — Silent Rouge · Damaged",
+  "skin": "base · 3303 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-205-base-3303-normal": {
+  "character": "AN-94 MOD",
+  "name": "AN-94 MOD — Silent Rouge · Normal",
+  "skin": "base · 3303 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-205-mod-base-damaged": {
+  "character": "AN-94 MOD",
+  "name": "AN-94 MOD — base · Damaged",
+  "skin": "mod · base · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-205-mod-base-normal": {
+  "character": "AN-94 MOD",
+  "name": "AN-94 MOD — base · Normal",
+  "skin": "mod · base · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-206-base-2402-damaged": {
+  "character": "AK-12 MOD",
+  "name": "AK-12 MOD — Age of Slushies · Damaged",
+  "skin": "base · 2402 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-206-base-2402-normal": {
+  "character": "AK-12 MOD",
+  "name": "AK-12 MOD — Age of Slushies · Normal",
+  "skin": "base · 2402 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-206-base-3302-damaged": {
+  "character": "AK-12 MOD",
+  "name": "AK-12 MOD — Quiet Azure · Damaged",
+  "skin": "base · 3302 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-206-base-3302-normal": {
+  "character": "AK-12 MOD",
+  "name": "AK-12 MOD — Quiet Azure · Normal",
+  "skin": "base · 3302 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-206-mod-base-damaged": {
+  "character": "AK-12 MOD",
+  "name": "AK-12 MOD — base · Damaged",
+  "skin": "mod · base · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-206-mod-base-normal": {
+  "character": "AK-12 MOD",
+  "name": "AK-12 MOD — base · Normal",
+  "skin": "mod · base · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-213-base-2205-damaged": {
+  "character": "C-MS",
+  "name": "C-MS — The Wonderful Adventures of Goose · Damaged",
+  "skin": "base · 2205 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-213-base-2205-normal": {
+  "character": "C-MS",
+  "name": "C-MS — The Wonderful Adventures of Goose · Normal",
+  "skin": "base · 2205 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-213-base-3503-damaged": {
+  "character": "C-MS",
+  "name": "C-MS — Flying Fish Assault · Damaged",
+  "skin": "base · 3503 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-213-base-3503-normal": {
+  "character": "C-MS",
+  "name": "C-MS — Flying Fish Assault · Normal",
+  "skin": "base · 3503 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-214-base-3601-damaged": {
+  "character": "ADS",
+  "name": "ADS — Aqua Youth · Damaged",
+  "skin": "base · 3601 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-214-base-3601-normal": {
+  "character": "ADS",
+  "name": "ADS — Aqua Youth · Normal",
+  "skin": "base · 3601 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-215-base-2603-damaged": {
+  "character": "MDR",
+  "name": "MDR — Ghost Trap · Damaged",
+  "skin": "base · 2603 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-215-base-2603-normal": {
+  "character": "MDR",
+  "name": "MDR — Ghost Trap · Normal",
+  "skin": "base · 2603 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-222-base-2602-damaged": {
+  "character": "TAC-50",
+  "name": "TAC-50 — Elf Helsing · Damaged",
+  "skin": "base · 2602 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-222-base-2602-normal": {
+  "character": "TAC-50",
+  "name": "TAC-50 — Elf Helsing · Normal",
+  "skin": "base · 2602 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-228-base-4905-damaged": {
+  "character": "100 Shiki MOD",
+  "name": "100 Shiki MOD — Kagura in Black · Damaged",
+  "skin": "base · 4905 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-228-base-4905-normal": {
+  "character": "100 Shiki MOD",
+  "name": "100 Shiki MOD — Kagura in Black · Normal",
+  "skin": "base · 4905 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-233-base-2801-damaged": {
+  "character": "Px4 Storm MOD",
+  "name": "Px4 Storm MOD — Queen of X'mas Morning · Damaged",
+  "skin": "base · 2801 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-233-base-2801-normal": {
+  "character": "Px4 Storm MOD",
+  "name": "Px4 Storm MOD — Queen of X'mas Morning · Normal",
+  "skin": "base · 2801 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-234-base-4702-damaged": {
+  "character": "JS 9",
+  "name": "JS 9 — Orca's Journey · Damaged",
+  "skin": "base · 4702 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-234-base-4702-normal": {
+  "character": "JS 9",
+  "name": "JS 9 — Orca's Journey · Normal",
+  "skin": "base · 4702 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-238-base-3504-damaged": {
+  "character": "QJY-88",
+  "name": "QJY-88 — Anti-Drowning Accessories · Damaged",
+  "skin": "base · 3504 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-238-base-3504-normal": {
+  "character": "QJY-88",
+  "name": "QJY-88 — Anti-Drowning Accessories · Normal",
+  "skin": "base · 3504 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-242-base-3902-damaged": {
+  "character": "P22",
+  "name": "P22 — Pulsing Dash · Damaged",
+  "skin": "base · 3902 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-242-base-3902-normal": {
+  "character": "P22",
+  "name": "P22 — Pulsing Dash · Normal",
+  "skin": "base · 3902 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-243-base-2901-damaged": {
+  "character": "64 Shiki",
+  "name": "64 Shiki — New Year Wish · Damaged",
+  "skin": "base · 2901 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-243-base-2901-normal": {
+  "character": "64 Shiki",
+  "name": "64 Shiki — New Year Wish · Normal",
+  "skin": "base · 2901 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-243-base-5702-damaged": {
+  "character": "64 Shiki",
+  "name": "64 Shiki — An Unsuitable Job for Her · Damaged",
+  "skin": "base · 5702 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-243-base-5702-normal": {
+  "character": "64 Shiki",
+  "name": "64 Shiki — An Unsuitable Job for Her · Normal",
+  "skin": "base · 5702 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-245-base-2802-damaged": {
+  "character": "P90",
+  "name": "P90 — Scarlet Turbo · Damaged",
+  "skin": "base · 2802 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-245-base-2802-normal": {
+  "character": "P90",
+  "name": "P90 — Scarlet Turbo · Normal",
+  "skin": "base · 2802 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-253-base-3502-damaged": {
+  "character": "Lewis",
+  "name": "Lewis — Sunscreen Battle · Damaged",
+  "skin": "base · 3502 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-253-base-3502-normal": {
+  "character": "Lewis",
+  "name": "Lewis — Sunscreen Battle · Normal",
+  "skin": "base · 3502 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-253-base-4001-damaged": {
+  "character": "Lewis",
+  "name": "Lewis — Holy Night Promise · Damaged",
+  "skin": "base · 4001 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-253-base-4001-normal": {
+  "character": "Lewis",
+  "name": "Lewis — Holy Night Promise · Normal",
+  "skin": "base · 4001 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-253-base-5501-damaged": {
+  "character": "Lewis",
+  "name": "Lewis — Warmth of the Wintersweet · Damaged",
+  "skin": "base · 5501 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-253-base-5501-normal": {
+  "character": "Lewis",
+  "name": "Lewis — Warmth of the Wintersweet · Normal",
+  "skin": "base · 5501 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-253-base-6901-damaged": {
+  "character": "Lewis",
+  "name": "Lewis — Purple Iris, Drunken Butterfly · Damaged",
+  "skin": "base · 6901 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-253-base-6901-normal": {
+  "character": "Lewis",
+  "name": "Lewis — Purple Iris, Drunken Butterfly · Normal",
+  "skin": "base · 6901 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-260-base-3701-damaged": {
+  "character": "PA-15",
+  "name": "PA-15 — High School Thrills · Damaged",
+  "skin": "base · 3701 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-260-base-3701-normal": {
+  "character": "PA-15",
+  "name": "PA-15 — High School Thrills · Normal",
+  "skin": "base · 3701 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-260-base-4202-damaged": {
+  "character": "PA-15",
+  "name": "PA-15 — Alluring Larkspur · Damaged",
+  "skin": "base · 4202 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-260-base-4202-normal": {
+  "character": "PA-15",
+  "name": "PA-15 — Alluring Larkspur · Normal",
+  "skin": "base · 4202 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-260-base-5802-damaged": {
+  "character": "PA-15",
+  "name": "PA-15 — Lady Thief of Champagne · Damaged",
+  "skin": "base · 5802 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-260-base-5802-normal": {
+  "character": "PA-15",
+  "name": "PA-15 — Lady Thief of Champagne · Normal",
+  "skin": "base · 5802 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-260-base-7501-damaged": {
+  "character": "PA-15",
+  "name": "PA-15 — Dance in the Ice Sea · Damaged",
+  "skin": "base · 7501 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-260-base-7501-normal": {
+  "character": "PA-15",
+  "name": "PA-15 — Dance in the Ice Sea · Normal",
+  "skin": "base · 7501 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-260-base-8701-damaged": {
+  "character": "PA-15",
+  "name": "PA-15 — Light-Treading Night · Damaged",
+  "skin": "base · 8701 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-260-base-8701-normal": {
+  "character": "PA-15",
+  "name": "PA-15 — Light-Treading Night · Normal",
+  "skin": "base · 8701 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-261-base-3801-damaged": {
+  "character": "QBU-88",
+  "name": "QBU-88 — Candy Mugger! · Damaged",
+  "skin": "base · 3801 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-261-base-3801-normal": {
+  "character": "QBU-88",
+  "name": "QBU-88 — Candy Mugger! · Normal",
+  "skin": "base · 3801 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-261-base-5502-damaged": {
+  "character": "QBU-88",
+  "name": "QBU-88 — Dance of the Trumpet Vine · Damaged",
+  "skin": "base · 5502 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-261-base-5502-normal": {
+  "character": "QBU-88",
+  "name": "QBU-88 — Dance of the Trumpet Vine · Normal",
+  "skin": "base · 5502 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-263-base-4903-damaged": {
+  "character": "Gr MG36",
+  "name": "Gr MG36 — Bamboo Samurai · Damaged",
+  "skin": "base · 4903 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-263-base-4903-normal": {
+  "character": "Gr MG36",
+  "name": "Gr MG36 — Bamboo Samurai · Normal",
+  "skin": "base · 4903 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-266-base-3501-damaged": {
+  "character": "R93",
+  "name": "R93 — Holiday Lucky Star · Damaged",
+  "skin": "base · 3501 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-266-base-3501-normal": {
+  "character": "R93",
+  "name": "R93 — Holiday Lucky Star · Normal",
+  "skin": "base · 3501 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-266-base-4904-damaged": {
+  "character": "R93",
+  "name": "R93 — Wisteria Minstrel · Damaged",
+  "skin": "base · 4904 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-266-base-4904-normal": {
+  "character": "R93",
+  "name": "R93 — Wisteria Minstrel · Normal",
+  "skin": "base · 4904 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-270-base-5305-damaged": {
+  "character": "4 Shiki",
+  "name": "4 Shiki — Twilight Fairy · Damaged",
+  "skin": "base · 5305 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-270-base-5305-normal": {
+  "character": "4 Shiki",
+  "name": "4 Shiki — Twilight Fairy · Normal",
+  "skin": "base · 5305 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-276-base-5102-damaged": {
+  "character": "Kord",
+  "name": "Kord — Dancer in the Dead Silence · Damaged",
+  "skin": "base · 5102 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-276-base-5102-normal": {
+  "character": "Kord",
+  "name": "Kord — Dancer in the Dead Silence · Normal",
+  "skin": "base · 5102 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-28-base-2405-damaged": {
+  "character": "Gr MP7",
+  "name": "Gr MP7 — Lollipop Ammo · Damaged",
+  "skin": "base · 2405 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-28-base-2405-normal": {
+  "character": "Gr MP7",
+  "name": "Gr MP7 — Lollipop Ammo · Normal",
+  "skin": "base · 2405 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-281-base-4003-damaged": {
+  "character": "CAWS",
+  "name": "CAWS — 120 Winter Gifts · Damaged",
+  "skin": "base · 4003 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-281-base-4003-normal": {
+  "character": "CAWS",
+  "name": "CAWS — 120 Winter Gifts · Normal",
+  "skin": "base · 4003 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-282-base-4201-damaged": {
+  "character": "DP-12 MOD",
+  "name": "DP-12 MOD — Echeveria Lantern · Damaged",
+  "skin": "base · 4201 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-282-base-4201-normal": {
+  "character": "DP-12 MOD",
+  "name": "DP-12 MOD — Echeveria Lantern · Normal",
+  "skin": "base · 4201 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-282-base-4901-damaged": {
+  "character": "DP-12 MOD",
+  "name": "DP-12 MOD — Keeper of the Sanzu River · Damaged",
+  "skin": "base · 4901 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-282-base-4901-normal": {
+  "character": "DP-12 MOD",
+  "name": "DP-12 MOD — Keeper of the Sanzu River · Normal",
+  "skin": "base · 4901 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-282-base-6102-damaged": {
+  "character": "DP-12 MOD",
+  "name": "DP-12 MOD — Morning Fable · Damaged",
+  "skin": "base · 6102 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-282-base-6102-normal": {
+  "character": "DP-12 MOD",
+  "name": "DP-12 MOD — Morning Fable · Normal",
+  "skin": "base · 6102 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-282-base-8101-damaged": {
+  "character": "DP-12 MOD",
+  "name": "DP-12 MOD — Misty Cross · Damaged",
+  "skin": "base · 8101 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-282-base-8101-normal": {
+  "character": "DP-12 MOD",
+  "name": "DP-12 MOD — Misty Cross · Normal",
+  "skin": "base · 8101 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-282-base-8601-damaged": {
+  "character": "DP-12 MOD",
+  "name": "DP-12 MOD — Dangerous Mission · Damaged",
+  "skin": "base · 8601 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-282-base-8601-normal": {
+  "character": "DP-12 MOD",
+  "name": "DP-12 MOD — Dangerous Mission · Normal",
+  "skin": "base · 8601 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-289-base-5302-damaged": {
+  "character": "R5",
+  "name": "R5 — Pas de Deux · Damaged",
+  "skin": "base · 5302 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-289-base-5302-normal": {
+  "character": "R5",
+  "name": "R5 — Pas de Deux · Normal",
+  "skin": "base · 5302 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-290-base-6601-damaged": {
+  "character": "89 Shiki",
+  "name": "89 Shiki — Reindeer Manifesto · Damaged",
+  "skin": "base · 6601 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-290-base-6601-normal": {
+  "character": "89 Shiki",
+  "name": "89 Shiki — Reindeer Manifesto · Normal",
+  "skin": "base · 6601 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-293-mod-base-damaged": {
+  "character": "AK-15 MOD",
+  "name": "AK-15 MOD — base · Damaged",
+  "skin": "mod · base · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-293-mod-base-normal": {
+  "character": "AK-15 MOD",
+  "name": "AK-15 MOD — base · Normal",
+  "skin": "mod · base · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-296-base-4704-damaged": {
+  "character": "Gr SL8",
+  "name": "Gr SL8 — Wave Crest · Damaged",
+  "skin": "base · 4704 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-296-base-4704-normal": {
+  "character": "Gr SL8",
+  "name": "Gr SL8 — Wave Crest · Normal",
+  "skin": "base · 4704 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-296-base-6302-damaged": {
+  "character": "Gr SL8",
+  "name": "Gr SL8 — A Doll Sat Still · Damaged",
+  "skin": "base · 6302 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-296-base-6302-normal": {
+  "character": "Gr SL8",
+  "name": "Gr SL8 — A Doll Sat Still · Normal",
+  "skin": "base · 6302 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-303-base-4602-damaged": {
+  "character": "HP-35",
+  "name": "HP-35 — Little Glider · Damaged",
+  "skin": "base · 4602 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-303-base-4602-normal": {
+  "character": "HP-35",
+  "name": "HP-35 — Little Glider · Normal",
+  "skin": "base · 4602 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-304-base-5205-damaged": {
+  "character": "SAF",
+  "name": "SAF — Mysterious Wayfarer SA · Damaged",
+  "skin": "base · 5205 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-304-base-5205-normal": {
+  "character": "SAF",
+  "name": "SAF — Mysterious Wayfarer SA · Normal",
+  "skin": "base · 5205 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-305-base-4906-damaged": {
+  "character": "Tabuk",
+  "name": "Tabuk — Culinarian of the Souleaters · Damaged",
+  "skin": "base · 4906 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-305-base-4906-normal": {
+  "character": "Tabuk",
+  "name": "Tabuk — Culinarian of the Souleaters · Normal",
+  "skin": "base · 4906 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-306-base-4601-damaged": {
+  "character": "AK-Alfa",
+  "name": "AK-Alfa — Cat Snatcher Beneath the Stars · Damaged",
+  "skin": "base · 4601 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-306-base-4601-normal": {
+  "character": "AK-Alfa",
+  "name": "AK-Alfa — Cat Snatcher Beneath the Stars · Normal",
+  "skin": "base · 4601 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-307-base-10004-damaged": {
+  "character": "ZB-26",
+  "name": "ZB-26 — Cat of the Night · Damaged",
+  "skin": "base · 10004 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-307-base-10004-normal": {
+  "character": "ZB-26",
+  "name": "ZB-26 — Cat of the Night · Normal",
+  "skin": "base · 10004 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-307-base-4703-damaged": {
+  "character": "ZB-26",
+  "name": "ZB-26 — Nook of Ephemeral Dreams · Damaged",
+  "skin": "base · 4703 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-307-base-4703-normal": {
+  "character": "ZB-26",
+  "name": "ZB-26 — Nook of Ephemeral Dreams · Normal",
+  "skin": "base · 4703 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-307-base-5603-damaged": {
+  "character": "ZB-26",
+  "name": "ZB-26 — The 1000th Paper Crane · Damaged",
+  "skin": "base · 5603 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-307-base-5603-normal": {
+  "character": "ZB-26",
+  "name": "ZB-26 — The 1000th Paper Crane · Normal",
+  "skin": "base · 5603 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-307-base-7101-damaged": {
+  "character": "ZB-26",
+  "name": "ZB-26 — Swaying Black Rose · Damaged",
+  "skin": "base · 7101 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-307-base-7101-normal": {
+  "character": "ZB-26",
+  "name": "ZB-26 — Swaying Black Rose · Normal",
+  "skin": "base · 7101 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-316-base-11603-damaged": {
+  "character": "General Liu",
+  "name": "General Liu — Sky In A Bottle · Damaged",
+  "skin": "base · 11603 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-316-base-11603-normal": {
+  "character": "General Liu",
+  "name": "General Liu — Sky In A Bottle · Normal",
+  "skin": "base · 11603 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-316-base-5101-damaged": {
+  "character": "General Liu",
+  "name": "General Liu — Willow Foxfire · Damaged",
+  "skin": "base · 5101 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-316-base-5101-normal": {
+  "character": "General Liu",
+  "name": "General Liu — Willow Foxfire · Normal",
+  "skin": "base · 5101 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-316-base-563-damaged": {
+  "character": "General Liu",
+  "name": "General Liu — GMusings in the Morn · Damaged",
+  "skin": "base · 563 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-316-base-563-normal": {
+  "character": "General Liu",
+  "name": "General Liu — GMusings in the Morn · Normal",
+  "skin": "base · 563 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-318-base-5203-damaged": {
+  "character": "VHS",
+  "name": "VHS — Keeper on Page 8 · Damaged",
+  "skin": "base · 5203 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-318-base-5203-normal": {
+  "character": "VHS",
+  "name": "VHS — Keeper on Page 8 · Normal",
+  "skin": "base · 5203 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-323-base-10803-damaged": {
+  "character": "LTLX7000",
+  "name": "LTLX7000 — Macallan Intoxication · Damaged",
+  "skin": "base · 10803 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-323-base-10803-normal": {
+  "character": "LTLX7000",
+  "name": "LTLX7000 — Macallan Intoxication · Normal",
+  "skin": "base · 10803 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-337-base-6202-damaged": {
+  "character": "De Lisle",
+  "name": "De Lisle — Coyote Blues · Damaged",
+  "skin": "base · 6202 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-337-base-6202-normal": {
+  "character": "De Lisle",
+  "name": "De Lisle — Coyote Blues · Normal",
+  "skin": "base · 6202 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-337-base-7801-damaged": {
+  "character": "De Lisle",
+  "name": "De Lisle — Weaving Starlight · Damaged",
+  "skin": "base · 7801 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-337-base-7801-normal": {
+  "character": "De Lisle",
+  "name": "De Lisle — Weaving Starlight · Normal",
+  "skin": "base · 7801 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-338-base-8203-damaged": {
+  "character": "SIG MCX",
+  "name": "SIG MCX — Kraken Huntress · Damaged",
+  "skin": "base · 8203 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-338-base-8203-normal": {
+  "character": "SIG MCX",
+  "name": "SIG MCX — Kraken Huntress · Normal",
+  "skin": "base · 8203 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-339-base-5901-damaged": {
+  "character": "RPK-203",
+  "name": "RPK-203 — Little Volunteer · Damaged",
+  "skin": "base · 5901 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-339-base-5901-normal": {
+  "character": "RPK-203",
+  "name": "RPK-203 — Little Volunteer · Normal",
+  "skin": "base · 5901 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-341-base-6801-damaged": {
+  "character": "SP9",
+  "name": "SP9 — Pride of the Winter Orchid · Damaged",
+  "skin": "base · 6801 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-341-base-6801-normal": {
+  "character": "SP9",
+  "name": "SP9 — Pride of the Winter Orchid · Normal",
+  "skin": "base · 6801 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-351-base-9001-damaged": {
+  "character": "M26-MASS",
+  "name": "M26-MASS — Starry Guide · Damaged",
+  "skin": "base · 9001 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-351-base-9001-normal": {
+  "character": "M26-MASS",
+  "name": "M26-MASS — Starry Guide · Normal",
+  "skin": "base · 9001 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-356-base-7902-damaged": {
+  "character": "A-545",
+  "name": "A-545 — Silver Tree's Gratitude · Damaged",
+  "skin": "base · 7902 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-356-base-7902-normal": {
+  "character": "A-545",
+  "name": "A-545 — Silver Tree's Gratitude · Normal",
+  "skin": "base · 7902 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-359-base-7303-damaged": {
+  "character": "Sterling",
+  "name": "Sterling — Melting in the Summer Heat · Damaged",
+  "skin": "base · 7303 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-359-base-7303-normal": {
+  "character": "Sterling",
+  "name": "Sterling — Melting in the Summer Heat · Normal",
+  "skin": "base · 7303 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-36-base-1107-damaged": {
+  "character": "Springfield",
+  "name": "Springfield — Stirring Mermaid · Damaged",
+  "skin": "base · 1107 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-36-base-1107-normal": {
+  "character": "Springfield",
+  "name": "Springfield — Stirring Mermaid · Normal",
+  "skin": "base · 1107 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-36-base-5-damaged": {
+  "character": "Springfield",
+  "name": "Springfield — Classic Witch · Damaged",
+  "skin": "base · 5 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-36-base-5-normal": {
+  "character": "Springfield",
+  "name": "Springfield — Classic Witch · Normal",
+  "skin": "base · 5 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-361-base-10101-damaged": {
+  "character": "QBZ-191",
+  "name": "QBZ-191 — Fragrance in Ink · Damaged",
+  "skin": "base · 10101 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-361-base-10101-normal": {
+  "character": "QBZ-191",
+  "name": "QBZ-191 — Fragrance in Ink · Normal",
+  "skin": "base · 10101 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-366-base-11201-damaged": {
+  "character": "SPAS-15",
+  "name": "SPAS-15 — Pepper Blossom Lady · Damaged",
+  "skin": "base · 11201 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-366-base-11201-normal": {
+  "character": "SPAS-15",
+  "name": "SPAS-15 — Pepper Blossom Lady · Normal",
+  "skin": "base · 11201 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-367-base-11003-damaged": {
+  "character": "MK3A1",
+  "name": "MK3A1 — Garden of Fairy Tales · Damaged",
+  "skin": "base · 11003 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-367-base-11003-normal": {
+  "character": "MK3A1",
+  "name": "MK3A1 — Garden of Fairy Tales · Normal",
+  "skin": "base · 11003 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-369-base-7601-damaged": {
+  "character": "M327",
+  "name": "M327 — It Follows · Damaged",
+  "skin": "base · 7601 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-369-base-7601-normal": {
+  "character": "M327",
+  "name": "M327 — It Follows · Normal",
+  "skin": "base · 7601 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-375-base-10302-damaged": {
+  "character": "Colt Walker",
+  "name": "Colt Walker — Pillow Talk with Maggie · Damaged",
+  "skin": "base · 10302 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-375-base-10302-normal": {
+  "character": "Colt Walker",
+  "name": "Colt Walker — Pillow Talk with Maggie · Normal",
+  "skin": "base · 10302 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-376-base-11101-damaged": {
+  "character": "Erma",
+  "name": "Erma — Key of the Holy Night · Damaged",
+  "skin": "base · 11101 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-376-base-11101-normal": {
+  "character": "Erma",
+  "name": "Erma — Key of the Holy Night · Normal",
+  "skin": "base · 11101 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-376-base-8003-damaged": {
+  "character": "Erma",
+  "name": "Erma — Hazy Fragrance · Damaged",
+  "skin": "base · 8003 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-376-base-8003-normal": {
+  "character": "Erma",
+  "name": "Erma — Hazy Fragrance · Normal",
+  "skin": "base · 8003 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-377-base-10601-damaged": {
+  "character": "SCAR-H",
+  "name": "SCAR-H — Samo is Not a Spy · Damaged",
+  "skin": "base · 10601 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-377-base-10601-normal": {
+  "character": "SCAR-H",
+  "name": "SCAR-H — Samo is Not a Spy · Normal",
+  "skin": "base · 10601 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-39-base-803-damaged": {
+  "character": "Mosin-Nagant MOD",
+  "name": "Mosin-Nagant MOD — Moonlit Ocean · Damaged",
+  "skin": "base · 803 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-39-base-803-normal": {
+  "character": "Mosin-Nagant MOD",
+  "name": "Mosin-Nagant MOD — Moonlit Ocean · Normal",
+  "skin": "base · 803 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-39-mod-803-damaged": {
+  "character": "Mosin-Nagant MOD",
+  "name": "Mosin-Nagant MOD — Moonlit Ocean · Damaged",
+  "skin": "mod · 803 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-39-mod-803-normal": {
+  "character": "Mosin-Nagant MOD",
+  "name": "Mosin-Nagant MOD — Moonlit Ocean · Normal",
+  "skin": "mod · 803 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-390-base-11501-damaged": {
+  "character": "433",
+  "name": "433 — Monet's Daylight · Damaged",
+  "skin": "base · 11501 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-390-base-11501-normal": {
+  "character": "433",
+  "name": "433 — Monet's Daylight · Normal",
+  "skin": "base · 11501 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-390-base-8502-damaged": {
+  "character": "433",
+  "name": "433 — Encounter at the Blue Pond · Damaged",
+  "skin": "base · 8502 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-390-base-8502-normal": {
+  "character": "433",
+  "name": "433 — Encounter at the Blue Pond · Normal",
+  "skin": "base · 8502 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-397-base-10407-damaged": {
+  "character": "Stevens M520",
+  "name": "Stevens M520 — Dorota's Whisper · Damaged",
+  "skin": "base · 10407 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-397-base-10407-normal": {
+  "character": "Stevens M520",
+  "name": "Stevens M520 — Dorota's Whisper · Normal",
+  "skin": "base · 10407 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-4-base-8801-damaged": {
+  "character": "Python",
+  "name": "Python — Beauty in the Graveyard · Damaged",
+  "skin": "base · 8801 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-4-base-8801-normal": {
+  "character": "Python",
+  "name": "Python — Beauty in the Graveyard · Normal",
+  "skin": "base · 8801 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-402-base-11301-damaged": {
+  "character": "Martini-Henry",
+  "name": "Martini-Henry — Crimson Lantern · Damaged",
+  "skin": "base · 11301 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-402-base-11301-normal": {
+  "character": "Martini-Henry",
+  "name": "Martini-Henry — Crimson Lantern · Normal",
+  "skin": "base · 11301 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-46-base-4301-damaged": {
+  "character": "Kar98k MOD",
+  "name": "Kar98k MOD — Purity in Vermilion · Damaged",
+  "skin": "base · 4301 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-46-base-4301-normal": {
+  "character": "Kar98k MOD",
+  "name": "Kar98k MOD — Purity in Vermilion · Normal",
+  "skin": "base · 4301 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-46-base-8301-damaged": {
+  "character": "Kar98k MOD",
+  "name": "Kar98k MOD — Foxtrot Round the Corner · Damaged",
+  "skin": "base · 8301 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-46-base-8301-normal": {
+  "character": "Kar98k MOD",
+  "name": "Kar98k MOD — Foxtrot Round the Corner · Normal",
+  "skin": "base · 8301 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-46-mod-4301-damaged": {
+  "character": "Kar98k MOD",
+  "name": "Kar98k MOD — Purity in Vermilion · Damaged",
+  "skin": "mod · 4301 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-46-mod-4301-normal": {
+  "character": "Kar98k MOD",
+  "name": "Kar98k MOD — Purity in Vermilion · Normal",
+  "skin": "mod · 4301 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-48-base-1108-damaged": {
+  "character": "WA2000",
+  "name": "WA2000 — Op. Manta Ray · Damaged",
+  "skin": "base · 1108 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-48-base-1108-normal": {
+  "character": "WA2000",
+  "name": "WA2000 — Op. Manta Ray · Normal",
+  "skin": "base · 1108 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-48-base-306-damaged": {
+  "character": "WA2000",
+  "name": "WA2000 — Date in the Snow · Damaged",
+  "skin": "base · 306 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-48-base-306-normal": {
+  "character": "WA2000",
+  "name": "WA2000 — Date in the Snow · Normal",
+  "skin": "base · 306 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-48-base-6-damaged": {
+  "character": "WA2000",
+  "name": "WA2000 — Haunted Castle · Damaged",
+  "skin": "base · 6 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-48-base-6-normal": {
+  "character": "WA2000",
+  "name": "WA2000 — Haunted Castle · Normal",
+  "skin": "base · 6 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-50-base-604-damaged": {
+  "character": "Lee Enfield MOD",
+  "name": "Lee Enfield MOD — Lifelong Protector · Damaged",
+  "skin": "base · 604 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-50-base-604-normal": {
+  "character": "Lee Enfield MOD",
+  "name": "Lee Enfield MOD — Lifelong Protector · Normal",
+  "skin": "base · 604 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-53-base-2301-damaged": {
+  "character": "NTW-20 MOD",
+  "name": "NTW-20 MOD — The Aristocrat Experience · Damaged",
+  "skin": "base · 2301 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-53-base-2301-normal": {
+  "character": "NTW-20 MOD",
+  "name": "NTW-20 MOD — The Aristocrat Experience · Normal",
+  "skin": "base · 2301 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-53-base-4801-damaged": {
+  "character": "NTW-20 MOD",
+  "name": "NTW-20 MOD — Heart of Dark Iron · Damaged",
+  "skin": "base · 4801 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-53-base-4801-normal": {
+  "character": "NTW-20 MOD",
+  "name": "NTW-20 MOD — Heart of Dark Iron · Normal",
+  "skin": "base · 4801 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-53-mod-2301-damaged": {
+  "character": "NTW-20 MOD",
+  "name": "NTW-20 MOD — The Aristocrat Experience · Damaged",
+  "skin": "mod · 2301 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-53-mod-2301-normal": {
+  "character": "NTW-20 MOD",
+  "name": "NTW-20 MOD — The Aristocrat Experience · Normal",
+  "skin": "mod · 2301 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-53-mod-4801-damaged": {
+  "character": "NTW-20 MOD",
+  "name": "NTW-20 MOD — Heart of Dark Iron · Damaged",
+  "skin": "mod · 4801 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-53-mod-4801-normal": {
+  "character": "NTW-20 MOD",
+  "name": "NTW-20 MOD — Heart of Dark Iron · Normal",
+  "skin": "mod · 4801 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-54-base-4506-damaged": {
+  "character": "M16A1",
+  "name": "M16A1 — Blazer of the Trail · Damaged",
+  "skin": "base · 4506 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-54-base-4506-normal": {
+  "character": "M16A1",
+  "name": "M16A1 — Blazer of the Trail · Normal",
+  "skin": "base · 4506 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-55-base-4505-damaged": {
+  "character": "M4A1 MOD",
+  "name": "M4A1 MOD — Suspender of Time · Damaged",
+  "skin": "base · 4505 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-55-base-4505-normal": {
+  "character": "M4A1 MOD",
+  "name": "M4A1 MOD — Suspender of Time · Normal",
+  "skin": "base · 4505 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-55-mod-4505-damaged": {
+  "character": "M4A1 MOD",
+  "name": "M4A1 MOD — Suspender of Time · Damaged",
+  "skin": "mod · 4505 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-55-mod-4505-normal": {
+  "character": "M4A1 MOD",
+  "name": "M4A1 MOD — Suspender of Time · Normal",
+  "skin": "mod · 4505 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-55-mod-base-damaged": {
+  "character": "M4A1 MOD",
+  "name": "M4A1 MOD — base · Damaged",
+  "skin": "mod · base · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-55-mod-base-normal": {
+  "character": "M4A1 MOD",
+  "name": "M4A1 MOD — base · Normal",
+  "skin": "mod · base · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-56-base-4507-damaged": {
+  "character": "M4 SOPMOD II MOD",
+  "name": "M4 SOPMOD II MOD — Devourer of the Feast · Damaged",
+  "skin": "base · 4507 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-56-base-4507-normal": {
+  "character": "M4 SOPMOD II MOD",
+  "name": "M4 SOPMOD II MOD — Devourer of the Feast · Normal",
+  "skin": "base · 4507 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-56-base-551-damaged": {
+  "character": "M4 SOPMOD II MOD",
+  "name": "M4 SOPMOD II MOD — Birdsong in the Woods · Damaged",
+  "skin": "base · 551 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-56-base-551-normal": {
+  "character": "M4 SOPMOD II MOD",
+  "name": "M4 SOPMOD II MOD — Birdsong in the Woods · Normal",
+  "skin": "base · 551 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-56-mod-4507-damaged": {
+  "character": "M4 SOPMOD II MOD",
+  "name": "M4 SOPMOD II MOD — Devourer of the Feast · Damaged",
+  "skin": "mod · 4507 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-56-mod-4507-normal": {
+  "character": "M4 SOPMOD II MOD",
+  "name": "M4 SOPMOD II MOD — Devourer of the Feast · Normal",
+  "skin": "mod · 4507 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-56-mod-551-damaged": {
+  "character": "M4 SOPMOD II MOD",
+  "name": "M4 SOPMOD II MOD — Birdsong in the Woods · Damaged",
+  "skin": "mod · 551 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-56-mod-551-normal": {
+  "character": "M4 SOPMOD II MOD",
+  "name": "M4 SOPMOD II MOD — Birdsong in the Woods · Normal",
+  "skin": "mod · 551 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-56-mod-base-damaged": {
+  "character": "M4 SOPMOD II MOD",
+  "name": "M4 SOPMOD II MOD — base · Damaged",
+  "skin": "mod · base · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-56-mod-base-normal": {
+  "character": "M4 SOPMOD II MOD",
+  "name": "M4 SOPMOD II MOD — base · Normal",
+  "skin": "mod · base · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-57-base-10906-damaged": {
+  "character": "ST AR-15 MOD",
+  "name": "ST AR-15 MOD — I, am Chaos · Damaged",
+  "skin": "base · 10906 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-57-base-10906-normal": {
+  "character": "ST AR-15 MOD",
+  "name": "ST AR-15 MOD — I, am Chaos · Normal",
+  "skin": "base · 10906 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-57-base-4508-damaged": {
+  "character": "ST AR-15 MOD",
+  "name": "ST AR-15 MOD — Prisoner of the Dream · Damaged",
+  "skin": "base · 4508 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-57-base-4508-normal": {
+  "character": "ST AR-15 MOD",
+  "name": "ST AR-15 MOD — Prisoner of the Dream · Normal",
+  "skin": "base · 4508 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-57-mod-10906-damaged": {
+  "character": "ST AR-15 MOD",
+  "name": "ST AR-15 MOD — I, am Chaos · Damaged",
+  "skin": "mod · 10906 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-57-mod-10906-normal": {
+  "character": "ST AR-15 MOD",
+  "name": "ST AR-15 MOD — I, am Chaos · Normal",
+  "skin": "mod · 10906 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-57-mod-4508-damaged": {
+  "character": "ST AR-15 MOD",
+  "name": "ST AR-15 MOD — Prisoner of the Dream · Damaged",
+  "skin": "mod · 4508 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-57-mod-4508-normal": {
+  "character": "ST AR-15 MOD",
+  "name": "ST AR-15 MOD — Prisoner of the Dream · Normal",
+  "skin": "mod · 4508 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-57-mod-base-damaged": {
+  "character": "ST AR-15 MOD",
+  "name": "ST AR-15 MOD — base · Damaged",
+  "skin": "mod · base · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-57-mod-base-normal": {
+  "character": "ST AR-15 MOD",
+  "name": "ST AR-15 MOD — base · Normal",
+  "skin": "mod · base · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-62-base-2401-damaged": {
+  "character": "Gr G41",
+  "name": "Gr G41 — Beach Punk 2064 · Damaged",
+  "skin": "base · 2401 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-62-base-2401-normal": {
+  "character": "Gr G41",
+  "name": "Gr G41 — Beach Punk 2064 · Normal",
+  "skin": "base · 2401 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-62-base-7406-damaged": {
+  "character": "Gr G41",
+  "name": "Gr G41 — Universal Express · Damaged",
+  "skin": "base · 7406 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-62-base-7406-normal": {
+  "character": "Gr G41",
+  "name": "Gr G41 — Universal Express · Normal",
+  "skin": "base · 7406 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-64-base-1904-damaged": {
+  "character": "Gr G36 MOD",
+  "name": "Gr G36 MOD — Pure White Cornflower · Damaged",
+  "skin": "base · 1904 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-64-base-1904-normal": {
+  "character": "Gr G36 MOD",
+  "name": "Gr G36 MOD — Pure White Cornflower · Normal",
+  "skin": "base · 1904 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-64-base-2407-damaged": {
+  "character": "Gr G36 MOD",
+  "name": "Gr G36 MOD — 50 Days with Gr G36 · Damaged",
+  "skin": "base · 2407 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-64-base-2407-normal": {
+  "character": "Gr G36 MOD",
+  "name": "Gr G36 MOD — 50 Days with Gr G36 · Normal",
+  "skin": "base · 2407 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-64-mod-1904-damaged": {
+  "character": "Gr G36 MOD",
+  "name": "Gr G36 MOD — Pure White Cornflower · Damaged",
+  "skin": "mod · 1904 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-64-mod-1904-normal": {
+  "character": "Gr G36 MOD",
+  "name": "Gr G36 MOD — Pure White Cornflower · Normal",
+  "skin": "mod · 1904 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-64-mod-2407-damaged": {
+  "character": "Gr G36 MOD",
+  "name": "Gr G36 MOD — 50 Days with Gr G36 · Damaged",
+  "skin": "mod · 2407 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-64-mod-2407-normal": {
+  "character": "Gr G36 MOD",
+  "name": "Gr G36 MOD — 50 Days with Gr G36 · Normal",
+  "skin": "mod · 2407 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-65-base-10203-damaged": {
+  "character": "416 MOD",
+  "name": "416 MOD — Transparent Blue · Damaged",
+  "skin": "base · 10203 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-65-base-10203-normal": {
+  "character": "416 MOD",
+  "name": "416 MOD — Transparent Blue · Normal",
+  "skin": "base · 10203 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-65-base-3401-damaged": {
+  "character": "416 MOD",
+  "name": "416 MOD — Black Kitty's Gift · Damaged",
+  "skin": "base · 3401 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-65-base-3401-normal": {
+  "character": "416 MOD",
+  "name": "416 MOD — Black Kitty's Gift · Normal",
+  "skin": "base · 3401 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-65-base-805-damaged": {
+  "character": "416 MOD",
+  "name": "416 MOD — Starry Cocoon · Damaged",
+  "skin": "base · 805 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-65-base-805-normal": {
+  "character": "416 MOD",
+  "name": "416 MOD — Starry Cocoon · Normal",
+  "skin": "base · 805 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-65-mod-10203-damaged": {
+  "character": "416 MOD",
+  "name": "416 MOD — Transparent Blue · Damaged",
+  "skin": "mod · 10203 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-65-mod-10203-normal": {
+  "character": "416 MOD",
+  "name": "416 MOD — Transparent Blue · Normal",
+  "skin": "mod · 10203 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-65-mod-3401-damaged": {
+  "character": "416 MOD",
+  "name": "416 MOD — Black Kitty's Gift · Damaged",
+  "skin": "mod · 3401 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-65-mod-3401-normal": {
+  "character": "416 MOD",
+  "name": "416 MOD — Black Kitty's Gift · Normal",
+  "skin": "mod · 3401 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-65-mod-805-damaged": {
+  "character": "416 MOD",
+  "name": "416 MOD — Starry Cocoon · Damaged",
+  "skin": "mod · 805 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-65-mod-805-normal": {
+  "character": "416 MOD",
+  "name": "416 MOD — Starry Cocoon · Normal",
+  "skin": "mod · 805 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-65-mod-base-damaged": {
+  "character": "416 MOD",
+  "name": "416 MOD — base · Damaged",
+  "skin": "mod · base · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-65-mod-base-normal": {
+  "character": "416 MOD",
+  "name": "416 MOD — base · Normal",
+  "skin": "mod · base · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-66-base-7706-damaged": {
+  "character": "Type56-1 MOD",
+  "name": "Type56-1 MOD — Peerless Nunchaku Dance · Damaged",
+  "skin": "base · 7706 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-66-base-7706-normal": {
+  "character": "Type56-1 MOD",
+  "name": "Type56-1 MOD — Peerless Nunchaku Dance · Normal",
+  "skin": "base · 7706 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-66-mod-7706-damaged": {
+  "character": "Type56-1 MOD",
+  "name": "Type56-1 MOD — Peerless Nunchaku Dance · Damaged",
+  "skin": "mod · 7706 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-66-mod-7706-normal": {
+  "character": "Type56-1 MOD",
+  "name": "Type56-1 MOD — Peerless Nunchaku Dance · Normal",
+  "skin": "mod · 7706 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-73-base-4802-damaged": {
+  "character": "AUG",
+  "name": "AUG — Requiem Array · Damaged",
+  "skin": "base · 4802 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-73-base-4802-normal": {
+  "character": "AUG",
+  "name": "AUG — Requiem Array · Normal",
+  "skin": "base · 4802 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-95-base-11406-damaged": {
+  "character": "Type88 MOD",
+  "name": "Type88 MOD — Fluttering Purity · Damaged",
+  "skin": "base · 11406 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-95-base-11406-normal": {
+  "character": "Type88 MOD",
+  "name": "Type88 MOD — Fluttering Purity · Normal",
+  "skin": "base · 11406 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-95-base-11609-damaged": {
+  "character": "Type88 MOD",
+  "name": "Type88 MOD — Shape Of Her Heart · Damaged",
+  "skin": "base · 11609 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-95-base-11609-normal": {
+  "character": "Type88 MOD",
+  "name": "Type88 MOD — Shape Of Her Heart · Normal",
+  "skin": "base · 11609 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-95-base-1809-damaged": {
+  "character": "Type88 MOD",
+  "name": "Type88 MOD — East Lake Lotus · Damaged",
+  "skin": "base · 1809 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-95-base-1809-normal": {
+  "character": "Type88 MOD",
+  "name": "Type88 MOD — East Lake Lotus · Normal",
+  "skin": "base · 1809 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-95-base-50001-damaged": {
+  "character": "Type88 MOD",
+  "name": "Type88 MOD — Ad Astra · Damaged",
+  "skin": "base · 50001 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-95-base-50001-normal": {
+  "character": "Type88 MOD",
+  "name": "Type88 MOD — Ad Astra · Normal",
+  "skin": "base · 50001 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-95-base-5308-damaged": {
+  "character": "Type88 MOD",
+  "name": "Type88 MOD — The Maids' Midnight Rally · Damaged",
+  "skin": "base · 5308 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-95-base-5308-normal": {
+  "character": "Type88 MOD",
+  "name": "Type88 MOD — The Maids' Midnight Rally · Normal",
+  "skin": "base · 5308 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-95-base-6503-damaged": {
+  "character": "Type88 MOD",
+  "name": "Type88 MOD — White Comet, Bearer of Wishes · Damaged",
+  "skin": "base · 6503 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-95-base-6503-normal": {
+  "character": "Type88 MOD",
+  "name": "Type88 MOD — White Comet, Bearer of Wishes · Normal",
+  "skin": "base · 6503 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-95-base-7106-damaged": {
+  "character": "Type88 MOD",
+  "name": "Type88 MOD — Here Comes the Goddess of Love · Damaged",
+  "skin": "base · 7106 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-95-base-7106-normal": {
+  "character": "Type88 MOD",
+  "name": "Type88 MOD — Here Comes the Goddess of Love · Normal",
+  "skin": "base · 7106 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-95-base-7407-damaged": {
+  "character": "Type88 MOD",
+  "name": "Type88 MOD — Supernova Spirit · Damaged",
+  "skin": "base · 7407 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-95-base-7407-normal": {
+  "character": "Type88 MOD",
+  "name": "Type88 MOD — Supernova Spirit · Normal",
+  "skin": "base · 7407 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-95-mod-11406-damaged": {
+  "character": "Type88 MOD",
+  "name": "Type88 MOD — Fluttering Purity · Damaged",
+  "skin": "mod · 11406 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-95-mod-11406-normal": {
+  "character": "Type88 MOD",
+  "name": "Type88 MOD — Fluttering Purity · Normal",
+  "skin": "mod · 11406 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-95-mod-11609-damaged": {
+  "character": "Type88 MOD",
+  "name": "Type88 MOD — Shape Of Her Heart · Damaged",
+  "skin": "mod · 11609 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-95-mod-11609-normal": {
+  "character": "Type88 MOD",
+  "name": "Type88 MOD — Shape Of Her Heart · Normal",
+  "skin": "mod · 11609 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-95-mod-1809-damaged": {
+  "character": "Type88 MOD",
+  "name": "Type88 MOD — East Lake Lotus · Damaged",
+  "skin": "mod · 1809 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-95-mod-1809-normal": {
+  "character": "Type88 MOD",
+  "name": "Type88 MOD — East Lake Lotus · Normal",
+  "skin": "mod · 1809 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-95-mod-50001-damaged": {
+  "character": "Type88 MOD",
+  "name": "Type88 MOD — Ad Astra · Damaged",
+  "skin": "mod · 50001 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-95-mod-50001-normal": {
+  "character": "Type88 MOD",
+  "name": "Type88 MOD — Ad Astra · Normal",
+  "skin": "mod · 50001 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-95-mod-5308-damaged": {
+  "character": "Type88 MOD",
+  "name": "Type88 MOD — The Maids' Midnight Rally · Damaged",
+  "skin": "mod · 5308 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-95-mod-5308-normal": {
+  "character": "Type88 MOD",
+  "name": "Type88 MOD — The Maids' Midnight Rally · Normal",
+  "skin": "mod · 5308 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-95-mod-6503-damaged": {
+  "character": "Type88 MOD",
+  "name": "Type88 MOD — White Comet, Bearer of Wishes · Damaged",
+  "skin": "mod · 6503 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-95-mod-6503-normal": {
+  "character": "Type88 MOD",
+  "name": "Type88 MOD — White Comet, Bearer of Wishes · Normal",
+  "skin": "mod · 6503 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-95-mod-7106-damaged": {
+  "character": "Type88 MOD",
+  "name": "Type88 MOD — Here Comes the Goddess of Love · Damaged",
+  "skin": "mod · 7106 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-95-mod-7106-normal": {
+  "character": "Type88 MOD",
+  "name": "Type88 MOD — Here Comes the Goddess of Love · Normal",
+  "skin": "mod · 7106 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-95-mod-7407-damaged": {
+  "character": "Type88 MOD",
+  "name": "Type88 MOD — Supernova Spirit · Damaged",
+  "skin": "mod · 7407 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-95-mod-7407-normal": {
+  "character": "Type88 MOD",
+  "name": "Type88 MOD — Supernova Spirit · Normal",
+  "skin": "mod · 7407 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-96-base-2102-damaged": {
+  "character": "Grizzly",
+  "name": "Grizzly — Starry Night Ball · Damaged",
+  "skin": "base · 2102 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-96-base-2102-normal": {
+  "character": "Grizzly",
+  "name": "Grizzly — Starry Night Ball · Normal",
+  "skin": "base · 2102 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-97-base-2303-damaged": {
+  "character": "M950A MOD",
+  "name": "M950A MOD — Home Ec Training · Damaged",
+  "skin": "base · 2303 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-97-base-2303-normal": {
+  "character": "M950A MOD",
+  "name": "M950A MOD — Home Ec Training · Normal",
+  "skin": "base · 2303 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-97-base-4302-damaged": {
+  "character": "M950A MOD",
+  "name": "M950A MOD — The Warbler and the Rose · Damaged",
+  "skin": "base · 4302 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-97-base-4302-normal": {
+  "character": "M950A MOD",
+  "name": "M950A MOD — The Warbler and the Rose · Normal",
+  "skin": "base · 4302 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-97-mod-4302-damaged": {
+  "character": "M950A MOD",
+  "name": "M950A MOD — The Warbler and the Rose · Damaged",
+  "skin": "mod · 4302 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-97-mod-4302-normal": {
+  "character": "M950A MOD",
+  "name": "M950A MOD — The Warbler and the Rose · Normal",
+  "skin": "mod · 4302 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-99-base-3105-damaged": {
+  "character": "Gr Mk23",
+  "name": "Gr Mk23 — Conveyed Feelings · Damaged",
+  "skin": "base · 3105 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-99-base-3105-normal": {
+  "character": "Gr Mk23",
+  "name": "Gr Mk23 — Conveyed Feelings · Normal",
+  "skin": "base · 3105 · normal",
+  "source": "gfl-archive"
+ },
+ "tdoll-99-base-8-damaged": {
+  "character": "Gr Mk23",
+  "name": "Gr Mk23 — Impish Sweetheart · Damaged",
+  "skin": "base · 8 · damaged",
+  "source": "gfl-archive"
+ },
+ "tdoll-99-base-8-normal": {
+  "character": "Gr Mk23",
+  "name": "Gr Mk23 — Impish Sweetheart · Normal",
+  "skin": "base · 8 · normal",
+  "source": "gfl-archive"
+ }
+}

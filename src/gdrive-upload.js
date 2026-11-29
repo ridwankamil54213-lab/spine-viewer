@@ -87,6 +87,7 @@ const STATIC_ROOTS = {
 	bd2: { assets: ["bd2", "bd2-char"], thumbs: ["bd2"] },
 	azurlane: { assets: ["azurlane"] },
 	"azurlane-l2d": { assets: ["azurlane-l2d"] },
+	"gfl-live2d": { assets: ["gfl-live2d"], thumbs: ["gfl-live2d"] },
 	nikke: { assets: ["nikke"], thumbs: ["nikke", "nikke-nkas"] },
 	alliancesages: { assets: ["alliancesages", "alliancesages-cg"] },
 	mcs18: { assets: ["mcs18"] },

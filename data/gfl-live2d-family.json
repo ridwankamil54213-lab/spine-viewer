@@ -1,0 +1,2712 @@
+{
+ "families": [
+  {
+   "members": [
+    {
+     "id": "gfl-live2d/fairy-1-form1",
+     "label": "form1"
+    },
+    {
+     "id": "gfl-live2d/fairy-1-form2",
+     "label": "form2"
+    },
+    {
+     "id": "gfl-live2d/fairy-1-form3",
+     "label": "form3"
+    }
+   ],
+   "name": "Warrior Fairy",
+   "root": "gfl-live2d/fairy-1-form1"
+  },
+  {
+   "members": [
+    {
+     "id": "gfl-live2d/fairy-11-form1",
+     "label": "form1"
+    },
+    {
+     "id": "gfl-live2d/fairy-11-form2",
+     "label": "form2"
+    },
+    {
+     "id": "gfl-live2d/fairy-11-form3",
+     "label": "form3"
+    }
+   ],
+   "name": "Parachute Fairy",
+   "root": "gfl-live2d/fairy-11-form1"
+  },
+  {
+   "members": [
+    {
+     "id": "gfl-live2d/fairy-14-form1",
+     "label": "form1"
+    },
+    {
+     "id": "gfl-live2d/fairy-14-form2",
+     "label": "form2"
+    },
+    {
+     "id": "gfl-live2d/fairy-14-form3",
+     "label": "form3"
+    }
+   ],
+   "name": "Construction Fairy",
+   "root": "gfl-live2d/fairy-14-form1"
+  },
+  {
+   "members": [
+    {
+     "id": "gfl-live2d/fairy-15-form1",
+     "label": "form1"
+    },
+    {
+     "id": "gfl-live2d/fairy-15-form2",
+     "label": "form2"
+    },
+    {
+     "id": "gfl-live2d/fairy-15-form3",
+     "label": "form3"
+    }
+   ],
+   "name": "Command Fairy",
+   "root": "gfl-live2d/fairy-15-form1"
+  },
+  {
+   "members": [
+    {
+     "id": "gfl-live2d/fairy-18-form1",
+     "label": "form1"
+    },
+    {
+     "id": "gfl-live2d/fairy-18-form2",
+     "label": "form2"
+    },
+    {
+     "id": "gfl-live2d/fairy-18-form3",
+     "label": "form3"
+    }
+   ],
+   "name": "Golden Fairy",
+   "root": "gfl-live2d/fairy-18-form1"
+  },
+  {
+   "members": [
+    {
+     "id": "gfl-live2d/fairy-3-form1",
+     "label": "form1"
+    },
+    {
+     "id": "gfl-live2d/fairy-3-form2",
+     "label": "form2"
+    },
+    {
+     "id": "gfl-live2d/fairy-3-form3",
+     "label": "form3"
+    }
+   ],
+   "name": "Armor Fairy",
+   "root": "gfl-live2d/fairy-3-form1"
+  },
+  {
+   "members": [
+    {
+     "id": "gfl-live2d/fairy-4-form1",
+     "label": "form1"
+    },
+    {
+     "id": "gfl-live2d/fairy-4-form2",
+     "label": "form2"
+    },
+    {
+     "id": "gfl-live2d/fairy-4-form3",
+     "label": "form3"
+    }
+   ],
+   "name": "Shield Fairy",
+   "root": "gfl-live2d/fairy-4-form1"
+  },
+  {
+   "members": [
+    {
+     "id": "gfl-live2d/fairy-6-form1",
+     "label": "form1"
+    },
+    {
+     "id": "gfl-live2d/fairy-6-form2",
+     "label": "form2"
+    },
+    {
+     "id": "gfl-live2d/fairy-6-form3",
+     "label": "form3"
+    }
+   ],
+   "name": "Taunt Fairy",
+   "root": "gfl-live2d/fairy-6-form1"
+  },
+  {
+   "members": [
+    {
+     "id": "gfl-live2d/fairy-9-form1",
+     "label": "form1"
+    },
+    {
+     "id": "gfl-live2d/fairy-9-form2",
+     "label": "form2"
+    },
+    {
+     "id": "gfl-live2d/fairy-9-form3",
+     "label": "form3"
+    }
+   ],
+   "name": "Airstrike Fairy",
+   "root": "gfl-live2d/fairy-9-form1"
+  },
+  {
+   "members": [
+    {
+     "id": "gfl-live2d/tdoll-101-base-2106-damaged",
+     "label": "base · 2106 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-101-base-2106-normal",
+     "label": "base · 2106 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-101-base-3404-damaged",
+     "label": "base · 3404 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-101-base-3404-normal",
+     "label": "base · 3404 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-101-base-556-damaged",
+     "label": "base · 556 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-101-base-556-normal",
+     "label": "base · 556 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-101-mod-2106-damaged",
+     "label": "mod · 2106 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-101-mod-2106-normal",
+     "label": "mod · 2106 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-101-mod-3404-damaged",
+     "label": "mod · 3404 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-101-mod-3404-normal",
+     "label": "mod · 3404 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-101-mod-556-damaged",
+     "label": "mod · 556 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-101-mod-556-normal",
+     "label": "mod · 556 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-101-mod-base-damaged",
+     "label": "mod · base · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-101-mod-base-normal",
+     "label": "mod · base · normal"
+    }
+   ],
+   "name": "UMP9 MOD",
+   "root": "gfl-live2d/tdoll-101-base-2106-damaged"
+  },
+  {
+   "members": [
+    {
+     "id": "gfl-live2d/tdoll-103-base-2107-damaged",
+     "label": "base · 2107 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-103-base-2107-normal",
+     "label": "base · 2107 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-103-base-3403-damaged",
+     "label": "base · 3403 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-103-base-3403-normal",
+     "label": "base · 3403 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-103-base-5405-damaged",
+     "label": "base · 5405 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-103-base-5405-normal",
+     "label": "base · 5405 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-103-base-584-damaged",
+     "label": "base · 584 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-103-base-584-normal",
+     "label": "base · 584 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-103-mod-2107-damaged",
+     "label": "mod · 2107 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-103-mod-2107-normal",
+     "label": "mod · 2107 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-103-mod-3403-damaged",
+     "label": "mod · 3403 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-103-mod-3403-normal",
+     "label": "mod · 3403 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-103-mod-5405-damaged",
+     "label": "mod · 5405 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-103-mod-5405-normal",
+     "label": "mod · 5405 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-103-mod-584-damaged",
+     "label": "mod · 584 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-103-mod-584-normal",
+     "label": "mod · 584 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-103-mod-base-damaged",
+     "label": "mod · base · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-103-mod-base-normal",
+     "label": "mod · base · normal"
+    }
+   ],
+   "name": "UMP45 MOD",
+   "root": "gfl-live2d/tdoll-103-base-2107-damaged"
+  },
+  {
+   "members": [
+    {
+     "id": "gfl-live2d/tdoll-104-base-1202-damaged",
+     "label": "base · 1202 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-104-base-1202-normal",
+     "label": "base · 1202 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-104-base-3103-damaged",
+     "label": "base · 3103 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-104-base-3103-normal",
+     "label": "base · 3103 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-104-base-3802-damaged",
+     "label": "base · 3802 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-104-base-3802-normal",
+     "label": "base · 3802 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-104-base-5201-damaged",
+     "label": "base · 5201 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-104-base-5201-normal",
+     "label": "base · 5201 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-104-mod-1202-damaged",
+     "label": "mod · 1202 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-104-mod-1202-normal",
+     "label": "mod · 1202 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-104-mod-3103-damaged",
+     "label": "mod · 3103 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-104-mod-3103-normal",
+     "label": "mod · 3103 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-104-mod-3802-damaged",
+     "label": "mod · 3802 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-104-mod-3802-normal",
+     "label": "mod · 3802 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-104-mod-5201-damaged",
+     "label": "mod · 5201 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-104-mod-5201-normal",
+     "label": "mod · 5201 · normal"
+    }
+   ],
+   "name": "Gr G36c MOD",
+   "root": "gfl-live2d/tdoll-104-base-1202-damaged"
+  },
+  {
+   "members": [
+    {
+     "id": "gfl-live2d/tdoll-109-base-4902-damaged",
+     "label": "base · 4902 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-109-base-4902-normal",
+     "label": "base · 4902 · normal"
+    }
+   ],
+   "name": "Gr MG5",
+   "root": "gfl-live2d/tdoll-109-base-4902-damaged"
+  },
+  {
+   "members": [
+    {
+     "id": "gfl-live2d/tdoll-114-base-1401-damaged",
+     "label": "base · 1401 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-114-base-1401-normal",
+     "label": "base · 1401 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-114-base-2103-damaged",
+     "label": "base · 2103 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-114-base-2103-normal",
+     "label": "base · 2103 · normal"
+    }
+   ],
+   "name": "Welrod MkⅡ MOD",
+   "root": "gfl-live2d/tdoll-114-base-1401-damaged"
+  },
+  {
+   "members": [
+    {
+     "id": "gfl-live2d/tdoll-115-base-1103-damaged",
+     "label": "base · 1103 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-115-base-1103-normal",
+     "label": "base · 1103 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-115-base-310-damaged",
+     "label": "base · 310 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-115-base-310-normal",
+     "label": "base · 310 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-115-base-3101-damaged",
+     "label": "base · 3101 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-115-base-3101-normal",
+     "label": "base · 3101 · normal"
+    }
+   ],
+   "name": "Suomi MOD",
+   "root": "gfl-live2d/tdoll-115-base-1103-damaged"
+  },
+  {
+   "members": [
+    {
+     "id": "gfl-live2d/tdoll-119-base-1203-damaged",
+     "label": "base · 1203 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-119-base-1203-normal",
+     "label": "base · 1203 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-119-base-3001-damaged",
+     "label": "base · 3001 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-119-base-3001-normal",
+     "label": "base · 3001 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-119-base-4501-damaged",
+     "label": "base · 4501 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-119-base-4501-normal",
+     "label": "base · 4501 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-119-base-5602-damaged",
+     "label": "base · 5602 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-119-base-5602-normal",
+     "label": "base · 5602 · normal"
+    }
+   ],
+   "name": "OTs-14",
+   "root": "gfl-live2d/tdoll-119-base-1203-damaged"
+  },
+  {
+   "members": [
+    {
+     "id": "gfl-live2d/tdoll-121-base-4804-damaged",
+     "label": "base · 4804 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-121-base-4804-normal",
+     "label": "base · 4804 · normal"
+    }
+   ],
+   "name": "Mk48",
+   "root": "gfl-live2d/tdoll-121-base-4804-damaged"
+  },
+  {
+   "members": [
+    {
+     "id": "gfl-live2d/tdoll-122-base-1602-damaged",
+     "label": "base · 1602 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-122-base-1602-normal",
+     "label": "base · 1602 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-122-base-4102-damaged",
+     "label": "base · 4102 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-122-base-4102-normal",
+     "label": "base · 4102 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-122-base-8401-damaged",
+     "label": "base · 8401 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-122-base-8401-normal",
+     "label": "base · 8401 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-122-base-9-damaged",
+     "label": "base · 9 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-122-base-9-normal",
+     "label": "base · 9 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-122-mod-1602-damaged",
+     "label": "mod · 1602 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-122-mod-1602-normal",
+     "label": "mod · 1602 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-122-mod-4102-damaged",
+     "label": "mod · 4102 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-122-mod-4102-normal",
+     "label": "mod · 4102 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-122-mod-8401-damaged",
+     "label": "mod · 8401 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-122-mod-8401-normal",
+     "label": "mod · 8401 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-122-mod-9-damaged",
+     "label": "mod · 9 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-122-mod-9-normal",
+     "label": "mod · 9 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-122-mod-base-damaged",
+     "label": "mod · base · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-122-mod-base-normal",
+     "label": "mod · base · normal"
+    }
+   ],
+   "name": "Gr G11 MOD",
+   "root": "gfl-live2d/tdoll-122-base-1602-damaged"
+  },
+  {
+   "members": [
+    {
+     "id": "gfl-live2d/tdoll-127-base-1402-damaged",
+     "label": "base · 1402 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-127-base-1402-normal",
+     "label": "base · 1402 · normal"
+    }
+   ],
+   "name": "Type79 MOD",
+   "root": "gfl-live2d/tdoll-127-base-1402-damaged"
+  },
+  {
+   "members": [
+    {
+     "id": "gfl-live2d/tdoll-128-base-3304-damaged",
+     "label": "base · 3304 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-128-base-3304-normal",
+     "label": "base · 3304 · normal"
+    }
+   ],
+   "name": "M99",
+   "root": "gfl-live2d/tdoll-128-base-3304-damaged"
+  },
+  {
+   "members": [
+    {
+     "id": "gfl-live2d/tdoll-129-base-3702-damaged",
+     "label": "base · 3702 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-129-base-3702-normal",
+     "label": "base · 3702 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-129-base-405-damaged",
+     "label": "base · 405 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-129-base-405-normal",
+     "label": "base · 405 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-129-base-5604-damaged",
+     "label": "base · 5604 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-129-base-5604-normal",
+     "label": "base · 5604 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-129-base-6401-damaged",
+     "label": "base · 6401 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-129-base-6401-normal",
+     "label": "base · 6401 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-129-base-7202-damaged",
+     "label": "base · 7202 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-129-base-7202-normal",
+     "label": "base · 7202 · normal"
+    }
+   ],
+   "name": "Type95",
+   "root": "gfl-live2d/tdoll-129-base-3702-damaged"
+  },
+  {
+   "members": [
+    {
+     "id": "gfl-live2d/tdoll-130-base-3703-damaged",
+     "label": "base · 3703 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-130-base-3703-normal",
+     "label": "base · 3703 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-130-base-406-damaged",
+     "label": "base · 406 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-130-base-406-normal",
+     "label": "base · 406 · normal"
+    }
+   ],
+   "name": "Type97",
+   "root": "gfl-live2d/tdoll-130-base-3703-damaged"
+  },
+  {
+   "members": [
+    {
+     "id": "gfl-live2d/tdoll-135-base-3704-damaged",
+     "label": "base · 3704 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-135-base-3704-normal",
+     "label": "base · 3704 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-135-base-4101-damaged",
+     "label": "base · 4101 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-135-base-4101-normal",
+     "label": "base · 4101 · normal"
+    }
+   ],
+   "name": "SR-3MP",
+   "root": "gfl-live2d/tdoll-135-base-3704-damaged"
+  },
+  {
+   "members": [
+    {
+     "id": "gfl-live2d/tdoll-138-base-8610-damaged",
+     "label": "base · 8610 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-138-base-8610-normal",
+     "label": "base · 8610 · normal"
+    }
+   ],
+   "name": "6P62",
+   "root": "gfl-live2d/tdoll-138-base-8610-damaged"
+  },
+  {
+   "members": [
+    {
+     "id": "gfl-live2d/tdoll-142-base-2203-damaged",
+     "label": "base · 2203 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-142-base-2203-normal",
+     "label": "base · 2203 · normal"
+    }
+   ],
+   "name": "Five-seven",
+   "root": "gfl-live2d/tdoll-142-base-2203-damaged"
+  },
+  {
+   "members": [
+    {
+     "id": "gfl-live2d/tdoll-143-base-4504-damaged",
+     "label": "base · 4504 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-143-base-4504-normal",
+     "label": "base · 4504 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-143-mod-4504-damaged",
+     "label": "mod · 4504 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-143-mod-4504-normal",
+     "label": "mod · 4504 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-143-mod-base-damaged",
+     "label": "mod · base · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-143-mod-base-normal",
+     "label": "mod · base · normal"
+    }
+   ],
+   "name": "RO635 MOD",
+   "root": "gfl-live2d/tdoll-143-base-4504-damaged"
+  },
+  {
+   "members": [
+    {
+     "id": "gfl-live2d/tdoll-148-base-1403-damaged",
+     "label": "base · 1403 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-148-base-1403-normal",
+     "label": "base · 1403 · normal"
+    }
+   ],
+   "name": "IWS 2000",
+   "root": "gfl-live2d/tdoll-148-base-1403-damaged"
+  },
+  {
+   "members": [
+    {
+     "id": "gfl-live2d/tdoll-149-base-1505-damaged",
+     "label": "base · 1505 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-149-base-1505-normal",
+     "label": "base · 1505 · normal"
+    }
+   ],
+   "name": "AEK-999",
+   "root": "gfl-live2d/tdoll-149-base-1505-damaged"
+  },
+  {
+   "members": [
+    {
+     "id": "gfl-live2d/tdoll-155-base-1806-damaged",
+     "label": "base · 1806 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-155-base-1806-normal",
+     "label": "base · 1806 · normal"
+    }
+   ],
+   "name": "M590",
+   "root": "gfl-live2d/tdoll-155-base-1806-damaged"
+  },
+  {
+   "members": [
+    {
+     "id": "gfl-live2d/tdoll-16-base-10703-damaged",
+     "label": "base · 10703 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-16-base-10703-normal",
+     "label": "base · 10703 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-16-base-1501-damaged",
+     "label": "base · 1501 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-16-base-1501-normal",
+     "label": "base · 1501 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-16-base-5703-damaged",
+     "label": "base · 5703 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-16-base-5703-normal",
+     "label": "base · 5703 · normal"
+    }
+   ],
+   "name": "Thompson",
+   "root": "gfl-live2d/tdoll-16-base-10703-damaged"
+  },
+  {
+   "members": [
+    {
+     "id": "gfl-live2d/tdoll-160-base-3901-damaged",
+     "label": "base · 3901 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-160-base-3901-normal",
+     "label": "base · 3901 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-160-base-4510-damaged",
+     "label": "base · 4510 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-160-base-4510-normal",
+     "label": "base · 4510 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-160-base-5402-damaged",
+     "label": "base · 5402 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-160-base-5402-normal",
+     "label": "base · 5402 · normal"
+    }
+   ],
+   "name": "Saiga-12",
+   "root": "gfl-live2d/tdoll-160-base-3901-damaged"
+  },
+  {
+   "members": [
+    {
+     "id": "gfl-live2d/tdoll-161-base-5805-damaged",
+     "label": "base · 5805 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-161-base-5805-normal",
+     "label": "base · 5805 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-161-mod-5805-damaged",
+     "label": "mod · 5805 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-161-mod-5805-normal",
+     "label": "mod · 5805 · normal"
+    }
+   ],
+   "name": "Type97S MOD",
+   "root": "gfl-live2d/tdoll-161-base-5805-damaged"
+  },
+  {
+   "members": [
+    {
+     "id": "gfl-live2d/tdoll-163-base-2403-damaged",
+     "label": "base · 2403 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-163-base-2403-normal",
+     "label": "base · 2403 · normal"
+    }
+   ],
+   "name": "AA-12",
+   "root": "gfl-live2d/tdoll-163-base-2403-damaged"
+  },
+  {
+   "members": [
+    {
+     "id": "gfl-live2d/tdoll-168-base-1405-damaged",
+     "label": "base · 1405 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-168-base-1405-normal",
+     "label": "base · 1405 · normal"
+    }
+   ],
+   "name": "Spitfire",
+   "root": "gfl-live2d/tdoll-168-base-1405-damaged"
+  },
+  {
+   "members": [
+    {
+     "id": "gfl-live2d/tdoll-172-base-1601-damaged",
+     "label": "base · 1601 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-172-base-1601-normal",
+     "label": "base · 1601 · normal"
+    }
+   ],
+   "name": "Am RFB",
+   "root": "gfl-live2d/tdoll-172-base-1601-damaged"
+  },
+  {
+   "members": [
+    {
+     "id": "gfl-live2d/tdoll-173-base-1201-damaged",
+     "label": "base · 1201 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-173-base-1201-normal",
+     "label": "base · 1201 · normal"
+    }
+   ],
+   "name": "PKP",
+   "root": "gfl-live2d/tdoll-173-base-1201-damaged"
+  },
+  {
+   "members": [
+    {
+     "id": "gfl-live2d/tdoll-179-base-10501-damaged",
+     "label": "base · 10501 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-179-base-10501-normal",
+     "label": "base · 10501 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-179-base-1801-damaged",
+     "label": "base · 1801 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-179-base-1801-normal",
+     "label": "base · 1801 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-179-base-2101-damaged",
+     "label": "base · 2101 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-179-base-2101-normal",
+     "label": "base · 2101 · normal"
+    }
+   ],
+   "name": "Gd DSR-50",
+   "root": "gfl-live2d/tdoll-179-base-10501-damaged"
+  },
+  {
+   "members": [
+    {
+     "id": "gfl-live2d/tdoll-183-base-2302-damaged",
+     "label": "base · 2302 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-183-base-2302-normal",
+     "label": "base · 2302 · normal"
+    }
+   ],
+   "name": "Contender",
+   "root": "gfl-live2d/tdoll-183-base-2302-damaged"
+  },
+  {
+   "members": [
+    {
+     "id": "gfl-live2d/tdoll-188-base-2601-damaged",
+     "label": "base · 2601 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-188-base-2601-normal",
+     "label": "base · 2601 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-188-base-3602-damaged",
+     "label": "base · 3602 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-188-base-3602-normal",
+     "label": "base · 3602 · normal"
+    }
+   ],
+   "name": "S.A.T.8",
+   "root": "gfl-live2d/tdoll-188-base-2601-damaged"
+  },
+  {
+   "members": [
+    {
+     "id": "gfl-live2d/tdoll-194-base-3301-damaged",
+     "label": "base · 3301 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-194-base-3301-normal",
+     "label": "base · 3301 · normal"
+    }
+   ],
+   "name": "K2",
+   "root": "gfl-live2d/tdoll-194-base-3301-damaged"
+  },
+  {
+   "members": [
+    {
+     "id": "gfl-live2d/tdoll-196-base-2104-damaged",
+     "label": "base · 2104 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-196-base-2104-normal",
+     "label": "base · 2104 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-196-base-4304-damaged",
+     "label": "base · 4304 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-196-base-4304-normal",
+     "label": "base · 4304 · normal"
+    }
+   ],
+   "name": "Zas M21 MOD",
+   "root": "gfl-live2d/tdoll-196-base-2104-damaged"
+  },
+  {
+   "members": [
+    {
+     "id": "gfl-live2d/tdoll-197-base-2201-damaged",
+     "label": "base · 2201 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-197-base-2201-normal",
+     "label": "base · 2201 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-197-base-2905-damaged",
+     "label": "base · 2905 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-197-base-2905-normal",
+     "label": "base · 2905 · normal"
+    }
+   ],
+   "name": "Carcano M1891",
+   "root": "gfl-live2d/tdoll-197-base-2201-damaged"
+  },
+  {
+   "members": [
+    {
+     "id": "gfl-live2d/tdoll-198-base-2202-damaged",
+     "label": "base · 2202 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-198-base-2202-normal",
+     "label": "base · 2202 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-198-base-2904-damaged",
+     "label": "base · 2904 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-198-base-2904-normal",
+     "label": "base · 2904 · normal"
+    }
+   ],
+   "name": "Carcano M91/38",
+   "root": "gfl-live2d/tdoll-198-base-2202-damaged"
+  },
+  {
+   "members": [
+    {
+     "id": "gfl-live2d/tdoll-20-base-1901-damaged",
+     "label": "base · 1901 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-20-base-1901-normal",
+     "label": "base · 1901 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-20-base-6701-damaged",
+     "label": "base · 6701 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-20-base-6701-normal",
+     "label": "base · 6701 · normal"
+    }
+   ],
+   "name": "Vector",
+   "root": "gfl-live2d/tdoll-20-base-1901-damaged"
+  },
+  {
+   "members": [
+    {
+     "id": "gfl-live2d/tdoll-205-base-2404-damaged",
+     "label": "base · 2404 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-205-base-2404-normal",
+     "label": "base · 2404 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-205-base-3303-damaged",
+     "label": "base · 3303 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-205-base-3303-normal",
+     "label": "base · 3303 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-205-mod-base-damaged",
+     "label": "mod · base · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-205-mod-base-normal",
+     "label": "mod · base · normal"
+    }
+   ],
+   "name": "AN-94 MOD",
+   "root": "gfl-live2d/tdoll-205-base-2404-damaged"
+  },
+  {
+   "members": [
+    {
+     "id": "gfl-live2d/tdoll-206-base-2402-damaged",
+     "label": "base · 2402 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-206-base-2402-normal",
+     "label": "base · 2402 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-206-base-3302-damaged",
+     "label": "base · 3302 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-206-base-3302-normal",
+     "label": "base · 3302 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-206-mod-base-damaged",
+     "label": "mod · base · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-206-mod-base-normal",
+     "label": "mod · base · normal"
+    }
+   ],
+   "name": "AK-12 MOD",
+   "root": "gfl-live2d/tdoll-206-base-2402-damaged"
+  },
+  {
+   "members": [
+    {
+     "id": "gfl-live2d/tdoll-213-base-2205-damaged",
+     "label": "base · 2205 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-213-base-2205-normal",
+     "label": "base · 2205 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-213-base-3503-damaged",
+     "label": "base · 3503 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-213-base-3503-normal",
+     "label": "base · 3503 · normal"
+    }
+   ],
+   "name": "C-MS",
+   "root": "gfl-live2d/tdoll-213-base-2205-damaged"
+  },
+  {
+   "members": [
+    {
+     "id": "gfl-live2d/tdoll-214-base-3601-damaged",
+     "label": "base · 3601 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-214-base-3601-normal",
+     "label": "base · 3601 · normal"
+    }
+   ],
+   "name": "ADS",
+   "root": "gfl-live2d/tdoll-214-base-3601-damaged"
+  },
+  {
+   "members": [
+    {
+     "id": "gfl-live2d/tdoll-215-base-2603-damaged",
+     "label": "base · 2603 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-215-base-2603-normal",
+     "label": "base · 2603 · normal"
+    }
+   ],
+   "name": "MDR",
+   "root": "gfl-live2d/tdoll-215-base-2603-damaged"
+  },
+  {
+   "members": [
+    {
+     "id": "gfl-live2d/tdoll-222-base-2602-damaged",
+     "label": "base · 2602 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-222-base-2602-normal",
+     "label": "base · 2602 · normal"
+    }
+   ],
+   "name": "TAC-50",
+   "root": "gfl-live2d/tdoll-222-base-2602-damaged"
+  },
+  {
+   "members": [
+    {
+     "id": "gfl-live2d/tdoll-228-base-4905-damaged",
+     "label": "base · 4905 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-228-base-4905-normal",
+     "label": "base · 4905 · normal"
+    }
+   ],
+   "name": "100 Shiki MOD",
+   "root": "gfl-live2d/tdoll-228-base-4905-damaged"
+  },
+  {
+   "members": [
+    {
+     "id": "gfl-live2d/tdoll-233-base-2801-damaged",
+     "label": "base · 2801 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-233-base-2801-normal",
+     "label": "base · 2801 · normal"
+    }
+   ],
+   "name": "Px4 Storm MOD",
+   "root": "gfl-live2d/tdoll-233-base-2801-damaged"
+  },
+  {
+   "members": [
+    {
+     "id": "gfl-live2d/tdoll-234-base-4702-damaged",
+     "label": "base · 4702 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-234-base-4702-normal",
+     "label": "base · 4702 · normal"
+    }
+   ],
+   "name": "JS 9",
+   "root": "gfl-live2d/tdoll-234-base-4702-damaged"
+  },
+  {
+   "members": [
+    {
+     "id": "gfl-live2d/tdoll-238-base-3504-damaged",
+     "label": "base · 3504 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-238-base-3504-normal",
+     "label": "base · 3504 · normal"
+    }
+   ],
+   "name": "QJY-88",
+   "root": "gfl-live2d/tdoll-238-base-3504-damaged"
+  },
+  {
+   "members": [
+    {
+     "id": "gfl-live2d/tdoll-242-base-3902-damaged",
+     "label": "base · 3902 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-242-base-3902-normal",
+     "label": "base · 3902 · normal"
+    }
+   ],
+   "name": "P22",
+   "root": "gfl-live2d/tdoll-242-base-3902-damaged"
+  },
+  {
+   "members": [
+    {
+     "id": "gfl-live2d/tdoll-243-base-2901-damaged",
+     "label": "base · 2901 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-243-base-2901-normal",
+     "label": "base · 2901 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-243-base-5702-damaged",
+     "label": "base · 5702 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-243-base-5702-normal",
+     "label": "base · 5702 · normal"
+    }
+   ],
+   "name": "64 Shiki",
+   "root": "gfl-live2d/tdoll-243-base-2901-damaged"
+  },
+  {
+   "members": [
+    {
+     "id": "gfl-live2d/tdoll-245-base-2802-damaged",
+     "label": "base · 2802 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-245-base-2802-normal",
+     "label": "base · 2802 · normal"
+    }
+   ],
+   "name": "P90",
+   "root": "gfl-live2d/tdoll-245-base-2802-damaged"
+  },
+  {
+   "members": [
+    {
+     "id": "gfl-live2d/tdoll-253-base-3502-damaged",
+     "label": "base · 3502 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-253-base-3502-normal",
+     "label": "base · 3502 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-253-base-4001-damaged",
+     "label": "base · 4001 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-253-base-4001-normal",
+     "label": "base · 4001 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-253-base-5501-damaged",
+     "label": "base · 5501 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-253-base-5501-normal",
+     "label": "base · 5501 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-253-base-6901-damaged",
+     "label": "base · 6901 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-253-base-6901-normal",
+     "label": "base · 6901 · normal"
+    }
+   ],
+   "name": "Lewis",
+   "root": "gfl-live2d/tdoll-253-base-3502-damaged"
+  },
+  {
+   "members": [
+    {
+     "id": "gfl-live2d/tdoll-260-base-3701-damaged",
+     "label": "base · 3701 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-260-base-3701-normal",
+     "label": "base · 3701 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-260-base-4202-damaged",
+     "label": "base · 4202 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-260-base-4202-normal",
+     "label": "base · 4202 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-260-base-5802-damaged",
+     "label": "base · 5802 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-260-base-5802-normal",
+     "label": "base · 5802 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-260-base-7501-damaged",
+     "label": "base · 7501 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-260-base-7501-normal",
+     "label": "base · 7501 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-260-base-8701-damaged",
+     "label": "base · 8701 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-260-base-8701-normal",
+     "label": "base · 8701 · normal"
+    }
+   ],
+   "name": "PA-15",
+   "root": "gfl-live2d/tdoll-260-base-3701-damaged"
+  },
+  {
+   "members": [
+    {
+     "id": "gfl-live2d/tdoll-261-base-3801-damaged",
+     "label": "base · 3801 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-261-base-3801-normal",
+     "label": "base · 3801 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-261-base-5502-damaged",
+     "label": "base · 5502 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-261-base-5502-normal",
+     "label": "base · 5502 · normal"
+    }
+   ],
+   "name": "QBU-88",
+   "root": "gfl-live2d/tdoll-261-base-3801-damaged"
+  },
+  {
+   "members": [
+    {
+     "id": "gfl-live2d/tdoll-263-base-4903-damaged",
+     "label": "base · 4903 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-263-base-4903-normal",
+     "label": "base · 4903 · normal"
+    }
+   ],
+   "name": "Gr MG36",
+   "root": "gfl-live2d/tdoll-263-base-4903-damaged"
+  },
+  {
+   "members": [
+    {
+     "id": "gfl-live2d/tdoll-266-base-3501-damaged",
+     "label": "base · 3501 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-266-base-3501-normal",
+     "label": "base · 3501 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-266-base-4904-damaged",
+     "label": "base · 4904 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-266-base-4904-normal",
+     "label": "base · 4904 · normal"
+    }
+   ],
+   "name": "R93",
+   "root": "gfl-live2d/tdoll-266-base-3501-damaged"
+  },
+  {
+   "members": [
+    {
+     "id": "gfl-live2d/tdoll-270-base-5305-damaged",
+     "label": "base · 5305 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-270-base-5305-normal",
+     "label": "base · 5305 · normal"
+    }
+   ],
+   "name": "4 Shiki",
+   "root": "gfl-live2d/tdoll-270-base-5305-damaged"
+  },
+  {
+   "members": [
+    {
+     "id": "gfl-live2d/tdoll-276-base-5102-damaged",
+     "label": "base · 5102 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-276-base-5102-normal",
+     "label": "base · 5102 · normal"
+    }
+   ],
+   "name": "Kord",
+   "root": "gfl-live2d/tdoll-276-base-5102-damaged"
+  },
+  {
+   "members": [
+    {
+     "id": "gfl-live2d/tdoll-28-base-2405-damaged",
+     "label": "base · 2405 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-28-base-2405-normal",
+     "label": "base · 2405 · normal"
+    }
+   ],
+   "name": "Gr MP7",
+   "root": "gfl-live2d/tdoll-28-base-2405-damaged"
+  },
+  {
+   "members": [
+    {
+     "id": "gfl-live2d/tdoll-281-base-4003-damaged",
+     "label": "base · 4003 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-281-base-4003-normal",
+     "label": "base · 4003 · normal"
+    }
+   ],
+   "name": "CAWS",
+   "root": "gfl-live2d/tdoll-281-base-4003-damaged"
+  },
+  {
+   "members": [
+    {
+     "id": "gfl-live2d/tdoll-282-base-4201-damaged",
+     "label": "base · 4201 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-282-base-4201-normal",
+     "label": "base · 4201 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-282-base-4901-damaged",
+     "label": "base · 4901 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-282-base-4901-normal",
+     "label": "base · 4901 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-282-base-6102-damaged",
+     "label": "base · 6102 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-282-base-6102-normal",
+     "label": "base · 6102 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-282-base-8101-damaged",
+     "label": "base · 8101 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-282-base-8101-normal",
+     "label": "base · 8101 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-282-base-8601-damaged",
+     "label": "base · 8601 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-282-base-8601-normal",
+     "label": "base · 8601 · normal"
+    }
+   ],
+   "name": "DP-12 MOD",
+   "root": "gfl-live2d/tdoll-282-base-4201-damaged"
+  },
+  {
+   "members": [
+    {
+     "id": "gfl-live2d/tdoll-289-base-5302-damaged",
+     "label": "base · 5302 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-289-base-5302-normal",
+     "label": "base · 5302 · normal"
+    }
+   ],
+   "name": "R5",
+   "root": "gfl-live2d/tdoll-289-base-5302-damaged"
+  },
+  {
+   "members": [
+    {
+     "id": "gfl-live2d/tdoll-290-base-6601-damaged",
+     "label": "base · 6601 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-290-base-6601-normal",
+     "label": "base · 6601 · normal"
+    }
+   ],
+   "name": "89 Shiki",
+   "root": "gfl-live2d/tdoll-290-base-6601-damaged"
+  },
+  {
+   "members": [
+    {
+     "id": "gfl-live2d/tdoll-293-mod-base-damaged",
+     "label": "mod · base · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-293-mod-base-normal",
+     "label": "mod · base · normal"
+    }
+   ],
+   "name": "AK-15 MOD",
+   "root": "gfl-live2d/tdoll-293-mod-base-damaged"
+  },
+  {
+   "members": [
+    {
+     "id": "gfl-live2d/tdoll-296-base-4704-damaged",
+     "label": "base · 4704 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-296-base-4704-normal",
+     "label": "base · 4704 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-296-base-6302-damaged",
+     "label": "base · 6302 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-296-base-6302-normal",
+     "label": "base · 6302 · normal"
+    }
+   ],
+   "name": "Gr SL8",
+   "root": "gfl-live2d/tdoll-296-base-4704-damaged"
+  },
+  {
+   "members": [
+    {
+     "id": "gfl-live2d/tdoll-303-base-4602-damaged",
+     "label": "base · 4602 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-303-base-4602-normal",
+     "label": "base · 4602 · normal"
+    }
+   ],
+   "name": "HP-35",
+   "root": "gfl-live2d/tdoll-303-base-4602-damaged"
+  },
+  {
+   "members": [
+    {
+     "id": "gfl-live2d/tdoll-304-base-5205-damaged",
+     "label": "base · 5205 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-304-base-5205-normal",
+     "label": "base · 5205 · normal"
+    }
+   ],
+   "name": "SAF",
+   "root": "gfl-live2d/tdoll-304-base-5205-damaged"
+  },
+  {
+   "members": [
+    {
+     "id": "gfl-live2d/tdoll-305-base-4906-damaged",
+     "label": "base · 4906 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-305-base-4906-normal",
+     "label": "base · 4906 · normal"
+    }
+   ],
+   "name": "Tabuk",
+   "root": "gfl-live2d/tdoll-305-base-4906-damaged"
+  },
+  {
+   "members": [
+    {
+     "id": "gfl-live2d/tdoll-306-base-4601-damaged",
+     "label": "base · 4601 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-306-base-4601-normal",
+     "label": "base · 4601 · normal"
+    }
+   ],
+   "name": "AK-Alfa",
+   "root": "gfl-live2d/tdoll-306-base-4601-damaged"
+  },
+  {
+   "members": [
+    {
+     "id": "gfl-live2d/tdoll-307-base-10004-damaged",
+     "label": "base · 10004 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-307-base-10004-normal",
+     "label": "base · 10004 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-307-base-4703-damaged",
+     "label": "base · 4703 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-307-base-4703-normal",
+     "label": "base · 4703 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-307-base-5603-damaged",
+     "label": "base · 5603 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-307-base-5603-normal",
+     "label": "base · 5603 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-307-base-7101-damaged",
+     "label": "base · 7101 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-307-base-7101-normal",
+     "label": "base · 7101 · normal"
+    }
+   ],
+   "name": "ZB-26",
+   "root": "gfl-live2d/tdoll-307-base-10004-damaged"
+  },
+  {
+   "members": [
+    {
+     "id": "gfl-live2d/tdoll-316-base-11603-damaged",
+     "label": "base · 11603 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-316-base-11603-normal",
+     "label": "base · 11603 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-316-base-5101-damaged",
+     "label": "base · 5101 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-316-base-5101-normal",
+     "label": "base · 5101 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-316-base-563-damaged",
+     "label": "base · 563 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-316-base-563-normal",
+     "label": "base · 563 · normal"
+    }
+   ],
+   "name": "General Liu",
+   "root": "gfl-live2d/tdoll-316-base-11603-damaged"
+  },
+  {
+   "members": [
+    {
+     "id": "gfl-live2d/tdoll-318-base-5203-damaged",
+     "label": "base · 5203 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-318-base-5203-normal",
+     "label": "base · 5203 · normal"
+    }
+   ],
+   "name": "VHS",
+   "root": "gfl-live2d/tdoll-318-base-5203-damaged"
+  },
+  {
+   "members": [
+    {
+     "id": "gfl-live2d/tdoll-323-base-10803-damaged",
+     "label": "base · 10803 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-323-base-10803-normal",
+     "label": "base · 10803 · normal"
+    }
+   ],
+   "name": "LTLX7000",
+   "root": "gfl-live2d/tdoll-323-base-10803-damaged"
+  },
+  {
+   "members": [
+    {
+     "id": "gfl-live2d/tdoll-337-base-6202-damaged",
+     "label": "base · 6202 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-337-base-6202-normal",
+     "label": "base · 6202 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-337-base-7801-damaged",
+     "label": "base · 7801 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-337-base-7801-normal",
+     "label": "base · 7801 · normal"
+    }
+   ],
+   "name": "De Lisle",
+   "root": "gfl-live2d/tdoll-337-base-6202-damaged"
+  },
+  {
+   "members": [
+    {
+     "id": "gfl-live2d/tdoll-338-base-8203-damaged",
+     "label": "base · 8203 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-338-base-8203-normal",
+     "label": "base · 8203 · normal"
+    }
+   ],
+   "name": "SIG MCX",
+   "root": "gfl-live2d/tdoll-338-base-8203-damaged"
+  },
+  {
+   "members": [
+    {
+     "id": "gfl-live2d/tdoll-339-base-5901-damaged",
+     "label": "base · 5901 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-339-base-5901-normal",
+     "label": "base · 5901 · normal"
+    }
+   ],
+   "name": "RPK-203",
+   "root": "gfl-live2d/tdoll-339-base-5901-damaged"
+  },
+  {
+   "members": [
+    {
+     "id": "gfl-live2d/tdoll-341-base-6801-damaged",
+     "label": "base · 6801 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-341-base-6801-normal",
+     "label": "base · 6801 · normal"
+    }
+   ],
+   "name": "SP9",
+   "root": "gfl-live2d/tdoll-341-base-6801-damaged"
+  },
+  {
+   "members": [
+    {
+     "id": "gfl-live2d/tdoll-351-base-9001-damaged",
+     "label": "base · 9001 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-351-base-9001-normal",
+     "label": "base · 9001 · normal"
+    }
+   ],
+   "name": "M26-MASS",
+   "root": "gfl-live2d/tdoll-351-base-9001-damaged"
+  },
+  {
+   "members": [
+    {
+     "id": "gfl-live2d/tdoll-356-base-7902-damaged",
+     "label": "base · 7902 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-356-base-7902-normal",
+     "label": "base · 7902 · normal"
+    }
+   ],
+   "name": "A-545",
+   "root": "gfl-live2d/tdoll-356-base-7902-damaged"
+  },
+  {
+   "members": [
+    {
+     "id": "gfl-live2d/tdoll-359-base-7303-damaged",
+     "label": "base · 7303 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-359-base-7303-normal",
+     "label": "base · 7303 · normal"
+    }
+   ],
+   "name": "Sterling",
+   "root": "gfl-live2d/tdoll-359-base-7303-damaged"
+  },
+  {
+   "members": [
+    {
+     "id": "gfl-live2d/tdoll-36-base-1107-damaged",
+     "label": "base · 1107 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-36-base-1107-normal",
+     "label": "base · 1107 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-36-base-5-damaged",
+     "label": "base · 5 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-36-base-5-normal",
+     "label": "base · 5 · normal"
+    }
+   ],
+   "name": "Springfield",
+   "root": "gfl-live2d/tdoll-36-base-1107-damaged"
+  },
+  {
+   "members": [
+    {
+     "id": "gfl-live2d/tdoll-361-base-10101-damaged",
+     "label": "base · 10101 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-361-base-10101-normal",
+     "label": "base · 10101 · normal"
+    }
+   ],
+   "name": "QBZ-191",
+   "root": "gfl-live2d/tdoll-361-base-10101-damaged"
+  },
+  {
+   "members": [
+    {
+     "id": "gfl-live2d/tdoll-366-base-11201-damaged",
+     "label": "base · 11201 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-366-base-11201-normal",
+     "label": "base · 11201 · normal"
+    }
+   ],
+   "name": "SPAS-15",
+   "root": "gfl-live2d/tdoll-366-base-11201-damaged"
+  },
+  {
+   "members": [
+    {
+     "id": "gfl-live2d/tdoll-367-base-11003-damaged",
+     "label": "base · 11003 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-367-base-11003-normal",
+     "label": "base · 11003 · normal"
+    }
+   ],
+   "name": "MK3A1",
+   "root": "gfl-live2d/tdoll-367-base-11003-damaged"
+  },
+  {
+   "members": [
+    {
+     "id": "gfl-live2d/tdoll-369-base-7601-damaged",
+     "label": "base · 7601 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-369-base-7601-normal",
+     "label": "base · 7601 · normal"
+    }
+   ],
+   "name": "M327",
+   "root": "gfl-live2d/tdoll-369-base-7601-damaged"
+  },
+  {
+   "members": [
+    {
+     "id": "gfl-live2d/tdoll-375-base-10302-damaged",
+     "label": "base · 10302 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-375-base-10302-normal",
+     "label": "base · 10302 · normal"
+    }
+   ],
+   "name": "Colt Walker",
+   "root": "gfl-live2d/tdoll-375-base-10302-damaged"
+  },
+  {
+   "members": [
+    {
+     "id": "gfl-live2d/tdoll-376-base-11101-damaged",
+     "label": "base · 11101 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-376-base-11101-normal",
+     "label": "base · 11101 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-376-base-8003-damaged",
+     "label": "base · 8003 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-376-base-8003-normal",
+     "label": "base · 8003 · normal"
+    }
+   ],
+   "name": "Erma",
+   "root": "gfl-live2d/tdoll-376-base-11101-damaged"
+  },
+  {
+   "members": [
+    {
+     "id": "gfl-live2d/tdoll-377-base-10601-damaged",
+     "label": "base · 10601 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-377-base-10601-normal",
+     "label": "base · 10601 · normal"
+    }
+   ],
+   "name": "SCAR-H",
+   "root": "gfl-live2d/tdoll-377-base-10601-damaged"
+  },
+  {
+   "members": [
+    {
+     "id": "gfl-live2d/tdoll-39-base-803-damaged",
+     "label": "base · 803 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-39-base-803-normal",
+     "label": "base · 803 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-39-mod-803-damaged",
+     "label": "mod · 803 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-39-mod-803-normal",
+     "label": "mod · 803 · normal"
+    }
+   ],
+   "name": "Mosin-Nagant MOD",
+   "root": "gfl-live2d/tdoll-39-base-803-damaged"
+  },
+  {
+   "members": [
+    {
+     "id": "gfl-live2d/tdoll-390-base-11501-damaged",
+     "label": "base · 11501 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-390-base-11501-normal",
+     "label": "base · 11501 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-390-base-8502-damaged",
+     "label": "base · 8502 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-390-base-8502-normal",
+     "label": "base · 8502 · normal"
+    }
+   ],
+   "name": "433",
+   "root": "gfl-live2d/tdoll-390-base-11501-damaged"
+  },
+  {
+   "members": [
+    {
+     "id": "gfl-live2d/tdoll-397-base-10407-damaged",
+     "label": "base · 10407 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-397-base-10407-normal",
+     "label": "base · 10407 · normal"
+    }
+   ],
+   "name": "Stevens M520",
+   "root": "gfl-live2d/tdoll-397-base-10407-damaged"
+  },
+  {
+   "members": [
+    {
+     "id": "gfl-live2d/tdoll-4-base-8801-damaged",
+     "label": "base · 8801 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-4-base-8801-normal",
+     "label": "base · 8801 · normal"
+    }
+   ],
+   "name": "Python",
+   "root": "gfl-live2d/tdoll-4-base-8801-damaged"
+  },
+  {
+   "members": [
+    {
+     "id": "gfl-live2d/tdoll-402-base-11301-damaged",
+     "label": "base · 11301 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-402-base-11301-normal",
+     "label": "base · 11301 · normal"
+    }
+   ],
+   "name": "Martini-Henry",
+   "root": "gfl-live2d/tdoll-402-base-11301-damaged"
+  },
+  {
+   "members": [
+    {
+     "id": "gfl-live2d/tdoll-46-base-4301-damaged",
+     "label": "base · 4301 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-46-base-4301-normal",
+     "label": "base · 4301 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-46-base-8301-damaged",
+     "label": "base · 8301 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-46-base-8301-normal",
+     "label": "base · 8301 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-46-mod-4301-damaged",
+     "label": "mod · 4301 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-46-mod-4301-normal",
+     "label": "mod · 4301 · normal"
+    }
+   ],
+   "name": "Kar98k MOD",
+   "root": "gfl-live2d/tdoll-46-base-4301-damaged"
+  },
+  {
+   "members": [
+    {
+     "id": "gfl-live2d/tdoll-48-base-1108-damaged",
+     "label": "base · 1108 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-48-base-1108-normal",
+     "label": "base · 1108 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-48-base-306-damaged",
+     "label": "base · 306 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-48-base-306-normal",
+     "label": "base · 306 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-48-base-6-damaged",
+     "label": "base · 6 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-48-base-6-normal",
+     "label": "base · 6 · normal"
+    }
+   ],
+   "name": "WA2000",
+   "root": "gfl-live2d/tdoll-48-base-1108-damaged"
+  },
+  {
+   "members": [
+    {
+     "id": "gfl-live2d/tdoll-50-base-604-damaged",
+     "label": "base · 604 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-50-base-604-normal",
+     "label": "base · 604 · normal"
+    }
+   ],
+   "name": "Lee Enfield MOD",
+   "root": "gfl-live2d/tdoll-50-base-604-damaged"
+  },
+  {
+   "members": [
+    {
+     "id": "gfl-live2d/tdoll-53-base-2301-damaged",
+     "label": "base · 2301 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-53-base-2301-normal",
+     "label": "base · 2301 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-53-base-4801-damaged",
+     "label": "base · 4801 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-53-base-4801-normal",
+     "label": "base · 4801 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-53-mod-2301-damaged",
+     "label": "mod · 2301 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-53-mod-2301-normal",
+     "label": "mod · 2301 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-53-mod-4801-damaged",
+     "label": "mod · 4801 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-53-mod-4801-normal",
+     "label": "mod · 4801 · normal"
+    }
+   ],
+   "name": "NTW-20 MOD",
+   "root": "gfl-live2d/tdoll-53-base-2301-damaged"
+  },
+  {
+   "members": [
+    {
+     "id": "gfl-live2d/tdoll-54-base-4506-damaged",
+     "label": "base · 4506 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-54-base-4506-normal",
+     "label": "base · 4506 · normal"
+    }
+   ],
+   "name": "M16A1",
+   "root": "gfl-live2d/tdoll-54-base-4506-damaged"
+  },
+  {
+   "members": [
+    {
+     "id": "gfl-live2d/tdoll-55-base-4505-damaged",
+     "label": "base · 4505 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-55-base-4505-normal",
+     "label": "base · 4505 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-55-mod-4505-damaged",
+     "label": "mod · 4505 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-55-mod-4505-normal",
+     "label": "mod · 4505 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-55-mod-base-damaged",
+     "label": "mod · base · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-55-mod-base-normal",
+     "label": "mod · base · normal"
+    }
+   ],
+   "name": "M4A1 MOD",
+   "root": "gfl-live2d/tdoll-55-base-4505-damaged"
+  },
+  {
+   "members": [
+    {
+     "id": "gfl-live2d/tdoll-56-base-4507-damaged",
+     "label": "base · 4507 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-56-base-4507-normal",
+     "label": "base · 4507 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-56-base-551-damaged",
+     "label": "base · 551 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-56-base-551-normal",
+     "label": "base · 551 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-56-mod-4507-damaged",
+     "label": "mod · 4507 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-56-mod-4507-normal",
+     "label": "mod · 4507 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-56-mod-551-damaged",
+     "label": "mod · 551 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-56-mod-551-normal",
+     "label": "mod · 551 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-56-mod-base-damaged",
+     "label": "mod · base · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-56-mod-base-normal",
+     "label": "mod · base · normal"
+    }
+   ],
+   "name": "M4 SOPMOD II MOD",
+   "root": "gfl-live2d/tdoll-56-base-4507-damaged"
+  },
+  {
+   "members": [
+    {
+     "id": "gfl-live2d/tdoll-57-base-10906-damaged",
+     "label": "base · 10906 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-57-base-10906-normal",
+     "label": "base · 10906 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-57-base-4508-damaged",
+     "label": "base · 4508 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-57-base-4508-normal",
+     "label": "base · 4508 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-57-mod-10906-damaged",
+     "label": "mod · 10906 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-57-mod-10906-normal",
+     "label": "mod · 10906 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-57-mod-4508-damaged",
+     "label": "mod · 4508 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-57-mod-4508-normal",
+     "label": "mod · 4508 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-57-mod-base-damaged",
+     "label": "mod · base · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-57-mod-base-normal",
+     "label": "mod · base · normal"
+    }
+   ],
+   "name": "ST AR-15 MOD",
+   "root": "gfl-live2d/tdoll-57-base-10906-damaged"
+  },
+  {
+   "members": [
+    {
+     "id": "gfl-live2d/tdoll-62-base-2401-damaged",
+     "label": "base · 2401 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-62-base-2401-normal",
+     "label": "base · 2401 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-62-base-7406-damaged",
+     "label": "base · 7406 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-62-base-7406-normal",
+     "label": "base · 7406 · normal"
+    }
+   ],
+   "name": "Gr G41",
+   "root": "gfl-live2d/tdoll-62-base-2401-damaged"
+  },
+  {
+   "members": [
+    {
+     "id": "gfl-live2d/tdoll-64-base-1904-damaged",
+     "label": "base · 1904 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-64-base-1904-normal",
+     "label": "base · 1904 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-64-base-2407-damaged",
+     "label": "base · 2407 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-64-base-2407-normal",
+     "label": "base · 2407 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-64-mod-1904-damaged",
+     "label": "mod · 1904 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-64-mod-1904-normal",
+     "label": "mod · 1904 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-64-mod-2407-damaged",
+     "label": "mod · 2407 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-64-mod-2407-normal",
+     "label": "mod · 2407 · normal"
+    }
+   ],
+   "name": "Gr G36 MOD",
+   "root": "gfl-live2d/tdoll-64-base-1904-damaged"
+  },
+  {
+   "members": [
+    {
+     "id": "gfl-live2d/tdoll-65-base-10203-damaged",
+     "label": "base · 10203 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-65-base-10203-normal",
+     "label": "base · 10203 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-65-base-3401-damaged",
+     "label": "base · 3401 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-65-base-3401-normal",
+     "label": "base · 3401 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-65-base-805-damaged",
+     "label": "base · 805 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-65-base-805-normal",
+     "label": "base · 805 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-65-mod-10203-damaged",
+     "label": "mod · 10203 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-65-mod-10203-normal",
+     "label": "mod · 10203 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-65-mod-3401-damaged",
+     "label": "mod · 3401 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-65-mod-3401-normal",
+     "label": "mod · 3401 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-65-mod-805-damaged",
+     "label": "mod · 805 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-65-mod-805-normal",
+     "label": "mod · 805 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-65-mod-base-damaged",
+     "label": "mod · base · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-65-mod-base-normal",
+     "label": "mod · base · normal"
+    }
+   ],
+   "name": "416 MOD",
+   "root": "gfl-live2d/tdoll-65-base-10203-damaged"
+  },
+  {
+   "members": [
+    {
+     "id": "gfl-live2d/tdoll-66-base-7706-damaged",
+     "label": "base · 7706 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-66-base-7706-normal",
+     "label": "base · 7706 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-66-mod-7706-damaged",
+     "label": "mod · 7706 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-66-mod-7706-normal",
+     "label": "mod · 7706 · normal"
+    }
+   ],
+   "name": "Type56-1 MOD",
+   "root": "gfl-live2d/tdoll-66-base-7706-damaged"
+  },
+  {
+   "members": [
+    {
+     "id": "gfl-live2d/tdoll-73-base-4802-damaged",
+     "label": "base · 4802 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-73-base-4802-normal",
+     "label": "base · 4802 · normal"
+    }
+   ],
+   "name": "AUG",
+   "root": "gfl-live2d/tdoll-73-base-4802-damaged"
+  },
+  {
+   "members": [
+    {
+     "id": "gfl-live2d/tdoll-95-base-11406-damaged",
+     "label": "base · 11406 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-95-base-11406-normal",
+     "label": "base · 11406 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-95-base-11609-damaged",
+     "label": "base · 11609 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-95-base-11609-normal",
+     "label": "base · 11609 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-95-base-1809-damaged",
+     "label": "base · 1809 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-95-base-1809-normal",
+     "label": "base · 1809 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-95-base-50001-damaged",
+     "label": "base · 50001 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-95-base-50001-normal",
+     "label": "base · 50001 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-95-base-5308-damaged",
+     "label": "base · 5308 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-95-base-5308-normal",
+     "label": "base · 5308 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-95-base-6503-damaged",
+     "label": "base · 6503 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-95-base-6503-normal",
+     "label": "base · 6503 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-95-base-7106-damaged",
+     "label": "base · 7106 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-95-base-7106-normal",
+     "label": "base · 7106 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-95-base-7407-damaged",
+     "label": "base · 7407 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-95-base-7407-normal",
+     "label": "base · 7407 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-95-mod-11406-damaged",
+     "label": "mod · 11406 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-95-mod-11406-normal",
+     "label": "mod · 11406 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-95-mod-11609-damaged",
+     "label": "mod · 11609 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-95-mod-11609-normal",
+     "label": "mod · 11609 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-95-mod-1809-damaged",
+     "label": "mod · 1809 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-95-mod-1809-normal",
+     "label": "mod · 1809 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-95-mod-50001-damaged",
+     "label": "mod · 50001 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-95-mod-50001-normal",
+     "label": "mod · 50001 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-95-mod-5308-damaged",
+     "label": "mod · 5308 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-95-mod-5308-normal",
+     "label": "mod · 5308 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-95-mod-6503-damaged",
+     "label": "mod · 6503 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-95-mod-6503-normal",
+     "label": "mod · 6503 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-95-mod-7106-damaged",
+     "label": "mod · 7106 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-95-mod-7106-normal",
+     "label": "mod · 7106 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-95-mod-7407-damaged",
+     "label": "mod · 7407 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-95-mod-7407-normal",
+     "label": "mod · 7407 · normal"
+    }
+   ],
+   "name": "Type88 MOD",
+   "root": "gfl-live2d/tdoll-95-base-11406-damaged"
+  },
+  {
+   "members": [
+    {
+     "id": "gfl-live2d/tdoll-96-base-2102-damaged",
+     "label": "base · 2102 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-96-base-2102-normal",
+     "label": "base · 2102 · normal"
+    }
+   ],
+   "name": "Grizzly",
+   "root": "gfl-live2d/tdoll-96-base-2102-damaged"
+  },
+  {
+   "members": [
+    {
+     "id": "gfl-live2d/tdoll-97-base-2303-damaged",
+     "label": "base · 2303 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-97-base-2303-normal",
+     "label": "base · 2303 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-97-base-4302-damaged",
+     "label": "base · 4302 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-97-base-4302-normal",
+     "label": "base · 4302 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-97-mod-4302-damaged",
+     "label": "mod · 4302 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-97-mod-4302-normal",
+     "label": "mod · 4302 · normal"
+    }
+   ],
+   "name": "M950A MOD",
+   "root": "gfl-live2d/tdoll-97-base-2303-damaged"
+  },
+  {
+   "members": [
+    {
+     "id": "gfl-live2d/tdoll-99-base-3105-damaged",
+     "label": "base · 3105 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-99-base-3105-normal",
+     "label": "base · 3105 · normal"
+    },
+    {
+     "id": "gfl-live2d/tdoll-99-base-8-damaged",
+     "label": "base · 8 · damaged"
+    },
+    {
+     "id": "gfl-live2d/tdoll-99-base-8-normal",
+     "label": "base · 8 · normal"
+    }
+   ],
+   "name": "Gr Mk23",
+   "root": "gfl-live2d/tdoll-99-base-3105-damaged"
+  }
+ ]
+}
