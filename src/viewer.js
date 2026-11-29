@@ -2220,178 +2220,6 @@ function boundsApply(patch) {
 
 BOUNDS.edits = {};
 
-/* --- sementara image replacement per attachment ---------------------- *
- * Renderer PIXI/spine tidak membaca region.u/v secara live. Ia memakai
- * attachment.uvs (array float) yang dihitung sekali oleh updateRegion().
- * Jadi mengganti texture saja tidak cukup: kita HARUS update `page` agar
- * ukurannya cocok dengan gambar baru, set u/v utuh, lalu panggil
- * att.updateRegion() supaya `uvs` dihitung ulang ke 0..1. Semua state lama
- * disimpan supaya Reset benar-benar memulihkan tampilan atlas asli.
- */
-BOUNDS.replacements = new Map();
-let boundsImageUrl = null;
-
-function boundsRestoreImages() {
-	for (const [att, orig] of BOUNDS.replacements) {
-		const region = att?.region;
-		if (!region) continue;
-		if (orig.regionRef && att.region !== orig.regionRef) att.region = orig.regionRef;
-		const wrap = region.texture;
-		region.texture = orig.pixiTexture;
-		region.u = orig.u; region.v = orig.v;
-		region.u2 = orig.u2; region.v2 = orig.v2;
-		if (orig.page) region.page = orig.page;
-		if (orig.sprite && orig.spriteTexture) orig.sprite.texture = orig.spriteTexture;
-		if (orig.meshUVs && orig.sprite?.uvBuffer?.data) {
-			const d = orig.sprite.uvBuffer.data;
-			if (d.length === orig.meshUVs.length) { d.set(orig.meshUVs); orig.sprite.uvBuffer.update(); }
-		}
-		if (orig.dims) {
-			region.width = orig.dims.w; region.height = orig.dims.h;
-			region.originalWidth = orig.dims.ow; region.originalHeight = orig.dims.oh;
-			region.degrees = orig.dims.deg;
-		}
-		if (orig.uvs) att.uvs?.set?.(orig.uvs);
-		if (orig.regionUVs && att.regionUVs?.set) att.regionUVs.set(orig.regionUVs);
-		try { att.updateRegion?.(); } catch { /* attachment tanpa region */ }
-	}
-	BOUNDS.replacements.clear();
-	if (boundsImageUrl) {
-		try { URL.revokeObjectURL(boundsImageUrl); } catch { /* ignore */ }
-		boundsImageUrl = null;
-	}
-	try { spine?.skeleton?.updateWorldTransform?.(); } catch { /* ignore */ }
-	return BOUNDS.replacements.size;
-}
-
-/** Ganti gambar attachment yang sedang dipilih di panel Bounds. */
-async function boundsReplaceImage(file) {
-	const att = BOUNDS.att;
-	const region = att?.region;
-	if (!att || !region) { toast("Pilih dulu attachment di panggung (mode Bounds).\n" +
-		"Klik model lalu pilih bagiannya."); return; }
-	if (!/^image\/(png|webp|jpeg)$/.test(file.type || "")) {
-		toast("Format harus PNG, WebP, atau JPEG."); return;
-	}
-	try {
-		if (!BOUNDS.replacements.has(att)) {
-			const wrap = region.texture;
-			// Runtime 3.8/4.0/4.1 render lewat SpineMesh/Sprite per slot dan
-			// cache texture + UV. Ambil dari posisi slot di skeleton (urutan
-			// sama dengan slotContainers) — slot.index tidak selalu diisi.
-			const idx = BOUNDS.slot?.index ?? spine?.skeleton?.slots?.indexOf(BOUNDS.slot) ?? -1;
-			const cont = idx >= 0 ? spine?.slotContainers?.[idx] : null;
-			let mesh = cont?.children?.find?.((c) => c.attachment === att || c.region === region) || null;
-			if (!mesh) {
-				for (const c of spine?.children || []) {
-					const found = c.children?.find?.((x) => x.attachment === att || x.region === region);
-					if (found) { mesh = found; break; }
-				}
-			}
-			BOUNDS.replacements.set(att, {
-				pixiTexture: wrap,
-				regionRef: region,
-				wrapped: !!(wrap && typeof wrap === "object" && "texture" in wrap),
-				u: region.u, v: region.v, u2: region.u2, v2: region.v2,
-				page: region.page || null,
-				dims: { w: region.width, h: region.height, ow: region.originalWidth, oh: region.originalHeight, deg: region.degrees },
-				uvs: att.uvs ? Float32Array.from(att.uvs) : null,
-				regionUVs: att.regionUVs ? Float32Array.from(att.regionUVs) : null,
-				meshUVs: mesh?.uvBuffer?.data ? Float32Array.from(mesh.uvBuffer.data) : null,
-				normUVs: att.regionUVs ? Float32Array.from(att.regionUVs) : null,
-				sprite: mesh,
-			});
-		}
-
-		const url = URL.createObjectURL(file);
-		const img = new Image();
-		await new Promise((resolve, reject) => {
-			img.onload = resolve; img.onerror = reject; img.src = url;
-		});
-		// Texture.from(img) bisa mengembalikan tekstur dari cache PIXI bila
-		// gambar dianggap sama — paksa BaseTexture baru supaya piksel dari
-		// file yang dipilih benar-benar dipakai.
-		const base = new BaseTexture(img, {
-			scaleMode: SCALE_MODES.LINEAR,
-			mipmap: MIPMAP_MODES.OFF,
-		});
-		const tex = new Texture(base);
-		// Dua bentuk texture menurut runtime:
-		//  - 4.2/4.3: SpineTexture wrapper, renderer baca `.texture`-nya.
-		//  - 3.8/4.0/4.1: Pixi Texture LANGSUNG, tanpa wrapper.
-		// Wrapper juga di-share antar region, jadi beri objek baru.
-		const isWrapped = !!BOUNDS.replacements.get(att)?.wrapped;
-		const newTexture = isWrapped ? { texture: tex, _image: tex.baseTexture?.image } : tex;
-		region.texture = newTexture;
-		// SpineSprite 3.8/4.0/4.1 menyimpan texture sendiri; setSpriteRegion()
-		// melewatinya kalau region object-nya sama, jadi update manual.
-		const rec = BOUNDS.replacements.get(att);
-		if (rec?.sprite) {
-			if (rec.spriteTexture === undefined) rec.spriteTexture = rec.sprite.texture;
-			rec.sprite.texture = tex;
-			if (rec.sprite.shader) rec.sprite.shader.texture = tex;
-			rec.meshTexture = tex;
-		}
-		// UV penuh + page mengikuti ukuran gambar baru supaya updateRegion()
-		// menghitung att.uvs = 0..1 (bukan 0..1/2048 seperti sebelumnya).
-		region.u = 0; region.v = 0; region.u2 = 1; region.v2 = 1;
-		const iw = img.naturalWidth || 1, ih = img.naturalHeight || 1;
-		// Jangan ubah page atlas yang di-share region lain — pakai page tiruan
-		// khusus attachment ini supaya yang lain tidak ikut berubah.
-		region.page = { ...(region.page || {}), width: iw, height: ih, name: region.page?.name };
-		region.width = iw; region.height = ih;
-		region.originalWidth = iw; region.originalHeight = ih;
-		region.degrees = 0; // gambar baru tidak dirotasi seperti atlas lama
-		// Normalisasi regionUVs mesh ke 0..1 agar gambar baru terpetakan penuh
-		// di atas bentuk mesh yang sudah ada (deform tetap terjaga).
-		if (att.regionUVs?.length >= 8) {
-			let mnU=Infinity,mxU=-Infinity,mnV=Infinity,mxV=-Infinity;
-			for (let i=0;i<att.regionUVs.length;i+=2){
-				mnU=Math.min(mnU,att.regionUVs[i]);mxU=Math.max(mxU,att.regionUVs[i]);
-				mnV=Math.min(mnV,att.regionUVs[i+1]);mxV=Math.max(mxV,att.regionUVs[i+1]);
-			}
-			const sU=mxU-mnU||1,sV=mxV-mnV||1;
-			for (let i=0;i<att.regionUVs.length;i+=2){
-				att.regionUVs[i]=(att.regionUVs[i]-mnU)/sU;
-				att.regionUVs[i+1]=(att.regionUVs[i+1]-mnV)/sV;
-			}
-		}
-		if (rec && rec.regionUVs) rec.normUVs = rec.regionUVs;
-		att.updateRegion?.();
-		// SpineMesh 3.8/4.0/4.1 menyimpan UV di uvBuffer; update manual karena
-		// setMeshRegion() di-skip saat region object cache masih sama.
-		if (rec?.sprite?.uvBuffer?.data && att.regionUVs) {
-			const d = rec.sprite.uvBuffer.data;
-			if (d.length === att.regionUVs.length) { d.set(att.regionUVs); rec.sprite.uvBuffer.update(); }
-		}
-		// Renderer membaca att.uvs (bukan region.u/v). Untuk MESH, salin
-		// seluruh regionUVs yang sudah dinormalisasi ke att.uvs — kalau cuma
-		// 8 nilai pertama yang diganti, vertex sisanya tetap nunjuk ke area
-		// atlas lama dan gambar terlihat 'tidak berubah'.
-		if (att.regionUVs?.length && att.uvs?.length === att.regionUVs.length) {
-			att.uvs.set(att.regionUVs);
-		} else if (att.uvs?.length >= 8) {
-			// RegionAttachment: quad penuh 0..1.
-			att.uvs[0]=0; att.uvs[1]=1;
-			att.uvs[2]=0; att.uvs[3]=0;
-			att.uvs[4]=1; att.uvs[5]=0;
-			att.uvs[6]=1; att.uvs[7]=1;
-		}
-		// Renderer 3.x/4.0/4.1 cache: setMeshRegion() hanya update texture bila
-		// objek region BERBEDA. Kloning SETELAH semua field diubah supaya clone
-		// membawa UV + texture baru (bukan yang lama).
-		const clone = Object.assign(Object.create(Object.getPrototypeOf(region)), region, { texture: newTexture });
-		att.region = clone;
-		if (rec?.sprite) { rec.sprite.region = clone; if (rec.sprite.attachment === att) rec.sprite.attachment = att; }
-		if (boundsImageUrl) try { URL.revokeObjectURL(boundsImageUrl); } catch { /* ignore */ }
-		boundsImageUrl = url;
-		try { spine?.skeleton?.updateWorldTransform?.(); } catch { /* ignore */ }
-		toast(`Gambar “${att.name}” diganti (sementara).`);
-	} catch (err) {
-		toast("Gagal memuat gambar: " + (err?.message || err));
-	}
-}
-
 /** Gambar kotak bounds + pegangan sudut. */
 function drawBoundsOverlay() {
 	const g = boundsGfx;
@@ -4466,7 +4294,6 @@ async function loadModelBody(model) {
 	pushBoneUndo();
 	boneTreeCache = null;
 	skeletonJsonCache = null;
-	boundsRestoreImages(); // kembalikan texture sebelum model lama dibuang
 	BOUNDS.edits = {};
 	VTX.edits.clear();
 	VTX.orig = new Map();
@@ -7673,25 +7500,6 @@ function initFps() {
  * from the render loop above, which bails out early when no model is loaded
  * — the meter should still read even on an empty stage. */
 app.ticker.add(() => fpsSample(app.ticker.deltaMS));
-
-// Re-apply temporary image replacements every frame. Runtime 3.8/4.0/4.1
-// rewrite att.regionUVs from deform timelines, which otherwise drags the
-// mesh UV buffer back to the original atlas region.
-app.ticker.add(() => {
-	if (!BOUNDS.replacements?.size) return;
-	for (const [att, orig] of BOUNDS.replacements) {
-		const mesh = orig.sprite;
-		if (!mesh?.uvBuffer?.data || !orig.normUVs) continue;
-		const d = mesh.uvBuffer.data;
-		if (d.length !== orig.normUVs.length) continue;
-		d.set(orig.normUVs);
-		mesh.uvBuffer.update();
-		if (orig.meshTexture && mesh.texture !== orig.meshTexture) {
-			mesh.texture = orig.meshTexture;
-			if (mesh.shader) mesh.shader.texture = orig.meshTexture;
-		}
-	}
-});
 
 // Live2D sit-and-watch tick: the Spine tick above bails for Cubism models, so
 // the auto-advance / random-clip behaviour runs here instead.
@@ -13028,11 +12836,7 @@ function initToolsMenu() {
 	pop.addEventListener("click", (ev) => {
 		const b = ev.target.closest("button");
 		if (!b) return;
-		// Panel yang tumbuh di bawah panggung (Waktu/Periksa/Bounds) akan
-		// tertutup popover — tutup menu saat tombol itu dinyalakan.
-		if (b.id === "timeline-btn" || b.id === "inspector-btn" || b.id === "bounds-btn") {
-			setToolsOpen(false);
-		}
+		if (b.id === "timeline-btn" || b.id === "inspector-btn") setToolsOpen(false);
 	});
 }
 
@@ -13128,30 +12932,6 @@ for (const [prop, id] of [
 		if (Number.isFinite(v)) boundsApply({ [prop]: v });
 	});
 }
-
-// Ganti gambar attachment (sementara) lewat panel Bounds.
-const boundsFile = document.getElementById("bounds-image-file");
-document.getElementById("bounds-replace-btn")?.addEventListener("click", () => {
-	if (!BOUNDS.att) { toast("Pilih dulu attachment di panggung."); return; }
-	boundsFile?.click();
-});
-boundsFile?.addEventListener("change", () => {
-	const f = boundsFile.files?.[0];
-	if (f) boundsReplaceImage(f);
-	boundsFile.value = "";
-});
-document.getElementById("bounds-test-img-btn")?.addEventListener("click", async () => {
-	if (!BOUNDS.att) { toast("Pilih dulu attachment di panggung."); return; }
-	// Data URL merah solid — menguji jalur replace tanpa file chooser.
-	const png = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mP8z8DwHwAFAAH/q842iQAAAABJRU5ErkJggg==";
-	const blob = await (await fetch(png)).blob();
-	await boundsReplaceImage(new File([blob], "test.png", { type: "image/png" }));
-});
-document.getElementById("bounds-reset-img-btn")?.addEventListener("click", () => {
-	const n = BOUNDS.replacements.size;
-	boundsRestoreImages();
-	toast(n ? `${n} gambar dikembalikan ke atlas asli.` : "Belum ada gambar yang diganti.");
-});
 
 /* --- IK ---------------------------------------------------------------- */
 el.ikBtn?.addEventListener("click", () => setIkMode(!IK.on));
