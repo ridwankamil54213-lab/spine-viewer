@@ -401,6 +401,9 @@ const GAME_ROOTS = [
 	// Spine 2.1 game ini sengaja tidak diambil: runtime kita cuma menangani
 	// 2.1 JSON, sedangkan bundle GFL berbentuk binary 2.1 terenkripsi.
 	{ match: "gfl-live2d", key: "gfl-live2d", label: "Girls' Frontline — Live2D" },
+	// 猫语：邂逅晨雾 (Morning Mist) — 5 scene Live2D Cubism 4 dari arsip
+	// violet-wdream/GamesArchive, cocok dengan youdianse.com/game/detail/360.
+	{ match: "morningmist", key: "morningmist", label: "猫语：邂逅晨雾 — Live2D" },
 	// 禁果便利店 / 群交避难所 / 我的便利店竟成了美少女的避难所 (ERO LABS).
 	// Addressables terbuka mcs18-client-resource-tw.1uhg.com; bundle
 	// character* (arts/animation + spine_assets + storyanimation) berisi
@@ -4231,6 +4234,7 @@ function attachCharacters(models) {
 		{ game: "stellasora-l2d", names: "stellasora-l2d-names.json", family: "stellasora-l2d-family.json" },
 		{ game: "stellasora-3d", names: "stellasora-3d-names.json", family: "stellasora-3d-family.json" },
 		{ game: "gfl-live2d", names: "gfl-live2d-names.json", family: "gfl-live2d-family.json" },
+		{ game: "morningmist", names: "morningmist-names.json", family: "morningmist-family.json" },
 		// Cat Shinobi punya loader nama sendiri (kuncinya id lengkap, bukan
 		// leaf folder), jadi di sini cuma family/varian yang dilekatkan.
 		{ game: "catshinobi", names: null, family: "catshinobi-family.json" },
@@ -4608,6 +4612,13 @@ const UPDATERS = {
 	// bikin nama + family + thumbnail. Lihat tools/gfl-live2d/update.py.
 	"gfl-live2d": {
 		script: path.join(ROOT, "tools", "gfl-live2d", "update.py"),
+		py: "/srv/venv-spine/bin/python",
+		rescan: true,
+	},
+	// 猫语：邂逅晨雾: sparse-clone MorningMist/File/Live2D dari
+	// violet-wdream/GamesArchive. Lihat tools/morningmist/update.py.
+	"morningmist": {
+		script: path.join(ROOT, "tools", "morningmist", "update.py"),
 		py: "/srv/venv-spine/bin/python",
 		rescan: true,
 	},

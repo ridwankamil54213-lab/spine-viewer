@@ -8635,6 +8635,7 @@ const UPDATABLE = {
 	// komunitas. Lihat tools/update-azurlane-l2d.py.
 	"azurlane-l2d": "/api/update/azurlane-l2d",
 	"gfl-live2d": "/api/update/gfl-live2d",
+	"morningmist": "/api/update/morningmist",
 	nikke: "/api/update/nikke",
 	ivntight: "/api/update/ivntight",
 	arknights: "/api/update/arknights",

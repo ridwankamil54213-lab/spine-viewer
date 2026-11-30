@@ -1,0 +1,80 @@
+{
+ "families": [
+  {
+   "members": [
+    {
+     "id": "morningmist/scene-1-1",
+     "label": "シーン1.1"
+    }
+   ],
+   "name": "猫语：邂逅晨雾",
+   "root": "morningmist/scene-1-1"
+  },
+  {
+   "members": [
+    {
+     "id": "morningmist/scene-2-02",
+     "label": "シーン2_02"
+    }
+   ],
+   "name": "猫语：邂逅晨雾",
+   "root": "morningmist/scene-2-02"
+  },
+  {
+   "members": [
+    {
+     "id": "morningmist/scene-3-2",
+     "label": "シーン3.2"
+    }
+   ],
+   "name": "猫语：邂逅晨雾",
+   "root": "morningmist/scene-3-2"
+  },
+  {
+   "members": [
+    {
+     "id": "morningmist/scene-4-8",
+     "label": "シーン4.8"
+    }
+   ],
+   "name": "猫语：邂逅晨雾",
+   "root": "morningmist/scene-4-8"
+  },
+  {
+   "members": [
+    {
+     "id": "morningmist/scene-5-4",
+     "label": "シーン5.4"
+    }
+   ],
+   "name": "猫语：邂逅晨雾",
+   "root": "morningmist/scene-5-4"
+  },
+  {
+   "members": [
+    {
+     "id": "morningmist/scene-1-1",
+     "label": "シーン1.1"
+    },
+    {
+     "id": "morningmist/scene-2-02",
+     "label": "シーン2_02"
+    },
+    {
+     "id": "morningmist/scene-3-2",
+     "label": "シーン3.2"
+    },
+    {
+     "id": "morningmist/scene-4-8",
+     "label": "シーン4.8"
+    },
+    {
+     "id": "morningmist/scene-5-4",
+     "label": "シーン5.4"
+    }
+   ],
+   "name": "猫语：邂逅晨雾 — シーン1.1",
+   "root": "morningmist/scene-1-1"
+  }
+ ]
+}
