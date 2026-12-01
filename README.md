@@ -1306,6 +1306,26 @@ APK 641 MB:
   (`--check` / `--apply`). Regresi: `tools/check-eroera.cjs` (27 assertion).
   Detail: `tools/eroera/README.md`.
 
+## 群姬逐鹿 — `youdianse.com/game/detail/806`
+
+Game-nya Laya H5 (APK 1,06 GB cuma pembungkus `liblayaair.so` + cache), tapi
+server asetnya sendiri terbuka: `https://广西神力制药.com/msg/`
+(`xn--xcr7i593ag60ahsk7zi.com`) menyajikan semua berkas langsung, termasuk
+`res/spine42/hero/<id>/<id>.{skel,atlas,png}`.
+
+- **91 hero Spine 4.2.43** di `assets/qunjizhulu/<id>/` — runtime `4.2` terdeteksi
+  dari isi `.skel`, semuanya punya 18–25 animasi (`idle`, `attack1`, `skill1`,
+  `victory`, …).
+- Daftar berkas diambil dari `allfiles.txt` **di dalam APK** (server menolak
+  `GET allfiles.txt`, tapi berkas individual 200). Simpan di
+  `/srv/spine-assets/qunjizhulu-update/allfiles.txt`, lalu
+  `tools/qunjizhulu/fetch.py` mengunduh yang belum ada + bisa dijalankan ulang
+  (idempoten, `skip` berkas yang sudah lengkap).
+- **Tanpa nama & thumbnail**: nama hero datang dari backend game (butuh login
+  game, bukan login youdianse), tekstur Spine-nya lembar atlas potongan badan —
+  jadi label = id, sama seperti `mengqi`/`ivntight`.
+- Regresi: `tools/check-qunjizhulu.cjs`.
+
 ## Nikke — unduh ulang dari ArtHub
 
 Data lama (3416 model / 11 GB) punya banyak model dobel: 313 dari 321

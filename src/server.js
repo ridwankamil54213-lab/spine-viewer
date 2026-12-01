@@ -404,6 +404,10 @@ const GAME_ROOTS = [
 	// 猫语：邂逅晨雾 (Morning Mist) — 5 scene Live2D Cubism 4 dari arsip
 	// violet-wdream/GamesArchive, cocok dengan youdianse.com/game/detail/360.
 	{ match: "morningmist", key: "morningmist", label: "猫语：邂逅晨雾 — Live2D" },
+	// 群姬逐鹿 (youdianse.com/game/detail/806) — Laya H5, 91 hero Spine 4.2
+	// (.skel/.atlas/.png) dari server aset game yang terbuka. Lihat
+	// tools/qunjizhulu/fetch.py.
+	{ match: "qunjizhulu", key: "qunjizhulu", label: "群姬逐鹿 — Spine" },
 	// 禁果便利店 / 群交避难所 / 我的便利店竟成了美少女的避难所 (ERO LABS).
 	// Addressables terbuka mcs18-client-resource-tw.1uhg.com; bundle
 	// character* (arts/animation + spine_assets + storyanimation) berisi
