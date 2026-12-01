@@ -1313,9 +1313,13 @@ server asetnya sendiri terbuka: `https://广西神力制药.com/msg/`
 (`xn--xcr7i593ag60ahsk7zi.com`) menyajikan semua berkas langsung, termasuk
 `res/spine42/hero/<id>/<id>.{skel,atlas,png}`.
 
-- **91 hero Spine 4.2.43** di `assets/qunjizhulu/<id>/` — runtime `4.2` terdeteksi
-  dari isi `.skel`, semuanya punya 18–25 animasi (`idle`, `attack1`, `skill1`,
-  `victory`, …).
+- **98 model Spine 4.2.43** di `assets/qunjizhulu/` — runtime `4.2` terdeteksi
+  dari isi `.skel`: 91 hero (`idle`, `attack1`, `skill1`, `victory`, …), 5
+  layar skill (`skill-<id>_skill1_screen_x`, satu berupa `.json`), 2 efek
+  (`effect-chouka`, `effect-excite_full`).
+- Folder `/res/spine/*` (309 root + 578 skill + 40 ui + 16 map + 10 family +
+  7 cn) **dilewati**: isinya `LAYAANIMATION:03 DragonBone`, bukan Spine —
+  pixi-spine nggak bisa membukanya.
 - Daftar berkas diambil dari `allfiles.txt` **di dalam APK** (server menolak
   `GET allfiles.txt`, tapi berkas individual 200). Simpan di
   `/srv/spine-assets/qunjizhulu-update/allfiles.txt`, lalu

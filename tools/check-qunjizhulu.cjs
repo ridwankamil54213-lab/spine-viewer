@@ -24,17 +24,18 @@ const ok = (label, cond, extra = "") => {
 
 (async () => {
     const dirs = fs.readdirSync(ASSETS, { withFileTypes: true }).filter((d) => d.isDirectory());
-    ok("91 folder hero", dirs.length === 91, String(dirs.length));
-    ok("tiap folder punya .skel + .atlas + .png", dirs.every((d) => {
+    ok("98 model (91 hero + 5 skill + 2 effect)", dirs.length === 98, String(dirs.length));
+    ok("tiap folder punya skeleton + .atlas + .png", dirs.every((d) => {
         const f = new Set(fs.readdirSync(path.join(ASSETS, d.name)));
-        return [".skel", ".atlas", ".png"].every((e) => f.has(d.name + e));
+        return [".atlas", ".png"].every((e) => [...f].some((x) => x.endsWith(e))) &&
+               [...f].some((x) => x.endsWith(".skel") || x.endsWith(".json"));
     }));
 
     const models = (await fetch(`${BASE}/api/models`, { headers: AUTH }).then((r) => r.json())).models || [];
     const qj = models.filter((m) => m.game === "qunjizhulu");
-    ok("API 91 model qunjizhulu", qj.length === 91, String(qj.length));
+    ok("API 98 model qunjizhulu", qj.length === 98, String(qj.length));
     ok("semua Spine 4.2 + punya animasi",
-        qj.length > 0 && qj.every((m) => m.runtime === "4.2" && m.animations.length > 0),
+        qj.length > 0 && qj.every((m) => /^4\.2\./.test(m.spine || "") && m.animations.length > 0),
         qj.length ? `${qj[0].spine} ${qj[0].animations.length} anim` : "");
 
     const browser = await chromium.launch({ args: ["--no-sandbox"] });
