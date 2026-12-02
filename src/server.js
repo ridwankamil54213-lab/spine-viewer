@@ -1177,6 +1177,12 @@ const GAME_ROOTS = [
 		label: "Craving Quest (Lusty Odyssey)",
 		spineRuntime: "3.8",
 	},
+	// Apex Girls / 热战少女 (com.neorigin.apexgirls, v4.3.157). Unity 2022.3;
+	// hero rigs live in the Play Asset Delivery pack as three bundles per
+	// character (.skel/.atlas TextAssets + Texture2D). Skeletons are Spine
+	// 3.6.52 binary, which the viewer cannot read — tools/apexgirls/
+	// converts them to Spine 3.8 JSON (--atlas keeps the 3.6 mesh UVs).
+	{ match: "apexgirls", key: "apexgirls", label: "Apex Girls (热战少女)", spineRuntime: "3.8" },
 	// Bundled sample models. They live directly under assets/ and are not from
 	// any game — grouping them keeps "Lainnya" from meaning "demo".
 	{ match: "spineboy", key: "demo", label: "Demo" },
