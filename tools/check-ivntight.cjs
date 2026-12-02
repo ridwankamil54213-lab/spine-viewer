@@ -5,14 +5,14 @@
  * Bug yang dikunci di sini:
  *   --check DULU cuma membaca katalog .json dari state.json, jadi walau game
  *   merilis katalog baru updater tetap bilang "up to date". Sekarang --check
- *   wajib membaca `catalog_0.0.1.hash` (2 GET x 32 byte) dari CDN dan
+ *   wajib membaca `catalog_0.0.1.hash` (1 GET x 32 byte) dari CDN dan
  *   mengunduh ulang katalog kalau hashnya berubah.
  *   --check juga DULU menimpa `version` di state, sehingga titik merah
  *   "ada pembaruan" hilang setelah satu kali klik walau belum Apply.
  *
  * Yang diuji:
  *   1. Fixture HTTP lokal + env override: hash berubah -> versi berubah,
- *      katalog diunduh ulang HANYA untuk tag yang berubah, cache dipakai
+ *      katalog diunduh ulang HANYA kalau hashnya berubah, cache dipakai
  *      kalau hash sama, dan --check TIDAK menyimpan `version`.
  *   2. Endpoint /api/update/ivntight?mode=check stabil & idempoten.
  *   3. Integritas 84 model: .json + .atlas + semua halaman atlas ada,
@@ -39,7 +39,7 @@ const NAMES = path.join(ROOT, "data", "ivntight-names.json");
 const STATE_FILE = process.env.IVN_STATE_DIR
 	? path.join(process.env.IVN_STATE_DIR, "state.json")
 	: "/srv/spine-assets/ivntight-update/state.json";
-const CDN = "https://eventight-sb.webaccel.saikyo.biz/dmm4sb/Unity6";
+const CDN = "https://iv-n-tight.webaccel.saikyo.biz/dmm4data/Unity6/Addressable_main";
 
 const failed = [];
 const ok = (label, cond, extra = "") => {
@@ -95,41 +95,38 @@ const atlasPages = (p) => [...new Set(fs.readFileSync(p, "utf8")
 		for (const [tag, c] of Object.entries(st.catalogs || {}))
 			catalogs[tag] = Buffer.from(c.b64, "base64");
 	} catch (e) { /* fallback CDN di bawah */ }
-	if (Object.keys(catalogs).length < 2) {
+	if (!catalogs.Main) {
 		catalogs = {};
-		for (const tag of ["Test2", "Test3"]) {
-			try {
-				const r = await fetch(`${CDN}/Addressable_${tag}/WebGL/catalog_0.0.1.json`);
-				if (r.ok) catalogs[tag] = Buffer.from(await r.arrayBuffer());
-			} catch { /* ditangani assertion di bawah */ }
-		}
+		try {
+			const r = await fetch(`${CDN}/WebGL/catalog_0.0.1.json`);
+			if (r.ok) catalogs.Main = Buffer.from(await r.arrayBuffer());
+		} catch { /* ditangani assertion di bawah */ }
 	}
-	ok("fixture punya 2 katalog Addressables",
-		!!catalogs.Test2 && !!catalogs.Test3 && catalogs.Test2.length > 100000,
-		`${Object.keys(catalogs).join("/")} ${(catalogs.Test2 || "").length}B`);
+	ok("fixture punya katalog Addressables",
+		!!catalogs.Main && catalogs.Main.length > 100000,
+		`${Object.keys(catalogs).join("/")} ${(catalogs.Main || "").length}B`);
 
-	if (catalogs.Test2 && catalogs.Test3) {
-		const hashes = { Test2: "a".repeat(32), Test3: "b".repeat(32) };
+	if (catalogs.Main) {
+		const hashes = { Main: "a".repeat(32) };
 		const hits = {};
 		const server = http.createServer((req, res) => {
-			const m = /^\/(Test2|Test3)\/(catalog_0\.0\.1\.(hash|json))$/.exec(req.url || "");
+			const m = /^\/Main\/(catalog_0\.0\.1\.(hash|json))$/.exec(req.url || "");
 			if (!m) { res.writeHead(404); res.end(); return; }
-			const key = `${m[1]}/${m[2]}`;
+			const key = `Main/${m[1]}`;
 			hits[key] = (hits[key] || 0) + 1;
-			if (m[2].endsWith(".hash")) {
+			if (m[1].endsWith(".hash")) {
 				res.writeHead(200, { "content-type": "text/plain" });
-				res.end(hashes[m[1]]);
+				res.end(hashes.Main);
 			} else {
 				res.writeHead(200, { "content-type": "application/json" });
-				res.end(catalogs[m[1]]);
+				res.end(catalogs.Main);
 			}
 		});
 		await new Promise((r) => server.listen(0, "127.0.0.1", r));
 		const port = server.address().port;
 		const tmp = fs.mkdtempSync(path.join(os.tmpdir(), "ivn-smoke-"));
 		const env = {
-			IVN_CDN2: `http://127.0.0.1:${port}/Test2`,
-			IVN_CDN3: `http://127.0.0.1:${port}/Test3`,
+			IVN_CDN: `http://127.0.0.1:${port}/Main`,
 			IVN_STATE_DIR: tmp,
 			IVN_OUT: path.join(tmp, "out"),
 		};
@@ -137,14 +134,13 @@ const atlasPages = (p) => [...new Set(fs.readFileSync(p, "utf8")
 		const r1 = await runPy(["--check"], env);
 		ok("fixture --check#1 jalan", r1.ok === true && !r1.error,
 			JSON.stringify({ ok: r1.ok, error: r1.error }));
-		ok("--check#1 memuat 2507 job bundle", r1.total > 2000 && r1.new === r1.total,
+		ok("--check#1 memuat 2100+ job bundle", r1.total > 2000 && r1.new === r1.total,
 			`${r1.total}/${r1.new}`);
-		ok("--check#1 melaporkan hash live kedua tag",
-			JSON.stringify(r1.catalogHashes) === JSON.stringify({ Test2: "a".repeat(12), Test3: "b".repeat(12) }),
+		ok("--check#1 melaporkan hash live",
+			JSON.stringify(r1.catalogHashes) === JSON.stringify({ Main: "a".repeat(12) }),
 			JSON.stringify(r1.catalogHashes));
-		ok("--check#1 mengunduh 2 katalog",
-			(hits["Test2/catalog_0.0.1.json"] || 0) === 1 &&
-			(hits["Test3/catalog_0.0.1.json"] || 0) === 1,
+		ok("--check#1 mengunduh katalog",
+			(hits["Main/catalog_0.0.1.json"] || 0) === 1,
 			JSON.stringify(hits));
 
 		const r2 = await runPy(["--check"], env);
@@ -152,26 +148,22 @@ const atlasPages = (p) => [...new Set(fs.readFileSync(p, "utf8")
 			r2.version === r1.version && r2.total === r1.total && r2.ok === true,
 			`${r2.version} vs ${r1.version}`);
 		ok("--check#2 pakai cache (tak unduh katalog lagi)",
-			(hits["Test2/catalog_0.0.1.json"] || 0) === 1 &&
-			(hits["Test3/catalog_0.0.1.json"] || 0) === 1,
+			(hits["Main/catalog_0.0.1.json"] || 0) === 1,
 			JSON.stringify(hits));
 		ok("hash live tetap dibaca tiap --check",
-			(hits["Test2/catalog_0.0.1.hash"] || 0) === 2 &&
-			(hits["Test3/catalog_0.0.1.hash"] || 0) === 2);
+			(hits["Main/catalog_0.0.1.hash"] || 0) === 2);
 
-		// Regresi inti: hash Test2 berubah -> versi berubah, HANYA Test2 yang
-		// diunduh ulang, Test3 tetap dari cache.
-		hashes.Test2 = "c".repeat(32);
+		// Regresi inti: hash berubah -> versi berubah, katalog diunduh ulang.
+		hashes.Main = "c".repeat(32);
 		const r3 = await runPy(["--check"], env);
 		ok("hash berubah -> versi berubah", r3.version !== r1.version && r3.changed === true,
 			`${r1.version} -> ${r3.version}`);
-		ok("hash berubah -> katalog tag itu diunduh ulang",
-			(hits["Test2/catalog_0.0.1.json"] || 0) === 2 &&
-			(hits["Test3/catalog_0.0.1.json"] || 0) === 1,
+		ok("hash berubah -> katalog diunduh ulang",
+			(hits["Main/catalog_0.0.1.json"] || 0) === 2,
 			JSON.stringify(hits));
 		ok("state mencatat remoteHash baru",
 			(JSON.parse(fs.readFileSync(path.join(tmp, "state.json"), "utf8"))
-				.catalogs || {}).Test2?.remoteHash === "c".repeat(32));
+				.catalogs || {}).Main?.remoteHash === "c".repeat(32));
 		ok("--check TIDAK menyimpan version (titik merah tak hilang)",
 			!("version" in JSON.parse(fs.readFileSync(path.join(tmp, "state.json"), "utf8"))) &&
 			r3.previous === null,
@@ -190,8 +182,7 @@ const atlasPages = (p) => [...new Set(fs.readFileSync(p, "utf8")
 		chk.new === chk2.new && chk.total === chk2.total);
 	ok("kontrak check lengkap (total/installed/new/hash)",
 		chk.total > 2000 && chk.installed > 0 && Number.isInteger(chk.new) &&
-		/^[0-9a-f]{12}$/.test(chk.catalogHashes?.Test2 || "") &&
-		/^[0-9a-f]{12}$/.test(chk.catalogHashes?.Test3 || ""),
+		/^[0-9a-f]{12}$/.test(chk.catalogHashes?.Main || ""),
 		JSON.stringify({ total: chk.total, installed: chk.installed, new: chk.new,
 			hashes: chk.catalogHashes }));
 	ok("changed konsisten dengan previous",
@@ -206,9 +197,8 @@ const atlasPages = (p) => [...new Set(fs.readFileSync(p, "utf8")
 			installed: rs.installed }));
 	try {
 		const st = JSON.parse(fs.readFileSync(STATE_FILE, "utf8"));
-		ok("state menyimpan remoteHash live kedua tag",
-			(st.catalogs?.Test2?.remoteHash || "").startsWith(chk.catalogHashes.Test2) &&
-			(st.catalogs?.Test3?.remoteHash || "").startsWith(chk.catalogHashes.Test3));
+		ok("state menyimpan remoteHash live",
+			(st.catalogs?.Main?.remoteHash || "").startsWith(chk.catalogHashes.Main));
 		ok("version state = versi terakhir yang di-APPLY (bukan check)",
 			!!st.appliedAt && st.version === chk.version);
 	} catch (e) {

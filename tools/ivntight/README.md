@@ -26,12 +26,12 @@ container (magic 16 B + `headerLength` u32, then records), which holds
 `data.unity3d` embeds the remote addressables paths:
 
 ```
-https://eventight-sb.webaccel.saikyo.biz/dmm4sb/Unity6/Addressable_Test2/WebGL/
-    catalog_0.0.1.json   (+ .hash)     <- 3.2 MB catalog
-    <hash>.bundle                      <- 1189 bundles
+https://iv-n-tight.webaccel.saikyo.biz/dmm4data/Unity6/Addressable_main/WebGL/
+    catalog_0.0.1.json   (+ .hash)     <- 5.7 MB catalog, 2101 bundles
 ```
 
-(mirrors: S3 `eventight-sb.s3.ap-northeast-1.amazonaws.com/dmm4sb/...`).
+Ini katalog yang dipakai game (dikonfirmasi `app_data/StreamingAssets/aa/settings.json`).
+Katalog `Addressable_Test2`/`Test3` di host `eventight-sb…` sudah tidak dipakai.
 The catalog maps `CharacterBackSpine_<id>` / `CharacterBattleSpine_<id>`
 keys → a `CharacterBattleSpine_<id>.prefab` whose DependencyKey points at an
 `iv_characterdata_<id>__<hash>.bundle`. Those bundles hold the Spine data as
@@ -44,7 +44,7 @@ keys → a `CharacterBattleSpine_<id>.prefab` whose DependencyKey points at an
 # extract the 6 models that ship inside the build (data.unity3d):
 /srv/venv-spine/bin/python tools/extract-ivntight.py --bundle /opt/ivntight/extract/data.unity3d
 
-# updater: downloads ALL bundles (Test2+Test3) and finds Spine by CONTENT
+# updater: downloads ALL bundles (Main) and finds Spine by CONTENT
 /srv/venv-spine/bin/python tools/update-ivntight.py --check   # ~1 s, JSON
 /srv/venv-spine/bin/python tools/update-ivntight.py --apply    # download + scan + extract
 /srv/venv-spine/bin/python tools/update-ivntight.py --apply --rescan  # pindai ULANG semua bundle
@@ -67,11 +67,11 @@ dan `spineBundles` pada keluaran JSON.
 ### Deteksi pembaruan: `catalog_0.0.1.hash`
 
 Unity Addressables menyimpan sidik jari rilis katalog di
-`catalog_0.0.1.hash` (32 hex, 2 GET kecil per `--check`). Hash ini **bukan**
+`catalog_0.0.1.hash` (32 hex, 1 GET kecil per `--check`). Hash ini **bukan**
 md5 dari `.json`, tapi berubah setiap katalog dirilis ulang. `--check` SELALU
-mengambilnya dari CDN: kalau hash `Test2`/`Test3` beda dengan yang menempel
-pada cache di `state.json`, katalog `.json` diunduh ulang (hanya tag yang
-berubah) supaya daftar bundle ikut berubah. Tanpa ini `--check` cuma membaca
+mengambilnya dari CDN: kalau hash `Main` beda dengan yang menempel
+pada cache di `state.json`, katalog `.json` diunduh ulang supaya daftar bundle
+ikut berubah. Tanpa ini `--check` cuma membaca
 katalog lama dari state dan selamanya melaporkan "up to date".
 
 `version` = sha1 dari sha katalog **+** hash live. `version` di state adalah
@@ -80,10 +80,10 @@ versi terakhir yang **di-APPLY**, bukan hasil `--check`: jadi titik merah
 sedang down, hash terakhir dipakai (tidak ada false positive).
 
 `--check` mengembalikan `{version, previous, changed, total, installed, new,
-catalogHashes}`. `total` = jumlah job `(tag, filename)`; `installed` =
-jumlah **nama berkas unik** yang sudah dipindai. Selisih keduanya (297) bukan
-bundle yang hilang: `Test2` dan `Test3` berbagi 297 nama bundle identik, jadi
-`new: 0` itu normal.
+`catalogHashes}`. `total` = jumlah job `(tag, filename)`; `installed` =
+jumlah **nama berkas unik** yang sudah dipindai dari katalog sebelumnya.
+Karena sebagian besar nama bundle berubah antar build, `new` bisa jauh lebih
+besar dari `total - installed`.
 
 ### Folder wajib ASCII
 

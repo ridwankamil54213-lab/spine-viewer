@@ -6,13 +6,12 @@ menebak dari nama. Katalognya TIDAK menyimpan ukuran, dan sebagian bundle
 ber-Spine (mis. bundle ber-hash acak) tak punya kata "spine" di katalog —
 cara "filter nama" melewatkannya.
 
-Sumber (Unity Addressables remote):
-    https://eventight-sb.webaccel.saikyo.biz/dmm4sb/Unity6/Addressable_Test2/WebGL/
-    https://eventight-sb.webaccel.saikyo.biz/dmm4sb/Unity6/Addressable_Test3/WebGL/
+Sumber (Unity Addressables remote — katalog yang dipakai game):
+    https://iv-n-tight.webaccel.saikyo.biz/dmm4data/Unity6/Addressable_main/WebGL/
         catalog_0.0.1.hash  +  catalog_0.0.1.json  +  <file>.bundle
-(mirror S3: eventight-sb.s3.ap-northeast-1.amazonaws.com/dmm4sb/...)
+(mirror host: https://iv-n-tight.saikyo.biz/dmm4data/Unity6/Addressable_main/WebGL/)
 
-`.hash` (32 hex, 2 GET kecil) adalah sidik jari rilis katalog. --check SELALU
+`.hash` (32 hex) adalah sidik jari rilis katalog. --check SELALU
 membacanya dari CDN: kalau berubah, katalog .json diunduh ulang walau sudah
 ada cache di state.json. Tanpa ini updater buta terhadap rilis game baru.
 
@@ -20,7 +19,7 @@ Model Spine (JSON 4.2.38/4.2.43) ada di dalam bundle sebagai TextAsset
 (`<nama>.json` + `<nama>.atlas`) dengan teksturnya Texture2D.
 
 Alur --apply:
-    1. unduh katalog Test2+Test3 -> daftar semua bundle
+    1. unduh katalog Main -> daftar semua bundle
     2. unduh SEMUA bundle ke cache (resumable)
     3. scan cache: bundle UnityFS yang TextAsset-nya berisi JSON Spine
     4. ekstrak -> assets/ivntight/<nama-aman>/{.json,.atlas,.png}
@@ -55,13 +54,9 @@ CACHE = os.path.join(STATE_DIR, "bundles-all")
 NAMES = os.path.join(ROOT, "data", "ivntight-names.json")
 
 CDNS = {
-    "Test2": os.environ.get(
-        "IVN_CDN2",
-        "https://eventight-sb.webaccel.saikyo.biz/dmm4sb/Unity6/Addressable_Test2/WebGL",
-    ).rstrip("/"),
-    "Test3": os.environ.get(
-        "IVN_CDN3",
-        "https://eventight-sb.webaccel.saikyo.biz/dmm4sb/Unity6/Addressable_Test3/WebGL",
+    "Main": os.environ.get(
+        "IVN_CDN",
+        "https://iv-n-tight.webaccel.saikyo.biz/dmm4data/Unity6/Addressable_main/WebGL",
     ).rstrip("/"),
 }
 CATALOG_JSON = "catalog_0.0.1.json"
@@ -144,13 +139,13 @@ def remote_catalog_hashes(saved):
 		except Exception as e:  # noqa: BLE001
 			_log(f"  {tag}: hash katalog gagal ({str(e)[:60]}), pakai cache")
 	for tag, c in (saved.get("catalogs") or {}).items():
-		if tag not in out and c.get("remoteHash"):
+		if tag in CDNS and tag not in out and c.get("remoteHash"):
 			out[tag] = c["remoteHash"]
 	return out
 
 
 def all_bundles(saved, remote_hashes=None):
-	"""(jobs, sigs) dari katalog Test2+Test3; cache dipakai hanya bila hash
+	"""(jobs, sigs) dari katalog Main; cache dipakai hanya bila hash
 	cocok dengan hash LIVE, kalau tidak katalog diunduh ulang dari CDN."""
 	import base64
 
@@ -504,8 +499,7 @@ def main():
 	cand = []
 	seen = set()
 	for j in pending:
-		# 297 nama bundle muncul di Test2 DAN Test3; isinya identik (nama
-		# ber-content-hash), jadi pindai sekali saja.
+		# Satu katalog sekarang; dedupe tetap dipakai kalau nanti ada mirror.
 		if j[1] in seen:
 			continue
 		seen.add(j[1])
