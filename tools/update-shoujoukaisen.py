@@ -24,6 +24,7 @@ Pemakaian:
     /srv/venv-spine/bin/python tools/update-shoujoukaisen.py --apply
 """
 import argparse
+import hashlib
 import json
 import os
 import re
@@ -115,13 +116,12 @@ def _log(msg):
 
 
 def load_manifest(info) -> dict:
-    """Unduh (atau pakai cache) versions.csv, lalu petakan path -> md5/size."""
+    """Unduh versions.csv (selalu live), lalu petakan path -> md5/size."""
     path = manifest_path(info)
-    if not os.path.exists(path):
-        _log(f"mengunduh manifest {info['base']}/versions.csv")
-        raw = http_get(f"{info['base']}/versions.csv", timeout=120)
-        with open(path, "wb") as f:
-            f.write(raw)
+    _log(f"mengunduh manifest {info['base']}/versions.csv")
+    raw = http_get(f"{info['base']}/versions.csv", timeout=120)
+    with open(path, "wb") as f:
+        f.write(raw)
     lines = open(path, encoding="utf-8", errors="replace").read().splitlines()
     entries = {}
     for line in lines[1:]:
@@ -224,8 +224,9 @@ def apply_update(limit: int = 0, workers: int = 8) -> dict:
             targets.append(f"model/{name}_texture.asset")
         for rel in targets:
             dest = os.path.join(DOWNLOAD_DIR, rel.replace("/", "__"))
-            if os.path.exists(dest) and os.path.getsize(dest) > 0:
-                continue
+            want = (entries.get(rel) or {}).get("md5")
+            if os.path.exists(dest) and want and hashlib.md5(open(dest, "rb").read()).hexdigest() == want:
+                continue  # isi sama dengan versions.csv live
             since = (entries.get(rel) or {}).get("since") or ""
             last = ""
             for host in [info["base"], info["mirror"]]:

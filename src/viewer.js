@@ -8629,6 +8629,11 @@ const UPDATABLE = {
 	"mitao-utopia": "/api/update/mitao-utopia",
 	crosscore: "/api/update/crosscore",
 	catshinobi: "/api/update/catshinobi",
+	// FREYA 夢姬 (peachhan): CDN terbuka, version.json berisi hash per bundle.
+	// Lihat tools/peachhan/update.py.
+	peachhan: "/api/update/peachhan",
+	// Azure Taboo: versi APK NuTaku (katalog live-nya privat).
+	azuretaboo: "/api/update/azuretaboo",
 	bd2: "/api/update/bd2",
 	azurlane: "/api/update/azurlane",
 	// Azur Lane Live2D: sumbernya CDN resmi lewat gate TCP game, bukan repo
@@ -9441,7 +9446,7 @@ async function checkUpdate() {
 	}
 	// Ada yang baru: tanya dulu sebelum mengunduh (bisa ratusan MB).
 	const n = pendingCount(info);
-	const what = ["shoujoukaisen", "mitao-utopia", "lostsword", "pokerfate", "nikke", "mad-drama", "eroera"].includes(updaterGame) ? "model" : "berkas";
+	const what = ["shoujoukaisen", "mitao-utopia", "lostsword", "pokerfate", "nikke", "mad-drama", "eroera", "peachhan"].includes(updaterGame) ? "model" : "berkas";
 	const detail = n > 0 ? `${n} ${what} baru` : "versi baru";
 	const label = info.version ?? info.catalog;
 	if (!confirm(`${label ? `Versi ${label}: ` : ""}${detail}. Unduh sekarang?`)) return;

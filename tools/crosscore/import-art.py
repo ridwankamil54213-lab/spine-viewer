@@ -1,32 +1,23 @@
 #!/usr/bin/env python3
-"""Impor SELURUH katalog https://crosscore.art/ ke pustaka spine-viewer.
+"""Impor SELURUH katalog CrossCore dari ArtHub (https://arthub.skin/?game=crosscore).
 
-Sumbernya bukan repo/git, melainkan situs "Cross Core L2D Viewer":
+crosscore.art sudah 410 Gone. Sumber sekarang:
+  katalog   https://arthub.skin/crosscore/crosscore_chars.json
+  override  https://arthub.skin/arthub-cos-config.js (assetOverrides per folder)
+  aset      <crosscoreAssetsRoot>/crosscore/<dir><file>
+  thumbnail https://arthub.skin/thumbs/index.json -> https://arthub.skin/thumbs/<path>
 
-  /                                  -> app.<hash>.js
-  app.<hash>.js                      -> catalog-all.<hash>.js
-  catalog-all.<hash>.js              -> export const characters/skins/roster/coverage
-  /api/art/<sha256>/<file>           -> skeleton .json, .atlas, halaman .png,
-                                        dan illustration.webp
-
-Katalog `characters` berisi 486 SCENE (134 karakter / 421 kostum):
-  - 408 scene punya skeleton + atlas (Spine 4.2.20 / 4.2.38 / 3.8.99, PMA)
-  - 78 scene `static:true` cuma punya illustration.webp
-Efek front/back di katalog adalah LAPISAN overlay yang dipakai situs untuk
-dikomposisikan di atas rig utama; viewer kita merender satu rig sekali, jadi
-mereka sengaja tidak dijadikan model berdiri sendiri.
+Satu entri katalog bisa punya beberapa `cutscenes` (mis. CG "阶段 2"); tiap
+cutscene jadi satu model. Slug = nama folder `dir` (unik di katalog).
 
 Struktur hasil:
-  assets/crosscore/<slug>/<slug>.json|atlas|<halaman>.png
-  assets/crosscore-cg/<slug>/<slug>.webp          (galeri gambar statis)
-  assets/crosscore/_names.json                    (nama + metadata per id)
-  public/thumbs/crosscore/<slug>.webp             (dari ilustrasi statis)
-  public/thumbs/crosscore/_manifest.json          (id model -> berkas thumb)
-  data/crosscore-art-catalog.json                 (katalog mentah, buat update.py)
+  assets/crosscore/<slug>/<slug>.json|atlas|<slug>[_N].png
+  assets/crosscore/_names.json            (id model -> nama/label/grup)
+  public/thumbs/crosscore/<slug>.webp + _manifest.json
+  data/crosscore-art-state.json           (ETag per URL saat diunduh)
 
-Baris nama halaman di .atlas ditulis ulang ke <slug>.png agar mengikuti
-konvensi scanner (folder = stem). Semua berkas yang sudah ada dilewati, jadi
-aman dijalankan ulang / dilanjut setelah putus.
+Berkas lokal hanya dilewati kalau ETag LIVE (HEAD) sama dengan ETag saat
+diunduh; HEAD gagal atau beda -> unduh ulang.
 
 Usage:
     python3 tools/crosscore/import-art.py [--workers 8] [--limit N]
@@ -40,99 +31,89 @@ import json
 import re
 import sys
 import time
-import urllib.error
 import urllib.parse
 import urllib.request
 from pathlib import Path
 
 VIEW = Path(__file__).resolve().parents[2]
-ASSETS = VIEW / "assets"
-CROSS = ASSETS / "crosscore"
-CG = ASSETS / "crosscore-cg"
+CROSS = VIEW / "assets" / "crosscore"
 THUMBS = VIEW / "public" / "thumbs" / "crosscore"
 NAMES = CROSS / "_names.json"
 MANIFEST = THUMBS / "_manifest.json"
-CATALOG_CACHE = VIEW / "data" / "crosscore-art-catalog.json"
 STATE = VIEW / "data" / "crosscore-art-state.json"
 
-BASE = "https://crosscore.art"
+SITE = "https://arthub.skin"
+CATALOG_URL = SITE + "/crosscore/crosscore_chars.json"
+CONFIG_URL = SITE + "/arthub-cos-config.js"
+THUMB_INDEX = SITE + "/thumbs/index.json"
+ASSET_ROOT = "https://assets-crosscore.arthub.skin"
 HEADERS = {
     "User-Agent": ("Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 "
                    "(KHTML, like Gecko) Chrome/124.0 Safari/537.36"),
-    "Referer": BASE + "/",
-    "Accept": "*/*",
+    "Referer": SITE + "/",
 }
 PAGE_RE = re.compile(r"\.(png|webp|jpg|jpeg)$", re.I)
 
 
-def get(url: str, tries: int = 5, timeout: int = 120) -> bytes:
-    # Beberapa nama berkas di katalog mengandung spasi ("Gondul _character.json").
-    # urllib menolak kontrol/spasi mentah, jadi path-nya di-encode dulu.
-    parts = urllib.parse.urlsplit(url)
-    url = urllib.parse.urlunsplit((
-        parts.scheme, parts.netloc,
-        urllib.parse.quote(parts.path, safe="/%"),
-        parts.query, parts.fragment,
-    ))
+def quote_url(url: str) -> str:
+    # dir memuat karakter non-ASCII (角色动态) dan kadang spasi.
+    p = urllib.parse.urlsplit(url)
+    return urllib.parse.urlunsplit((p.scheme, p.netloc,
+                                    urllib.parse.quote(p.path, safe="/%"), p.query, ""))
+
+
+def get(url: str, tries: int = 5, timeout: int = 120) -> tuple[bytes, str]:
+    """(isi, etag)."""
     last = None
     for i in range(tries):
         try:
-            req = urllib.request.Request(url, headers=HEADERS)
+            req = urllib.request.Request(quote_url(url), headers=HEADERS)
             with urllib.request.urlopen(req, timeout=timeout) as r:
-                return r.read()
+                return r.read(), (r.headers.get("ETag") or "")
         except Exception as e:  # noqa: BLE001
             last = e
             time.sleep(min(20, 1.5 * (2 ** i)))
     raise RuntimeError(f"gagal mengambil {url}: {last}")
 
 
+def head_etag(url: str) -> str:
+    try:
+        req = urllib.request.Request(quote_url(url), method="HEAD", headers=HEADERS)
+        with urllib.request.urlopen(req, timeout=30) as r:
+            return r.headers.get("ETag") or ""
+    except Exception:  # noqa: BLE001
+        return ""
+
+
 def catalog() -> dict:
-    """Ambil katalog terkini; URL bundle-nya di-parse dari HTML tiap kali."""
-    html = get(BASE + "/", tries=3).decode("utf-8", "replace")
-    m = re.search(r'src="\./(app\.[0-9a-f]+\.js)"', html)
-    if not m:
-        raise RuntimeError("app.<hash>.js tidak ketemu di HTML crosscore.art")
-    app = get(f"{BASE}/{m.group(1)}", tries=3).decode("utf-8", "replace")
-    c = re.search(r"from '\./(catalog-all\.[0-9a-f]+\.js)'", app)
-    if not c:
-        raise RuntimeError("catalog-all.<hash>.js tidak ketemu di app bundle")
-    js = get(f"{BASE}/{c.group(1)}", tries=3).decode("utf-8", "replace")
-
-    def grab(name: str):
-        mm = re.search(r"export const " + name + r"\s*=\s*", js)
-        if not mm:
-            raise RuntimeError(f"export {name} tidak ada di katalog")
-        i = mm.end()
-        if js[i] == "[":
-            e = js.find("];", i) + 1
-        else:
-            depth = 0
-            for j in range(i, len(js)):
-                if js[j] == "{":
-                    depth += 1
-                elif js[j] == "}":
-                    depth -= 1
-                    if depth == 0:
-                        e = j + 1
-                        break
-        return json.loads(js[i:e])
-
-    out = {
-        "characters": grab("characters"),
-        "skins": grab("skins"),
-        "roster": grab("roster"),
-        "coverage": grab("coverage"),
-        "catalogUrl": c.group(1),
-        "sig": hashlib.sha256(js.encode("utf-8")).hexdigest()[:16],
+    """Katalog live ArtHub, diratakan per cutscene. Gagal = exception."""
+    raw, _ = get(CATALOG_URL, tries=3)
+    data = json.loads(raw)
+    cfg_js = get(CONFIG_URL, tries=3)[0].decode("utf-8", "replace")
+    cfg = json.loads(cfg_js[cfg_js.index("{"):cfg_js.rindex("}") + 1])
+    root = (cfg.get("crosscoreAssetsRoot") or ASSET_ROOT).rstrip("/")
+    overrides = {k: v for k, v in (cfg.get("assetOverrides") or {}).items()
+                 if k.startswith("/crosscore/")}
+    scenes = []
+    for e in data["characters"]:
+        for i, c in enumerate(e.get("cutscenes") or []):
+            d = c["dir"] if c["dir"].endswith("/") else c["dir"] + "/"
+            base = overrides.get("/crosscore/" + d) or f"{root}/crosscore/{d}"
+            scenes.append({
+                "slug": d.rstrip("/").split("/")[-1],
+                "entry": e, "cut": c, "index": i,
+                "base": base if base.endswith("/") else base + "/",
+            })
+    return {
+        "characters": scenes,
+        "catalogUrl": data.get("catalogRevision") or CATALOG_URL,
+        "coverage": {"entries": len(data["characters"]), "scenes": len(scenes)},
+        "sig": hashlib.sha256(raw + cfg_js.encode()).hexdigest()[:16],
     }
-    CATALOG_CACHE.parent.mkdir(parents=True, exist_ok=True)
-    CATALOG_CACHE.write_text(json.dumps(out, ensure_ascii=False), encoding="utf-8")
-    return out
 
 
 def slug_of(x: dict) -> str:
-    raw = "_".join(str(x.get(k) or "") for k in ("characterId", "skinId", "id"))
-    return re.sub(r"[^A-Za-z0-9._-]+", "_", raw).strip("_")[:110]
+    return x["slug"]
 
 
 def atlas_pages(atlas: str) -> list[str]:
@@ -140,118 +121,90 @@ def atlas_pages(atlas: str) -> list[str]:
             if l and not l.startswith(" ") and PAGE_RE.search(l.strip())]
 
 
-def fetch_scene(x: dict, workers_lock=None) -> dict:
-    """Unduh satu scene. Mengembalikan {id, files, thumb, static}."""
-    slug = slug_of(x)
-    static = bool(x.get("static"))
-    result = {"slug": slug, "static": static, "files": 0, "bytes": 0}
-
-    if static:
-        out = CG / slug
-        dest = out / f"{slug}.webp"
-        if dest.exists() and dest.stat().st_size > 100:
-            return result
-        out.mkdir(parents=True, exist_ok=True)
-        data = get(BASE + str(x["image"]))
-        dest.write_bytes(data)
-        result.update(files=1, bytes=len(data))
-        return result
-
+def fetch_scene(x: dict, prev: dict) -> tuple[dict, dict]:
+    """Unduh satu scene. prev = {url: etag} dari state. -> (hasil, etag baru)."""
+    slug = x["slug"]
     out = CROSS / slug
-    skel = out / f"{slug}.json"
-    atlas = out / f"{slug}.atlas"
-    if (skel.exists() and skel.stat().st_size > 100
-            and atlas.exists() and atlas.stat().st_size > 10):
-        # Pastikan semua halaman tekstur juga ada.
-        pages = atlas_pages(atlas.read_text(encoding="utf-8", errors="replace"))
-        if pages and all((out / p).exists() for p in pages):
-            return result
-
+    skel, atlas = out / f"{slug}.json", out / f"{slug}.atlas"
+    res = {"slug": slug, "files": 0, "bytes": 0}
+    if prev and skel.exists() and atlas.exists() and all(
+            tag and head_etag(u) == tag for u, tag in prev.items()):
+        return res, prev  # semua URL masih ETag yang sama dengan saat diunduh
     out.mkdir(parents=True, exist_ok=True)
-    # Halaman tekstur selalu hidup di DIREKTORI YANG SAMA dengan .atlas.
-    # Katalog punya tiga bentuk URL, jadi jangan pernah menebak prefix:
-    #   /api/art/<sha256>/<file>.atlas            (373 scene)
-    #   /api/legacy-art/<sha1>/<subdir>/<file>    (12 scene)
-    #   /game-clips/<sha256>/<file>.atlas         (23 scene)
-    atlas_dir = str(x["atlas"]).rsplit("/", 1)[0]
-    skel_bytes = get(BASE + str(x["skeleton"]))
-    atlas_text = get(BASE + str(x["atlas"])).decode("utf-8", "replace")
-    pages = atlas_pages(atlas_text)
-    total = len(skel_bytes) + len(atlas_text)
-    for i, page in enumerate(pages):
-        suffix = Path(page).suffix
-        local = f"{slug}{'' if i == 0 else '_' + str(i + 1)}{suffix}"
-        data = get(f"{BASE}{atlas_dir}/{page}")
+    tags = {}
+    skel_url = x["base"] + x["cut"]["skel"]
+    atlas_url = x["base"] + x["cut"]["atlas"]
+    skel_b, tags[skel_url] = get(skel_url)
+    try:
+        atlas_b, tags[atlas_url] = get(atlas_url, tries=2)
+    except RuntimeError:
+        # Katalog ArtHub kadang salah huruf besar (60320_skin_Dainslef03.atlas).
+        alt = re.sub(r"_([a-z])([^_]*)\.atlas$", lambda m: "_" + m.group(1).upper() + m.group(2) + ".atlas",
+                     x["cut"]["atlas"])
+        atlas_url = x["base"] + alt
+        atlas_b, tags[atlas_url] = get(atlas_url)
+    text = atlas_b.decode("utf-8", "replace")
+    total = len(skel_b) + len(atlas_b)
+    for i, page in enumerate(atlas_pages(text)):
+        local = f"{slug}{'' if i == 0 else '_' + str(i + 1)}{Path(page).suffix}"
+        data, tags[x["base"] + page] = get(x["base"] + page)
         (out / local).write_bytes(data)
-        atlas_text = atlas_text.replace(page, local)
+        text = text.replace(page, local)  # folder = stem, konvensi scanner
         total += len(data)
-    skel.write_bytes(skel_bytes)
-    atlas.write_text(atlas_text, encoding="utf-8")
-    result.update(files=2 + len(pages), bytes=total)
-    return result
+        res["files"] += 1
+    skel.write_bytes(skel_b)
+    atlas.write_text(text, encoding="utf-8")
+    res["files"] += 2
+    res["bytes"] = total
+    return res, tags
+
+
+def char_key(slug: str) -> str:
+    """10010_skin_alps03_spine -> 10010 (id karakter); CG -> slug sendiri."""
+    m = re.match(r"^(\d{5})_", slug)
+    return m.group(1) if m else slug
 
 
 def build_metadata(cat: dict) -> None:
     """Tulis _names.json, thumbnail, dan _manifest.json."""
-    roster = {r["id"]: r for r in cat["roster"]}
-    skin_label = {s["id"]: s.get("label") for s in cat["skins"]}
-    names: dict[str, dict] = {}
-    manifest: dict[str, str] = {}
     THUMBS.mkdir(parents=True, exist_ok=True)
-
-    # Ilustrasi statis dipakai sebagai thumbnail untuk SEMUA scene skin itu.
-    thumb_by_skin: dict[str, str] = {}
+    try:
+        items = json.loads(get(THUMB_INDEX, tries=3)[0]).get("items") or {}
+    except Exception as e:  # noqa: BLE001
+        print(f"[thumb] index gagal: {e}", file=sys.stderr, flush=True)
+        items = {}
+    names, manifest = {}, {}
     for x in cat["characters"]:
-        if not x.get("static") or not x.get("image"):
-            continue
-        slug = slug_of(x)
-        src = CG / slug / f"{slug}.webp"
-        if not src.exists():
+        e, c, slug = x["entry"], x["cut"], x["slug"]
+        mid = f"crosscore/{slug}"
+        name = e.get("characterName") or e.get("displayName") or e.get("name") or slug
+        variant = c.get("variant") or ""
+        names[mid] = {
+            "name": name.split(" · ")[0],
+            "title": e.get("displayName") or name,
+            "category": e.get("category"),
+            "group": e.get("category"),
+            "game": "crosscore",
+            "characterId": char_key(slug) if e.get("category") == "角色动态"
+            else e.get("id"),
+            "label": " · ".join(p for p in (e.get("displayName"), variant if x["index"] else "")
+                                if p) or slug,
+            "spineVersion": e.get("spineVersion"),
+            "pma": True,
+            "static": False,
+            "rank": x["index"],
+            "source": "arthub.skin",
+        }
+        rel = items.get(f"crosscore:{e['id']}:{variant}") or items.get(f"crosscore:{e['id']}:默认")
+        if not rel:
             continue
         dst = THUMBS / f"{slug}.webp"
-        if not dst.exists():
-            dst.write_bytes(src.read_bytes())
-        thumb_by_skin[str(x.get("skinId"))] = dst.name
-
-    for x in cat["characters"]:
-        slug = slug_of(x)
-        cid = str(x.get("characterId") or "")
-        r = roster.get(cid, {})
-        char_name = x.get("name") or r.get("name") or cid
-        outfit = x.get("outfit") or skin_label.get(str(x.get("skinId"))) or ""
-        scene = x.get("sceneLabel") or ""
-        label = " · ".join(p for p in (outfit, scene) if p) or x.get("id") or slug
-        static = bool(x.get("static"))
-        # scanImageGalleries memberi id "<folder>/<stem>" untuk berkas gambar,
-        # sedangkan scanModels memberi id "<folder>" untuk rig Spine. Kunci
-        # _names.json / _manifest.json HARUS sama persis dengan id model.
-        mid = (f"crosscore-cg/{slug}/{slug}" if static
-               else f"crosscore/{slug}")
-        rec = {
-            "name": char_name,
-            "title": outfit,
-            "category": f"{x.get('rarity', '')}★" if x.get("rarity") else None,
-            "group": x.get("englishName") or r.get("englishName"),
-            "game": "crosscore-cg" if static else "crosscore",
-            "characterId": cid,
-            "skinId": str(x.get("skinId") or ""),
-            "outfit": outfit,
-            "sceneLabel": scene,
-            "label": label,
-            "englishName": x.get("englishName") or r.get("englishName"),
-            "rarity": x.get("rarity"),
-            "spineVersion": x.get("skeletonVersion"),
-            "pma": x.get("premultipliedAlpha"),
-            "animations": len(x.get("animations") or []),
-            "static": static,
-            "source": "crosscore.art",
-        }
-        names[mid] = rec
-        # Gambar statis juga jadi model image, jangan lupa thumbnailnya.
-        thumb = thumb_by_skin.get(str(x.get("skinId")))
-        if thumb:
-            manifest[mid] = thumb
-
+        try:
+            if not dst.exists():
+                dst.write_bytes(get(f"{SITE}/thumbs/{rel}", tries=3)[0])
+            manifest[mid] = dst.name
+        except Exception as err:  # noqa: BLE001
+            print(f"[thumb] {slug}: {err}", file=sys.stderr, flush=True)
     NAMES.parent.mkdir(parents=True, exist_ok=True)
     NAMES.write_text(json.dumps(names, ensure_ascii=False, indent=1, sort_keys=True),
                      encoding="utf-8")
@@ -270,52 +223,44 @@ def main() -> int:
     except Exception as e:  # noqa: BLE001
         print(json.dumps({"ok": False, "error": str(e)}, ensure_ascii=False))
         return 1
-    scenes = cat["characters"]
-    if a.limit:
-        scenes = scenes[:a.limit]
+    scenes = cat["characters"][:a.limit] if a.limit else cat["characters"]
     print(f"[katalog] {len(scenes)} scene | {cat['coverage']} | sig {cat['sig']}",
           file=sys.stderr, flush=True)
-
-    done = 0
+    try:
+        old = json.loads(STATE.read_text(encoding="utf-8")).get("etags") or {}
+    except Exception:  # noqa: BLE001
+        old = {}
+    etags: dict[str, dict] = {}
     failed: list[str] = []
-    files = 0
-    nbytes = 0
+    files = nbytes = done = 0
     with concurrent.futures.ThreadPoolExecutor(max_workers=a.workers) as pool:
-        futs = {pool.submit(fetch_scene, x): x for x in scenes}
+        futs = {pool.submit(fetch_scene, x, old.get(x["slug"]) or {}): x for x in scenes}
         for fut in concurrent.futures.as_completed(futs):
             x = futs[fut]
             try:
-                r = fut.result()
+                r, tags = fut.result()
+                etags[x["slug"]] = tags
                 files += r["files"]
                 nbytes += r["bytes"]
             except Exception as e:  # noqa: BLE001
-                failed.append(f"{slug_of(x)}: {e}")
+                failed.append(f"{x['slug']}: {e}")
             done += 1
             if done % 25 == 0 or done == len(scenes):
                 print(f"  {done}/{len(scenes)} scene | {nbytes / 1e6:.0f} MB | "
                       f"gagal {len(failed)}", file=sys.stderr, flush=True)
 
     build_metadata(cat)
-    state = {
-        "sig": cat["sig"],
-        "catalogUrl": cat["catalogUrl"],
-        "coverage": cat["coverage"],
-        "scenes": sorted(slug_of(x) for x in cat["characters"]),
-        "updated_at": int(time.time()),
-    }
     STATE.parent.mkdir(parents=True, exist_ok=True)
-    STATE.write_text(json.dumps(state, ensure_ascii=False, indent=1), encoding="utf-8")
-
+    STATE.write_text(json.dumps({
+        "sig": cat["sig"], "catalogUrl": cat["catalogUrl"], "coverage": cat["coverage"],
+        "scenes": sorted(x["slug"] for x in cat["characters"]),
+        "etags": etags, "updated_at": int(time.time()),
+    }, ensure_ascii=False, indent=1), encoding="utf-8")
     res = {
-        "ok": not failed,
-        "source": "crosscore.art",
-        "sig": cat["sig"],
-        "coverage": cat["coverage"],
-        "scenes": len(scenes),
-        "downloaded": files,
-        "bytes": nbytes,
-        "failed": len(failed),
-        "errors": failed[:8],
+        "ok": not failed, "source": "arthub.skin", "sig": cat["sig"],
+        "coverage": cat["coverage"], "scenes": len(scenes),
+        "downloaded": files, "bytes": nbytes,
+        "failed": len(failed), "errors": failed[:8],
         "seconds": round(time.time() - t0, 1),
         "names": len(json.loads(NAMES.read_text(encoding="utf-8"))),
     }

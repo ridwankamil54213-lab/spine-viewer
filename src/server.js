@@ -818,6 +818,14 @@ const GAME_ROOTS = [
 		pmaDefault: false,
 		hiddenGame: true,
 	},
+	// Versi layar penuh skill 3 (sk3_full.webp); ikut jadi varian kartu karakter.
+	{
+		match: "epic7-full-skill",
+		key: "epic7-skill",
+		label: "Epic Seven — Skill",
+		pmaDefault: false,
+		hiddenGame: true,
+	},
 	// Epic Seven — rig COMBAT (animasi skill), sumber assets.e7codex.com.
 	//
 	// Berkas terpisah dari rig lobby: host-nya assets.e7codex.com dan
@@ -2554,13 +2562,14 @@ function applyEpic7Names(models) {
 	// bukan "C1091 Skill3 › Skill Sk C1091 3".
 	for (const m of models) {
 		if ((m.game || "") !== "epic7-skill") continue;
-		const rel = String(m.id).slice("epic7-skill/".length);
-		const folder = rel.split("/")[0];
-		const mm = /^(.*)_skill(\d+)$/.exec(folder);
+		const folder = String(m.id).split("/")[1] || "";
+		// epic7-skill/<c>_skill<n>/… atau epic7-full-skill/<c>_skill<n>_full/…
+		const mm = /^(.*)_skill(\d+)(_full)?$/.exec(folder);
 		if (!mm) continue;
 		const rec = map[mm[1]];
 		const who = rec?.name || mm[1];
-		m.name = `${who} — Skill ${mm[2]}`;
+		const full = Boolean(mm[3]);
+		m.name = `${who} — Skill ${mm[2]}${full ? " (Full)" : ""}`;
 		m.character = {
 			name: who,
 			plain: who,
@@ -2571,6 +2580,7 @@ function applyEpic7Names(models) {
 			code: mm[1],
 			rig: "skill",
 			skillNo: Number(mm[2]),
+			full,
 		};
 	}
 
@@ -2694,7 +2704,8 @@ function attachEpic7SkillFamilies(models) {
 	const byId = new Map(models.map((m) => [m.id, m]));
 
 	for (const [code, skills] of byChar) {
-		skills.sort((a, b) => (a.character?.skillNo || 0) - (b.character?.skillNo || 0));
+		skills.sort((a, b) => (a.character?.skillNo || 0) - (b.character?.skillNo || 0)
+			|| Number(a.character?.full || 0) - Number(b.character?.full || 0));
 		const lobby = byId.get(`epic7/${code}`);
 		const combat = byId.get(`epic7-combat/${code}`);
 		// Root = lobby kalau ada (punya thumbnail potret), kalau tidak combat.
@@ -2706,7 +2717,7 @@ function attachEpic7SkillFamilies(models) {
 		const members = [...existing];
 		for (const s of skills) {
 			const no = s.character?.skillNo || 0;
-			members.push({ id: s.id, label: `Skill ${no}` });
+			members.push({ id: s.id, label: `Skill ${no}${s.character?.full ? " (Full)" : ""}` });
 		}
 		const family = { root: root.id, label: root.family?.label || "Lobby", members };
 		for (const mem of members) {
@@ -4595,6 +4606,25 @@ const UPDATERS = {
 	catshinobi: {
 		script: path.join(ROOT, "tools", "update-catshinobi.py"),
 		py: "/srv/venv-spine/bin/python",
+	},
+	// FREYA 夢姬 (peachhan): CDN terbuka asset.peachhan.com, version.json memuat
+	// hash tiap bundle. --check = 1 request; --apply hanya mengunduh bundle yang
+	// hashnya berubah (cache di /opt/peachhan/bundles) lalu menjalankan
+	// tools/peachhan/extract-peachhan.py. Lihat tools/peachhan/update.py.
+	peachhan: {
+		script: path.join(ROOT, "tools", "peachhan", "update.py"),
+		py: "/srv/venv-spine/bin/python",
+		// menambah folder model baru -> paksa rescan /api/models.
+		rescan: true,
+	},
+	// Azure Taboo: katalog live-nya S3 privat, jadi pembaru memantau versi APK
+	// NuTaku (gi.nutaku.com/apk-info/azure-taboo, 247 MB, publik) lalu
+	// mengekstrak ulang 18 model Spine 4.3 dari dalamnya. Lihat
+	// tools/azuretaboo/update.py.
+	azuretaboo: {
+		script: path.join(ROOT, "tools", "azuretaboo", "update.py"),
+		py: "/srv/venv-spine/bin/python",
+		rescan: true,
 	},
 	// Brown Dust 2: satu pembaru untuk model (Zormolo/Brown-Dust-2-Assets)
 	// + thumbnail dari assets/ui/ repo yang sama. Wrapper menyimpan state di

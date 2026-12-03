@@ -203,6 +203,51 @@ untuk pan tidak dihitung sebagai tap. Tombol **Sensor** (`S`) dan **ZH** (`Z`)
 untuk teks asli, plus **Lensa** (`M`) yang menyalakan tiruan `LensAberrations` —
 chromatic split + vignette.
 
+### FREYA 夢姬 (peachhan)
+
+Satu-satunya game di daftar yang CDN-nya benar-benar terbuka + sudah punya
+manifest berisi hash per bundle (`asset.peachhan.com/mgameasset/m1productionasset/Android/version.json`),
+jadi pembarunya tipis:
+
+```bash
+/srv/venv-spine/bin/python tools/peachhan/update.py --check   # 1 request, ~3 dtk
+/srv/venv-spine/bin/python tools/peachhan/update.py --apply    # unduh yang berubah -> ekstrak
+```
+
+Di UI: buka model FREYA mana pun, tombol **Perbarui aset** muncul di toolbar
+(server: `UPDATERS`, klien: peta `UPDATABLE` di `src/viewer.js` — dua-duanya
+wajib diisi, kalau tidak tombolnya hilang walau updater-nya sehat).
+
+`--check` membandingkan `version` + hash tiap bundle dengan
+`data/peachhan-update-state.json`, dan melaporkan `missing_count` = bundle yang
+belum punya folder model. `--apply` hanya mengunduh bundle yang hash-nya berubah
+(cache di `/opt/peachhan/bundles`; berkas basi dihapus, bukan cuma dilewati),
+lalu memanggil `extract-peachhan.py --exact <key…>` supaya bundle seperti
+`herospine/93` tidak ikut menarik `herospine/930`. Tanpa state (apply pertama),
+yang diunduh hanya bundle yang foldernya belum ada — bukan 936 MB penuh.
+
+### Azure Taboo (NuTaku)
+
+Katalog live-nya S3 privat (`bb-download.pinkcore.net`, butuh signed URL dari
+sesi game), jadi pembarunya memantau **versi APK** saja — APK NuTaku itu publik
+dan sudah memuat 18 model Spine 4.3:
+
+```bash
+/srv/venv-spine/bin/python tools/azuretaboo/update.py --check   # 1 request
+/srv/venv-spine/bin/python tools/azuretaboo/update.py --apply    # APK 247 MB
+```
+
+`--check` cuma menanyakan `gi.nutaku.com/apk-info/azure-taboo` (`{"version":N}`),
+lalu `--apply` (kalau versi berubah) mengunduh APK lewat redirect
+`nutaku.net/games/azure-taboo/app-update/?type=apk`, mengambil
+`assets/prefab/hero/herospines/**` + `assets/hotfix/spine.unity3d` saja, dan
+mengekstraknya dengan `tools/resdown.py extract`. APK di-cache per versi di
+`/opt/azuretaboo/apk`, jadi klik kedua tidak mengunduh ulang selama versinya
+sama.
+
+Batasnya jelas: yang bisa didapat cuma isi APK (18 model). Sisanya tetap perlu
+sesi game, jadi jangan harap katalog penuh dari tombol ini.
+
 ### Upload manual
 
 Model tunggal bisa diunggah lewat `POST /api/upload` (maksimal

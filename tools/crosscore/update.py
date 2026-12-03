@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Satu pembaru untuk SELURUH aset CrossCore dari https://crosscore.art/.
+"""Satu pembaru untuk SELURUH aset CrossCore dari ArtHub (https://arthub.skin/?game=crosscore).
 
 Menggantikan pipeline lama berbasis ArtHub / GitHub Talors1225 dan pohon
 `crosscore-interaction` (keduanya sudah diarsipkan ke /srv/spine-assets/).
@@ -55,19 +55,13 @@ def load_state() -> dict:
 
 
 def scene_ready(x: dict) -> bool:
-    slug = cc.slug_of(x)
-    if x.get("static"):
-        f = CG / slug / f"{slug}.webp"
-    else:
-        f = CROSS / slug / f"{slug}.json"
+    f = CROSS / x["slug"] / f"{x['slug']}.json"
     return f.exists() and f.stat().st_size > 100
 
 
 def version(cat: dict) -> str:
     c = cat.get("coverage") or {}
-    return (f"v{c.get('gameResourceVersion', '?')} · "
-            f"{c.get('characters', 0)} karakter / {c.get('outfits', 0)} kostum / "
-            f"{c.get('scenes', 0)} scene")
+    return f"ArtHub · {c.get('entries', 0)} entri / {c.get('scenes', 0)} scene"
 
 
 def check() -> dict:
@@ -92,11 +86,8 @@ def check() -> dict:
             "expected": len(scenes), "have": have, "bootstrap": True,
             "detail": {"scenes": len(scenes), "disk": have},
         }
-    # Efek / touch / suara ditulis import-extras.py; kalau belum pernah
-    # dijalankan, apply harus ditawarkan walaupun katalog utama tidak berubah.
-    extras_ok = EXTRAS_FILE.is_file() and EXTRAS_STATE.is_file()
     changed = (cat["sig"] != state.get("sig") or bool(missing)
-               or have < len(scenes) or not extras_ok)
+               or have < len(scenes))
     return {
         "ok": True,
         "mode": "check",
@@ -109,7 +100,7 @@ def check() -> dict:
         "have": have,
         "detail": {"scenes": len(scenes), "disk": have,
                    "new_scenes": len(missing), "coverage": cat["coverage"]},
-        "sources": {"crosscore.art": cat["sig"]},
+        "sources": {"arthub.skin": cat["sig"]},
     }
 
 
@@ -130,13 +121,12 @@ def run_json(script: Path, args: list[str]) -> tuple[dict, int]:
 
 def apply_update() -> dict:
     t0 = time.time()
+    # import-extras.py (efek/touch/suara) bersumber crosscore.art yang sudah
+    # 410 Gone, jadi tidak dijalankan sampai dipindah ke katalog interaksi ArtHub.
     art, rc1 = run_json(HERE / "import-art.py", ["--workers", "8"])
-    extras, rc2 = run_json(HERE / "import-extras.py", ["--workers", "8"])
-    ok = (bool(art.get("ok")) and bool(extras.get("ok"))
-          and rc1 == 0 and rc2 == 0)
-    eff = extras.get("effects") or {}
-    snd = extras.get("sound") or {}
-    tch = extras.get("touch") or {}
+    ok = bool(art.get("ok")) and rc1 == 0
+    eff = snd = tch = {}
+    extras = {}
     out = {
         "ok": ok,
         "mode": "apply",

@@ -27,6 +27,7 @@ Usage: python3 tools/nikke/refresh.py [--limit N] [--workers N]
 from __future__ import annotations
 
 import argparse
+import hashlib
 import concurrent.futures
 import json
 import os
@@ -37,6 +38,7 @@ import sys
 import tempfile
 import time
 import urllib.parse
+import urllib.request
 from pathlib import Path
 
 VIEW = Path(__file__).resolve().parents[2]
@@ -99,6 +101,19 @@ def fetch(url: str, timeout: int = 120, retries: int = 3) -> bytes:
     raise RuntimeError(f"gagal {url}: {last}")
 
 
+def same_as_remote(path: Path, url: str) -> bool:
+    """md5 berkas lokal == ETag live (HEAD). Gagal/tak ada -> False (unduh ulang)."""
+    if not path.is_file():
+        return False
+    try:
+        req = urllib.request.Request(url, method="HEAD", headers={"User-Agent": UA})
+        with urllib.request.urlopen(req, timeout=30) as r:
+            etag = (r.headers.get("ETag") or "").strip('"')
+    except Exception:  # noqa: BLE001
+        return False
+    return len(etag) == 32 and hashlib.md5(path.read_bytes()).hexdigest() == etag
+
+
 def load_json(url: str):
     return json.loads(fetch(url, timeout=120).decode("utf-8", "replace"))
 
@@ -140,10 +155,13 @@ def grab(ch: dict, workers_state: dict) -> tuple[str, str, str]:
         atlas_url = f"{base}/{urllib.parse.quote(atlas_name)}"
         page_urls = None
 
-    # Idempoten: cukup cek keberadaan, jangan unduh ulang semua halaman.
+    # Lewati hanya kalau md5 SEMUA berkas lokal == ETag R2 live (R2 ETag = md5).
     if (dest / f"{cid}.skel").is_file() and (dest / f"{cid}.atlas").is_file():
         pages = atlas_pages((dest / f"{cid}.atlas").read_bytes())
-        if all((dest / p).is_file() for p in pages):
+        files = [(dest / f"{cid}.skel", skel_url), (dest / f"{cid}.atlas", atlas_url)] + [
+            (dest / p, (page_urls or {}).get(p) or f"{base}/{urllib.parse.quote(p)}")
+            for p in pages]
+        if all(same_as_remote(f, u) for f, u in files):
             return cid, "skip", ""
 
     try:

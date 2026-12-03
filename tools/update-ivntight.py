@@ -124,23 +124,15 @@ def remote_catalog_hashes(saved):
 	`--check` cuma membaca katalog yang tersimpan di state.json dan akan
 	selamanya melaporkan "up to date" walau game sudah update.
 
-	Kalau CDN sedang down, fallback ke hash terakhir yang tersimpan supaya
-	versi tidak loncat-loncat (false positive `changed: true`).
+	Kalau CDN down, gagal keras: jangan pakai hash tersimpan (basi).
 	"""
 	out = {}
 	for tag, base in CDNS.items():
-		try:
-			h = http_get(f"{base}/{CATALOG_HASH}", tries=2).decode(
-				"ascii", "replace").strip().lower()
-			if HASH_RE.fullmatch(h):
-				out[tag] = h
-			else:
-				_log(f"  {tag}: hash katalog tak dikenal, pakai cache")
-		except Exception as e:  # noqa: BLE001
-			_log(f"  {tag}: hash katalog gagal ({str(e)[:60]}), pakai cache")
-	for tag, c in (saved.get("catalogs") or {}).items():
-		if tag in CDNS and tag not in out and c.get("remoteHash"):
-			out[tag] = c["remoteHash"]
+		h = http_get(f"{base}/{CATALOG_HASH}", tries=2).decode(
+			"ascii", "replace").strip().lower()
+		if not HASH_RE.fullmatch(h):
+			raise RuntimeError(f"{tag}: hash katalog tak dikenal: {h[:40]!r}")
+		out[tag] = h
 	return out
 
 
@@ -156,21 +148,10 @@ def all_bundles(saved, remote_hashes=None):
 	catalogs = saved.get("catalogs") or {}
 	hashes = remote_hashes or {}
 	for tag, base in CDNS.items():
-		c = catalogs.get(tag) or {}
-		rh = hashes.get(tag) or c.get("remoteHash") or ""
-		live = bool(hashes.get(tag))
-		# Cache boleh dipakai kalau: ada isinya DAN (hash live tak terbaca ATAU
-		# hash live sama dengan hash yang menempel pada cache tersebut).
-		cache_ok = bool(c.get("b64")) and (not live or c.get("remoteHash") == rh)
-		raw = None
-		if cache_ok:
-			try:
-				raw = base64.b64decode(c["b64"])
-			except Exception:  # noqa: BLE001
-				raw = None
-		if raw is None:
-			_log(f"  {tag}: unduh {CATALOG_JSON} (hash {rh[:12] or 'n/a'})")
-			raw = http_get(f"{base}/{CATALOG_JSON}")
+		rh = hashes.get(tag) or ""
+		# Katalog selalu diunduh live, tidak pernah dari state.json.
+		_log(f"  {tag}: unduh {CATALOG_JSON} (hash {rh[:12] or 'n/a'})")
+		raw = http_get(f"{base}/{CATALOG_JSON}")
 		sha = hashlib.sha1(raw).hexdigest()[:12]
 		sigs[tag] = sha
 		catalogs[tag] = {
@@ -535,9 +516,8 @@ def main():
 	done.update(j[1] for j in cand)
 
 	nf = write_names(names)
-	# Pakai `saved` (bukan load_state() lagi) supaya katalog segar + remoteHash
-	# hasil all_bundles() ikut tersimpan; kalau dibaca ulang dari disk, katalog
-	# yang baru diunduh hilang dan --check berikutnya mengunduh 7 MB lagi.
+	# Pakai `saved` (bukan load_state() lagi) supaya sig + remoteHash hasil
+	# all_bundles() ikut tersimpan.
 	saved.update({"version": ver, "appliedAt": int(time.time()),
 	              "scanned": sorted(done), "names": names})
 	save_state(saved)

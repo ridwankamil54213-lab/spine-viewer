@@ -323,13 +323,12 @@ def check() -> dict:
 	meta = fetch_latest_catalog_meta()
 	state = load_state()
 
-	# Sudah punya catalog ini? Pakai ulang, jangan unduh 25 MB lagi.
+	# Catalog selalu diunduh live (tanpa reuse berkas lama).
 	local = os.path.join(CATALOG_DIR, meta["catalog"] + ".json")
-	if not os.path.exists(local):
-		_log(f"mengunduh catalog {meta['catalog']}…")
-		raw = http_get(meta["url"])
-		with open(local, "wb") as f:
-			f.write(raw)
+	_log(f"mengunduh catalog {meta['catalog']}…")
+	raw = http_get(meta["url"])
+	with open(local, "wb") as f:
+		f.write(raw)
 	urls = bundle_urls(local)  # nama berkas -> relpath
 	models, model_files = model_bundles(urls)
 	installed = installed_models()

@@ -129,10 +129,7 @@ def parse_manifest():
 
 
 def fetch_trees(saved):
-	"""{'spines': [path], 'live2dcubism': [path]} (di-cache di state)."""
-	trees = saved.get("trees")
-	if trees:
-		return trees
+	"""{'spines': [path], 'live2dcubism': [path]}, selalu live dari GitHub."""
 	trees = {}
 	for sub in ("spines", "live2dcubism"):
 		t = json.loads(http_get(f"{TREES}{sub}?recursive=1"))

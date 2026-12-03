@@ -117,17 +117,10 @@ def fetch_data(offline=False):
         signals["cdnSha"] = load_state().get("cdnSha")
         signals["dataCommit"] = load_state().get("dataCommit")
     else:
-        try:
-            signals["cdnSha"] = hashlib.sha1(
-                http_get(CDN_MANIFEST, tries=2, timeout=90)).hexdigest()[:12]
-        except Exception as e:  # noqa: BLE001
-            _log(f"  CDN manifest tak terbaca ({str(e)[:50]}), pakai cache")
-            signals["cdnSha"] = load_state().get("cdnSha")
-        try:
-            c = json.loads(http_get(DATA_COMMIT_API, tries=2, timeout=60))[0]
-            signals["dataCommit"] = c["sha"][:12]
-        except Exception:  # noqa: BLE001
-            signals["dataCommit"] = load_state().get("dataCommit")
+        signals["cdnSha"] = hashlib.sha1(
+            http_get(CDN_MANIFEST, tries=2, timeout=90)).hexdigest()[:12]
+        c = json.loads(http_get(DATA_COMMIT_API, tries=2, timeout=60))[0]
+        signals["dataCommit"] = c["sha"][:12]
     return out, signals
 
 
@@ -221,6 +214,17 @@ def fetch_asset(url_rel):
                     tries=2, timeout=120)
 
 
+def remote_size(rel):
+    """Content-Length live dari R2 (HEAD); -1 kalau gagal -> unduh ulang."""
+    url = R2 + "/" + urllib.parse.quote(rel, safe="/")
+    try:
+        req = urllib.request.Request(url, method="HEAD", headers={"User-Agent": UA})
+        with urllib.request.urlopen(req, timeout=30) as r:
+            return int(r.headers.get("Content-Length") or -1)
+    except Exception:  # noqa: BLE001
+        return -1
+
+
 def asset_cache_path(rel):
     return os.path.join(CACHE, "assets", rel.replace("/", "_"))
 
@@ -233,8 +237,8 @@ def prefetch(rels, workers=WORKERS):
 
     def one(rel):
         p = asset_cache_path(rel)
-        if os.path.exists(p) and os.path.getsize(p) > 0:
-            return "skip"
+        if os.path.exists(p) and os.path.getsize(p) == remote_size(rel):
+            return "skip"  # ukuran cocok dengan R2 live
         try:
             raw = fetch_asset(rel)
         except Exception:  # noqa: BLE001

@@ -64,10 +64,17 @@ def http(url, dest=None, timeout=120):
 
 
 def main():
-    wanted = sys.argv[1:] or PREFIXES
+    args = sys.argv[1:]
+    # --exact: argumen dianggap nama bundle utuh, bukan prefix. Dipakai pembaru
+    # (tools/peachhan/update.py) supaya "herospine/93" tidak ikut menarik
+    # "herospine/930".
+    exact = "--exact" in args
+    args = [a for a in args if a != "--exact"]
+    wanted = args or PREFIXES
     ver = json.loads(http(BASE + "/version.json"))
     meta = ver.get("assetBundleMetadatas", {})
-    keys = [k for k in meta if any(k.startswith(p) for p in wanted)]
+    keys = [k for k in meta if k in wanted] if exact else \
+        [k for k in meta if any(k.startswith(p) for p in wanted)]
     print(f"version {ver.get('version')}: {len(keys)} bundle cocok {wanted}")
     os.makedirs(OUT, exist_ok=True)
     os.makedirs(CACHE, exist_ok=True)
@@ -99,6 +106,13 @@ def main():
                     d.image.save(os.path.join(folder, d.m_Name + ".png"))
                     n += 1
             except Exception:
+                pass
+        # Sebagian bundle herospine/ memang bukan Spine (Mesh/MonoBehaviour saja):
+        # jangan tinggalkan folder kosong yang bikin scanner dan updater bingung.
+        if n == 0:
+            try:
+                os.rmdir(folder)
+            except OSError:
                 pass
         return (key, n, None)
 
