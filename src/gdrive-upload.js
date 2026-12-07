@@ -105,6 +105,7 @@ const STATIC_ROOTS = {
 	dragontravelers: { assets: ["dragontravelers"] },
 	projectqt: { assets: ["projectqt"] },
 	sexdriveisekai: { assets: ["sexdriveisekai"] },
+	starlust: { assets: ["starlust"] },
 	"mad-drama": { assets: ["mad-drama"] },
 	muvluv: { assets: ["muvluv"] },
 	epic7: {
