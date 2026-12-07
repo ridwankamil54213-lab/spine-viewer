@@ -4751,10 +4751,7 @@ const UPDATERS = {
 	dragontravelers: {
 		script: path.join(ROOT, "tools", "extract-dragontravelers.py"),
 		py: "/srv/venv-spine/bin/python",
-		// Pulls the game's res_update tree + APK split from redroid, then
-		// re-extracts. No --check either; the button runs --pull directly.
-		noCheck: true,
-		applyArgs: ["--pull"],
+		rescan: true,
 	},
 	// Chaos Zero Nightmare kini memakai aset game-side di assets/chaoszero/
 	// (lihat GAME_ROOTS). Pembaru pustaka komunitas czn-rigs + czn-cutins-cg
