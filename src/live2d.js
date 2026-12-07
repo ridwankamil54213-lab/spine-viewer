@@ -3,7 +3,7 @@
 // DotAbyss ships Cubism 4 models (.moc3 + textures) with no .model3.json, so
 // the viewer receives a folder of loose files and has to work out the texture
 // order itself — see orderTextures() below.
-import { Live2DModel } from "pixi-live2d-display/cubism4";
+import { Live2DModel } from "pixi-live2d-display";
 import { Ticker } from "pixi.js";
 
 // The plugin drives model updates from a ticker it looks up globally.
@@ -12,11 +12,11 @@ if (typeof window !== "undefined") {
 	window.PIXI.Ticker = Ticker;
 }
 
-/** True when a model folder looks like a Cubism model. */
+/** True when a model folder looks like a Cubism model (Cubism 2 or 4). */
 export function isLive2D(model) {
 	if (model?.format === "live2d") return true;
 	const f = String(model?.skeletonFile || "").toLowerCase();
-	return f.endsWith(".moc3") || f.endsWith(".model3.json");
+	return f.endsWith(".moc3") || f.endsWith(".model3.json") || f.endsWith(".model.json") || f === "model.json" || /^moc\..+\.json$/.test(f);
 }
 
 /**
@@ -80,91 +80,105 @@ function orderTextures(coreModel, textureUrls) {
  */
 export async function loadLive2D({ base, mocFile, textureFiles, motionFiles, expressionFiles, physicsFile, onProgress }) {
 	const mocUrl = base + encodeURIComponent(mocFile);
-
-	// The game never ships a .model3.json, so build the settings ourselves.
-	// `url` is required by the plugin for resolving relative texture paths.
-	const settings = {
-		url: base + "model3.json",
-		Version: 3,
-		FileReferences: {
-			Moc: mocUrl,
-			Textures: textureFiles.map((t) => base + encodeURIComponent(t)),
-		},
-		// Declaring the EyeBlink group is what makes the plugin create its
-		// auto-blink manager (idle blinking + occasional double-blink). The ids
-		// are the Cubism standard; a model without them simply ignores the setter.
-		Groups: [{ Name: "EyeBlink", Ids: ["ParamEyeLOpen", "ParamEyeROpen"] }],
-		HitAreas: [],
-	};
-
-	// Physics (hair/clothes sway) is only loaded when the settings point at a
-	// file; the plugin then evaluates it every frame. Without this the model
-	// looks like a stiff poster even though a physics3.json ships next to it.
-	if (physicsFile) {
-		settings.FileReferences.Physics = base + encodeURIComponent(physicsFile);
-	}
-
-	// Register the expression set. Cubism only creates its ExpressionManager
-	// when Expressions are declared up front, so without this the Skin dropdown
-	// can never drive anything. Files sit in expressions/<name>.exp3.json.
-	if (expressionFiles && expressionFiles.length) {
-		settings.FileReferences.Expressions = expressionFiles.map((n) => ({
-			Name: n,
-			File: base + "expressions/" + encodeURIComponent(n) + ".exp3.json",
-		}));
-	}
-
-	// The shipped build has no .motion3.json either; we synthesise them from
-	// the Unity fade-assets. Registering them under Motions makes them
-	// playable through the standard Cubism motion manager.
-	if (motionFiles && motionFiles.length) {
-		settings.FileReferences.Motions = {
-			idle: motionFiles.map((f, i) => ({
-				File: base + "motions/" + encodeURIComponent(f),
-				// Motion3 has no "Weight"; Fade times keep blends smooth.
-				FadeInTime: 0.5,
-				FadeOutTime: 0.5,
-			})),
-		};
-	}
+	const isModelJson = /\.json$/i.test(String(mocFile || ""));
 
 	let model;
-	try {
-		model = await Live2DModel.from(settings, {
-			autoInteract: false,
-			autoHitTest: false,
-			autoFocus: false,
-		});
-	} catch (err) {
-		throw new Error(`Gagal memuat model Live2D: ${err?.message || err}`);
-	}
+	if (isModelJson) {
+		// Cubism 2 (atau Cubism 4 dengan model.json lengkap): muat langsung dari URL JSON.
+		try {
+			model = await Live2DModel.from(mocUrl, {
+				autoInteract: false,
+				autoHitTest: false,
+				autoFocus: false,
+			});
+		} catch (err) {
+			throw new Error(`Gagal memuat model Live2D: ${err?.message || err}`);
+		}
+	} else {
+		// The game never ships a .model3.json, so build the settings ourselves.
+		// `url` is required by the plugin for resolving relative texture paths.
+		const settings = {
+			url: base + "model3.json",
+			Version: 3,
+			FileReferences: {
+				Moc: mocUrl,
+				Textures: textureFiles.map((t) => base + encodeURIComponent(t)),
+			},
+			// Declaring the EyeBlink group is what makes the plugin create its
+			// auto-blink manager (idle blinking + occasional double-blink). The ids
+			// are the Cubism standard; a model without them simply ignores the setter.
+			Groups: [{ Name: "EyeBlink", Ids: ["ParamEyeLOpen", "ParamEyeROpen"] }],
+			HitAreas: [],
+		};
 
-	// Re-order textures to match what the moc3 indexes, then reload if it
-	// differs from our first guess.
-	const core = model.internalModel?.coreModel;
-	if (core && textureFiles.length > 1) {
-		const urls = textureFiles.map((t) => base + encodeURIComponent(t));
-		const ordered = orderTextures(core, urls);
-		const same = ordered.length === urls.length && ordered.every((u, i) => u === urls[i]);
-		if (!same) {
-			try {
-				await model.internalModel?.textureManager?.release?.();
-			} catch {
-				/* best effort */
-			}
-			model.destroy?.();
-			settings.FileReferences.Textures = ordered;
+		// Physics (hair/clothes sway) is only loaded when the settings point at a
+		// file; the plugin then evaluates it every frame. Without this the model
+		// looks like a stiff poster even though a physics3.json ships next to it.
+		if (physicsFile) {
+			settings.FileReferences.Physics = base + encodeURIComponent(physicsFile);
+		}
+
+		// Register the expression set. Cubism only creates its ExpressionManager
+		// when Expressions are declared up front, so without this the Skin dropdown
+		// can never drive anything. Files sit in expressions/<name>.exp3.json.
+		if (expressionFiles && expressionFiles.length) {
+			settings.FileReferences.Expressions = expressionFiles.map((n) => ({
+				Name: n,
+				File: base + "expressions/" + encodeURIComponent(n) + ".exp3.json",
+			}));
+		}
+
+		// The shipped build has no .motion3.json either; we synthesise them from
+		// the Unity fade-assets. Registering them under Motions makes them
+		// playable through the standard Cubism motion manager.
+		if (motionFiles && motionFiles.length) {
+			settings.FileReferences.Motions = {
+				idle: motionFiles.map((f, i) => ({
+					File: base + "motions/" + encodeURIComponent(f),
+					// Motion3 has no "Weight"; Fade times keep blends smooth.
+					FadeInTime: 0.5,
+					FadeOutTime: 0.5,
+				})),
+			};
+		}
+
+		try {
 			model = await Live2DModel.from(settings, {
 				autoInteract: false,
 				autoHitTest: false,
 				autoFocus: false,
 			});
+		} catch (err) {
+			throw new Error(`Gagal memuat model Live2D: ${err?.message || err}`);
 		}
-	}
 
-	// Parts default to opacity 0 because the game drives visibility through
-	// AnimationClips we do not reconstruct. Force them visible for a static view.
-	forcePartsVisible(model);
+		// Re-order textures to match what the moc3 indexes, then reload if it
+		// differs from our first guess.
+		const core = model.internalModel?.coreModel;
+		if (core && textureFiles.length > 1) {
+			const urls = textureFiles.map((t) => base + encodeURIComponent(t));
+			const ordered = orderTextures(core, urls);
+			const same = ordered.length === urls.length && ordered.every((u, i) => u === urls[i]);
+			if (!same) {
+				try {
+					await model.internalModel?.textureManager?.release?.();
+				} catch {
+					/* best effort */
+				}
+				model.destroy?.();
+				settings.FileReferences.Textures = ordered;
+				model = await Live2DModel.from(settings, {
+					autoInteract: false,
+					autoHitTest: false,
+					autoFocus: false,
+				});
+			}
+		}
+
+		// Parts default to opacity 0 because the game drives visibility through
+		// AnimationClips we do not reconstruct. Force them visible for a static view.
+		forcePartsVisible(model);
+	}
 
 	// InternalModel.destroy() (pixi-live2d-display) is NOT idempotent — it calls
 	// this.motionManager.destroy() and only THEN nulls motionManager, so a
@@ -220,8 +234,16 @@ export function playLive2DMotion(model, name) {
 	// `file`/`fileName` fallbacks for other builds. Match the basename's stem
 	// so "idle" hits idle.motion3.json but NOT idle2.motion3.json.
 	const stemOf = (d) => String(d?.File || d?.file || d?.fileName || d?.name || "")
-		.split("/").pop().replace(/\.motion3\.json$/i, "");
+		.split("/").pop().replace(/\.(motion3\.json|mtn)$/i, "");
 	const groups = mm.definitions || {};
+	if (Array.isArray(groups[name]) && groups[name].length) {
+		try {
+			mm.startMotion(name, 0, 3);
+			return true;
+		} catch {
+			/* fall through */
+		}
+	}
 	for (const g of Object.keys(groups)) {
 		const list = groups[g] || [];
 		const idx = list.findIndex((d) => stemOf(d) === name);

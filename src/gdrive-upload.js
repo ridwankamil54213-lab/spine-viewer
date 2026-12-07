@@ -118,6 +118,7 @@ const STATIC_ROOTS = {
 	},
 	talesofangels: { assets: ["talesofangels"] },
 	hazereverb: { assets: ["hazereverb"] },
+	destinychild: { assets: ["destinychild"] },
 };
 
 function staticRoots(game) {

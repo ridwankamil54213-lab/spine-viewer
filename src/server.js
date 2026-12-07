@@ -401,6 +401,8 @@ const GAME_ROOTS = [
 	// Spine 2.1 game ini sengaja tidak diambil: runtime kita cuma menangani
 	// 2.1 JSON, sedangkan bundle GFL berbentuk binary 2.1 terenkripsi.
 	{ match: "gfl-live2d", key: "gfl-live2d", label: "Girls' Frontline — Live2D" },
+	// Destiny Child — Live2D Cubism 2 (2.516 model Uncensored KR + Global) dari live2d-dcg.github.io.
+	{ match: "destinychild", key: "destinychild", label: "Destiny Child — Live2D" },
 	// 猫语：邂逅晨雾 (Morning Mist) — 5 scene Live2D Cubism 4 dari arsip
 	// violet-wdream/GamesArchive, cocok dengan youdianse.com/game/detail/360.
 	{ match: "morningmist", key: "morningmist", label: "猫语：邂逅晨雾 — Live2D" },
@@ -1836,6 +1838,57 @@ function scanModels() {
 				bones: null,
 				slots: null,
 			});
+		}
+
+		// Live2D Cubism 2: MOC.<id>.json atau model.json (tanpa .moc3 / .atlas).
+		const l2d2Json = !moc3.length && !atlas.length
+			? files.find((f) => /^moc\..+\.json$/i.test(f) || /\.model\.json$/i.test(f) || f.toLowerCase() === "model.json")
+			: null;
+		if (l2d2Json) {
+			let cfg = null;
+			try {
+				cfg = JSON.parse(fs.readFileSync(path.join(dir, l2d2Json), "utf8"));
+			} catch {
+				cfg = null;
+			}
+			if (cfg && typeof cfg.model === "string" && Array.isArray(cfg.textures) && cfg.textures.length) {
+				const motions = cfg.motions && typeof cfg.motions === "object"
+					? Object.keys(cfg.motions).sort()
+					: [];
+				const expressions = Array.isArray(cfg.expressions)
+					? cfg.expressions.map((e) => e?.name || e?.Name).filter(Boolean).sort()
+					: [];
+				const rel = path.relative(ASSETS, dir).split(path.sep).join("/");
+				const id = rel.replace(/[^\w.\-/]+/g, "-");
+				const inner =
+					rootRel && (rel === rootRel || rel.startsWith(rootRel + "/"))
+						? rel.slice(rootRel.length).replace(/^\//, "")
+						: rel;
+				const parts = inner ? inner.split("/").filter(Boolean) : [path.basename(dir)];
+				const title = (s) => s.replace(/[-_]+/g, " ").replace(/\b\w/g, (c) => c.toUpperCase());
+				const { game, gameLabel } = resolveGame(rootRel, id);
+				models.push({
+					id,
+					game,
+					gameLabel,
+					format: "live2d",
+					subgroup: parts.slice(0, -1).join(" › "),
+					name: parts.map(title).join(" › "),
+					group: rel.split("/").slice(0, -1).join(" / ") || "",
+					skeletonFile: l2d2Json,
+					textureFiles: cfg.textures,
+					motionFiles: [],
+					files: files.sort(),
+					bytes: dirBytes(dir),
+					animations: motions.length ? motions : ["idle"],
+					expressions,
+					skins: expressions.length ? ["(diam)", ...expressions] : [],
+					spine: null,
+					runtime: "cubism2",
+					bones: null,
+					slots: null,
+				});
+			}
 		}
 
 		// --- Model 3D (glTF/GLB) -------------------------------------------
@@ -4256,6 +4309,7 @@ function attachCharacters(models) {
 		{ game: "stellasora-l2d", names: "stellasora-l2d-names.json", family: "stellasora-l2d-family.json" },
 		{ game: "stellasora-3d", names: "stellasora-3d-names.json", family: "stellasora-3d-family.json" },
 		{ game: "gfl-live2d", names: "gfl-live2d-names.json", family: "gfl-live2d-family.json" },
+		{ game: "destinychild", names: "destinychild-names.json", family: "destinychild-family.json" },
 		{ game: "morningmist", names: "morningmist-names.json", family: "morningmist-family.json" },
 		// Cat Shinobi punya loader nama sendiri (kuncinya id lengkap, bukan
 		// leaf folder), jadi di sini cuma family/varian yang dilekatkan.
@@ -4824,6 +4878,13 @@ const UPDATERS = {
 	"hazereverb": {
 		script: path.join(ROOT, "tools", "hazereverb", "update.py"),
 		py: "/srv/venv-spine/bin/python",
+		rescan: true,
+	},
+	// Destiny Child (Live2D Cubism 2): 2.516 model dari live2d-dcg.github.io
+	// (Uncensored KR + fallback Global) + nama karakter & family varian.
+	"destinychild": {
+		script: path.join(ROOT, "tools", "destinychild", "update.py"),
+		py: "python3",
 		rescan: true,
 	},
 };
