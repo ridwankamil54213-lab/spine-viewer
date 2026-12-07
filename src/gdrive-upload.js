@@ -103,6 +103,8 @@ const STATIC_ROOTS = {
 	eroera: { assets: ["eroera"], thumbs: ["eroera"] },
 	mercenary: { assets: ["mercenary"] },
 	dragontravelers: { assets: ["dragontravelers"] },
+	projectqt: { assets: ["projectqt"] },
+	sexdriveisekai: { assets: ["sexdriveisekai"] },
 	"mad-drama": { assets: ["mad-drama"] },
 	muvluv: { assets: ["muvluv"] },
 	epic7: {

@@ -1191,6 +1191,7 @@ const GAME_ROOTS = [
 	// 3.6.52 binary, which the viewer cannot read — tools/apexgirls/
 	// converts them to Spine 3.8 JSON (--atlas keeps the 3.6 mesh UVs).
 	{ match: "apexgirls", key: "apexgirls", label: "Apex Girls (热战少女)", spineRuntime: "3.8" },
+	{ match: "sexdriveisekai", key: "sexdriveisekai", label: "Sex Drive Isekai", spineRuntime: "3.8", pmaDefault: false },
 	// Bundled sample models. They live directly under assets/ and are not from
 	// any game — grouping them keeps "Lainnya" from meaning "demo".
 	{ match: "spineboy", key: "demo", label: "Demo" },
@@ -4750,6 +4751,16 @@ const UPDATERS = {
 	},
 	dragontravelers: {
 		script: path.join(ROOT, "tools", "extract-dragontravelers.py"),
+		py: "/srv/venv-spine/bin/python",
+		rescan: true,
+	},
+	projectqt: {
+		script: path.join(ROOT, "tools", "projectqt", "update.py"),
+		py: "/srv/venv-spine/bin/python",
+		rescan: true,
+	},
+	sexdriveisekai: {
+		script: path.join(ROOT, "tools", "sexdriveisekai", "update.py"),
 		py: "/srv/venv-spine/bin/python",
 		rescan: true,
 	},

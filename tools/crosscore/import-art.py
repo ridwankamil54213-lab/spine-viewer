@@ -42,7 +42,7 @@ NAMES = CROSS / "_names.json"
 MANIFEST = THUMBS / "_manifest.json"
 STATE = VIEW / "data" / "crosscore-art-state.json"
 
-SITE = "https://arthub.skin"
+SITE = "https://talors1225.github.io/arthub-viewer-web"
 CATALOG_URL = SITE + "/crosscore/crosscore_chars.json"
 CONFIG_URL = SITE + "/arthub-cos-config.js"
 THUMB_INDEX = SITE + "/thumbs/index.json"
@@ -90,7 +90,7 @@ def catalog() -> dict:
     raw, _ = get(CATALOG_URL, tries=3)
     data = json.loads(raw)
     cfg_js = get(CONFIG_URL, tries=3)[0].decode("utf-8", "replace")
-    cfg = json.loads(cfg_js[cfg_js.index("{"):cfg_js.rindex("}") + 1])
+    cfg, _ = json.JSONDecoder().raw_decode(cfg_js, cfg_js.index("{"))
     root = (cfg.get("crosscoreAssetsRoot") or ASSET_ROOT).rstrip("/")
     overrides = {k: v for k, v in (cfg.get("assetOverrides") or {}).items()
                  if k.startswith("/crosscore/")}
