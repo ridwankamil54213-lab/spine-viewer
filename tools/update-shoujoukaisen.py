@@ -35,7 +35,8 @@ import time
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 
-VERSION_URL = "http://sgversion.menaapp.net/version.php?p=android&g=sh&v=0.820.1"
+VERSION_URL_TMPL = "http://sgversion.menaapp.net/version.php?p=android&g=sh&v=0.{minor}.1"
+BASE_MINOR = 821
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
 
 STATE_DIR = "/srv/spine-assets/shoujoukaisen"
@@ -90,18 +91,33 @@ def http_get(url: str, timeout: int = 60, retries: int = 0, backoff: float = 4.0
 
 
 def fetch_update_info() -> dict:
-    """Tanya server versi terbaru + URL berkas (dan mirror-nya)."""
-    raw = http_get(VERSION_URL, timeout=30).decode("utf-8", "replace")
-    obj = json.loads(raw)
-    data = obj.get("data", {}) or {}
-    base = (data.get("url") or "").rstrip("/")
-    if not base:
+    """Tanya server versi terbaru + URL berkas (probe minor terbaru yang punya data.url)."""
+    start = BASE_MINOR
+    try:
+        m = re.match(r"0\.(\d+)\.", str(json.load(open(STATE_FILE)).get("version", "")))
+        if m:
+            start = max(start, int(m.group(1)))
+    except Exception:
+        pass
+
+    best = None
+    for minor in range(start, start + 20):
+        raw = http_get(VERSION_URL_TMPL.format(minor=minor), timeout=30).decode("utf-8", "replace")
+        obj = json.loads(raw)
+        data = obj.get("data", {}) or {}
+        base = (data.get("url") or "").rstrip("/")
+        if not base:
+            if best is not None:
+                break
+            continue
+        best = {
+            "version": obj.get("v") or obj.get("tipsV") or "",
+            "base": base,
+            "mirror": (data.get("burl") or "").rstrip("/"),
+        }
+    if not best:
         raise RuntimeError("server tidak mengembalikan data.url")
-    return {
-        "version": obj.get("v") or obj.get("tipsV") or "",
-        "base": base,
-        "mirror": (data.get("burl") or "").rstrip("/"),
-    }
+    return best
 
 
 def manifest_path(info) -> str:
