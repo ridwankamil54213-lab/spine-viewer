@@ -8672,6 +8672,8 @@ const UPDATABLE = {
 	projectqt: "/api/update/projectqt",
 	sexdriveisekai: "/api/update/sexdriveisekai",
 	starlust: "/api/update/starlust",
+	talesofangels: "/api/update/talesofangels",
+	hazereverb: "/api/update/hazereverb",
 };
 
 /** Berapa berkas/model baru menurut laporan pemeriksa tiap game. */
@@ -9503,7 +9505,7 @@ async function applyUpdate() {
 			const added = res.new_ids || res.new_models || [];
 			if (added.length) {
 				// Prefix harus sama dengan id model di library (“<game>/<folder>”).
-				const NEW_PREFIX = { shoujoukaisen: "shoujoukaisen", "mitao-utopia": "mitao-utopia", crosscore: "crosscore", catshinobi: "catshinobi", bd2: "bd2", ivntight: "ivntight", arknights: "arknights", zonenova: "zonenova", stellasora: "stellasora", "stellasora-l2d": "stellasora-l2d", "stellasora-3d": "stellasora-3d", lostsword: "lostsword", dragontravelers: "dragontravelers", nikke: "nikke", alliancesages: "alliancesages", mcs18: "mcs18", pokerfate: "pokerfate", eroera: "eroera", mercenary: "mercenary", projectqt: "projectqt", sexdriveisekai: "sexdriveisekai", starlust: "starlust" };
+				const NEW_PREFIX = { shoujoukaisen: "shoujoukaisen", "mitao-utopia": "mitao-utopia", crosscore: "crosscore", catshinobi: "catshinobi", bd2: "bd2", ivntight: "ivntight", arknights: "arknights", zonenova: "zonenova", stellasora: "stellasora", "stellasora-l2d": "stellasora-l2d", "stellasora-3d": "stellasora-3d", lostsword: "lostsword", dragontravelers: "dragontravelers", nikke: "nikke", alliancesages: "alliancesages", mcs18: "mcs18", pokerfate: "pokerfate", eroera: "eroera", mercenary: "mercenary", projectqt: "projectqt", sexdriveisekai: "sexdriveisekai", starlust: "starlust", talesofangels: "talesofangels", hazereverb: "hazereverb" };
 				const prefix = NEW_PREFIX[updaterGame] || "arkrecode";
 				// new_ids sudah lengkap ("bd2/Alec/..." atau "bd2-char/..."),
 				// jadi jangan ditambahi prefix lagi.

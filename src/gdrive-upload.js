@@ -116,6 +116,8 @@ const STATIC_ROOTS = {
 		assets: ["chaoszero", "czn-cards"],
 		thumbs: ["chaoszero", "czn-ui"],
 	},
+	talesofangels: { assets: ["talesofangels"] },
+	hazereverb: { assets: ["hazereverb"] },
 };
 
 function staticRoots(game) {

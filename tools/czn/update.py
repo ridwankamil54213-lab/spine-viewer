@@ -1,301 +1,643 @@
 #!/usr/bin/env python3
-"""Satu pembaru untuk metadata Chaos Zero Nightmare (game `chaoszero`).
+"""Live updater Chaos Zero Nightmare (`chaoszero`).
 
-Model Spinenya ADA di assets/chaoszero/ (aset game-side, dipulihkan dari
-GDrive) dan TIDAK diunduh updater ini. Yang disegarkan cuma metadata wiki:
-ikon filter, kartu skill, potret/thumbnail, dan _manifest.json yang
-memetakan tiap model chaoszero ke potret karakternya.
+Sumber LIVE (tanpa wiki e7bot AES / tanpa Chromium):
+  1. Model Spine + thumb rig: https://bennosleep.github.io/czn-animation-viewer/index.json
+     - rigs/<slug>/skeleton.json (auto-gunzip jika 1f 8b) + skeleton.atlas + halaman tekstur (.webp/.png)
+     - portrait_<x> -> assets/chaoszero/face/portrait/<x>/
+     - model_<x>    -> assets/chaoszero/model/<x>/
+     - lainnya      -> assets/chaoszero/<kind>/<slug>/
+     - Folder disk-only (mis. *_collapse, *_skill_x) tidak pernah dihapus.
+  2. Data karakter, kartu, thumbnail: https://czndecksmeta.com/ (scrape URL
+     content-hashed `combatants.<hash>.json` + `cards.<hash>.json` di
+     https://cdn.czndecksmeta.com/catalog/v2/en/)
+     - _names.json di assets/chaoszero/_names.json (merge dengan entri lama)
+     - Kartu skill di assets/czn-cards/<charId>/<sctName>.webp + index.json
+     - Thumbnail karakter di public/thumbs/chaoszero/<charId>.png + _manifest.json
 
-PENTING: tools/czn/refresh.py TIDAK boleh dijalankan sebagai skrip di sini.
-Skrip itu mengunduh rig komunitas ke assets/czn-rigs/ (pustaka lama yang
-sudah diarsipkan atas permintaan user). refresh.py hanya dipakai sebagai
-modul oleh build-thumb-manifest.py untuk fungsi wiki_roster().
-
-Sumber yang dipantau:
-  GitHub  BenNoSleep/czn-animation-viewer  index.json + commit main (versi)
-  wiki    /api/czn/characters/list        roster (terenkripsi AES)
-  wiki    /api/czn/cards/list             kartu skill (terenkripsi AES)
-
-Kontrak server (lihat runUpdater di src/server.js):
-  --check : cepat, TANPA mengunduh aset. Bandingkan tanda tangan sumber +
-            himpunan id terhadap data/chaoszero-update-state.json. Cetak JSON
-            ke stdout, progres ke stderr.
-  --apply : jalankan berurutan fetch-icons.py, refresh-cards.py,
-            capture-thumbs.cjs, normalize-thumbs.py, build-thumb-manifest.py,
-            lalu simpan state baru.
-
-State disimpan di data/chaoszero-update-state.json (data/*-state.json
-diabaikan git). State lama data/czn-update-state.json sengaja ditinggalkan
-karena masih memakai skema `rigs` milik pustaka komunitas. Kalau state belum
-ada, --check melakukan bootstrap: catat kondisi sekarang sebagai baseline
-supaya tidak langsung melapor "semua baru".
-
-Usage:
-    python3 tools/czn/update.py --check
-    python3 tools/czn/update.py --apply
+Pemakaian:
+  python3 tools/czn/update.py --check
+  python3 tools/czn/update.py --apply [--force] [--skip-publish] [--out DIR] [--limit N]
+  python3 tools/czn/update.py --self-check
 """
 from __future__ import annotations
 
 import argparse
-import base64
+import concurrent.futures
+import gzip
 import hashlib
 import json
 import os
-import subprocess
+import re
 import sys
 import time
 import urllib.error
+import urllib.parse
 import urllib.request
 from pathlib import Path
 
-from cryptography.hazmat.primitives import padding
-from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
-
 VIEW = Path(__file__).resolve().parents[2]
-HERE = VIEW / "tools" / "czn"
-STATE = VIEW / "data" / "chaoszero-update-state.json"
-WIKI = "https://wiki.e7bot.top"
-GH_RAW = "https://raw.githubusercontent.com/BenNoSleep/czn-animation-viewer/main/index.json"
-GH_COMMIT = "https://api.github.com/repos/BenNoSleep/czn-animation-viewer/commits/main"
-KEY = b"2egkWEkLvR9idARLvjqfJdWKfR24HJgY"
-HEADERS = {
-    "User-Agent": "spine-viewer-chaoszero-updater/1.0",
-    "Referer": WIKI + "/",
-    "Accept": "*/*",
+CHAOS_DIR = VIEW / "assets" / "chaoszero"
+CARDS_DIR = VIEW / "assets" / "czn-cards"
+THUMBS_DIR = VIEW / "public" / "thumbs" / "chaoszero"
+STATE_PATH = VIEW / "data" / "chaoszero-update-state.json"
+
+RIG_BASE = os.environ.get("CZN_RIG_BASE", "https://bennosleep.github.io/czn-animation-viewer").rstrip("/")
+RIG_INDEX_URL = f"{RIG_BASE}/index.json"
+META_SITE = os.environ.get("CZN_META_SITE", "https://czndecksmeta.com").rstrip("/")
+META_CDN = os.environ.get("CZN_META_CDN", "https://cdn.czndecksmeta.com").rstrip("/")
+UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36"
+
+RARITY_MAP = {"SSR": 5, "SR": 4, "R": 3, "N": 2}
+CARD_RARITY_MAP = {
+    "RARITY_COMMON": "common",
+    "RARITY_RARE": "rare",
+    "RARITY_UNIQUE": "unique",
+    "RARITY_LEGEND": "legend",
 }
-
-# Urutan penting: capture menulis <portraitId>.png + cards.json, normalize
-# menyamakan ukurannya, build-thumb-manifest mengganti nama jadi <charId>.png
-# dan membangun _manifest.json untuk SELURUH model chaoszero.
-STEPS = [
-    ("ikon filter", [sys.executable, str(HERE / "fetch-icons.py")]),
-    ("kartu skill", [sys.executable, str(HERE / "refresh-cards.py")]),
-    ("thumbnail dari wiki", ["node", str(HERE / "capture-thumbs.cjs")]),
-    ("normalisasi thumbnail", [sys.executable, str(HERE / "normalize-thumbs.py")]),
-    ("manifest thumbnail chaoszero", [sys.executable, str(HERE / "build-thumb-manifest.py")]),
-]
-# refresh-cards.py (i=1) adalah data utama; sisanya kosmetik dan boleh
-# dilewati kalau wiki/Chromium sedang rewel, tanpa menggagalkan apply.
-COSMETIC = {0, 2, 3, 4}
+PAGE_RE = re.compile(r"\.(png|webp|jpg|jpeg)$", re.I)
 
 
-def fetch(url: str, tries: int = 5) -> bytes:
-    last = None
-    for i in range(tries):
+def log(msg: str) -> None:
+    sys.stderr.write("[%s] %s\n" % (time.strftime("%H:%M:%S"), msg))
+    sys.stderr.flush()
+
+
+def quote_url(url: str) -> str:
+    p = urllib.parse.urlsplit(url)
+    return urllib.parse.urlunsplit((p.scheme, p.netloc, urllib.parse.quote(p.path, safe="/%"), p.query, ""))
+
+
+def http_get(url: str, timeout: int = 45, retries: int = 3) -> tuple[bytes, str]:
+    last_err = None
+    for attempt in range(retries):
         try:
-            req = urllib.request.Request(url, headers=HEADERS)
-            with urllib.request.urlopen(req, timeout=120) as r:
-                return r.read()
-        except urllib.error.HTTPError as e:
-            last = e
-            time.sleep(min(20, 2 * (2 ** i)) if e.code == 429 or e.code >= 500
-                       else 1.0 * (i + 1))
-        except Exception as e:  # noqa: BLE001
-            last = e
-            time.sleep(1.0 * (i + 1))
-    raise RuntimeError(f"gagal mengambil {url}: {last}")
+            req = urllib.request.Request(quote_url(url), headers={"User-Agent": UA})
+            with urllib.request.urlopen(req, timeout=timeout) as r:
+                return r.read(), (r.headers.get("ETag") or "")
+        except Exception as e:
+            last_err = e
+            if attempt + 1 < retries:
+                time.sleep(1.5 * (attempt + 1))
+    raise RuntimeError(f"gagal mengambil {url}: {last_err}")
 
 
-def decrypt(payload: str) -> str:
-    raw = base64.b64decode(payload)
-    dec = Cipher(algorithms.AES(KEY), modes.CBC(raw[:16])).decryptor()
-    out = dec.update(raw[16:]) + dec.finalize()
-    un = padding.PKCS7(128).unpadder()
-    return (un.update(out) + un.finalize()).decode("utf-8")
+def http_head_etag(url: str, timeout: int = 15) -> str:
+    try:
+        req = urllib.request.Request(quote_url(url), headers={"User-Agent": UA}, method="HEAD")
+        with urllib.request.urlopen(req, timeout=timeout) as r:
+            return r.headers.get("ETag") or ""
+    except Exception:
+        return ""
 
 
-def wiki_data(url: str) -> tuple[bytes, list]:
-    raw = fetch(WIKI + url)
-    body = json.loads(raw)
-    if body.get("encrypted"):
-        body = json.loads(decrypt(body["data"]))
-    data = body.get("data", body)
-    if not isinstance(data, list):
-        raise RuntimeError(f"bentuk daftar {url} tidak dikenal")
-    return raw, data
+def slug_to_rel(slug: str, kind: str = "") -> str:
+    if slug.startswith("portrait_"):
+        return f"face/portrait/{slug[len('portrait_'):]}"
+    if slug.startswith("model_"):
+        return f"model/{slug[len('model_'):]}"
+    k = re.sub(r"[^a-z0-9_-]+", "", (kind or "extra").lower()) or "extra"
+    return f"{k}/{slug}"
 
 
-def disk_counts() -> dict:
-    def n(p: Path, suffixes: tuple[str, ...], skip: str = "") -> int:
-        if not p.is_dir():
-            return 0
-        return sum(1 for f in p.rglob("*")
-                   if f.is_file() and f.name.lower().endswith(suffixes)
-                   and f.name != skip)
+def norm_ego(raw: str | None) -> str:
+    s = (raw or "").strip().lower()
+    if s.startswith("ego_"):
+        s = s[4:]
+    return s
 
-    chaos = VIEW / "assets" / "chaoszero"
-    models = n(chaos, (".json",), skip="_names.json")
+
+def norm_rarity(raw) -> int:
+    if isinstance(raw, int):
+        return raw
+    return RARITY_MAP.get(str(raw or "").upper(), 0)
+
+
+def atlas_pages(atlas_text: str) -> list[str]:
+    out = []
+    for line in atlas_text.splitlines():
+        s = line.strip()
+        if not s or line.startswith((" ", "\t")) or ":" in s:
+            continue
+        if PAGE_RE.search(s):
+            out.append(s)
+    return out
+
+
+def discover_czndecksmeta_urls() -> tuple[str, str]:
+    """Scrape https://czndecksmeta.com/ untuk URL combatants.<hash>.json & cards.<hash>.json."""
+    html_b, _ = http_get(f"{META_SITE}/", timeout=30)
+    html = html_b.decode("utf-8", "replace")
+    urls = sorted(set(re.findall(
+        r"https://cdn\.czndecksmeta\.com/catalog/v2/en/[a-zA-Z0-9._-]+\.json", html
+    )))
+    comb = next((u for u in urls if "/combatants." in u), "")
+    cards = next((u for u in urls if "/cards." in u), "")
+    if not comb or not cards:
+        raise RuntimeError("URL combatants/cards tidak ditemukan di HTML czndecksmeta.com")
+    return comb, cards
+
+
+def fetch_live_snapshot() -> dict:
+    idx_raw, _ = http_get(RIG_INDEX_URL, timeout=30)
+    idx = json.loads(idx_raw.decode("utf-8"))
+    rigs = idx.get("rigs") or []
+
+    comb_url, cards_url = discover_czndecksmeta_urls()
+    comb_raw, _ = http_get(comb_url, timeout=30)
+    cards_raw, _ = http_get(cards_url, timeout=45)
+    combatants = json.loads(comb_raw.decode("utf-8"))
+    cards = json.loads(cards_raw.decode("utf-8"))
+
+    comb_hash = comb_url.rsplit(".", 2)[-2]
+    cards_hash = cards_url.rsplit(".", 2)[-2]
+    rigs_sig = hashlib.sha256(idx_raw).hexdigest()[:12]
+    sig = hashlib.sha256(idx_raw + comb_raw + cards_raw).hexdigest()[:16]
+
     return {
-        "models": models,
-        # Cuma .webp: .webm adalah video duplikat untuk kartu yang sama,
-        # jadi jumlah berkas akan selalu lebih besar dari jumlah kartu.
-        "cards": n(VIEW / "assets" / "czn-cards", (".webp",)),
-        "thumbs": n(VIEW / "public" / "thumbs" / "chaoszero", (".png",)),
-        "icons": n(VIEW / "public" / "thumbs" / "czn-ui", (".webp", ".png")),
+        "sig": sig,
+        "rigs_sig": rigs_sig,
+        "comb_url": comb_url,
+        "cards_url": cards_url,
+        "comb_hash": comb_hash,
+        "cards_hash": cards_hash,
+        "rigs": rigs,
+        "combatants": combatants,
+        "cards": cards,
     }
 
 
 def load_state() -> dict:
     try:
-        return json.loads(STATE.read_text(encoding="utf-8"))
-    except Exception:  # noqa: BLE001
+        return json.loads(STATE_PATH.read_text(encoding="utf-8"))
+    except Exception:
         return {}
 
 
-def save_state(s: dict) -> None:
-    STATE.parent.mkdir(parents=True, exist_ok=True)
-    tmp = STATE.with_suffix(".tmp")
-    tmp.write_text(json.dumps(s, ensure_ascii=False, sort_keys=True, indent=1), encoding="utf-8")
-    os.replace(tmp, STATE)
+def save_state(state: dict) -> None:
+    STATE_PATH.parent.mkdir(parents=True, exist_ok=True)
+    tmp = STATE_PATH.with_suffix(".tmp")
+    tmp.write_text(json.dumps(state, ensure_ascii=False, sort_keys=True, indent=1), encoding="utf-8")
+    os.replace(tmp, STATE_PATH)
 
 
-def snapshot() -> dict:
-    """Ambil tanda tangan + himpunan id dari sumber (tanpa unduh aset)."""
-    gh_index = fetch(GH_RAW)
-    commit = json.loads(fetch(GH_COMMIT)).get("sha", "")
-    roster_raw, roster = wiki_data("/api/czn/characters/list?lang=en")
-    cards_raw, cards = wiki_data("/api/czn/cards/list?lang=en")
-
-    roster_ids = {str(c["id"]) for c in roster}
-    card_stems = {
-        f"{bc}/{str(c.get('sct_name') or '')}"
-        for c in cards
-        if (bc := str((c.get("base_combatant") or {}).get("id") or "")) in roster_ids
-        and c.get("sct_name")
-    }
-    sig = hashlib.sha256(gh_index + roster_raw + cards_raw).hexdigest()[:16]
-    counts = disk_counts()
-    return {
-        "sig": sig,
-        "commit": commit,
-        "roster": sorted(roster_ids),
-        "cards": sorted(card_stems),
-        "counts": counts,
-        "detail": {"roster": len(roster_ids), "cards": len(card_stems),
-                   "models": counts["models"]},
-    }
+def rig_on_disk(out_root: Path, rel: str) -> bool:
+    d = out_root / rel
+    if not d.is_dir():
+        return False
+    return any(f.is_file() and f.name.endswith(".json") and f.name != "_names.json" for f in d.iterdir())
 
 
-def version(s: dict) -> str:
-    d = s.get("detail", {})
-    thumbs = (s.get("counts") or {}).get("thumbs", 0)
-    return (f"{(s.get('commit') or '')[:8]} · {d.get('roster', 0)} karakter / "
-            f"{d.get('cards', 0)} kartu / {thumbs} thumbnail")
+def download_rig(rig: dict, out_root: Path, prev_etag: str) -> tuple[str, str, bool]:
+    """Unduh satu rig dari bennosleep. -> (slug, etag, downloaded)."""
+    slug = rig["slug"]
+    rel = slug_to_rel(slug, rig.get("kind") or "")
+    dest = out_root / rel
+    skel_url = f"{RIG_BASE}/rigs/{slug}/skeleton.json"
+
+    if prev_etag and rig_on_disk(out_root, rel):
+        live_etag = http_head_etag(skel_url)
+        if live_etag and live_etag == prev_etag:
+            return slug, prev_etag, False
+
+    skel_raw, etag = http_get(skel_url, timeout=60)
+    if skel_raw[:2] == b"\x1f\x8b":
+        skel_raw = gzip.decompress(skel_raw)
+    atlas_raw, _ = http_get(f"{RIG_BASE}/rigs/{slug}/skeleton.atlas", timeout=60)
+    atlas_txt = atlas_raw.decode("utf-8", "replace")
+
+    stem = dest.name
+    dest.mkdir(parents=True, exist_ok=True)
+    (dest / f"{stem}.json").write_bytes(skel_raw)
+    (dest / f"{stem}.atlas").write_bytes(atlas_raw)
+    for pg in atlas_pages(atlas_txt):
+        pg_data, _ = http_get(f"{RIG_BASE}/rigs/{slug}/{pg}", timeout=60)
+        (dest / os.path.basename(pg)).write_bytes(pg_data)
+    return slug, etag, True
 
 
-def check() -> dict:
-    snap = snapshot()
-    state = load_state()
-    if not state.get("sig"):
-        # Bootstrap: kondisi sekarang = baseline, jangan tawarkan unduh ulang.
-        save_state({**snap, "updated_at": int(time.time())})
-        return {"ok": True, "mode": "check", "changed": False, "new": 0,
-                "new_ids": [], "previous": (snap["commit"] or "")[:8],
-                "version": version(snap), "detail": snap["detail"],
-                "expected": snap["detail"]["cards"],
-                "have": snap["counts"]["cards"],
-                "bootstrap": True}
+def group_cards_by_combatant(combatants: list[dict], cards: list[dict]) -> dict[str, list[dict]]:
+    by_card_id = {c.get("cardId"): c for c in cards if c.get("cardId")}
+    by_char_id: dict[str, list[dict]] = {}
+    for c in cards:
+        cid_raw = str(c.get("cardId") or "")
+        m = re.match(r"^c_(\d+)_", cid_raw)
+        if m:
+            by_char_id.setdefault(m.group(1), []).append(c)
+        sct = str(c.get("sctName") or "")
+        m2 = re.search(r"_(\d{4,5})_", sct)
+        if m2 and (not m or m2.group(1) != m.group(1)):
+            by_char_id.setdefault(m2.group(1), []).append(c)
 
-    new_cards = sorted(set(snap["cards"]) - set(state.get("cards", [])))
-    new_chars = sorted(set(snap["roster"]) - set(state.get("roster", [])))
-    # Berkas hilang di disk juga berarti perlu dipulihkan.
-    drift = snap["counts"] != state.get("counts")
-    changed = (snap["sig"] != state.get("sig") or bool(new_cards)
-               or bool(new_chars) or drift)
-    new_ids = [f"czn-cards/{s}" for s in new_cards]
-    return {
-        "ok": True,
-        "mode": "check",
-        "version": version(snap),
-        "commit": snap["commit"],
-        "previous": (state.get("commit") or "")[:8],
-        "changed": changed,
-        "new": len(new_cards) + len(new_chars),
-        "new_ids": new_ids,
-        "expected": snap["detail"]["cards"],
-        "have": snap["counts"]["cards"],
-        "detail": {**snap["detail"], "new_cards": len(new_cards),
-                   "new_chars": len(new_chars), "disk": snap["counts"]},
-        "sources": {"github": snap["sig"], "wiki": "roster+cards"},
-    }
+    out: dict[str, list[dict]] = {}
+    for cb in combatants:
+        cid = str(cb.get("charId") or "").strip()
+        if not cid:
+            continue
+        seen = set()
+        clist = []
+        for card_id in list(cb.get("startCardIds") or []) + list(cb.get("sparkCardIds") or []):
+            c = by_card_id.get(card_id)
+            if c and card_id not in seen:
+                seen.add(card_id)
+                clist.append(c)
+        for c in by_char_id.get(cid) or []:
+            card_id = c.get("cardId") or c.get("sctName")
+            if card_id and card_id not in seen:
+                seen.add(card_id)
+                clist.append(c)
+        if clist:
+            out[cid] = clist
+    return out
 
 
-def apply_update() -> dict:
-    t0 = time.time()
-    before = disk_counts()
-    # Ambil gambaran sumber SEBELUM menjalankan tool (sesudahnya state baru).
+def card_belongs_to_other(filename: str, cid: str, valid_ids: set[str]) -> bool:
+    m = re.search(r"_(\d{4,5})_", filename)
+    return bool(m and m.group(1) != cid and m.group(1) in valid_ids)
+
+
+def sync_cards(combatants: list[dict], cards: list[dict], cards_dir: Path, workers: int) -> tuple[int, int]:
+    """Unduh gambar kartu baru + perbarui assets/czn-cards/index.json."""
+    cards_dir.mkdir(parents=True, exist_ok=True)
+    idx_path = cards_dir / "index.json"
     try:
-        pre = check()
-    except Exception:  # noqa: BLE001
-        pre = {}
-    snap_before = load_state()
+        existing = json.loads(idx_path.read_text(encoding="utf-8"))
+    except Exception:
+        existing = {}
 
-    for i, (label, cmd) in enumerate(STEPS):
-        print(f"[{i + 1}/{len(STEPS)}] {label} …", file=sys.stderr, flush=True)
+    grouped = group_cards_by_combatant(combatants, cards)
+    cb_map = {str(c.get("charId")): c for c in combatants if c.get("charId")}
+
+    jobs = []
+    for cid, clist in grouped.items():
+        for c in clist:
+            sct = (c.get("sctName") or "").strip()
+            if not sct or sct == "none":
+                continue
+            dest = cards_dir / cid / f"{sct}.webp"
+            if not (dest.is_file() and dest.stat().st_size > 100):
+                jobs.append((sct, dest))
+
+    def fetch_card_img(sct: str, dest: Path) -> bool:
+        dest.parent.mkdir(parents=True, exist_ok=True)
+        for suffix in ("@2x.webp", ".webp"):
+            try:
+                data, _ = http_get(f"{META_CDN}/thumbnails/{sct}{suffix}", timeout=30, retries=2)
+                if len(data) > 100:
+                    dest.write_bytes(data)
+                    return True
+            except Exception:
+                continue
+        return False
+
+    downloaded = 0
+    if jobs:
+        log(f"mengunduh {len(jobs)} gambar kartu baru dari czndecksmeta …")
+        with concurrent.futures.ThreadPoolExecutor(max_workers=workers) as pool:
+            for ok in pool.map(lambda j: fetch_card_img(*j), jobs):
+                if ok:
+                    downloaded += 1
+
+    # Merge index.json without destroying existing rich `descs`
+    valid_ids = set(cb_map.keys()) | set(existing.keys())
+    for cid, clist in grouped.items():
+        cb = cb_map.get(cid) or {}
+        ego = norm_ego(cb.get("egoType"))
+        prev_entry = existing.get(cid) or {}
+        prev_by_file = {x.get("file"): x for x in (prev_entry.get("cards") or []) if x.get("file")}
+        merged_cards = []
+        seen_files = set()
+        for c in clist:
+            sct = (c.get("sctName") or "").strip()
+            if not sct or sct == "none":
+                continue
+            fn = f"{sct}.webp"
+            if fn in seen_files:
+                continue
+            seen_files.add(fn)
+            if not (cards_dir / cid / fn).is_file():
+                continue
+            old = prev_by_file.get(fn) or {}
+            kind = sct.split("_", 1)[0] if "_" in sct else "card"
+            desc = c.get("description") or old.get("desc") or ""
+            merged_cards.append({
+                **old,
+                "file": fn,
+                "kind": old.get("kind") or kind,
+                "name": c.get("name") or old.get("name") or sct,
+                "cost": c.get("cost") if c.get("cost") is not None else old.get("cost", 0),
+                "rarity": CARD_RARITY_MAP.get(c.get("rarity") or "", old.get("rarity") or "common"),
+                "sort": c.get("sort") or old.get("sort") or "",
+                "ego": ego or old.get("ego") or "",
+                "desc": desc,
+                "video": (cards_dir / cid / f"{sct}.webm").is_file(),
+            })
+        # Keep local-only card files for this char, prune any cross-character leaks
+        for fn, old in prev_by_file.items():
+            if fn in seen_files:
+                continue
+            fp = cards_dir / cid / fn
+            if card_belongs_to_other(fn, cid, valid_ids):
+                try:
+                    fp.unlink(missing_ok=True)
+                except OSError:
+                    pass
+                continue
+            if fp.is_file():
+                merged_cards.append(old)
+        if merged_cards:
+            existing[cid] = {
+                "name": cb.get("name") or prev_entry.get("name") or cid,
+                "ego": ego or prev_entry.get("ego") or "",
+                "cards": merged_cards,
+            }
+
+    tmp = idx_path.with_suffix(".tmp")
+    tmp.write_text(json.dumps(existing, ensure_ascii=False, sort_keys=True, indent=1), encoding="utf-8")
+    os.replace(tmp, idx_path)
+    return len(grouped), downloaded
+
+
+def extract_char_id(rel: str, valid_ids: set[str]) -> str:
+    leaf = rel.split("/")[-1]
+    for tok in (leaf, leaf.split("_")[0]):
+        if tok in valid_ids:
+            return tok
+    m = re.search(r"(\d{4,7})", leaf)
+    if m and m.group(1) in valid_ids:
+        return m.group(1)
+    return ""
+
+
+def sync_names_and_thumbs(
+    rigs: list[dict],
+    combatants: list[dict],
+    out_root: Path,
+    thumbs_dir: Path,
+    workers: int,
+) -> tuple[int, int]:
+    """Perbarui assets/chaoszero/_names.json + public/thumbs/chaoszero/*.png + _manifest.json."""
+    names_path = out_root / "_names.json"
+    try:
+        names = json.loads(names_path.read_text(encoding="utf-8"))
+    except Exception:
+        names = {}
+
+    cb_map = {str(c.get("charId")): c for c in combatants if c.get("charId")}
+    valid_ids = set(cb_map.keys())
+    rig_by_rel = {slug_to_rel(r["slug"], r.get("kind") or ""): r for r in rigs}
+
+    # Walk all model folders currently on disk (including disk-only + newly downloaded)
+    rels = []
+    if out_root.is_dir():
+        for root, _, files in os.walk(out_root):
+            if any(f.endswith(".json") and f != "_names.json" for f in files):
+                rels.append(os.path.relpath(root, out_root).replace("\\", "/"))
+
+    thumb_sources: dict[str, str] = {}
+    for r in rigs:
+        th = (r.get("thumb") or "").strip()
+        if th:
+            cid = str(r.get("id") or "").split("_")[0]
+            if cid and cid not in thumb_sources:
+                thumb_sources[cid] = f"{RIG_BASE}/{th.lstrip('/')}"
+
+    for rel in sorted(rels):
+        r = rig_by_rel.get(rel) or {}
+        old = names.get(rel) or {}
+        cid = extract_char_id(rel, valid_ids) or str(old.get("charId") or "")
+        cb = cb_map.get(cid)
+        if cb:
+            names[rel] = {
+                "name": cb.get("name") or old.get("name") or r.get("name") or cid,
+                "kind": r.get("kind") or old.get("kind") or "",
+                "subtype": r.get("subtype") if r.get("subtype") is not None else old.get("subtype"),
+                "charId": cid,
+                "charType": old.get("charType") or "CHAR_COMBATANT",
+                "ego": norm_ego(cb.get("egoType")) or old.get("ego") or "",
+                "job": (cb.get("className") or "").lower() or old.get("job") or "",
+                "rarity": norm_rarity(cb.get("rarity")) or old.get("rarity") or 0,
+                "source": "czndecksmeta",
+            }
+        elif r and r.get("name") and rel not in names:
+            names[rel] = {
+                "name": r["name"],
+                "kind": r.get("kind") or "",
+                "subtype": r.get("subtype"),
+                "charId": cid or "",
+                "source": "bennosleep",
+            }
+
+    tmp_n = names_path.with_suffix(".tmp")
+    tmp_n.write_text(json.dumps(names, ensure_ascii=False, sort_keys=True, indent=1), encoding="utf-8")
+    os.replace(tmp_n, names_path)
+
+    # Download missing thumbnails (prefer bennosleep PNG, fallback czndecksmeta shortcut webp)
+    thumbs_dir.mkdir(parents=True, exist_ok=True)
+    need_thumbs = []
+    for cid in sorted(valid_ids):
+        png = thumbs_dir / f"{cid}.png"
+        webp = thumbs_dir / f"{cid}.webp"
+        if png.is_file() and png.stat().st_size > 100:
+            continue
+        if webp.is_file() and webp.stat().st_size > 100:
+            continue
+        need_thumbs.append(cid)
+
+    def fetch_thumb(cid: str) -> bool:
+        if cid in thumb_sources:
+            try:
+                data, _ = http_get(thumb_sources[cid], timeout=25, retries=2)
+                if len(data) > 100:
+                    ext = ".webp" if thumb_sources[cid].lower().endswith(".webp") else ".png"
+                    (thumbs_dir / f"{cid}{ext}").write_bytes(data)
+                    return True
+            except Exception:
+                pass
         try:
-            r = subprocess.run(cmd, cwd=str(VIEW), stdout=sys.stderr,
-                               stderr=sys.stderr, timeout=1800)
-        except Exception as e:  # noqa: BLE001
-            if i in COSMETIC:
-                print(f"  peringatan: {label} gagal ({e}), dilewati",
-                      file=sys.stderr, flush=True)
-                continue
-            return {"ok": False, "error": f"{label} gagal: {e}"}
-        if r.returncode != 0:
-            if i in COSMETIC:
-                print(f"  peringatan: {label} gagal (exit {r.returncode}), dilewati",
-                      file=sys.stderr, flush=True)
-                continue
-            return {"ok": False, "error": f"{label} gagal (exit {r.returncode})"}
+            data, _ = http_get(f"{META_CDN}/face/character/shortcut_face_character_{cid}.webp", timeout=25, retries=2)
+            if len(data) > 100:
+                (thumbs_dir / f"{cid}.webp").write_bytes(data)
+                return True
+        except Exception:
+            pass
+        return False
 
-    after = disk_counts()
-    downloaded = sum(max(0, after[k] - before[k]) for k in before)
-    try:
-        snap = snapshot()
-    except Exception as e:  # noqa: BLE001
-        print(f"  peringatan: tidak bisa menyegarkan state: {e}",
-              file=sys.stderr, flush=True)
-        snap = snap_before
-    save_state({**snap, "updated_at": int(time.time())})
+    thumbs_dl = 0
+    if need_thumbs:
+        log(f"mengunduh {len(need_thumbs)} thumbnail karakter baru …")
+        with concurrent.futures.ThreadPoolExecutor(max_workers=workers) as pool:
+            for ok in pool.map(fetch_thumb, need_thumbs):
+                if ok:
+                    thumbs_dl += 1
 
-    new_ids = pre.get("new_ids", [])
-    # Kalau apply dijalankan tepat setelah bootstrap check(), new_ids masih
-    # kosong walau refresh-cards.py mengunduh kartu baru. Pakai selisih berkas
-    # kartu sebagai fallback supaya dashboard tidak melapor "0 padahal ada".
-    new_count = len(new_ids) or max(0, after["cards"] - before["cards"])
-    return {
-        "ok": True,
-        "mode": "apply",
-        "version": version(snap),
-        "commit": snap.get("commit"),
-        "new": new_count,
-        "new_ids": new_ids,
-        "new_models": new_ids,
-        "downloaded": downloaded,
-        # Selalu true supaya klien memanggil refresh() setelah apply, meski
-        # jumlah berkas tidak bertambah (isi yang berubah tetap perlu masuk
-        # daftar model). Server menandai forceModelRescan untuk request itu.
-        "extracted": True,
-        "disk_before": before,
-        "disk_after": after,
-        "seconds": round(time.time() - t0, 1),
-    }
+    # Rebuild _manifest.json
+    manifest = {}
+    for rel in sorted(rels):
+        info = names.get(rel) or {}
+        cid = str(info.get("charId") or "")
+        if not cid:
+            continue
+        if (thumbs_dir / f"{cid}.png").is_file():
+            manifest[f"chaoszero/{rel}"] = f"{cid}.png"
+        elif (thumbs_dir / f"{cid}.webp").is_file():
+            manifest[f"chaoszero/{rel}"] = f"{cid}.webp"
+    man_path = thumbs_dir / "_manifest.json"
+    tmp_m = man_path.with_suffix(".tmp")
+    tmp_m.write_text(json.dumps(manifest, ensure_ascii=False, sort_keys=True, indent=1), encoding="utf-8")
+    os.replace(tmp_m, man_path)
+    return len(names), thumbs_dl
+
+
+def self_check() -> None:
+    assert slug_to_rel("portrait_1003_front", "portrait") == "face/portrait/1003_front"
+    assert slug_to_rel("model_1003", "model") == "model/1003"
+    assert slug_to_rel("liveevent_1003", "event") == "event/liveevent_1003"
+    assert norm_ego("EGO_INSTINCT") == "instinct"
+    assert norm_rarity("SSR") == 5 and norm_rarity("SR") == 4
+    assert atlas_pages("\n1003.webp\nsize: 1024,1024\nregion\n  xy: 0,0\n") == ["1003.webp"]
+    g = group_cards_by_combatant(
+        [
+            {"charId": "1003", "cardPack": "shared", "startCardIds": ["c_1003_srt1"], "sparkCardIds": []},
+            {"charId": "1040", "cardPack": "shared", "startCardIds": ["c_1040_srt1"], "sparkCardIds": []},
+        ],
+        [
+            {"cardId": "c_1003_srt1", "pack": "shared", "sctName": "start_1003_01"},
+            {"cardId": "c_1040_srt1", "pack": "shared", "sctName": "start_1040_01"},
+        ],
+    )
+    assert [c["cardId"] for c in g["1003"]] == ["c_1003_srt1"], g
+    assert [c["cardId"] for c in g["1040"]] == ["c_1040_srt1"], g
+    assert card_belongs_to_other("start_1040_01.webp", "1003", {"1003", "1040"})
+    assert not card_belongs_to_other("start_1003_01.webp", "1003", {"1003", "1040"})
+    print("self-check OK")
 
 
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--check", action="store_true")
     ap.add_argument("--apply", action="store_true")
-    a = ap.parse_args()
-    try:
-        res = apply_update() if a.apply else check()
-    except Exception as err:  # noqa: BLE001
-        res = {"ok": False, "error": str(err)}
-    # SATU-SATUNYA yang boleh ke stdout: blok JSON hasil. runUpdater memotong
-    # log begitu melihat baris "{".
-    print(json.dumps(res, indent=1, ensure_ascii=False))
-    return 0 if res.get("ok") else 1
+    ap.add_argument("--force", action="store_true")
+    ap.add_argument("--skip-publish", action="store_true")
+    ap.add_argument("--out", default=str(CHAOS_DIR))
+    ap.add_argument("--workers", type=int, default=8)
+    ap.add_argument("--limit", type=int, default=0)
+    ap.add_argument("--self-check", action="store_true")
+    args = ap.parse_args()
+
+    if args.self_check:
+        self_check()
+        return 0
+
+    out_root = Path(args.out)
+    snap = fetch_live_snapshot()
+    state = load_state()
+    rigs = snap["rigs"]
+    rig_etags = dict(state.get("rig_etags") or {})
+
+    missing_rigs = []
+    have_rigs = 0
+    for r in rigs:
+        rel = slug_to_rel(r["slug"], r.get("kind") or "")
+        if rig_on_disk(out_root, rel):
+            have_rigs += 1
+        else:
+            missing_rigs.append(r)
+
+    ver_label = f"rigs:{snap['rigs_sig'][:8]} · meta:{snap['comb_hash'][:8]} ({len(rigs)} rig / {len(snap['combatants'])} char)"
+    meta_changed = (
+        state.get("comb_hash") != snap["comb_hash"]
+        or state.get("cards_hash") != snap["cards_hash"]
+        or state.get("rigs_sig") != snap["rigs_sig"]
+    )
+
+    if args.check or not args.apply:
+        print(json.dumps({
+            "ok": True,
+            "mode": "check",
+            "changed": bool(missing_rigs) or meta_changed,
+            "version": ver_label,
+            "expected": len(rigs),
+            "have": have_rigs,
+            "new": len(missing_rigs),
+            "new_ids": [f"chaoszero/{slug_to_rel(r['slug'], r.get('kind') or '')}" for r in missing_rigs[:20]],
+            "sources": {
+                "bennosleep": snap["rigs_sig"],
+                "czndecksmeta_combatants": snap["comb_hash"],
+                "czndecksmeta_cards": snap["cards_hash"],
+            },
+        }, ensure_ascii=False, indent=1))
+        return 0
+
+    t0 = time.time()
+    targets = list(rigs) if args.force else list(missing_rigs)
+    if args.limit > 0:
+        targets = targets[: args.limit]
+
+    log(f"Chaos Zero Nightmare ({ver_label}): {len(targets)}/{len(rigs)} rig untuk diunduh")
+    new_ids = []
+    written = 0
+    errors = []
+
+    if targets:
+        with concurrent.futures.ThreadPoolExecutor(max_workers=args.workers) as pool:
+            futs = {
+                pool.submit(download_rig, r, out_root, "" if args.force else rig_etags.get(r["slug"], "")): r
+                for r in targets
+            }
+            done = 0
+            for fut in concurrent.futures.as_completed(futs):
+                r = futs[fut]
+                done += 1
+                try:
+                    slug, etag, did_dl = fut.result()
+                    if etag:
+                        rig_etags[slug] = etag
+                    if did_dl:
+                        written += 1
+                        new_ids.append(f"chaoszero/{slug_to_rel(slug, r.get('kind') or '')}")
+                    if done % 25 == 0 or done == len(targets):
+                        log(f"  rig {done}/{len(targets)} (diunduh: {written}, gagal: {len(errors)})")
+                except Exception as e:
+                    errors.append({"slug": r["slug"], "error": str(e)})
+                    log(f"  ! rig {r['slug']}: {e}")
+
+    cards_chars = cards_dl = names_cnt = thumbs_dl = 0
+    if not args.skip_publish:
+        log("menyegarkan kartu skill dari czndecksmeta …")
+        cards_chars, cards_dl = sync_cards(snap["combatants"], snap["cards"], CARDS_DIR, args.workers)
+        log("menyegarkan _names.json & thumbnail …")
+        names_cnt, thumbs_dl = sync_names_and_thumbs(rigs, snap["combatants"], out_root, THUMBS_DIR, args.workers)
+        save_state({
+            "sig": snap["sig"],
+            "rigs_sig": snap["rigs_sig"],
+            "comb_hash": snap["comb_hash"],
+            "cards_hash": snap["cards_hash"],
+            "rig_etags": rig_etags,
+            "updated_at": int(time.time()),
+        })
+
+    print(json.dumps({
+        "ok": len(errors) == 0,
+        "mode": "apply",
+        "version": ver_label,
+        "written": written,
+        "new": len(new_ids),
+        "new_ids": new_ids,
+        "cards_chars": cards_chars,
+        "cards_downloaded": cards_dl,
+        "names_count": names_cnt,
+        "thumbs_downloaded": thumbs_dl,
+        "extracted": True,
+        "errors": errors[:20],
+        "seconds": round(time.time() - t0, 1),
+    }, ensure_ascii=False, indent=1))
+    return 0 if not errors else 1
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    try:
+        sys.exit(main())
+    except Exception as err:
+        print(json.dumps({"ok": False, "error": str(err)}, ensure_ascii=False))
+        sys.exit(1)

@@ -4810,6 +4810,22 @@ const UPDATERS = {
 		py: "python3",
 		rescan: true,
 	},
+	// Tales of Angels: endpoint getupdateinfo.do?id=113 -> resUrl2 -> data.json
+	// + AssetBundleManifest (index==1) untuk --check cepat, lalu pindai delta
+	// bundel UnityFS di RAM untuk ekstrak Spine (.skel/.atlas/Texture2D).
+	"talesofangels": {
+		script: path.join(ROOT, "tools", "talesofangels", "update.py"),
+		py: "/srv/venv-spine/bin/python",
+		rescan: true,
+	},
+	// Haze Reverb (com.tingzhou.cwcxtw.qooapp): YooAsset live via totalServer
+	// -> PackageManifest_ResPackage_{ver}.json -> unduh & ekstrak bundel Spine
+	// yang belum ada di disk / hash berubah.
+	"hazereverb": {
+		script: path.join(ROOT, "tools", "hazereverb", "update.py"),
+		py: "/srv/venv-spine/bin/python",
+		rescan: true,
+	},
 };
 
 // Stella Sora punya DUA root aset (stellasora + stellasora-l2d) tapi SATU
@@ -4830,7 +4846,7 @@ const UPDATE_LOG_MAX = 400; // baris yang disimpan per job
 // stdout pembaru ditahan utuh lalu di-JSON.parse; pembaru yang nyangkut dan
 // terus menulis akan menggembungkan heap tanpa batas.
 const UPDATE_STDOUT_MAX = 4 * 1024 * 1024;
-const UPDATE_TIMEOUT_MS = Number(process.env.UPDATE_TIMEOUT_MS) || 30 * 60 * 1000;
+const UPDATE_TIMEOUT_MS = Number(process.env.UPDATE_TIMEOUT_MS) || 60 * 60 * 1000;
 
 function runUpdater(game, args, onLog, opts = {}) {
 	const cfg = UPDATERS[game];
