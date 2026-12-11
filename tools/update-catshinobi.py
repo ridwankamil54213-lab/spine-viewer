@@ -195,6 +195,19 @@ def xapk_entries(url):
     return final, total, out
 
 
+def probe_latest_apk():
+    """Probe XAPK terbaru di APKPure lewat HTTP Range (~1 dtk, tanpa unduh APK)."""
+    _log("memeriksa versi terbaru di APKPure…")
+    final, total, entries = xapk_entries(XAPK_URL)
+    target = next((e for e in entries if e["name"] == TARGET_ENTRY), None)
+    if not target:
+        raise RuntimeError(f"{TARGET_ENTRY} tidak ada di XAPK (entri: {[e['name'] for e in entries]})")
+    # Versi ikut di nama berkas unduhan APKPure: "…_2.1.59_APKPure.xapk"
+    m = re.search(r"_([0-9]+(?:\.[0-9]+)+)_APKPure", urllib.parse.unquote(final))
+    version = m.group(1) if m else "unknown"
+    return final, version, target
+
+
 def download_latest_apk(force=False):
     """Unduh UnityDataAssetPack.apk versi TERBARU dari APKPure.
 
@@ -205,15 +218,7 @@ def download_latest_apk(force=False):
 
     Kembalikan (path, versi_string).
     """
-    _log("memeriksa versi terbaru di APKPure…")
-    final, total, entries = xapk_entries(XAPK_URL)
-    target = next((e for e in entries if e["name"] == TARGET_ENTRY), None)
-    if not target:
-        raise RuntimeError(f"{TARGET_ENTRY} tidak ada di XAPK (entri: {[e['name'] for e in entries]})")
-
-    # Versi ikut di nama berkas unduhan APKPure: "…_2.1.59_APKPure.xapk"
-    m = re.search(r"_([0-9]+(?:\.[0-9]+)+)_APKPure", urllib.parse.unquote(final))
-    version = m.group(1) if m else "unknown"
+    final, version, target = probe_latest_apk()
 
     os.makedirs(WORK, exist_ok=True)
     if (not force and os.path.exists(APK_CACHE)
@@ -361,13 +366,26 @@ def check(apk_path=None, force=False):
 	cached = None
 	try:
 		# Probe versi TETAP dilakukan (HTTP Range ~3 MB, ~1 dtk) supaya rilis
-		# baru ketahuan. Yang mahal — ekstrak APK 648 MB + parse semua bundle
-		# dengan UnityPy (~17 dtk) — dilewati kalau hasil scan untuk APK ini
-		# sudah ada. Ini juga yang mencegah proxy memutus request sebelum JSON
-		# sempat terkirim ("Unexpected end of JSON input" di frontend).
-		if not apk_path and not force and os.path.exists(APK_CACHE):
-			download_latest_apk(force=False)
-			cached = load_scan_cache(apk_key())
+		# baru ketahuan. Yang mahal — unduh & ekstrak APK ~675 MB + parse semua
+		# bundle dengan UnityPy — tidak dijalankan di --check saat APK belum ada
+		# di cache (supaya health check 30 dtk tidak kena timeout).
+		if not apk_path and not force:
+			_final, remote_ver, target = probe_latest_apk()
+			remote_key = "apk-%d" % target["comp"]
+			cached = load_scan_cache(remote_key)
+			if not cached and not (
+				os.path.exists(APK_CACHE) and os.path.getsize(APK_CACHE) == target["comp"]
+			):
+				have = installed()
+				_log(f"APK v{remote_ver} ({target['comp']//2**20} MB) tersedia di APKPure; belum ada di cache lokal")
+				return {
+					"ok": True,
+					"version": f"{remote_ver} ({remote_key})",
+					"installed": len(have),
+					"new": 0,
+					"changed": True,
+					"scanCache": "cold",
+				}
 		if cached:
 			skels = cached["skels"]
 			textures = cached["textures"]

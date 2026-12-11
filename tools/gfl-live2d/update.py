@@ -328,10 +328,12 @@ def main() -> int:
                   m_head != state.get("metaHead") or not DEST.exists())
     result["hasUpdate"] = has_update
     if args.check:
+        disk_n = sum(1 for _ in DEST.rglob("*.moc3")) if DEST.exists() else 0
+        have_n = state.get("models") or disk_n
         result["message"] = ("Ada pembaruan Girls' Frontline Live2D." if has_update
                              else "Girls' Frontline Live2D sudah mutakhir.")
-        result.setdefault("expected", state.get("models", 0))
-        result.setdefault("have", state.get("models", 0))
+        result.setdefault("expected", have_n)
+        result.setdefault("have", have_n)
         result.setdefault("new", 1 if has_update else 0)
         print(json.dumps(result, ensure_ascii=False, indent=1))
         return 0

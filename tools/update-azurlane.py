@@ -189,7 +189,7 @@ def main():
     new = plan(entries, installed)
     if a.limit:
         new = new[: a.limit]
-    changed = version != saved.get("version")
+    changed = bool(new) or version != saved.get("version")
 
     _log(f"index: {len(entries)} skin di {len(idx)} kapal, versi {version}")
     _log(f"skeleton terpasang: {len(installed)}")
@@ -210,7 +210,10 @@ def main():
 
     if a.check or not new:
         st = load_state()
-        st.update({"version": version, "checkedAt": int(time.time())})
+        st.update({
+            "version": version if not new else saved.get("version"),
+            "checkedAt": int(time.time()),
+        })
         save_state(st)
         print(json.dumps(result, ensure_ascii=False, indent=1))
         return 0

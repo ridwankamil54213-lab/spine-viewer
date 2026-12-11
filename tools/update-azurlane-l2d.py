@@ -349,9 +349,16 @@ def main() -> int:
     # Nama model dari path hash. Hashfile memakai nama bundle yang sama
     # dengan folder hasil ekstrak, jadi tidak perlu tabel tambahan.
     names = sorted(remote)
-    baru = [n for n in names if n not in local]
-    berubah = [n for n in names if n in local and local[n] != remote[n][0]]
-    hilang = [n for n in local if n not in remote]
+    if local:
+        baru = [n for n in names if n not in local or n not in installed]
+        berubah = [n for n in names if n in local and n in installed and local[n] != remote[n][0]]
+        hilang = [n for n in local if n not in remote]
+    else:
+        # Cache hashes-live2d.csv belum ada (mis. hasil restore GDrive):
+        # jangan anggap 266 model yang sudah terpasang di disk sebagai baru.
+        baru = [n for n in names if n not in installed]
+        berubah = []
+        hilang = []
 
     _log(f"server {len(names)} bundle · lokal {len(local)} · terpasang {len(installed)}")
     _log(f"baru {len(baru)} · berubah {len(berubah)} · hilang {len(hilang)}")

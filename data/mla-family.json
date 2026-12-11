@@ -1,0 +1,6026 @@
+{
+ "families": [
+  {
+   "members": [
+    {
+     "id": "mla/hero_shenyuanduomo",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_shenyuanduomo_posun",
+     "label": "Battle (shenyuanduomo_posun)"
+    }
+   ],
+   "name": "Abyssal Fallen",
+   "root": "mla/hero_shenyuanduomo"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_yongyeailisi",
+     "label": "Default"
+    },
+    {
+     "id": "mla/skin_yongyeailisi_s",
+     "label": "Demon's Beckoning (Showcase)"
+    },
+    {
+     "id": "mla/story_yongyeailisi_a1",
+     "label": "Messenger of Styx"
+    },
+    {
+     "id": "mla/story_yongyeailisi_a2",
+     "label": "Snowbound Sonata"
+    },
+    {
+     "id": "mla/story_yongyeailisi_a3",
+     "label": "Night Queen"
+    },
+    {
+     "id": "mla/story_yongyeailisi_a4",
+     "label": "Velvet Muse"
+    },
+    {
+     "id": "mla/story_yongyeailisi_a4_1",
+     "label": "Portrait (yongyeailisi_a4_1)"
+    },
+    {
+     "id": "mla/story_yongyeailisi_s",
+     "label": "Demon's Beckoning"
+    },
+    {
+     "id": "mla/head_yongyeailisi_s1",
+     "label": "Dynamic Avatar — Demon's Beckoning"
+    },
+    {
+     "id": "mla/hero_urailisi_yongyeailisi",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_urailisi_yongyeailisi_a1",
+     "label": "Battle — Messenger of Styx"
+    },
+    {
+     "id": "mla/hero_urailisi_yongyeailisi_a2",
+     "label": "Battle — Snowbound Sonata"
+    },
+    {
+     "id": "mla/hero_urailisi_yongyeailisi_a3",
+     "label": "Battle — Night Queen"
+    },
+    {
+     "id": "mla/hero_urailisi_yongyeailisi_a4",
+     "label": "Battle — Velvet Muse"
+    },
+    {
+     "id": "mla/hero_urailisi_yongyeailisi_s1",
+     "label": "Battle — Demon's Beckoning"
+    }
+   ],
+   "name": "Achlys Alice",
+   "root": "mla/story_yongyeailisi"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_aiertala",
+     "label": "Default"
+    },
+    {
+     "id": "mla/skin_aiertala_s1",
+     "label": "Inferno Divinity (Showcase)"
+    },
+    {
+     "id": "mla/story_aiertala_a1",
+     "label": "Tenebrous Glare"
+    },
+    {
+     "id": "mla/story_aiertala_a2",
+     "label": "Golden Tide"
+    },
+    {
+     "id": "mla/story_aiertala_a2_1",
+     "label": "Portrait (aiertala_a2_1)"
+    },
+    {
+     "id": "mla/story_aiertala_s1",
+     "label": "Inferno Divinity"
+    },
+    {
+     "id": "mla/hero_aiertala",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_aiertala_a1",
+     "label": "Battle — Tenebrous Glare"
+    },
+    {
+     "id": "mla/hero_aiertala_a2",
+     "label": "Battle — Golden Tide"
+    },
+    {
+     "id": "mla/hero_aiertala_s1",
+     "label": "Battle — Inferno Divinity"
+    }
+   ],
+   "name": "Aeltara",
+   "root": "mla/story_aiertala"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_feiyingsilita",
+     "label": "Default"
+    },
+    {
+     "id": "mla/story_feiyingsilita_a1",
+     "label": "Rose Abyssia"
+    },
+    {
+     "id": "mla/story_feiyingsilita_a2",
+     "label": "Haunted Revelry"
+    },
+    {
+     "id": "mla/head_feiyingsilita",
+     "label": "Dynamic Avatar"
+    },
+    {
+     "id": "mla/hero_feiyingsilita",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_feiyingsilita_a1",
+     "label": "Battle — Rose Abyssia"
+    },
+    {
+     "id": "mla/hero_feiyingsilita_a2",
+     "label": "Battle — Haunted Revelry"
+    },
+    {
+     "id": "mla/hero_feiyingsilita_pucong",
+     "label": "Battle (feiyingsilita_pucong)"
+    },
+    {
+     "id": "mla/hero_feiyingsilita_pucong_a1",
+     "label": "Battle (A1)"
+    },
+    {
+     "id": "mla/hero_feiyingsilita_pucong_a2",
+     "label": "Battle (A2)"
+    }
+   ],
+   "name": "Aeon Rista",
+   "root": "mla/story_feiyingsilita"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_aniexi",
+     "label": "Default"
+    },
+    {
+     "id": "mla/skin_aniexi_s1",
+     "label": "Eclipse Bloom (Showcase)"
+    },
+    {
+     "id": "mla/story_aniexi_a1",
+     "label": "Narcissus Aria"
+    },
+    {
+     "id": "mla/story_aniexi_a1_1",
+     "label": "Portrait (aniexi_a1_1)"
+    },
+    {
+     "id": "mla/story_aniexi_s1",
+     "label": "Eclipse Bloom"
+    },
+    {
+     "id": "mla/story_aniexi_s1_1",
+     "label": "Portrait (aniexi_s1_1)"
+    },
+    {
+     "id": "mla/hero_aniexi",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_aniexi_a1",
+     "label": "Battle — Narcissus Aria"
+    },
+    {
+     "id": "mla/hero_aniexi_s1",
+     "label": "Battle — Eclipse Bloom"
+    }
+   ],
+   "name": "Agnes",
+   "root": "mla/story_aniexi"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_aisihualunsitan",
+     "label": "Default"
+    },
+    {
+     "id": "mla/story_aisihualunsitan_a1",
+     "label": "Sword of Blooms"
+    },
+    {
+     "id": "mla/hero_aiz",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_aiz_a1",
+     "label": "Battle — Sword of Blooms"
+    }
+   ],
+   "name": "Ais",
+   "root": "mla/story_aisihualunsitan"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_AK",
+     "label": "Default"
+    },
+    {
+     "id": "mla/story_AK_B1",
+     "label": "Free Winebibber"
+    },
+    {
+     "id": "mla/story_akai_a2",
+     "label": "Full Gear"
+    },
+    {
+     "id": "mla/hero_akai",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_akai_a2",
+     "label": "Battle — Full Gear"
+    },
+    {
+     "id": "mla/hero_akai_b1",
+     "label": "Battle — Free Winebibber"
+    }
+   ],
+   "name": "Akai",
+   "root": "mla/story_AK"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_akexia",
+     "label": "Default"
+    },
+    {
+     "id": "mla/skin_akexia_s1",
+     "label": "Time Lord (Showcase)"
+    },
+    {
+     "id": "mla/story_akexia_a1",
+     "label": "Blazing Justice"
+    },
+    {
+     "id": "mla/story_akexia_a2",
+     "label": "Haunted Darkmoon"
+    },
+    {
+     "id": "mla/story_akexia_s1",
+     "label": "Time Lord"
+    },
+    {
+     "id": "mla/story_AKX",
+     "label": "Story (AKX)"
+    },
+    {
+     "id": "mla/story_AKXWL",
+     "label": "Story (AKXWL)"
+    },
+    {
+     "id": "mla/story_akexia_female",
+     "label": "Story (akexia_female)"
+    },
+    {
+     "id": "mla/story_akexiaxuzhang",
+     "label": "Story (akexiaxuzhang)"
+    },
+    {
+     "id": "mla/hero_akexia",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_akexia_a1",
+     "label": "Battle — Blazing Justice"
+    },
+    {
+     "id": "mla/hero_akexia_a2",
+     "label": "Battle — Haunted Darkmoon"
+    },
+    {
+     "id": "mla/hero_akexia_s1",
+     "label": "Battle — Time Lord"
+    }
+   ],
+   "name": "Akashic",
+   "root": "mla/story_akexia"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_ALD",
+     "label": "Default"
+    },
+    {
+     "id": "mla/hero_ald",
+     "label": "Battle — Default"
+    }
+   ],
+   "name": "Aldous",
+   "root": "mla/story_ALD"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_ALS",
+     "label": "Default"
+    },
+    {
+     "id": "mla/skin_ailisi_s1",
+     "label": "Pale Night (Showcase)"
+    },
+    {
+     "id": "mla/story_ALS_B1",
+     "label": "Spirit Woman"
+    },
+    {
+     "id": "mla/story_ailisi_a1",
+     "label": "Divine Owl"
+    },
+    {
+     "id": "mla/story_ailisi_a2",
+     "label": "Crimson Rose"
+    },
+    {
+     "id": "mla/story_ailisi_s1",
+     "label": "Pale Night"
+    },
+    {
+     "id": "mla/story_ailisi_s1_bg",
+     "label": "Pale Night #2"
+    },
+    {
+     "id": "mla/head_ailisi",
+     "label": "Dynamic Avatar"
+    },
+    {
+     "id": "mla/hero_ailisi",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_ailisi_a1",
+     "label": "Battle — Divine Owl"
+    },
+    {
+     "id": "mla/hero_ailisi_a2",
+     "label": "Battle — Crimson Rose"
+    },
+    {
+     "id": "mla/hero_ailisi_b1",
+     "label": "Battle — Spirit Woman"
+    },
+    {
+     "id": "mla/hero_ailisi_s1",
+     "label": "Battle — Pale Night"
+    }
+   ],
+   "name": "Alice",
+   "root": "mla/story_ALS"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/hero_urailisi_summoner1",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_urailisi_summoner1_a1",
+     "label": "Battle — Messenger of Styx"
+    },
+    {
+     "id": "mla/hero_urailisi_summoner1_a2",
+     "label": "Battle — Snowbound Sonata"
+    },
+    {
+     "id": "mla/hero_urailisi_summoner1_a3",
+     "label": "Battle — Night Queen"
+    },
+    {
+     "id": "mla/hero_urailisi_summoner1_a4",
+     "label": "Battle — Velvet Muse"
+    },
+    {
+     "id": "mla/hero_urailisi_summoner1_s1",
+     "label": "Battle — Demon's Beckoning"
+    }
+   ],
+   "name": "Alice's Summon A",
+   "root": "mla/hero_urailisi_summoner1"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/hero_urailisi_summoner2",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_urailisi_summoner2_a1",
+     "label": "Battle — Messenger of Styx"
+    },
+    {
+     "id": "mla/hero_urailisi_summoner2_a2",
+     "label": "Battle — Snowbound Sonata"
+    },
+    {
+     "id": "mla/hero_urailisi_summoner2_a3",
+     "label": "Battle — Night Queen"
+    },
+    {
+     "id": "mla/hero_urailisi_summoner2_a4",
+     "label": "Battle — Velvet Muse"
+    },
+    {
+     "id": "mla/hero_urailisi_summoner2_s1",
+     "label": "Battle — Demon's Beckoning"
+    }
+   ],
+   "name": "Alice's Summon B",
+   "root": "mla/hero_urailisi_summoner2"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_aerfa",
+     "label": "Default"
+    },
+    {
+     "id": "mla/story_aerfa_a1",
+     "label": "Ghostly Platemail"
+    },
+    {
+     "id": "mla/hero_aerfa",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_aerfa_a1",
+     "label": "Battle — Ghostly Platemail"
+    }
+   ],
+   "name": "Alpha",
+   "root": "mla/story_aerfa"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_ALKD",
+     "label": "Default"
+    },
+    {
+     "id": "mla/hero_alukaduo",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_alukaduo_b1",
+     "label": "Battle — Lone Hero"
+    }
+   ],
+   "name": "Alucard",
+   "root": "mla/story_ALKD"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_tianzhao",
+     "label": "Default"
+    },
+    {
+     "id": "mla/story_tianzhao_a1",
+     "label": "Scar of Time"
+    },
+    {
+     "id": "mla/story_tianzhao_a2",
+     "label": "Unfading Light"
+    },
+    {
+     "id": "mla/story_tianzhao_a3",
+     "label": "Dancing Grace"
+    },
+    {
+     "id": "mla/story_tianzhao_b1",
+     "label": "Tranquil Ocean"
+    },
+    {
+     "id": "mla/hero_tianzhao",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_tianzhao_a1",
+     "label": "Battle — Scar of Time"
+    },
+    {
+     "id": "mla/hero_tianzhao_a2",
+     "label": "Battle — Unfading Light"
+    },
+    {
+     "id": "mla/hero_tianzhao_a3",
+     "label": "Battle — Dancing Grace"
+    },
+    {
+     "id": "mla/hero_tianzhao_b1",
+     "label": "Battle — Tranquil Ocean"
+    }
+   ],
+   "name": "Amaterasu",
+   "root": "mla/story_tianzhao"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_AZL",
+     "label": "Default"
+    },
+    {
+     "id": "mla/skin_anzhuola_s1",
+     "label": "Beaming Nebula (Showcase)"
+    },
+    {
+     "id": "mla/story_AZL_A1",
+     "label": "Shanghai Maiden"
+    },
+    {
+     "id": "mla/story_AZL_B1",
+     "label": "Dove&Love"
+    },
+    {
+     "id": "mla/story_anzhuola_a2",
+     "label": "Dragonblood Warrioress"
+    },
+    {
+     "id": "mla/story_anzhuola_a3",
+     "label": "Cadia Doll"
+    },
+    {
+     "id": "mla/story_anzhuola_a5",
+     "label": "Moon Chaser"
+    },
+    {
+     "id": "mla/story_anzhuola_s1",
+     "label": "Beaming Nebula"
+    },
+    {
+     "id": "mla/story_kanbanniang",
+     "label": "Story (kanbanniang)"
+    },
+    {
+     "id": "mla/hero_anzuola",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_anzhuola_a1",
+     "label": "Battle — Shanghai Maiden"
+    },
+    {
+     "id": "mla/hero_anzhuola_a3",
+     "label": "Battle — Dragonblood Warrioress"
+    },
+    {
+     "id": "mla/hero_anzhuola_a4",
+     "label": "Battle — Cadia Doll"
+    },
+    {
+     "id": "mla/hero_anzhuola_a5",
+     "label": "Battle — Moon Chaser"
+    },
+    {
+     "id": "mla/hero_anzhuola_s1",
+     "label": "Battle — Beaming Nebula"
+    },
+    {
+     "id": "mla/hero_anzuola_b1",
+     "label": "Battle — Dove&Love"
+    }
+   ],
+   "name": "Angela",
+   "root": "mla/story_AZL"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_anna_hero",
+     "label": "Default"
+    },
+    {
+     "id": "mla/story_anna_a1",
+     "label": "Pastel Jade"
+    },
+    {
+     "id": "mla/story_anna_hero_b1",
+     "label": "Fairytale Curse"
+    },
+    {
+     "id": "mla/story_anna",
+     "label": "Story (anna)"
+    },
+    {
+     "id": "mla/hero_anna",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_anna_a1",
+     "label": "Battle — Pastel Jade"
+    },
+    {
+     "id": "mla/hero_anna_b1",
+     "label": "Battle — Fairytale Curse"
+    },
+    {
+     "id": "mla/hero_anna_tuzi",
+     "label": "Battle (anna_tuzi)"
+    },
+    {
+     "id": "mla/hero_anna_tuzi_a1",
+     "label": "Battle (A1)"
+    },
+    {
+     "id": "mla/hero_anna_tuzi_b1",
+     "label": "Battle (B1)"
+    }
+   ],
+   "name": "Anna",
+   "root": "mla/story_anna_hero"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_kelasite",
+     "label": "Default"
+    },
+    {
+     "id": "mla/story_kelasite_a1",
+     "label": "Raptor Sovereign"
+    },
+    {
+     "id": "mla/head_kelasite",
+     "label": "Dynamic Avatar"
+    },
+    {
+     "id": "mla/hero_kelasite",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_kelasite_a1",
+     "label": "Battle — Raptor Sovereign"
+    }
+   ],
+   "name": "Apexis Cluster",
+   "root": "mla/story_kelasite"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_abositui",
+     "label": "Default"
+    },
+    {
+     "id": "mla/story_abositei_a1",
+     "label": "Moonlight Temptation"
+    },
+    {
+     "id": "mla/story_abositei_a2",
+     "label": "Dangerous Game"
+    },
+    {
+     "id": "mla/story_abositei_a3",
+     "label": "Underground Idol"
+    },
+    {
+     "id": "mla/hero_abositei",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_abositei_a1",
+     "label": "Battle — Moonlight Temptation"
+    },
+    {
+     "id": "mla/hero_abositei_a2",
+     "label": "Battle — Dangerous Game"
+    },
+    {
+     "id": "mla/hero_abositei_a3",
+     "label": "Battle — Underground Idol"
+    }
+   ],
+   "name": "Apostae",
+   "root": "mla/story_abositui"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_tgyz10",
+     "label": "Story (tgyz10)"
+    },
+    {
+     "id": "mla/hero_tgyz10",
+     "label": "Battle — Default"
+    }
+   ],
+   "name": "Arcana Ware",
+   "root": "mla/story_tgyz10"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_chaoxianmiya",
+     "label": "Default"
+    },
+    {
+     "id": "mla/skin_chaoxianmiya_s1",
+     "label": "Lonestar Judgement (Showcase)"
+    },
+    {
+     "id": "mla/story_chaoxianmiya_a1",
+     "label": "Flora Waltz"
+    },
+    {
+     "id": "mla/story_chaoxianmiya_a2",
+     "label": "Butterfly Rampage"
+    },
+    {
+     "id": "mla/story_chaoxianmiya_b1",
+     "label": "Azure Flash"
+    },
+    {
+     "id": "mla/story_chaoxianmiya_s1",
+     "label": "Lonestar Judgement"
+    },
+    {
+     "id": "mla/hero_chaoxianmiya",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_chaoxianmiya_a1",
+     "label": "Battle — Flora Waltz"
+    },
+    {
+     "id": "mla/hero_chaoxianmiya_a2",
+     "label": "Battle — Butterfly Rampage"
+    },
+    {
+     "id": "mla/hero_chaoxianmiya_b1",
+     "label": "Battle — Azure Flash"
+    },
+    {
+     "id": "mla/hero_chaoxianmiya_s1",
+     "label": "Battle — Lonestar Judgement"
+    }
+   ],
+   "name": "Arcus Miya",
+   "root": "mla/story_chaoxianmiya"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/hero_chaoxianmiya_zhuti",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_chaoxianmiya_a1_zhuti",
+     "label": "Battle — Flora Waltz"
+    },
+    {
+     "id": "mla/hero_chaoxianmiya_a2_zhuti",
+     "label": "Battle — Butterfly Rampage"
+    },
+    {
+     "id": "mla/hero_chaoxianmiya_s1_zhuti",
+     "label": "Battle — Lonestar Judgement"
+    }
+   ],
+   "name": "Arcus Miya's Minion",
+   "root": "mla/hero_chaoxianmiya_zhuti"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_agesi",
+     "label": "Default"
+    },
+    {
+     "id": "mla/story_agesi_a1",
+     "label": "Catastrophe"
+    },
+    {
+     "id": "mla/story_agesi_a2",
+     "label": "Bringer of Order"
+    },
+    {
+     "id": "mla/story_agesi_b1",
+     "label": "Light of Dawn"
+    },
+    {
+     "id": "mla/story_ORL_A1",
+     "label": "Story (ORL_A1)"
+    },
+    {
+     "id": "mla/hero_agesi_putong",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_agesi",
+     "label": "Battle (agesi)"
+    },
+    {
+     "id": "mla/hero_agesi_a1",
+     "label": "Battle (A1)"
+    },
+    {
+     "id": "mla/hero_agesi_a1_putong",
+     "label": "Battle — Catastrophe"
+    },
+    {
+     "id": "mla/hero_agesi_a2",
+     "label": "Battle (A2)"
+    },
+    {
+     "id": "mla/hero_agesi_a2_putong",
+     "label": "Battle — Bringer of Order"
+    },
+    {
+     "id": "mla/hero_agesi_b1",
+     "label": "Battle (B1)"
+    },
+    {
+     "id": "mla/hero_agesi_putong_b1",
+     "label": "Battle — Light of Dawn"
+    }
+   ],
+   "name": "Argus",
+   "root": "mla/story_agesi"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_rongjuxipa",
+     "label": "Default"
+    },
+    {
+     "id": "mla/story_rongjuxipa_a1",
+     "label": "Scarlet Curse"
+    },
+    {
+     "id": "mla/story_rongjuxipa_a2",
+     "label": "Sakura Serenity"
+    },
+    {
+     "id": "mla/story_rongjuxipa_b1",
+     "label": "Ominous Star"
+    },
+    {
+     "id": "mla/hero_rongjuxipa",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_rongjuxipa_a1",
+     "label": "Battle — Scarlet Curse"
+    },
+    {
+     "id": "mla/hero_rongjuxipa_a2",
+     "label": "Battle — Sakura Serenity"
+    },
+    {
+     "id": "mla/hero_rongjuxipa_b1",
+     "label": "Battle — Ominous Star"
+    }
+   ],
+   "name": "Astraia Sipra",
+   "root": "mla/story_rongjuxipa"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_tgyz14",
+     "label": "Story (tgyz14)"
+    },
+    {
+     "id": "mla/hero_tgyz14",
+     "label": "Battle — Default"
+    }
+   ],
+   "name": "Astral Beacon",
+   "root": "mla/story_tgyz14"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_atelasi",
+     "label": "Default"
+    },
+    {
+     "id": "mla/hero_atelasi",
+     "label": "Battle — Default"
+    }
+   ],
+   "name": "Atlas",
+   "root": "mla/story_atelasi"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_ORL",
+     "label": "Default"
+    },
+    {
+     "id": "mla/story_ORL_B1",
+     "label": "Nature's Throne"
+    },
+    {
+     "id": "mla/story_ouruola_a1",
+     "label": "Heartbreak Empress"
+    },
+    {
+     "id": "mla/story_ouruola_a2",
+     "label": "Deadly Melody"
+    },
+    {
+     "id": "mla/story_ouruola_a2_bj",
+     "label": "Deadly Melody #2"
+    },
+    {
+     "id": "mla/story_ouruola_a3",
+     "label": "Snowy Blessing"
+    },
+    {
+     "id": "mla/story_hali_yanisi",
+     "label": "Story (hali_yanisi)"
+    },
+    {
+     "id": "mla/hero_ouruola",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_ouruola_a1",
+     "label": "Battle — Heartbreak Empress"
+    },
+    {
+     "id": "mla/hero_ouruola_a2",
+     "label": "Battle — Deadly Melody"
+    },
+    {
+     "id": "mla/hero_ouruola_a3",
+     "label": "Battle — Snowy Blessing"
+    },
+    {
+     "id": "mla/hero_ouruola_b1",
+     "label": "Battle — Nature's Throne"
+    }
+   ],
+   "name": "Aurora",
+   "root": "mla/story_ORL"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/hero_paotai",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_zilvxingpaotai",
+     "label": "Battle — Default #2"
+    }
+   ],
+   "name": "Automatic Turret",
+   "root": "mla/hero_paotai"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_BD",
+     "label": "Default"
+    },
+    {
+     "id": "mla/story_badang_b1",
+     "label": "Heroic Tribute"
+    },
+    {
+     "id": "mla/hero_badang",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_badang_b1",
+     "label": "Battle — Heroic Tribute"
+    }
+   ],
+   "name": "Badang",
+   "root": "mla/story_BD"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_bai",
+     "label": "Default"
+    },
+    {
+     "id": "mla/story_bai_a1",
+     "label": "Tranquil Petal"
+    },
+    {
+     "id": "mla/hero_bai",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_bai_a1",
+     "label": "Battle — Tranquil Petal"
+    }
+   ],
+   "name": "Bai",
+   "root": "mla/story_bai"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_BM",
+     "label": "Default"
+    },
+    {
+     "id": "mla/story_BM_B1",
+     "label": "Power Source"
+    },
+    {
+     "id": "mla/hero_bameng",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_bameng_b1",
+     "label": "Battle — Power Source"
+    }
+   ],
+   "name": "Balmond",
+   "root": "mla/story_BM"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_BE",
+     "label": "Default"
+    },
+    {
+     "id": "mla/hero_beien",
+     "label": "Battle — Default"
+    }
+   ],
+   "name": "Bane",
+   "root": "mla/story_BE"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_beiyateliqi",
+     "label": "Default"
+    },
+    {
+     "id": "mla/story_beiyateliqi_a1",
+     "label": "Winter's Starweaver"
+    },
+    {
+     "id": "mla/story_beiyateliqi_a1_1",
+     "label": "Portrait (beiyateliqi_a1_1)"
+    },
+    {
+     "id": "mla/story_beiyateliqi_a2",
+     "label": "Astral Arcana"
+    },
+    {
+     "id": "mla/hero_beiyateliqi",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_beiyateliqi_a1",
+     "label": "Battle — Winter's Starweaver"
+    },
+    {
+     "id": "mla/hero_beiyateliqi_a2",
+     "label": "Battle — Astral Arcana"
+    }
+   ],
+   "name": "Beatrice",
+   "root": "mla/story_beiyateliqi"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_jiadien",
+     "label": "Default"
+    },
+    {
+     "id": "mla/hero_jiadien",
+     "label": "Battle — Default"
+    }
+   ],
+   "name": "Belerick",
+   "root": "mla/story_jiadien"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_beierkelangni",
+     "label": "Default"
+    },
+    {
+     "id": "mla/story_bell_a1",
+     "label": "Isekai Adventure"
+    },
+    {
+     "id": "mla/hero_bell",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_bell_a1",
+     "label": "Battle — Isekai Adventure"
+    }
+   ],
+   "name": "Bell",
+   "root": "mla/story_beierkelangni"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/hero_feixingqi",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_feixingqi_a1",
+     "label": "Battle — Ghostly Platemail"
+    }
+   ],
+   "name": "Beta 1",
+   "root": "mla/hero_feixingqi"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_tgyz12",
+     "label": "Story (tgyz12)"
+    },
+    {
+     "id": "mla/hero_tgyz12",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_tgyz1_2",
+     "label": "Battle — Default #2"
+    }
+   ],
+   "name": "Biophoton Reactor",
+   "root": "mla/story_tgyz12"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/hero_qingyanduya",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_qingyanduya_s6",
+     "label": "Battle — Default #2"
+    }
+   ],
+   "name": "Blue-eyed Raven",
+   "root": "mla/hero_qingyanduya"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_BLN",
+     "label": "Default"
+    },
+    {
+     "id": "mla/hero_bununuo",
+     "label": "Battle — Default"
+    }
+   ],
+   "name": "Bruno",
+   "root": "mla/story_BLN"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_CE",
+     "label": "Default"
+    },
+    {
+     "id": "mla/story_CE_B1",
+     "label": "Moonstruck"
+    },
+    {
+     "id": "mla/story_change_a1",
+     "label": "Crimson Moon"
+    },
+    {
+     "id": "mla/story_change_a2",
+     "label": "Lunar Fantasy"
+    },
+    {
+     "id": "mla/hero_ce",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_change_a1",
+     "label": "Battle — Crimson Moon"
+    },
+    {
+     "id": "mla/hero_change_a2",
+     "label": "Battle — Lunar Fantasy"
+    },
+    {
+     "id": "mla/hero_change_b1",
+     "label": "Battle — Moonstruck"
+    }
+   ],
+   "name": "Chang'e",
+   "root": "mla/story_CE"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/hero_baoxiangguai",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_baoxiangguai_xyy",
+     "label": "Battle (baoxiangguai_xyy)"
+    }
+   ],
+   "name": "Chest Emperor K",
+   "root": "mla/hero_baoxiangguai"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_kelaode",
+     "label": "Default"
+    },
+    {
+     "id": "mla/story_kelaode_a1",
+     "label": "Christmas Star"
+    },
+    {
+     "id": "mla/story_kelaode_b1",
+     "label": "Golden Bullet"
+    },
+    {
+     "id": "mla/hero_kld",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_kelaode_a2",
+     "label": "Battle — Christmas Star"
+    },
+    {
+     "id": "mla/hero_kelaode_b1",
+     "label": "Battle — Golden Bullet"
+    }
+   ],
+   "name": "Claude",
+   "root": "mla/story_kelaode"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_KLT",
+     "label": "Default"
+    },
+    {
+     "id": "mla/story_kelinte_a1",
+     "label": "Frenzy Tempo"
+    },
+    {
+     "id": "mla/story_kelinte_b1",
+     "label": "Desert Eagle"
+    },
+    {
+     "id": "mla/hero_kelinte",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_kelinte_b1",
+     "label": "Battle — Desert Eagle"
+    },
+    {
+     "id": "mla/hero_kenlinte_a1",
+     "label": "Battle — Frenzy Tempo"
+    }
+   ],
+   "name": "Clint",
+   "root": "mla/story_KLT"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_tgyz13",
+     "label": "Story (tgyz13)"
+    },
+    {
+     "id": "mla/hero_tgyz13",
+     "label": "Battle — Default"
+    }
+   ],
+   "name": "Cosmic Spore",
+   "root": "mla/story_tgyz13"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_fengkuangzhishi",
+     "label": "Story (fengkuangzhishi)"
+    },
+    {
+     "id": "mla/story_fengkuangzhishi_putong",
+     "label": "Story (fengkuangzhishi_putong)"
+    },
+    {
+     "id": "mla/hero_fengkuangzhishi",
+     "label": "Battle — Default"
+    }
+   ],
+   "name": "Crazed Butler",
+   "root": "mla/story_fengkuangzhishi"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_keluosaier",
+     "label": "Default"
+    },
+    {
+     "id": "mla/skin_keluosaier_s1",
+     "label": "Scarlet Midnight (Showcase)"
+    },
+    {
+     "id": "mla/story_keluosaier_a1",
+     "label": "Phoenix Reborn"
+    },
+    {
+     "id": "mla/story_keluosaier_a2",
+     "label": "Sunny Setter"
+    },
+    {
+     "id": "mla/story_keluosaier_a3",
+     "label": "Floral Tempest"
+    },
+    {
+     "id": "mla/story_keluosaier_s1",
+     "label": "Scarlet Midnight"
+    },
+    {
+     "id": "mla/hero_keluosaier",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_keluosaier_a1",
+     "label": "Battle — Phoenix Reborn"
+    },
+    {
+     "id": "mla/hero_keluosaier_a2",
+     "label": "Battle — Sunny Setter"
+    },
+    {
+     "id": "mla/hero_keluosaier_a3",
+     "label": "Battle — Floral Tempest"
+    },
+    {
+     "id": "mla/hero_keluosaier_s1",
+     "label": "Battle — Scarlet Midnight"
+    }
+   ],
+   "name": "Crocell",
+   "root": "mla/story_keluosaier"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/hero_fasha_niao",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_fasha_niao_a1",
+     "label": "Battle — Darkmoon Mage"
+    },
+    {
+     "id": "mla/hero_fasha_niao_a2",
+     "label": "Battle — Fiesta of Spring"
+    },
+    {
+     "id": "mla/hero_fasha_niao_b1",
+     "label": "Battle — White Plume"
+    }
+   ],
+   "name": "Crow",
+   "root": "mla/hero_fasha_niao"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_JKLPS",
+     "label": "Default"
+    },
+    {
+     "id": "mla/story_JKLPS_B1",
+     "label": "Exorcist"
+    },
+    {
+     "id": "mla/hero_jikeluopusi",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_jikeluopusi_b1",
+     "label": "Battle — Exorcist"
+    }
+   ],
+   "name": "Cyclops",
+   "root": "mla/story_JKLPS"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_tgyz9",
+     "label": "Story (tgyz9)"
+    },
+    {
+     "id": "mla/hero_tgyz9",
+     "label": "Battle — Default"
+    }
+   ],
+   "name": "Dark Whisperer",
+   "root": "mla/story_tgyz9"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_heigangdunahan",
+     "label": "Default"
+    },
+    {
+     "id": "mla/story_heigangdunahan_a1",
+     "label": "Yuletide Watcher"
+    },
+    {
+     "id": "mla/story_heigangdunahan_a1_1",
+     "label": "Portrait (heigangdunahan_a1_1)"
+    },
+    {
+     "id": "mla/hero_heigangdunahan",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_heigangdunahan_a1",
+     "label": "Battle — Yuletide Watcher"
+    }
+   ],
+   "name": "Darksteel Dullahan",
+   "root": "mla/story_heigangdunahan"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_jj",
+     "label": "Default"
+    },
+    {
+     "id": "mla/hero_jj",
+     "label": "Battle — Default"
+    }
+   ],
+   "name": "Diggie",
+   "root": "mla/story_jj"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_tgyz2",
+     "label": "Story (tgyz2)"
+    },
+    {
+     "id": "mla/hero_tgyz2",
+     "label": "Battle — Default"
+    }
+   ],
+   "name": "Dimensional Ring",
+   "root": "mla/story_tgyz2"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/hero_aobolong_girl",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_aobolong_girl_a1",
+     "label": "Battle — Demonic Duo"
+    },
+    {
+     "id": "mla/hero_aobolong_girl_a2",
+     "label": "Battle — Formless Might"
+    }
+   ],
+   "name": "Dorothy",
+   "root": "mla/hero_aobolong_girl"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_youmengnaifudisi",
+     "label": "Story (youmengnaifudisi)"
+    },
+    {
+     "id": "mla/hero_youmengnaifudisi",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_youmengnaifudisi_zhaohuanwu",
+     "label": "Battle (youmengnaifudisi_zhaohuanwu)"
+    }
+   ],
+   "name": "Dreambound Nephthys",
+   "root": "mla/story_youmengnaifudisi"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_aluote",
+     "label": "Default"
+    },
+    {
+     "id": "mla/hero_aluote",
+     "label": "Battle — Default"
+    }
+   ],
+   "name": "Eclipse Arlott",
+   "root": "mla/story_aluote"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_yitong",
+     "label": "Default"
+    },
+    {
+     "id": "mla/story_yitong_a1",
+     "label": "Vermilion Magister"
+    },
+    {
+     "id": "mla/story_yitong_a2",
+     "label": "Celeste Vow"
+    },
+    {
+     "id": "mla/story_yitong_b1",
+     "label": "Crystal Guardian"
+    },
+    {
+     "id": "mla/hero_yitong",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_yitong_a1",
+     "label": "Battle — Vermilion Magister"
+    },
+    {
+     "id": "mla/hero_yitong_a2",
+     "label": "Battle — Celeste Vow"
+    },
+    {
+     "id": "mla/hero_yitong_b1",
+     "label": "Battle — Crystal Guardian"
+    }
+   ],
+   "name": "Edith",
+   "root": "mla/story_yitong"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_cuhuoairuixier",
+     "label": "Default"
+    },
+    {
+     "id": "mla/story_cuihuoairuixier_a1",
+     "label": "Elysian Aegis"
+    },
+    {
+     "id": "mla/head_cuihuoairuixier",
+     "label": "Dynamic Avatar"
+    },
+    {
+     "id": "mla/hero_cuihuoairuixier",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_cuihuoairuixier_a1",
+     "label": "Battle — Elysian Aegis"
+    },
+    {
+     "id": "mla/hero_cuihuoairuixier_hutou",
+     "label": "Battle (cuihuoairuixier_hutou)"
+    },
+    {
+     "id": "mla/hero_cuihuoairuixier_hutou_a1",
+     "label": "Battle (A1)"
+    }
+   ],
+   "name": "Ember Irithel",
+   "root": "mla/story_cuhuoairuixier"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_huihuangyinggelide",
+     "label": "Default"
+    },
+    {
+     "id": "mla/story_huihuangyinggelide_a1",
+     "label": "Prism Throne"
+    },
+    {
+     "id": "mla/head_huihuangyinggelide",
+     "label": "Dynamic Avatar"
+    },
+    {
+     "id": "mla/hero_huihuangyinggelide",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_huihuangyinggelide_a1",
+     "label": "Battle — Prism Throne"
+    }
+   ],
+   "name": "Empyrean Ingrid",
+   "root": "mla/story_huihuangyinggelide"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_fuxiaoxierweiya",
+     "label": "Default"
+    },
+    {
+     "id": "mla/skin_fuxiaoxierweiya_s1",
+     "label": "Heaven's Enforcer (Showcase)"
+    },
+    {
+     "id": "mla/story_fuxiaoxierweiya_a1",
+     "label": "Moonlight Serenade"
+    },
+    {
+     "id": "mla/story_fuxiaoxierweiya_a2",
+     "label": "Dazzling Ember"
+    },
+    {
+     "id": "mla/story_fuxiaoxierweiya_s1",
+     "label": "Heaven's Enforcer"
+    },
+    {
+     "id": "mla/head_fuxiaoxierweiya",
+     "label": "Dynamic Avatar"
+    },
+    {
+     "id": "mla/head_fuxiaoxierweiya_s1",
+     "label": "Dynamic Avatar — Heaven's Enforcer"
+    },
+    {
+     "id": "mla/hero_fuxiaoxierweiya",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_fuxiaoxierweiya_a1",
+     "label": "Battle — Moonlight Serenade"
+    },
+    {
+     "id": "mla/hero_fuxiaoxierweiya_a2",
+     "label": "Battle — Dazzling Ember"
+    },
+    {
+     "id": "mla/hero_fuxiaoxierweiya_s1",
+     "label": "Battle — Heaven's Enforcer"
+    }
+   ],
+   "name": "Eos Silvanna",
+   "root": "mla/story_fuxiaoxierweiya"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/hero_aiyingshouwei",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_aiyingshouwei_a1",
+     "label": "Battle — Violet Banquet"
+    },
+    {
+     "id": "mla/hero_aiyingshouwei_a2",
+     "label": "Battle — Duchess Cinderfall"
+    },
+    {
+     "id": "mla/hero_aiyingshouwei_s1",
+     "label": "Battle — Lawless Paradise"
+    }
+   ],
+   "name": "Erebus",
+   "root": "mla/hero_aiyingshouwei"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_ailusha",
+     "label": "Default"
+    },
+    {
+     "id": "mla/head_als",
+     "label": "Dynamic Avatar"
+    },
+    {
+     "id": "mla/hero_als",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_als_left",
+     "label": "Battle (als_left)"
+    }
+   ],
+   "name": "Erza",
+   "root": "mla/story_ailusha"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_aisimeilada",
+     "label": "Default"
+    },
+    {
+     "id": "mla/skin_aisimeilada_s1",
+     "label": "The Blue Abyss (Showcase)"
+    },
+    {
+     "id": "mla/story_aisimeilada_a1",
+     "label": "The High Priestess"
+    },
+    {
+     "id": "mla/story_aisimeilada_a2",
+     "label": "Lovestruck"
+    },
+    {
+     "id": "mla/story_aisimeilada_a3",
+     "label": "Nebula Sylph"
+    },
+    {
+     "id": "mla/story_aisimeilada_b1",
+     "label": "Moon Splendor"
+    },
+    {
+     "id": "mla/story_aisimeilada_s1",
+     "label": "The Blue Abyss"
+    },
+    {
+     "id": "mla/hero_aisimeilada",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_aisimeilada_a1",
+     "label": "Battle — The High Priestess"
+    },
+    {
+     "id": "mla/hero_aisimeilada_a2",
+     "label": "Battle — Lovestruck"
+    },
+    {
+     "id": "mla/hero_aisimeilada_a3",
+     "label": "Battle — Nebula Sylph"
+    },
+    {
+     "id": "mla/hero_aisimeilada_b1",
+     "label": "Battle — Moon Splendor"
+    },
+    {
+     "id": "mla/hero_aisimeilada_s1",
+     "label": "Battle — The Blue Abyss"
+    },
+    {
+     "id": "mla/hero_aisimeilada_s1_zhaoohuangwu",
+     "label": "Battle (aisimeilada_s1_zhaoohuangwu)"
+    }
+   ],
+   "name": "Esmeralda",
+   "root": "mla/story_aisimeilada"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_yasitaludi",
+     "label": "Default"
+    },
+    {
+     "id": "mla/story_yasitaludi_a1",
+     "label": "Neon Matrix"
+    },
+    {
+     "id": "mla/hero_yasitaludi",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_yasitaludi_a1",
+     "label": "Battle — Neon Matrix"
+    }
+   ],
+   "name": "Estarith",
+   "root": "mla/story_yasitaludi"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_ASTS",
+     "label": "Default"
+    },
+    {
+     "id": "mla/story_aisitesi_a1",
+     "label": "Tyrannical Lord"
+    },
+    {
+     "id": "mla/story_aisitesi_a2",
+     "label": "Moon Artist"
+    },
+    {
+     "id": "mla/story_aisitesi_a4",
+     "label": "The Telepathist"
+    },
+    {
+     "id": "mla/story_aisitesi_b1",
+     "label": "Holy Priest"
+    },
+    {
+     "id": "mla/story_aisitesi_a2_juqing",
+     "label": "Story (aisitesi_a2_juqing)"
+    },
+    {
+     "id": "mla/hero_aisitesi",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_aisitesi_a2",
+     "label": "Battle — Tyrannical Lord"
+    },
+    {
+     "id": "mla/hero_aisitesi_a3",
+     "label": "Battle — Moon Artist"
+    },
+    {
+     "id": "mla/hero_aisitesi_a4",
+     "label": "Battle — The Telepathist"
+    },
+    {
+     "id": "mla/hero_aisitesi_b1",
+     "label": "Battle — Holy Priest"
+    }
+   ],
+   "name": "Estes",
+   "root": "mla/story_ASTS"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_duchenzhuxin",
+     "label": "Default"
+    },
+    {
+     "id": "mla/story_duchenzhuxin_a1",
+     "label": "Sylphic Whisper"
+    },
+    {
+     "id": "mla/hero_duchenzhuxin",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_duchenzhuxin_a1",
+     "label": "Battle — Sylphic Whisper"
+    },
+    {
+     "id": "mla/hero_duchenzhuxin_a1_deng",
+     "label": "Battle (duchenzhuxin_a1_deng)"
+    },
+    {
+     "id": "mla/hero_duchenzhuxin_deng",
+     "label": "Battle (duchenzhuxin_deng)"
+    }
+   ],
+   "name": "Ethereal Zhuxin",
+   "root": "mla/story_duchenzhuxin"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_youduola",
+     "label": "Default"
+    },
+    {
+     "id": "mla/story_YDL_B1",
+     "label": "Flame Red Lips"
+    },
+    {
+     "id": "mla/hero_youduola",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_youduola_b1",
+     "label": "Battle — Flame Red Lips"
+    }
+   ],
+   "name": "Eudora",
+   "root": "mla/story_youduola"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_yongjiexiatuer",
+     "label": "Default"
+    },
+    {
+     "id": "mla/skin_yongjiexiatuer_s1",
+     "label": "Sandstorm Hunter (Showcase)"
+    },
+    {
+     "id": "mla/story_yongjiexiatuer_a1",
+     "label": "Endless Hellfire"
+    },
+    {
+     "id": "mla/story_yongjiexiatuer_a2",
+     "label": "Zero Breach"
+    },
+    {
+     "id": "mla/story_yongjiexiatuer_a2_2",
+     "label": "Zero Breach - Noir"
+    },
+    {
+     "id": "mla/story_yongjiexiatuer_a2_3",
+     "label": "Zero Breach - Rose"
+    },
+    {
+     "id": "mla/story_yongjiexiatuer_a2_4",
+     "label": "Zero Breach - Jade"
+    },
+    {
+     "id": "mla/story_yongjiexiatuer_s1",
+     "label": "Sandstorm Hunter"
+    },
+    {
+     "id": "mla/head_yongjiexiatuer",
+     "label": "Dynamic Avatar"
+    },
+    {
+     "id": "mla/head_yongjiexiatuer_s1",
+     "label": "Dynamic Avatar — Sandstorm Hunter"
+    },
+    {
+     "id": "mla/hero_yongjiexiatuer",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_yongjiexiatuer_a1",
+     "label": "Battle — Endless Hellfire"
+    },
+    {
+     "id": "mla/hero_yongjiexiatuer_a1_she",
+     "label": "Battle (yongjiexiatuer_a1_she)"
+    },
+    {
+     "id": "mla/hero_yongjiexiatuer_a2",
+     "label": "Battle — Zero Breach"
+    },
+    {
+     "id": "mla/hero_yongjiexiatuer_a2_2",
+     "label": "Battle — Zero Breach - Noir"
+    },
+    {
+     "id": "mla/hero_yongjiexiatuer_a2_2_she",
+     "label": "Battle (yongjiexiatuer_a2_2_she)"
+    },
+    {
+     "id": "mla/hero_yongjiexiatuer_a2_3",
+     "label": "Battle — Zero Breach - Rose"
+    },
+    {
+     "id": "mla/hero_yongjiexiatuer_a2_3_she",
+     "label": "Battle (yongjiexiatuer_a2_3_she)"
+    },
+    {
+     "id": "mla/hero_yongjiexiatuer_a2_4",
+     "label": "Battle — Zero Breach - Jade"
+    },
+    {
+     "id": "mla/hero_yongjiexiatuer_a2_4_she",
+     "label": "Battle (yongjiexiatuer_a2_4_she)"
+    },
+    {
+     "id": "mla/hero_yongjiexiatuer_a2_she",
+     "label": "Battle (yongjiexiatuer_a2_she)"
+    },
+    {
+     "id": "mla/hero_yongjiexiatuer_s1",
+     "label": "Battle — Sandstorm Hunter"
+    },
+    {
+     "id": "mla/hero_yongjiexiatuer_s1_she",
+     "label": "Battle (yongjiexiatuer_s1_she)"
+    },
+    {
+     "id": "mla/hero_yongjiexiatuer_she",
+     "label": "Battle (yongjiexiatuer_she)"
+    }
+   ],
+   "name": "Everblight Shah Torre",
+   "root": "mla/story_yongjiexiatuer"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/hero_tiguzhe",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_tiguzhe_s8",
+     "label": "Battle — Default #2"
+    }
+   ],
+   "name": "Eviscerater",
+   "root": "mla/hero_tiguzhe"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_fanni",
+     "label": "Default"
+    },
+    {
+     "id": "mla/story_fanni_a1",
+     "label": "Scarlet Steel"
+    },
+    {
+     "id": "mla/story_fanni_b1",
+     "label": "Campus Youth"
+    },
+    {
+     "id": "mla/hero_fanni",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_fanni_a1",
+     "label": "Battle — Scarlet Steel"
+    },
+    {
+     "id": "mla/hero_fanni_b1",
+     "label": "Battle — Campus Youth"
+    }
+   ],
+   "name": "Fanny",
+   "root": "mla/story_fanni"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_fengmian",
+     "label": "Default"
+    },
+    {
+     "id": "mla/skin_fengmian_s1",
+     "label": "Celestial Inferno (Showcase)"
+    },
+    {
+     "id": "mla/skin_fengmian_s2",
+     "label": "Sinslayer (Showcase)"
+    },
+    {
+     "id": "mla/story_fengmian_a1",
+     "label": "Breezy Embrace"
+    },
+    {
+     "id": "mla/story_fengmian_a2",
+     "label": "Enchanted Snow"
+    },
+    {
+     "id": "mla/story_fengmian_s1",
+     "label": "Celestial Inferno"
+    },
+    {
+     "id": "mla/story_fengmian_s2",
+     "label": "Sinslayer"
+    },
+    {
+     "id": "mla/story_fengmian_s2_1",
+     "label": "Portrait (fengmian_s2_1)"
+    },
+    {
+     "id": "mla/hero_fengmian",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_fengmian_a1",
+     "label": "Battle — Breezy Embrace"
+    },
+    {
+     "id": "mla/hero_fengmian_a2",
+     "label": "Battle — Enchanted Snow"
+    },
+    {
+     "id": "mla/hero_fengmian_s1",
+     "label": "Battle — Celestial Inferno"
+    },
+    {
+     "id": "mla/hero_fengmian_s2",
+     "label": "Battle — Sinslayer"
+    }
+   ],
+   "name": "Feng",
+   "root": "mla/story_fengmian"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_fuluosi",
+     "label": "Default"
+    },
+    {
+     "id": "mla/skin_fuluosi_s1",
+     "label": "The Crane Immortal (Showcase)"
+    },
+    {
+     "id": "mla/story_fuluosi_a1",
+     "label": "Winterfall Allure"
+    },
+    {
+     "id": "mla/story_fuluosi_a2",
+     "label": "Mirrored Brides"
+    },
+    {
+     "id": "mla/story_fuluosi_a2_1",
+     "label": "Portrait (fuluosi_a2_1)"
+    },
+    {
+     "id": "mla/story_fuluosi_s1",
+     "label": "The Crane Immortal"
+    },
+    {
+     "id": "mla/hero_fuluosi",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_fuluosi_a1",
+     "label": "Battle — Winterfall Allure"
+    },
+    {
+     "id": "mla/hero_fuluosi_a2",
+     "label": "Battle — Mirrored Brides"
+    },
+    {
+     "id": "mla/hero_fuluosi_s1",
+     "label": "Battle — The Crane Immortal"
+    }
+   ],
+   "name": "Florence",
+   "root": "mla/story_fuluosi"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_fansaidi",
+     "label": "Default"
+    },
+    {
+     "id": "mla/story_fansaidi_a1",
+     "label": "Netherworld Guardian"
+    },
+    {
+     "id": "mla/story_fansaidi_b1",
+     "label": "Hvergelmir's Curse"
+    },
+    {
+     "id": "mla/hero_fansaidi",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_fansaidi_a1",
+     "label": "Battle — Netherworld Guardian"
+    },
+    {
+     "id": "mla/hero_fansaidi_b1",
+     "label": "Battle — Hvergelmir's Curse"
+    }
+   ],
+   "name": "Forseti",
+   "root": "mla/story_fansaidi"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_FLG",
+     "label": "Default"
+    },
+    {
+     "id": "mla/hero_flg",
+     "label": "Battle — Default"
+    }
+   ],
+   "name": "Franco",
+   "root": "mla/story_FLG"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_fuleiya",
+     "label": "Default"
+    },
+    {
+     "id": "mla/skin_fuleiya_s1",
+     "label": "Obsidian Flames (Showcase)"
+    },
+    {
+     "id": "mla/story_fuleiya_a1",
+     "label": "Dragon Slayer"
+    },
+    {
+     "id": "mla/story_fuleiya_a2",
+     "label": "Sacred Spring"
+    },
+    {
+     "id": "mla/story_fuleiya_b1",
+     "label": "Dark Rose"
+    },
+    {
+     "id": "mla/story_fuleiya_s1",
+     "label": "Obsidian Flames"
+    },
+    {
+     "id": "mla/story_fuleiya_s1_bg",
+     "label": "Obsidian Flames #2"
+    },
+    {
+     "id": "mla/hero_lfy",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_fuleiya_a1",
+     "label": "Battle — Dragon Slayer"
+    },
+    {
+     "id": "mla/hero_fuleiya_a2",
+     "label": "Battle — Sacred Spring"
+    },
+    {
+     "id": "mla/hero_fuleiya_b1",
+     "label": "Battle — Dark Rose"
+    },
+    {
+     "id": "mla/hero_fuleiya_s1",
+     "label": "Battle — Obsidian Flames"
+    }
+   ],
+   "name": "Freya",
+   "root": "mla/story_fuleiya"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/hero_shixianggui",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_shixianggui_s6",
+     "label": "Battle — Default #2"
+    }
+   ],
+   "name": "Gargoyle",
+   "root": "mla/hero_shixianggui"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_JGS",
+     "label": "Default"
+    },
+    {
+     "id": "mla/story_JGS_B1",
+     "label": "Mighty Guardian"
+    },
+    {
+     "id": "mla/hero_jiaduoduokajia",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_jiaduoduokajia_b1",
+     "label": "Battle — Mighty Guardian"
+    }
+   ],
+   "name": "Gatotkaca",
+   "root": "mla/story_JGS"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_jiawana",
+     "label": "Default"
+    },
+    {
+     "id": "mla/story_jiawana_b1",
+     "label": "Scarlet Prayer"
+    },
+    {
+     "id": "mla/hero_jiawana",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_jiawana_b1",
+     "label": "Battle — Scarlet Prayer"
+    }
+   ],
+   "name": "Gavana",
+   "root": "mla/story_jiawana"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_yuanjieshaer",
+     "label": "Default"
+    },
+    {
+     "id": "mla/skin_yuanjieshaer_s1",
+     "label": "Beloved Heartkeeper (Showcase)"
+    },
+    {
+     "id": "mla/story_yuanjieshaer_a1",
+     "label": "Zodiak Portal"
+    },
+    {
+     "id": "mla/story_yuanjieshaer_a2",
+     "label": "Starsea Watcher"
+    },
+    {
+     "id": "mla/story_yuanjieshaer_s1",
+     "label": "Beloved Heartkeeper"
+    },
+    {
+     "id": "mla/head_yuanjieshaer",
+     "label": "Dynamic Avatar"
+    },
+    {
+     "id": "mla/head_yuanjieshaer_s1",
+     "label": "Dynamic Avatar — Beloved Heartkeeper"
+    },
+    {
+     "id": "mla/hero_yuanjieshaer",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_yuanjieshaer_a1",
+     "label": "Battle — Zodiak Portal"
+    },
+    {
+     "id": "mla/hero_yuanjieshaer_a1_long",
+     "label": "Battle (yuanjieshaer_a1_long)"
+    },
+    {
+     "id": "mla/hero_yuanjieshaer_a2",
+     "label": "Battle — Starsea Watcher"
+    },
+    {
+     "id": "mla/hero_yuanjieshaer_a2_long",
+     "label": "Battle (yuanjieshaer_a2_long)"
+    },
+    {
+     "id": "mla/hero_yuanjieshaer_long",
+     "label": "Battle (yuanjieshaer_long)"
+    },
+    {
+     "id": "mla/hero_yuanjieshaer_s1",
+     "label": "Battle — Beloved Heartkeeper"
+    },
+    {
+     "id": "mla/hero_yuanjieshaer_s1_long",
+     "label": "Battle (yuanjieshaer_s1_long)"
+    }
+   ],
+   "name": "Genesis Shar",
+   "root": "mla/story_yuanjieshaer"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_GED",
+     "label": "Default"
+    },
+    {
+     "id": "mla/story_GED_B1",
+     "label": "Professor of Hell"
+    },
+    {
+     "id": "mla/hero_guerde",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_guerde_b1",
+     "label": "Battle — Professor of Hell"
+    }
+   ],
+   "name": "Gord",
+   "root": "mla/story_GED"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_gelanjie",
+     "label": "Default"
+    },
+    {
+     "id": "mla/story_gelanjie_a1",
+     "label": "Mystery Investigator"
+    },
+    {
+     "id": "mla/hero_gelanjie",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_gelanjie_a1",
+     "label": "Battle — Mystery Investigator"
+    }
+   ],
+   "name": "Granger",
+   "root": "mla/story_gelanjie"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_GRK",
+     "label": "Default"
+    },
+    {
+     "id": "mla/story_geruike_b1",
+     "label": "Grave Guardian"
+    },
+    {
+     "id": "mla/hero_geruike",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_geruike_b1",
+     "label": "Battle — Grave Guardian"
+    }
+   ],
+   "name": "Grock",
+   "root": "mla/story_GRK"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_guiniweier",
+     "label": "Default"
+    },
+    {
+     "id": "mla/story_guiniweier_a1",
+     "label": "Blinding Brilliance"
+    },
+    {
+     "id": "mla/story_guiniweier_a2",
+     "label": "Butterfly Charm"
+    },
+    {
+     "id": "mla/story_guiniweier_a3",
+     "label": "Rosy Whisper"
+    },
+    {
+     "id": "mla/story_guiniweier_b1",
+     "label": "Fleur de Bleau"
+    },
+    {
+     "id": "mla/hero_guiniweier",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_guiniweier_a1",
+     "label": "Battle — Blinding Brilliance"
+    },
+    {
+     "id": "mla/hero_guiniweier_a2",
+     "label": "Battle — Butterfly Charm"
+    },
+    {
+     "id": "mla/hero_guiniweier_a3",
+     "label": "Battle — Rosy Whisper"
+    },
+    {
+     "id": "mla/hero_guiniweier_b1",
+     "label": "Battle — Fleur de Bleau"
+    }
+   ],
+   "name": "Guinevere",
+   "root": "mla/story_guiniweier"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_GX",
+     "label": "Default"
+    },
+    {
+     "id": "mla/story_guxin_a1",
+     "label": "Cyber Ops"
+    },
+    {
+     "id": "mla/story_guxin_b1",
+     "label": "Stealthy Grace"
+    },
+    {
+     "id": "mla/hero_gx",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_guxin_a1",
+     "label": "Battle — Cyber Ops"
+    },
+    {
+     "id": "mla/hero_gx_b1",
+     "label": "Battle — Stealthy Grace"
+    }
+   ],
+   "name": "Gusion",
+   "root": "mla/story_GX"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_huahuo",
+     "label": "Default"
+    },
+    {
+     "id": "mla/story_huahuo_a1",
+     "label": "Codebreaker"
+    },
+    {
+     "id": "mla/story_huahuo_a2",
+     "label": "Floral Promise"
+    },
+    {
+     "id": "mla/story_huahuo_a4",
+     "label": "Hip-hop Star"
+    },
+    {
+     "id": "mla/story_huahuo_b1",
+     "label": "Resplendent Iris"
+    },
+    {
+     "id": "mla/hero_huahuo",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_huahuo_a1",
+     "label": "Battle — Codebreaker"
+    },
+    {
+     "id": "mla/hero_huahuo_a2",
+     "label": "Battle — Floral Promise"
+    },
+    {
+     "id": "mla/hero_huahuo_a4",
+     "label": "Battle — Hip-hop Star"
+    },
+    {
+     "id": "mla/hero_huahuo_b1",
+     "label": "Battle — Resplendent Iris"
+    }
+   ],
+   "name": "Hanabi",
+   "root": "mla/story_huahuo"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_banzang",
+     "label": "Default"
+    },
+    {
+     "id": "mla/hero_banzang",
+     "label": "Battle — Default"
+    }
+   ],
+   "name": "Hanzo",
+   "root": "mla/story_banzang"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_hali",
+     "label": "Default"
+    },
+    {
+     "id": "mla/story_hali_b1",
+     "label": "Naughty Joker"
+    },
+    {
+     "id": "mla/hero_hali",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_hali_b1",
+     "label": "Battle — Naughty Joker"
+    }
+   ],
+   "name": "Harley",
+   "root": "mla/story_hali"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_sun",
+     "label": "Default"
+    },
+    {
+     "id": "mla/story_sun_a1",
+     "label": "Elegant Ranger"
+    },
+    {
+     "id": "mla/story_sun_b1",
+     "label": "Razor Claws"
+    },
+    {
+     "id": "mla/hero_sun",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_sun_a1",
+     "label": "Battle — Elegant Ranger"
+    },
+    {
+     "id": "mla/hero_sun_b1",
+     "label": "Battle — Razor Claws"
+    }
+   ],
+   "name": "Hayabusa",
+   "root": "mla/story_sun"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_yuanlvanzhuola",
+     "label": "Default"
+    },
+    {
+     "id": "mla/story_yuanlvanzhuola_a1",
+     "label": "Tender Dreams"
+    },
+    {
+     "id": "mla/story_yuanlvanzhuola_a2",
+     "label": "Silent Harmony"
+    },
+    {
+     "id": "mla/story_yuanlvanzhuola_wawa1",
+     "label": "Story (yuanlvanzhuola_wawa1)"
+    },
+    {
+     "id": "mla/story_yuanlvanzhuola_wawa2",
+     "label": "Story (yuanlvanzhuola_wawa2)"
+    },
+    {
+     "id": "mla/head_yuanlvanzhuola",
+     "label": "Dynamic Avatar"
+    },
+    {
+     "id": "mla/hero_yuanlvanzhuola",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_yuanlvanzhuola_a1",
+     "label": "Battle — Tender Dreams"
+    },
+    {
+     "id": "mla/hero_yuanlvanzhuola_a2",
+     "label": "Battle — Silent Harmony"
+    }
+   ],
+   "name": "Heartcore Angela",
+   "root": "mla/story_yuanlvanzhuola"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_haila",
+     "label": "Default"
+    },
+    {
+     "id": "mla/skin_haila_s1",
+     "label": "Netherworld Bloom (Showcase)"
+    },
+    {
+     "id": "mla/story_haila_a1",
+     "label": "Elegy of Ruin"
+    },
+    {
+     "id": "mla/story_haila_a1_1",
+     "label": "Portrait (haila_a1_1)"
+    },
+    {
+     "id": "mla/story_haila_a2",
+     "label": "Pure Raindrops"
+    },
+    {
+     "id": "mla/story_haila_b1",
+     "label": "Pink Bliss"
+    },
+    {
+     "id": "mla/story_haila_s1",
+     "label": "Netherworld Bloom"
+    },
+    {
+     "id": "mla/hero_haila",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_haila_a1",
+     "label": "Battle — Elegy of Ruin"
+    },
+    {
+     "id": "mla/hero_haila_a2",
+     "label": "Battle — Pure Raindrops"
+    },
+    {
+     "id": "mla/hero_haila_b1",
+     "label": "Battle — Pink Bliss"
+    },
+    {
+     "id": "mla/hero_haila_s1",
+     "label": "Battle — Netherworld Bloom"
+    }
+   ],
+   "name": "Hel",
+   "root": "mla/story_haila"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_HKT",
+     "label": "Default"
+    },
+    {
+     "id": "mla/story_hakate_b1",
+     "label": "Exoracial Executer"
+    },
+    {
+     "id": "mla/hero_hkt",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_hakate_b1",
+     "label": "Battle — Exoracial Executer"
+    }
+   ],
+   "name": "Helcurt",
+   "root": "mla/story_HKT"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_ur_kalimeita",
+     "label": "Default"
+    },
+    {
+     "id": "mla/story_ur_kalimeita_a1",
+     "label": "Flickering Mirage"
+    },
+    {
+     "id": "mla/head_jiyankalimeita",
+     "label": "Dynamic Avatar"
+    },
+    {
+     "id": "mla/hero_ur_kalimeita",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_ur_kalimeita_a1",
+     "label": "Battle — Flickering Mirage"
+    }
+   ],
+   "name": "Helia Karihmet",
+   "root": "mla/story_ur_kalimeita"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_hesitiya",
+     "label": "Default"
+    },
+    {
+     "id": "mla/story_hesitiya_a1",
+     "label": "Dawn-lit Encounter"
+    },
+    {
+     "id": "mla/hero_hesitiya",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_hesitiya_a1",
+     "label": "Battle — Dawn-lit Encounter"
+    }
+   ],
+   "name": "Hestia",
+   "root": "mla/story_hesitiya"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_XED",
+     "label": "Default"
+    },
+    {
+     "id": "mla/hero_xed",
+     "label": "Battle — Default"
+    }
+   ],
+   "name": "Hilda",
+   "root": "mla/story_XED"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_huangzhenyi",
+     "label": "Default"
+    },
+    {
+     "id": "mla/hero_huangzhenyi",
+     "label": "Battle — Default"
+    }
+   ],
+   "name": "Hwang Jini",
+   "root": "mla/story_huangzhenyi"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_HGLS",
+     "label": "Default"
+    },
+    {
+     "id": "mla/story_HGLS_A1",
+     "label": "Abyssal Shaman"
+    },
+    {
+     "id": "mla/story_haigeluosi_b1",
+     "label": "Jade Warrior"
+    },
+    {
+     "id": "mla/hero_haigeluosi",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_haigeluosi_a1",
+     "label": "Battle — Abyssal Shaman"
+    },
+    {
+     "id": "mla/hero_haigeluosi_b1",
+     "label": "Battle — Jade Warrior"
+    }
+   ],
+   "name": "Hylos",
+   "root": "mla/story_HGLS"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_wuxiankeluoshaier",
+     "label": "Default"
+    },
+    {
+     "id": "mla/skin_wuxiankeluosaier_s1",
+     "label": "Auric Herald (Showcase)"
+    },
+    {
+     "id": "mla/story_wuxiankeluosaier_a1",
+     "label": "Aurora Sprite"
+    },
+    {
+     "id": "mla/story_wuxiankeluosaier_a2",
+     "label": "Phantom Finesse"
+    },
+    {
+     "id": "mla/story_wuxiankeluosaier_a3",
+     "label": "Infinite Seer"
+    },
+    {
+     "id": "mla/story_wuxiankeluosaier_s1",
+     "label": "Auric Herald"
+    },
+    {
+     "id": "mla/head_wuxiankeluosaier",
+     "label": "Dynamic Avatar"
+    },
+    {
+     "id": "mla/head_wuxiankeluosaier_s1",
+     "label": "Dynamic Avatar — Auric Herald"
+    },
+    {
+     "id": "mla/hero_wuxiankeluosaier",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_wuxiankeluosaier_a1",
+     "label": "Battle — Aurora Sprite"
+    },
+    {
+     "id": "mla/hero_wuxiankeluosaier_a2",
+     "label": "Battle — Phantom Finesse"
+    },
+    {
+     "id": "mla/hero_wuxiankeluosaier_a3",
+     "label": "Battle — Infinite Seer"
+    },
+    {
+     "id": "mla/hero_wuxiankeluosaier_s1",
+     "label": "Battle — Auric Herald"
+    }
+   ],
+   "name": "Infinia Crocell",
+   "root": "mla/story_wuxiankeluoshaier"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_airuixier",
+     "label": "Default"
+    },
+    {
+     "id": "mla/story_airuixier_a1",
+     "label": "Wolf of the North"
+    },
+    {
+     "id": "mla/story_airuixier_a2",
+     "label": "Love Hunter"
+    },
+    {
+     "id": "mla/story_airuixier_b1",
+     "label": "Silver Cyclone"
+    },
+    {
+     "id": "mla/hero_arxe",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_airuixier_a1",
+     "label": "Battle — Wolf of the North"
+    },
+    {
+     "id": "mla/hero_airuixier_a2",
+     "label": "Battle — Love Hunter"
+    },
+    {
+     "id": "mla/hero_airuixier_b1",
+     "label": "Battle — Silver Cyclone"
+    }
+   ],
+   "name": "Irithel",
+   "root": "mla/story_airuixier"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_yiteer",
+     "label": "Default"
+    },
+    {
+     "id": "mla/hero_yiteer",
+     "label": "Battle — Default"
+    }
+   ],
+   "name": "Itir",
+   "root": "mla/story_yiteer"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_DTG",
+     "label": "Default"
+    },
+    {
+     "id": "mla/story_DTG_B1",
+     "label": "Girl Scout"
+    },
+    {
+     "id": "mla/hero_dtg",
+     "label": "Battle — Default"
+    }
+   ],
+   "name": "Jawhead",
+   "root": "mla/story_DTG"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_KDT",
+     "label": "Default"
+    },
+    {
+     "id": "mla/story_kadita_b1",
+     "label": "Ocean Breeze"
+    },
+    {
+     "id": "mla/hero_kdt",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_kadita_b1",
+     "label": "Battle — Ocean Breeze"
+    }
+   ],
+   "name": "Kadita",
+   "root": "mla/story_KDT"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_shenle",
+     "label": "Default"
+    },
+    {
+     "id": "mla/story_shenle_a1",
+     "label": "Purity Maiden"
+    },
+    {
+     "id": "mla/story_shenle_a2",
+     "label": "Summer Kigo"
+    },
+    {
+     "id": "mla/story_shenle_a3",
+     "label": "Auspicious Orizuru"
+    },
+    {
+     "id": "mla/story_shenle_b1",
+     "label": "Flower Season"
+    },
+    {
+     "id": "mla/hero_shenle",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_shenle_a1",
+     "label": "Battle — Purity Maiden"
+    },
+    {
+     "id": "mla/hero_shenle_a2",
+     "label": "Battle — Summer Kigo"
+    },
+    {
+     "id": "mla/hero_shenle_a3",
+     "label": "Battle — Auspicious Orizuru"
+    },
+    {
+     "id": "mla/hero_shenle_b1",
+     "label": "Battle — Flower Season"
+    }
+   ],
+   "name": "Kagura",
+   "root": "mla/story_shenle"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/hero_zhiren",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_zhiren_a1",
+     "label": "Battle — Purity Maiden"
+    },
+    {
+     "id": "mla/hero_zhiren_a2",
+     "label": "Battle — Summer Kigo"
+    },
+    {
+     "id": "mla/hero_zhiren_a3",
+     "label": "Battle — Auspicious Orizuru"
+    }
+   ],
+   "name": "Kagura’s Paper Doll",
+   "root": "mla/hero_zhiren"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_kajia",
+     "label": "Default"
+    },
+    {
+     "id": "mla/hero_kj",
+     "label": "Battle — Default"
+    }
+   ],
+   "name": "Kaja",
+   "root": "mla/story_kajia"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_kalimeita",
+     "label": "Default"
+    },
+    {
+     "id": "mla/story_kalimeita_a1",
+     "label": "Astral Guardian"
+    },
+    {
+     "id": "mla/story_kalimeita_a2",
+     "label": "Night Huntress"
+    },
+    {
+     "id": "mla/story_kalimeita_b1",
+     "label": "Crimson Knight"
+    },
+    {
+     "id": "mla/hero_kalimeita",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_kalimeita_a1",
+     "label": "Battle — Astral Guardian"
+    },
+    {
+     "id": "mla/hero_kalimeita_a2",
+     "label": "Battle — Night Huntress"
+    },
+    {
+     "id": "mla/hero_kalimeita_b1",
+     "label": "Battle — Crimson Knight"
+    }
+   ],
+   "name": "Karihmet",
+   "root": "mla/story_kalimeita"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_KLN",
+     "label": "Default"
+    },
+    {
+     "id": "mla/story_KLN_B2",
+     "label": "Christmas Vibe"
+    },
+    {
+     "id": "mla/story_kalinna_a1",
+     "label": "Spider Lily"
+    },
+    {
+     "id": "mla/story_kalinna_a2",
+     "label": "Sugar Dream"
+    },
+    {
+     "id": "mla/story_kalinna_a3",
+     "label": "Breakwater Bliss"
+    },
+    {
+     "id": "mla/hero_kalinna",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_kalinna_2",
+     "label": "Battle (kalinna_2)"
+    },
+    {
+     "id": "mla/hero_kalinna_a1",
+     "label": "Battle — Spider Lily"
+    },
+    {
+     "id": "mla/hero_kalinna_a1_2",
+     "label": "Battle (kalinna_a1_2)"
+    },
+    {
+     "id": "mla/hero_kalinna_a2",
+     "label": "Battle — Sugar Dream"
+    },
+    {
+     "id": "mla/hero_kalinna_a3",
+     "label": "Battle — Breakwater Bliss"
+    },
+    {
+     "id": "mla/hero_kalinna_b1",
+     "label": "Battle — Christmas Vibe"
+    },
+    {
+     "id": "mla/hero_kalinna_b1_2",
+     "label": "Battle (kalinna_b1_2)"
+    }
+   ],
+   "name": "Karina",
+   "root": "mla/story_KLN"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_KL",
+     "label": "Default"
+    },
+    {
+     "id": "mla/story_kaili_a1",
+     "label": "Dragon Queen"
+    },
+    {
+     "id": "mla/story_kaili_b1",
+     "label": "Rising Star"
+    },
+    {
+     "id": "mla/hero_kaili",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_kaili_a1",
+     "label": "Battle — Dragon Queen"
+    },
+    {
+     "id": "mla/hero_kaili_b1",
+     "label": "Battle — Rising Star"
+    },
+    {
+     "id": "mla/hero_kl",
+     "label": "Battle (kl)"
+    }
+   ],
+   "name": "Karrie",
+   "root": "mla/story_KL"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_kufula_baersasi",
+     "label": "Story (kufula_baersasi)"
+    },
+    {
+     "id": "mla/hero_kufula",
+     "label": "Battle — Default"
+    }
+   ],
+   "name": "Khufra",
+   "root": "mla/story_kufula_baersasi"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_jimi",
+     "label": "Default"
+    },
+    {
+     "id": "mla/story_jimi_b1",
+     "label": "Mithril Sunlight"
+    },
+    {
+     "id": "mla/hero_jimi",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_jimi_b1",
+     "label": "Battle — Mithril Sunlight"
+    }
+   ],
+   "name": "Kimmy",
+   "root": "mla/story_jimi"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_shuangranxinmala",
+     "label": "Default"
+    },
+    {
+     "id": "mla/story_shuangranxinmala_a1",
+     "label": "Aurora Hunter"
+    },
+    {
+     "id": "mla/head_shuangranxinmala",
+     "label": "Dynamic Avatar"
+    },
+    {
+     "id": "mla/hero_shuangranxinmala",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_shuangranxinmala_a1",
+     "label": "Battle — Aurora Hunter"
+    }
+   ],
+   "name": "Kryos Sinmara",
+   "root": "mla/story_shuangranxinmala"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_LSLT",
+     "label": "Default"
+    },
+    {
+     "id": "mla/story_LSLT_A1",
+     "label": "Dark Earl"
+    },
+    {
+     "id": "mla/story_lansiluote_b1",
+     "label": "Masked Knight"
+    },
+    {
+     "id": "mla/story_YDL",
+     "label": "Story (YDL)"
+    },
+    {
+     "id": "mla/hero_lslt",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_lansiluote_b1",
+     "label": "Battle — Masked Knight"
+    },
+    {
+     "id": "mla/hero_lslt_a1",
+     "label": "Battle — Dark Earl"
+    }
+   ],
+   "name": "Lancelot",
+   "root": "mla/story_LSLT"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_LPLP",
+     "label": "Default"
+    },
+    {
+     "id": "mla/hero_lplp_sd",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_lplp_dd",
+     "label": "Battle (lplp_dd)"
+    }
+   ],
+   "name": "Lapu-Lapu",
+   "root": "mla/story_LPLP"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_tgyz5",
+     "label": "Story (tgyz5)"
+    },
+    {
+     "id": "mla/hero_tgyz5",
+     "label": "Battle — Default"
+    }
+   ],
+   "name": "Lava Entity",
+   "root": "mla/story_tgyz5"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_LL",
+     "label": "Default"
+    },
+    {
+     "id": "mla/story_LL_B1",
+     "label": "Green Flash"
+    },
+    {
+     "id": "mla/hero_leila",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_leila_b1",
+     "label": "Battle — Green Flash"
+    }
+   ],
+   "name": "Layla",
+   "root": "mla/story_LL"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/hero_cuihuoairuixier_liou",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_cuihuoairuixier_liou_a1",
+     "label": "Battle — Elysian Aegis"
+    }
+   ],
+   "name": "Leo",
+   "root": "mla/hero_cuihuoairuixier_liou"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_LSL",
+     "label": "Default"
+    },
+    {
+     "id": "mla/story_LSL_S1",
+     "label": "Stellaris Ghost"
+    },
+    {
+     "id": "mla/story_laisili_a1",
+     "label": "Dangerous Love"
+    },
+    {
+     "id": "mla/story_laisili_a2",
+     "label": "Long Vacation"
+    },
+    {
+     "id": "mla/story_laisili_a3",
+     "label": "Main Attraction"
+    },
+    {
+     "id": "mla/story_laisili_b1",
+     "label": "Royal Musketeer"
+    },
+    {
+     "id": "mla/hero_laisili",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_laisili_a1",
+     "label": "Battle — Dangerous Love"
+    },
+    {
+     "id": "mla/hero_laisili_a2",
+     "label": "Battle — Long Vacation"
+    },
+    {
+     "id": "mla/hero_laisili_a3",
+     "label": "Battle — Main Attraction"
+    },
+    {
+     "id": "mla/hero_laisili_b1",
+     "label": "Battle — Royal Musketeer"
+    }
+   ],
+   "name": "Lesley",
+   "root": "mla/story_LSL"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_tgyz3",
+     "label": "Story (tgyz3)"
+    },
+    {
+     "id": "mla/hero_tgyz3",
+     "label": "Battle — Default"
+    }
+   ],
+   "name": "Leviathan's Head",
+   "root": "mla/story_tgyz3"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_tgyz8",
+     "label": "Story (tgyz8)"
+    },
+    {
+     "id": "mla/hero_tgyz8",
+     "label": "Battle — Default"
+    }
+   ],
+   "name": "Life Form 6",
+   "root": "mla/story_tgyz8"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_shixinsaihete",
+     "label": "Default"
+    },
+    {
+     "id": "mla/story_shixinsaihete_a1",
+     "label": "Cyan Flame"
+    },
+    {
+     "id": "mla/story_shixinsaihete_a2",
+     "label": "Sunlit Surfer"
+    },
+    {
+     "id": "mla/story_shixinsaihete_a2_1",
+     "label": "Portrait (shixinsaihete_a2_1)"
+    },
+    {
+     "id": "mla/head_shixinsaihete",
+     "label": "Dynamic Avatar"
+    },
+    {
+     "id": "mla/hero_shixinsaihete",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_shixinsaihete_a1",
+     "label": "Battle — Cyan Flame"
+    },
+    {
+     "id": "mla/hero_shixinsaihete_a2",
+     "label": "Battle — Sunlit Surfer"
+    }
+   ],
+   "name": "Lionheart Sekhet",
+   "root": "mla/story_shixinsaihete"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_LLT",
+     "label": "Default"
+    },
+    {
+     "id": "mla/skin_luolita_s1",
+     "label": "Thunder Tamer (Showcase)"
+    },
+    {
+     "id": "mla/story_LLT_B1",
+     "label": "Greenwood Elf"
+    },
+    {
+     "id": "mla/story_luolita_a1",
+     "label": "Cute Bunny"
+    },
+    {
+     "id": "mla/story_luolita_a2",
+     "label": "Pumpkin Revelry"
+    },
+    {
+     "id": "mla/story_luolita_s1",
+     "label": "Thunder Tamer"
+    },
+    {
+     "id": "mla/hero_luolita",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_luolita_a1",
+     "label": "Battle — Cute Bunny"
+    },
+    {
+     "id": "mla/hero_luolita_a2",
+     "label": "Battle — Pumpkin Revelry"
+    },
+    {
+     "id": "mla/hero_luolita_b1",
+     "label": "Battle — Greenwood Elf"
+    },
+    {
+     "id": "mla/hero_luolita_s1",
+     "label": "Battle — Thunder Tamer"
+    }
+   ],
+   "name": "Lolita",
+   "root": "mla/story_LLT"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_luxi",
+     "label": "Default"
+    },
+    {
+     "id": "mla/hero_luxi",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_luxi_left",
+     "label": "Battle (luxi_left)"
+    }
+   ],
+   "name": "Lucy",
+   "root": "mla/story_luxi"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_ameiliya",
+     "label": "Default"
+    },
+    {
+     "id": "mla/story_ameiliya_a1",
+     "label": "Floral Serenade"
+    },
+    {
+     "id": "mla/story_ameiliya_a2",
+     "label": "Rosy Affection"
+    },
+    {
+     "id": "mla/hero_ameiliya",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_ameiliya_a1",
+     "label": "Battle — Floral Serenade"
+    },
+    {
+     "id": "mla/hero_ameiliya_a2",
+     "label": "Battle — Rosy Affection"
+    },
+    {
+     "id": "mla/hero_ameiliya_dengling",
+     "label": "Battle (ameiliya_dengling)"
+    },
+    {
+     "id": "mla/hero_ameiliya_dengling_a1",
+     "label": "Battle (A1)"
+    },
+    {
+     "id": "mla/hero_ameiliya_dengling_a2",
+     "label": "Battle (A2)"
+    }
+   ],
+   "name": "Luna Amara",
+   "root": "mla/story_ameiliya"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_xingmeng",
+     "label": "Default"
+    },
+    {
+     "id": "mla/skin_xingmeng_s1",
+     "label": "Iridescent Nocturne (Showcase)"
+    },
+    {
+     "id": "mla/story_xingmeng_a1",
+     "label": "Reindeer"
+    },
+    {
+     "id": "mla/story_xingmeng_a2",
+     "label": "Unicorn Dream"
+    },
+    {
+     "id": "mla/story_xingmeng_a4",
+     "label": "Luxe Starshine"
+    },
+    {
+     "id": "mla/story_xingmeng_a5",
+     "label": "Seraphic Eclipse"
+    },
+    {
+     "id": "mla/story_xingmeng_b1",
+     "label": "Bloody Mary"
+    },
+    {
+     "id": "mla/story_xingmeng_s1",
+     "label": "Iridescent Nocturne"
+    },
+    {
+     "id": "mla/story_xingmeng_a3",
+     "label": "Story (xingmeng_a3)"
+    },
+    {
+     "id": "mla/hero_xingmeng",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_xingmeng_a3",
+     "label": "Battle — Unicorn Dream"
+    },
+    {
+     "id": "mla/hero_xingmeng_a4",
+     "label": "Battle — Luxe Starshine"
+    },
+    {
+     "id": "mla/hero_xingmeng_a5",
+     "label": "Battle — Seraphic Eclipse"
+    },
+    {
+     "id": "mla/hero_xingmeng_b1",
+     "label": "Battle — Bloody Mary"
+    },
+    {
+     "id": "mla/hero_xingmeng_s1",
+     "label": "Battle — Iridescent Nocturne"
+    },
+    {
+     "id": "mla/hero_xinmeng_a2",
+     "label": "Battle — Reindeer"
+    }
+   ],
+   "name": "Lunox",
+   "root": "mla/story_xingmeng"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_liliya",
+     "label": "Default"
+    },
+    {
+     "id": "mla/story_liliya_a1",
+     "label": "Wayward Fairytale"
+    },
+    {
+     "id": "mla/story_liliya_b1",
+     "label": "School Idol"
+    },
+    {
+     "id": "mla/hero_liliya",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_liliya_a1",
+     "label": "Battle — Wayward Fairytale"
+    },
+    {
+     "id": "mla/hero_liliya_b1",
+     "label": "Battle — School Idol"
+    }
+   ],
+   "name": "Lylia",
+   "root": "mla/story_liliya"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_maertisi",
+     "label": "Default"
+    },
+    {
+     "id": "mla/hero_maertisi",
+     "label": "Battle — Default"
+    }
+   ],
+   "name": "Martis",
+   "root": "mla/story_maertisi"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_masa",
+     "label": "Default"
+    },
+    {
+     "id": "mla/hero_masha",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_masha_xiong",
+     "label": "Battle (masha_xiong)"
+    }
+   ],
+   "name": "Masha",
+   "root": "mla/story_masa"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_chaoheleila",
+     "label": "Default"
+    },
+    {
+     "id": "mla/skin_chaoheleila_s1",
+     "label": "Galactic Blade (Showcase)"
+    },
+    {
+     "id": "mla/story_chaoheleila_a1",
+     "label": "The Puppeteer"
+    },
+    {
+     "id": "mla/story_chaoheleila_b1",
+     "label": "Phantom Mecha"
+    },
+    {
+     "id": "mla/story_chaoheleila_s1",
+     "label": "Galactic Blade"
+    },
+    {
+     "id": "mla/story_chaoheleila_null",
+     "label": "Story (chaoheleila_null)"
+    },
+    {
+     "id": "mla/hero_chaoheleila",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_chaoheleila_a1",
+     "label": "Battle — The Puppeteer"
+    },
+    {
+     "id": "mla/hero_chaoheleila_b1",
+     "label": "Battle — Phantom Mecha"
+    },
+    {
+     "id": "mla/hero_chaoheleila_b1_leila",
+     "label": "Battle (chaoheleila_b1_leila)"
+    },
+    {
+     "id": "mla/hero_chaoheleila_jijia",
+     "label": "Battle (chaoheleila_jijia)"
+    },
+    {
+     "id": "mla/hero_chaoheleila_leila",
+     "label": "Battle (chaoheleila_leila)"
+    },
+    {
+     "id": "mla/hero_chaoheleila_s1",
+     "label": "Battle — Galactic Blade"
+    }
+   ],
+   "name": "Mecha Layla",
+   "root": "mla/story_chaoheleila"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_meidusha",
+     "label": "Default"
+    },
+    {
+     "id": "mla/hero_meidusha",
+     "label": "Battle — Default"
+    }
+   ],
+   "name": "Medusa",
+   "root": "mla/story_meidusha"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_huanzoulunabeier",
+     "label": "Default"
+    },
+    {
+     "id": "mla/story_huanzoulunabeier_a1",
+     "label": "Sparkwave Diva"
+    },
+    {
+     "id": "mla/story_huanzoulunabeier_a2",
+     "label": "Starwave Melody"
+    },
+    {
+     "id": "mla/hero_huanzoulunabeier",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_huanzoulunabeier_a1",
+     "label": "Battle — Sparkwave Diva"
+    },
+    {
+     "id": "mla/hero_huanzoulunabeier_a2",
+     "label": "Battle — Starwave Melody"
+    }
+   ],
+   "name": "Melodic Lunabelle",
+   "root": "mla/story_huanzoulunabeier"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_tgyz6",
+     "label": "Story (tgyz6)"
+    },
+    {
+     "id": "mla/hero_tgyz6",
+     "label": "Battle — Default"
+    }
+   ],
+   "name": "Microcosmos",
+   "root": "mla/story_tgyz6"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_MXTE",
+     "label": "Default"
+    },
+    {
+     "id": "mla/hero_mxte",
+     "label": "Battle — Default"
+    }
+   ],
+   "name": "Minsitthar",
+   "root": "mla/story_MXTE"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_kelala",
+     "label": "Default"
+    },
+    {
+     "id": "mla/skin_kelala_s1",
+     "label": "Star Whisperer (Showcase)"
+    },
+    {
+     "id": "mla/story_kelala_a1",
+     "label": "Butterfly Whisper"
+    },
+    {
+     "id": "mla/story_kelala_a2",
+     "label": "Sunset Sway"
+    },
+    {
+     "id": "mla/story_kelala_a3",
+     "label": "Cloud Walker"
+    },
+    {
+     "id": "mla/story_kelala_b1",
+     "label": "Purple Mood"
+    },
+    {
+     "id": "mla/story_kelala_s1",
+     "label": "Star Whisperer"
+    },
+    {
+     "id": "mla/hero_kelala",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_kelala_a1",
+     "label": "Battle — Butterfly Whisper"
+    },
+    {
+     "id": "mla/hero_kelala_a2",
+     "label": "Battle — Sunset Sway"
+    },
+    {
+     "id": "mla/hero_kelala_a3",
+     "label": "Battle — Cloud Walker"
+    },
+    {
+     "id": "mla/hero_kelala_b1",
+     "label": "Battle — Purple Mood"
+    },
+    {
+     "id": "mla/hero_kelala_s1",
+     "label": "Battle — Star Whisperer"
+    }
+   ],
+   "name": "Miracle Clara",
+   "root": "mla/story_kelala"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/hero_kld_dd",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_kelaode_dd_a2",
+     "label": "Battle — Christmas Star"
+    }
+   ],
+   "name": "Mirror Image of Claude’s Dexter",
+   "root": "mla/hero_kld_dd"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_MY",
+     "label": "Default"
+    },
+    {
+     "id": "mla/story_MY_B1",
+     "label": "Burning Bow"
+    },
+    {
+     "id": "mla/hero_miya",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_special_miya",
+     "label": "Battle — Default #2"
+    },
+    {
+     "id": "mla/hero_miya_b1",
+     "label": "Battle — Burning Bow"
+    }
+   ],
+   "name": "Miya",
+   "root": "mla/story_MY"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_mofeisi",
+     "label": "Default"
+    },
+    {
+     "id": "mla/story_mofeisi_a1",
+     "label": "Deepest Nightmare"
+    },
+    {
+     "id": "mla/story_mofeisi_a2",
+     "label": "Deep Sea Drifter"
+    },
+    {
+     "id": "mla/hero_mofeisi",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_mofeisi_a1",
+     "label": "Battle — Deepest Nightmare"
+    },
+    {
+     "id": "mla/hero_mofeisi_a1_nuonaa",
+     "label": "Battle (mofeisi_a1_nuonaa)"
+    },
+    {
+     "id": "mla/hero_mofeisi_a1_nuonab",
+     "label": "Battle (mofeisi_a1_nuonab)"
+    },
+    {
+     "id": "mla/hero_mofeisi_a2",
+     "label": "Battle — Deep Sea Drifter"
+    },
+    {
+     "id": "mla/hero_mofeisi_a2_nuonaa",
+     "label": "Battle (mofeisi_a2_nuonaa)"
+    },
+    {
+     "id": "mla/hero_mofeisi_a2_nuonab",
+     "label": "Battle (mofeisi_a2_nuonab)"
+    },
+    {
+     "id": "mla/hero_mofeisi_nuonaa",
+     "label": "Battle (mofeisi_nuonaa)"
+    },
+    {
+     "id": "mla/hero_mofeisi_nuonab",
+     "label": "Battle (mofeisi_nuonab)"
+    }
+   ],
+   "name": "Morpheus",
+   "root": "mla/story_mofeisi"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_MSKF",
+     "label": "Default"
+    },
+    {
+     "id": "mla/story_mosikafu_b1",
+     "label": "Spear of Bone Dragon"
+    },
+    {
+     "id": "mla/story_mosikafu_a1",
+     "label": "Story (mosikafu_a1)"
+    },
+    {
+     "id": "mla/hero_mosikafu",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_mosikafu_b1",
+     "label": "Battle — Spear of Bone Dragon"
+    }
+   ],
+   "name": "Moskov",
+   "root": "mla/story_MSKF"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_QS",
+     "label": "Default"
+    },
+    {
+     "id": "mla/hero_qs",
+     "label": "Battle — Default"
+    }
+   ],
+   "name": "Mustang Johnson",
+   "root": "mla/story_QS"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_misiteli",
+     "label": "Default"
+    },
+    {
+     "id": "mla/skin_misiteli_s1",
+     "label": "Ivory Monarch (Showcase)"
+    },
+    {
+     "id": "mla/story_misiteli_a1",
+     "label": "Maple Dream"
+    },
+    {
+     "id": "mla/story_misiteli_a2",
+     "label": "Signal of Love"
+    },
+    {
+     "id": "mla/story_misiteli_s1",
+     "label": "Ivory Monarch"
+    },
+    {
+     "id": "mla/head_misiteli",
+     "label": "Dynamic Avatar"
+    },
+    {
+     "id": "mla/head_misiteli_s1",
+     "label": "Dynamic Avatar — Ivory Monarch"
+    },
+    {
+     "id": "mla/hero_misiteli",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_misiteli_a1",
+     "label": "Battle — Maple Dream"
+    },
+    {
+     "id": "mla/hero_misiteli_a2",
+     "label": "Battle — Signal of Love"
+    },
+    {
+     "id": "mla/hero_misiteli_s1",
+     "label": "Battle — Ivory Monarch"
+    }
+   ],
+   "name": "Mystic Mystia",
+   "root": "mla/story_misiteli"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_xiagelafeier",
+     "label": "Default"
+    },
+    {
+     "id": "mla/skin_xiagelafeier_s1",
+     "label": "Eschackan Soulweaver (Showcase)"
+    },
+    {
+     "id": "mla/story_xiagelafeier_a1",
+     "label": "Stellar Grace"
+    },
+    {
+     "id": "mla/story_xiagelafeier_a2",
+     "label": "Breezy Dream"
+    },
+    {
+     "id": "mla/story_xiagelafeier_b1",
+     "label": "Ephemeral Moon"
+    },
+    {
+     "id": "mla/story_xiagelafeier_s1",
+     "label": "Eschackan Soulweaver"
+    },
+    {
+     "id": "mla/hero_xiagelafeier",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_xiagelafeier_a1",
+     "label": "Battle — Stellar Grace"
+    },
+    {
+     "id": "mla/hero_xiagelafeier_a2",
+     "label": "Battle — Breezy Dream"
+    },
+    {
+     "id": "mla/hero_xiagelafeier_b1",
+     "label": "Battle — Ephemeral Moon"
+    },
+    {
+     "id": "mla/hero_xiagelafeier_s1",
+     "label": "Battle — Eschackan Soulweaver"
+    }
+   ],
+   "name": "Naiad Rafaela",
+   "root": "mla/story_xiagelafeier"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_nana",
+     "label": "Default"
+    },
+    {
+     "id": "mla/skin_nana_s1",
+     "label": "Crystal Kingdom (Showcase)"
+    },
+    {
+     "id": "mla/story_nana_a1",
+     "label": "Beguiling Feline"
+    },
+    {
+     "id": "mla/story_nana_a2",
+     "label": "Lantern Festival"
+    },
+    {
+     "id": "mla/story_nana_a3",
+     "label": "Leisurely Afternoon"
+    },
+    {
+     "id": "mla/story_nana_s1",
+     "label": "Crystal Kingdom"
+    },
+    {
+     "id": "mla/hero_nana",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_nana_a1",
+     "label": "Battle — Beguiling Feline"
+    },
+    {
+     "id": "mla/hero_nana_a2",
+     "label": "Battle — Lantern Festival"
+    },
+    {
+     "id": "mla/hero_nana_a3",
+     "label": "Battle — Leisurely Afternoon"
+    },
+    {
+     "id": "mla/hero_nana_s1",
+     "label": "Battle — Crystal Kingdom"
+    }
+   ],
+   "name": "Nana",
+   "root": "mla/story_nana"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/hero_molinna2",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_molinna_a1",
+     "label": "Battle — Beguiling Feline"
+    },
+    {
+     "id": "mla/hero_molinna_a2",
+     "label": "Battle — Lantern Festival"
+    },
+    {
+     "id": "mla/hero_molinna_a3",
+     "label": "Battle — Leisurely Afternoon"
+    },
+    {
+     "id": "mla/hero_molinna_s1",
+     "label": "Battle — Crystal Kingdom"
+    }
+   ],
+   "name": "Nana's Minion",
+   "root": "mla/hero_molinna2"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_nataliya",
+     "label": "Default"
+    },
+    {
+     "id": "mla/story_nataliya_a1",
+     "label": "Phantom Miko"
+    },
+    {
+     "id": "mla/story_nataliya_a2",
+     "label": "Fuzzy Companion"
+    },
+    {
+     "id": "mla/story_nataliya_b1",
+     "label": "Violet Flash"
+    },
+    {
+     "id": "mla/hero_nataliya",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_nataliya_a1",
+     "label": "Battle — Phantom Miko"
+    },
+    {
+     "id": "mla/hero_nataliya_a2",
+     "label": "Battle — Fuzzy Companion"
+    },
+    {
+     "id": "mla/hero_nataliya_b1",
+     "label": "Battle — Violet Flash"
+    }
+   ],
+   "name": "Natalia",
+   "root": "mla/story_nataliya"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_niute",
+     "label": "Default"
+    },
+    {
+     "id": "mla/hero_niute",
+     "label": "Battle — Default"
+    }
+   ],
+   "name": "Natan",
+   "root": "mla/story_niute"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_nazi",
+     "label": "Default"
+    },
+    {
+     "id": "mla/hero_nazi",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_nazi_left",
+     "label": "Battle (nazi_left)"
+    }
+   ],
+   "name": "Natsu",
+   "root": "mla/story_nazi"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_tgyz1",
+     "label": "Story (tgyz1)"
+    },
+    {
+     "id": "mla/hero_tgyz1",
+     "label": "Battle — Default"
+    }
+   ],
+   "name": "Neutron Collapse Device",
+   "root": "mla/story_tgyz1"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/hero_zhasike_xiaopaotai",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_zhasike_xiaopaotai_a1",
+     "label": "Battle — Nightmare Spirit"
+    },
+    {
+     "id": "mla/hero_zhasike_xiaopaotai_b1",
+     "label": "Battle — Crystallized Predator"
+    }
+   ],
+   "name": "Nightmaric Spawn",
+   "root": "mla/hero_zhasike_xiaopaotai"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_yeyuaisimeilada",
+     "label": "Default"
+    },
+    {
+     "id": "mla/story_yeyuaisimeilada_a1",
+     "label": "Forsaken Halo"
+    },
+    {
+     "id": "mla/head_yeyuaisimeilada",
+     "label": "Dynamic Avatar"
+    },
+    {
+     "id": "mla/hero_yeyuaisimeilada",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_yeyuaisimeilada_a1",
+     "label": "Battle — Forsaken Halo"
+    }
+   ],
+   "name": "Nightseer Esmeralda",
+   "root": "mla/story_yeyuaisimeilada"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_tingniyouduola",
+     "label": "Default"
+    },
+    {
+     "id": "mla/story_tingniyouduolazhandou",
+     "label": "Default #2"
+    },
+    {
+     "id": "mla/story_tingniyouduola_a1",
+     "label": "Tempting Night"
+    },
+    {
+     "id": "mla/story_tingniyouduola_a2",
+     "label": "Bewitching Delights"
+    },
+    {
+     "id": "mla/story_tingniyouduola_b1",
+     "label": "Lightning Knightess"
+    },
+    {
+     "id": "mla/hero_tingniyouduola",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_tingniyouduola_a1",
+     "label": "Battle — Tempting Night"
+    },
+    {
+     "id": "mla/hero_tingniyouduola_a2",
+     "label": "Battle — Bewitching Delights"
+    },
+    {
+     "id": "mla/hero_tingniyouduola_b1",
+     "label": "Battle — Lightning Knightess"
+    }
+   ],
+   "name": "Nimbus Eudora",
+   "root": "mla/story_tingniyouduola"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_chishatumi",
+     "label": "Default"
+    },
+    {
+     "id": "mla/skin_chishatumi_s1",
+     "label": "Netherwyrm Warden (Showcase)"
+    },
+    {
+     "id": "mla/story_chishatumi_a1",
+     "label": "Shadow Warrior"
+    },
+    {
+     "id": "mla/story_chishatumi_a2",
+     "label": "Vernal Valor"
+    },
+    {
+     "id": "mla/story_chishatumi_s1",
+     "label": "Netherwyrm Warden"
+    },
+    {
+     "id": "mla/head_chishatumi",
+     "label": "Dynamic Avatar"
+    },
+    {
+     "id": "mla/head_chishatumi_s1",
+     "label": "Dynamic Avatar — Netherwyrm Warden"
+    },
+    {
+     "id": "mla/hero_chishatumi",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_chishatumi_a1",
+     "label": "Battle — Shadow Warrior"
+    },
+    {
+     "id": "mla/hero_chishatumi_a2",
+     "label": "Battle — Vernal Valor"
+    },
+    {
+     "id": "mla/hero_chishatumi_s1",
+     "label": "Battle — Netherwyrm Warden"
+    }
+   ],
+   "name": "Noctis Tokinibara",
+   "root": "mla/story_chishatumi"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_aobolong",
+     "label": "Default"
+    },
+    {
+     "id": "mla/story_aobolong_a1",
+     "label": "Demonic Duo"
+    },
+    {
+     "id": "mla/story_aobolong_a2",
+     "label": "Formless Might"
+    },
+    {
+     "id": "mla/hero_aobolong",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_aobolong_a1",
+     "label": "Battle — Demonic Duo"
+    },
+    {
+     "id": "mla/hero_aobolong_a2",
+     "label": "Battle — Formless Might"
+    }
+   ],
+   "name": "Oberon",
+   "root": "mla/story_aobolong"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/hero_miyixuezhe",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_miyixuezhe_s8",
+     "label": "Battle — Default #2"
+    }
+   ],
+   "name": "Occult Sorcerer",
+   "root": "mla/hero_miyixuezhe"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_ADT",
+     "label": "Default"
+    },
+    {
+     "id": "mla/story_aodaita_a1",
+     "label": "Butterfly Goddess"
+    },
+    {
+     "id": "mla/story_aodaita_a2",
+     "label": "Candy Party"
+    },
+    {
+     "id": "mla/story_aodaita_a3",
+     "label": "Goddess of Melody"
+    },
+    {
+     "id": "mla/story_aodaita_b1",
+     "label": "Black Swan"
+    },
+    {
+     "id": "mla/hero_aodaita",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_aodaita_a1",
+     "label": "Battle — Butterfly Goddess"
+    },
+    {
+     "id": "mla/hero_aodaita_a2",
+     "label": "Battle — Candy Party"
+    },
+    {
+     "id": "mla/hero_aodaita_a3",
+     "label": "Battle — Goddess of Melody"
+    },
+    {
+     "id": "mla/hero_aodaita_b1",
+     "label": "Battle — Black Swan"
+    }
+   ],
+   "name": "Odette",
+   "root": "mla/story_ADT"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_zhigaoakexia",
+     "label": "Default"
+    },
+    {
+     "id": "mla/story_zhigaoakexia_a1",
+     "label": "Voidfarer"
+    },
+    {
+     "id": "mla/head_zhigaoakexia",
+     "label": "Dynamic Avatar"
+    },
+    {
+     "id": "mla/hero_zhigaoakexia",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_zhigaoakexia_a1",
+     "label": "Battle — Voidfarer"
+    }
+   ],
+   "name": "Omniversal Akashic",
+   "root": "mla/story_zhigaoakexia"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_aofeina",
+     "label": "Default"
+    },
+    {
+     "id": "mla/hero_aofeina",
+     "label": "Battle — Default"
+    }
+   ],
+   "name": "Ophina",
+   "root": "mla/story_aofeina"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_tgyz7",
+     "label": "Story (tgyz7)"
+    },
+    {
+     "id": "mla/hero_tgyz7",
+     "label": "Battle — Default"
+    }
+   ],
+   "name": "Organic Continuum",
+   "root": "mla/story_tgyz7"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_fasha",
+     "label": "Default"
+    },
+    {
+     "id": "mla/story_fasha_a1",
+     "label": "Darkmoon Mage"
+    },
+    {
+     "id": "mla/story_fasha_a2",
+     "label": "Fiesta of Spring"
+    },
+    {
+     "id": "mla/story_fasha_b1",
+     "label": "White Plume"
+    },
+    {
+     "id": "mla/hero_fasha",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_fasha_a1",
+     "label": "Battle — Darkmoon Mage"
+    },
+    {
+     "id": "mla/hero_fasha_a2",
+     "label": "Battle — Fiesta of Spring"
+    },
+    {
+     "id": "mla/hero_fasha_b1",
+     "label": "Battle — White Plume"
+    }
+   ],
+   "name": "Pharsa",
+   "root": "mla/story_fasha"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_tgyz15",
+     "label": "Story (tgyz15)"
+    },
+    {
+     "id": "mla/hero_tgyz15",
+     "label": "Battle — Default"
+    }
+   ],
+   "name": "Polarity Coil",
+   "root": "mla/story_tgyz15"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_LFE",
+     "label": "Default"
+    },
+    {
+     "id": "mla/story_LFE_B1",
+     "label": "Fertility Goddess"
+    },
+    {
+     "id": "mla/hero_lafeier",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_lafeier_b1",
+     "label": "Battle — Fertility Goddess"
+    }
+   ],
+   "name": "Rafaela",
+   "root": "mla/story_LFE"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_tgyz16",
+     "label": "Story (tgyz16)"
+    },
+    {
+     "id": "mla/hero_tgyz16",
+     "label": "Battle — Default"
+    }
+   ],
+   "name": "Requiem Bell",
+   "root": "mla/story_tgyz16"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_silita",
+     "label": "Default"
+    },
+    {
+     "id": "mla/skin_silita_s1",
+     "label": "Lawless Paradise (Showcase)"
+    },
+    {
+     "id": "mla/story_silita_a1",
+     "label": "Violet Banquet"
+    },
+    {
+     "id": "mla/story_silita_a2",
+     "label": "Duchess Cinderfall"
+    },
+    {
+     "id": "mla/story_silita_s1",
+     "label": "Lawless Paradise"
+    },
+    {
+     "id": "mla/hero_silita",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_silita_a1",
+     "label": "Battle — Violet Banquet"
+    },
+    {
+     "id": "mla/hero_silita_a2",
+     "label": "Battle — Duchess Cinderfall"
+    },
+    {
+     "id": "mla/hero_silita_s1",
+     "label": "Battle — Lawless Paradise"
+    }
+   ],
+   "name": "Rista",
+   "root": "mla/story_silita"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_lubi",
+     "label": "Default"
+    },
+    {
+     "id": "mla/story_lubi_a1",
+     "label": "Star Glimmer"
+    },
+    {
+     "id": "mla/story_lubi_a2",
+     "label": "Reaper's Rose"
+    },
+    {
+     "id": "mla/story_lubi_a3",
+     "label": "Phantom Festivity"
+    },
+    {
+     "id": "mla/story_lubi_b1",
+     "label": "Crazy Sapphire"
+    },
+    {
+     "id": "mla/hero_lubi",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_lubi_a1",
+     "label": "Battle — Star Glimmer"
+    },
+    {
+     "id": "mla/hero_lubi_a2",
+     "label": "Battle — Reaper's Rose"
+    },
+    {
+     "id": "mla/hero_lubi_a3",
+     "label": "Battle — Phantom Festivity"
+    },
+    {
+     "id": "mla/hero_lubi_b1",
+     "label": "Battle — Crazy Sapphire"
+    }
+   ],
+   "name": "Ruby",
+   "root": "mla/story_lubi"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_JF",
+     "label": "Default"
+    },
+    {
+     "id": "mla/story_jianfeng_a1",
+     "label": "Force Warrior"
+    },
+    {
+     "id": "mla/story_jianfeng_a2",
+     "label": "Modern Samurai"
+    },
+    {
+     "id": "mla/story_jianfeng_b1",
+     "label": "Golden Flash"
+    },
+    {
+     "id": "mla/hero_jf",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_jianfeng_a1",
+     "label": "Battle — Force Warrior"
+    },
+    {
+     "id": "mla/hero_jianfeng_a2",
+     "label": "Battle — Modern Samurai"
+    },
+    {
+     "id": "mla/hero_jianfeng_b1",
+     "label": "Battle — Golden Flash"
+    }
+   ],
+   "name": "Saber",
+   "root": "mla/story_JF"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_saihete",
+     "label": "Default"
+    },
+    {
+     "id": "mla/skin_saihete_s1",
+     "label": "Nethersea Ferry (Showcase)"
+    },
+    {
+     "id": "mla/story_saihete_a1",
+     "label": "Ultramarine"
+    },
+    {
+     "id": "mla/story_saihete_a2",
+     "label": "Spooktacular Surprise"
+    },
+    {
+     "id": "mla/story_saihete_a3",
+     "label": "Terror Warrior"
+    },
+    {
+     "id": "mla/story_saihete_s1",
+     "label": "Nethersea Ferry"
+    },
+    {
+     "id": "mla/hero_saihete",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_saihete_a1",
+     "label": "Battle — Ultramarine"
+    },
+    {
+     "id": "mla/hero_saihete_a2",
+     "label": "Battle — Spooktacular Surprise"
+    },
+    {
+     "id": "mla/hero_saihete_a3",
+     "label": "Battle — Terror Warrior"
+    },
+    {
+     "id": "mla/hero_saihete_s1",
+     "label": "Battle — Nethersea Ferry"
+    }
+   ],
+   "name": "Sekhet",
+   "root": "mla/story_saihete"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_sailinna",
+     "label": "Default"
+    },
+    {
+     "id": "mla/story_sailinna_a1",
+     "label": "Fatal Temptation"
+    },
+    {
+     "id": "mla/story_sailinna_a3",
+     "label": "Summer Sunshine"
+    },
+    {
+     "id": "mla/story_sailinna_a4",
+     "label": "Blistering Blaze"
+    },
+    {
+     "id": "mla/story_sailinna_b1",
+     "label": "Wasp Queen"
+    },
+    {
+     "id": "mla/story_sailinna_a2",
+     "label": "Story (sailinna_a2)"
+    },
+    {
+     "id": "mla/story_sailinna_zhaohuanwu_a2",
+     "label": "Story (sailinna_zhaohuanwu_a2)"
+    },
+    {
+     "id": "mla/hero_sailinna1",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_sailinna1_a1",
+     "label": "Battle — Fatal Temptation"
+    },
+    {
+     "id": "mla/hero_sailinna1_a3",
+     "label": "Battle — Summer Sunshine"
+    },
+    {
+     "id": "mla/hero_sailinna1_a4",
+     "label": "Battle — Blistering Blaze"
+    },
+    {
+     "id": "mla/hero_sailinna1_b1",
+     "label": "Battle — Wasp Queen"
+    }
+   ],
+   "name": "Selena",
+   "root": "mla/story_sailinna"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_guangshuailina",
+     "label": "Default"
+    },
+    {
+     "id": "mla/story_guangshuailina_a1",
+     "label": "Saintly Machina"
+    },
+    {
+     "id": "mla/head_guangshuailina",
+     "label": "Dynamic Avatar"
+    },
+    {
+     "id": "mla/hero_guangshuailina",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_guangshuailina_a1",
+     "label": "Battle — Saintly Machina"
+    }
+   ],
+   "name": "Sentient Alina",
+   "root": "mla/story_guangshuailina"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_xiatuer",
+     "label": "Default"
+    },
+    {
+     "id": "mla/story_xiatuer_a1",
+     "label": "Fatal Charm"
+    },
+    {
+     "id": "mla/story_xiatuer_a2",
+     "label": "Terror Duke"
+    },
+    {
+     "id": "mla/hero_xiatuer",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_xiatuer_a1",
+     "label": "Battle — Fatal Charm"
+    },
+    {
+     "id": "mla/hero_xiatuer_a2",
+     "label": "Battle — Terror Duke"
+    }
+   ],
+   "name": "Shah Torre",
+   "root": "mla/story_xiatuer"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_tgyz4",
+     "label": "Story (tgyz4)"
+    },
+    {
+     "id": "mla/hero_tgyz4",
+     "label": "Battle — Default"
+    }
+   ],
+   "name": "Shah Torre's Crown of Destruction",
+   "root": "mla/story_tgyz4"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_shaer_a2",
+     "label": "Violet Nightshade"
+    },
+    {
+     "id": "mla/story_shaer_a3",
+     "label": "Sunny Breath"
+    },
+    {
+     "id": "mla/story_shaer_a3_1",
+     "label": "Portrait (shaer_a3_1)"
+    },
+    {
+     "id": "mla/story_laotaipo",
+     "label": "Story (laotaipo)"
+    },
+    {
+     "id": "mla/hero_shaer",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_shaer_a1",
+     "label": "Battle — Devourer Phantom"
+    },
+    {
+     "id": "mla/hero_shaer_a2",
+     "label": "Battle — Violet Nightshade"
+    },
+    {
+     "id": "mla/hero_shaer_a3",
+     "label": "Battle — Sunny Breath"
+    },
+    {
+     "id": "mla/hero_shaer_s1",
+     "label": "Battle — Abyssal Adjudicator"
+    }
+   ],
+   "name": "Shar",
+   "root": "mla/story_shaer_a2"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/hero_shaer_zhaohuanwu",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_shaer_zhaohuanwu_a1",
+     "label": "Battle — Devourer Phantom"
+    },
+    {
+     "id": "mla/hero_shaer_zhaohuanwu_a2",
+     "label": "Battle — Violet Nightshade"
+    },
+    {
+     "id": "mla/hero_shaer_zhaohuanwu_a3",
+     "label": "Battle — Sunny Breath"
+    },
+    {
+     "id": "mla/hero_shaer_zhaohuanwu_s1",
+     "label": "Battle — Abyssal Adjudicator"
+    }
+   ],
+   "name": "Shar's Soul Minion",
+   "root": "mla/hero_shaer_zhaohuanwu"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_xierweiya",
+     "label": "Default"
+    },
+    {
+     "id": "mla/skin_xierweiya_s1",
+     "label": "Glorious Castling (Showcase)"
+    },
+    {
+     "id": "mla/story_xierweiya_a1",
+     "label": "Sacred Spear"
+    },
+    {
+     "id": "mla/story_xierweiya_a2",
+     "label": "Prime Shine"
+    },
+    {
+     "id": "mla/story_xierweiya_b1",
+     "label": "Soulbreak Spear"
+    },
+    {
+     "id": "mla/story_xierweiya_s1",
+     "label": "Glorious Castling"
+    },
+    {
+     "id": "mla/story_annaakx",
+     "label": "Story (annaakx)"
+    },
+    {
+     "id": "mla/hero_xierweiya",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_xierweiya_a1",
+     "label": "Battle — Sacred Spear"
+    },
+    {
+     "id": "mla/hero_xierweiya_a2",
+     "label": "Battle — Prime Shine"
+    },
+    {
+     "id": "mla/hero_xierweiya_b1",
+     "label": "Battle — Soulbreak Spear"
+    },
+    {
+     "id": "mla/hero_xierweiya_s1",
+     "label": "Battle — Glorious Castling"
+    }
+   ],
+   "name": "Silvanna",
+   "root": "mla/story_xierweiya"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_qidian_xingmeng",
+     "label": "Default"
+    },
+    {
+     "id": "mla/skin_qidianxingmeng_s1",
+     "label": "Dreamtide Bliss (Showcase)"
+    },
+    {
+     "id": "mla/story_qidian_xingmeng_a1",
+     "label": "Oceanic Adventure"
+    },
+    {
+     "id": "mla/story_qidianxingmeng_a2",
+     "label": "Wonder Weaver"
+    },
+    {
+     "id": "mla/story_qidianxingmeng_a3",
+     "label": "Sanguine Mandate"
+    },
+    {
+     "id": "mla/story_qidianxingmeng_a4",
+     "label": "Snowfall Reveler"
+    },
+    {
+     "id": "mla/story_qidianxingmeng_a4_1",
+     "label": "Portrait (qidianxingmeng_a4_1)"
+    },
+    {
+     "id": "mla/story_qidianxingmeng_s1",
+     "label": "Dreamtide Bliss"
+    },
+    {
+     "id": "mla/head_qidian_xingmeng_s1",
+     "label": "Dynamic Avatar — Dreamtide Bliss"
+    },
+    {
+     "id": "mla/head_ur_xingmeng",
+     "label": "Dynamic Avatar"
+    },
+    {
+     "id": "mla/hero_qidian_xingmeng",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_qidian_xingmeng_a1",
+     "label": "Battle — Oceanic Adventure"
+    },
+    {
+     "id": "mla/hero_qidian_xingmeng_a2",
+     "label": "Battle — Wonder Weaver"
+    },
+    {
+     "id": "mla/hero_qidian_xingmeng_a3",
+     "label": "Battle — Sanguine Mandate"
+    },
+    {
+     "id": "mla/hero_qidian_xingmeng_s1",
+     "label": "Battle — Dreamtide Bliss"
+    },
+    {
+     "id": "mla/hero_qidianxingmeng_a4",
+     "label": "Battle — Snowfall Reveler"
+    }
+   ],
+   "name": "Singularity Lunox",
+   "root": "mla/story_qidian_xingmeng"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_mingjienuoensi",
+     "label": "Default"
+    },
+    {
+     "id": "mla/skin_mingjienuoensi_s1",
+     "label": "Otherworldly Blessing (Showcase)"
+    },
+    {
+     "id": "mla/story_mingjienuoensi_a1",
+     "label": "Starlit Symphony"
+    },
+    {
+     "id": "mla/story_mingjienuoensi_a2",
+     "label": "Vow Weaver"
+    },
+    {
+     "id": "mla/story_mingjienuoensi_a2_1",
+     "label": "Portrait (mingjienuoensi_a2_1)"
+    },
+    {
+     "id": "mla/story_mingjienuoensi_s1",
+     "label": "Otherworldly Blessing"
+    },
+    {
+     "id": "mla/head_mingjienuoensi",
+     "label": "Dynamic Avatar"
+    },
+    {
+     "id": "mla/head_mingjienuoensi_s1",
+     "label": "Dynamic Avatar — Otherworldly Blessing"
+    },
+    {
+     "id": "mla/hero_mingjienuoensi",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_mingjienuoensi_a1",
+     "label": "Battle — Starlit Symphony"
+    },
+    {
+     "id": "mla/hero_mingjienuoensi_a2",
+     "label": "Battle — Vow Weaver"
+    },
+    {
+     "id": "mla/hero_mingjienuoensi_s1",
+     "label": "Battle — Otherworldly Blessing"
+    }
+   ],
+   "name": "Skuld Norns",
+   "root": "mla/story_mingjienuoensi"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_chongyingmoxiu",
+     "label": "Default"
+    },
+    {
+     "id": "mla/story_chongyingmoxiu_a1",
+     "label": "Crimson Auteur"
+    },
+    {
+     "id": "mla/hero_chongyingmoxiu",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_chongyingmoxiu_a1",
+     "label": "Battle — Crimson Auteur"
+    }
+   ],
+   "name": "Stillframe Marcel",
+   "root": "mla/story_chongyingmoxiu"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/hero_xyr_3j",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_xyr_3j_new",
+     "label": "Battle (xyr_3j_new)"
+    }
+   ],
+   "name": "Superb Crimson Lizard",
+   "root": "mla/hero_xyr_3j"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_taifunute",
+     "label": "Default"
+    },
+    {
+     "id": "mla/story_taifunute_a1",
+     "label": "Fleeting Romance"
+    },
+    {
+     "id": "mla/story_taifunute_a2",
+     "label": "Starlit Wishkeeper"
+    },
+    {
+     "id": "mla/story_taifunute_a2_1",
+     "label": "Portrait (taifunute_a2_1)"
+    },
+    {
+     "id": "mla/hero_taifunute",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_taifunute_a1",
+     "label": "Battle — Fleeting Romance"
+    },
+    {
+     "id": "mla/hero_taifunute_a2",
+     "label": "Battle — Starlit Wishkeeper"
+    }
+   ],
+   "name": "Tefnut",
+   "root": "mla/story_taifunute"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_damusi",
+     "label": "Default"
+    },
+    {
+     "id": "mla/story_damusi_a1",
+     "label": "Blaze Beast"
+    },
+    {
+     "id": "mla/hero_damusi",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_damusi_a1",
+     "label": "Battle — Blaze Beast"
+    }
+   ],
+   "name": "Thamuz",
+   "root": "mla/story_damusi"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_shaer",
+     "label": "Default"
+    },
+    {
+     "id": "mla/story_tiya",
+     "label": "Default #2"
+    },
+    {
+     "id": "mla/skin_shaer_s1",
+     "label": "Abyssal Adjudicator (Showcase)"
+    },
+    {
+     "id": "mla/story_shaer_a1",
+     "label": "Devourer Phantom"
+    },
+    {
+     "id": "mla/story_shaer_s1",
+     "label": "Abyssal Adjudicator"
+    },
+    {
+     "id": "mla/story_tiya_b1",
+     "label": "Arbiter of Law"
+    },
+    {
+     "id": "mla/hero_tiya",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_tiya_b1",
+     "label": "Battle — Arbiter of Law"
+    }
+   ],
+   "name": "Tia",
+   "root": "mla/story_shaer"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_canglinlianlian",
+     "label": "Default"
+    },
+    {
+     "id": "mla/hero_canglinlianlian",
+     "label": "Battle — Default"
+    }
+   ],
+   "name": "Tidescale Kalea",
+   "root": "mla/story_canglinlianlian"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_taigeruier",
+     "label": "Default"
+    },
+    {
+     "id": "mla/story_TGRE_B1",
+     "label": "Dark Guardian"
+    },
+    {
+     "id": "mla/hero_taigeruier",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_taigeruier_b1",
+     "label": "Battle — Dark Guardian"
+    }
+   ],
+   "name": "Tigreal",
+   "root": "mla/story_taigeruier"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_tgyz11",
+     "label": "Story (tgyz11)"
+    },
+    {
+     "id": "mla/hero_tgyz11",
+     "label": "Battle — Default"
+    }
+   ],
+   "name": "Titan's Claw",
+   "root": "mla/story_tgyz11"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_tumi",
+     "label": "Default"
+    },
+    {
+     "id": "mla/story_tumi_c1",
+     "label": "Default #2"
+    },
+    {
+     "id": "mla/skin_tumi_s1",
+     "label": "Midnight Blaze (Showcase)"
+    },
+    {
+     "id": "mla/story_tumi_a1",
+     "label": "Exclusive Waitress"
+    },
+    {
+     "id": "mla/story_tumi_a2",
+     "label": "Second Life"
+    },
+    {
+     "id": "mla/story_tumi_a3",
+     "label": "Wisteria Reverie"
+    },
+    {
+     "id": "mla/story_tumi_s1",
+     "label": "Midnight Blaze"
+    },
+    {
+     "id": "mla/hero_tumi",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_tumi_c1",
+     "label": "Battle — Default #2"
+    },
+    {
+     "id": "mla/hero_tumi_a1",
+     "label": "Battle — Exclusive Waitress"
+    },
+    {
+     "id": "mla/hero_tumi_a2",
+     "label": "Battle — Second Life"
+    },
+    {
+     "id": "mla/hero_tumi_a3",
+     "label": "Battle — Wisteria Reverie"
+    },
+    {
+     "id": "mla/hero_tumi_s1",
+     "label": "Battle — Midnight Blaze"
+    }
+   ],
+   "name": "Tokinibara",
+   "root": "mla/story_tumi"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_yuedu",
+     "label": "Default"
+    },
+    {
+     "id": "mla/story_yuedu_a1",
+     "label": "Hana Samurai"
+    },
+    {
+     "id": "mla/hero_yuedu",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_yuedu_a1",
+     "label": "Battle — Hana Samurai"
+    },
+    {
+     "id": "mla/hero_yuedu_zhaohuanwu",
+     "label": "Battle (yuedu_zhaohuanwu)"
+    },
+    {
+     "id": "mla/hero_yuedu_zhaohuanwu_a1",
+     "label": "Battle (A1)"
+    }
+   ],
+   "name": "Tsukuyomi",
+   "root": "mla/story_yuedu"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_zhuimingelisi",
+     "label": "Default"
+    },
+    {
+     "id": "mla/story_zhuimingelisi_rukou",
+     "label": "Default #2"
+    },
+    {
+     "id": "mla/story_zhuimingelisirukou",
+     "label": "Default #3"
+    },
+    {
+     "id": "mla/story_zhuimingelisi_a1",
+     "label": "Knightess Valclaw"
+    },
+    {
+     "id": "mla/story_zhuimingelisi_a2",
+     "label": "Sunlit Shore"
+    },
+    {
+     "id": "mla/hero_zhuimingelisi",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_zhuimingelisi_a1",
+     "label": "Battle — Knightess Valclaw"
+    },
+    {
+     "id": "mla/hero_zhuimingelisi_a2",
+     "label": "Battle — Sunlit Shore"
+    }
+   ],
+   "name": "Ultio Eris",
+   "root": "mla/story_zhuimingelisi"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_wulanuosi",
+     "label": "Default"
+    },
+    {
+     "id": "mla/story_wulanuosi_a2",
+     "label": "Pinball Machine"
+    },
+    {
+     "id": "mla/story_wulanuosi_b1",
+     "label": "Ancient Soul"
+    },
+    {
+     "id": "mla/hero_wlns",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_wulanuosi_a1",
+     "label": "Battle — Pinball Machine"
+    },
+    {
+     "id": "mla/hero_wulanuosi_b1",
+     "label": "Battle — Ancient Soul"
+    }
+   ],
+   "name": "Uranus",
+   "root": "mla/story_wulanuosi"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_feiersi",
+     "label": "Default"
+    },
+    {
+     "id": "mla/skin_feiersi_s",
+     "label": "Showcase (feiersi_s)"
+    },
+    {
+     "id": "mla/story_feiersi_a1",
+     "label": "Shikigami Summoner"
+    },
+    {
+     "id": "mla/story_feiersi_a2",
+     "label": "Blazing Demon"
+    },
+    {
+     "id": "mla/story_feiersi_a3",
+     "label": "Infernal Skyfire"
+    },
+    {
+     "id": "mla/story_feiersi_b1",
+     "label": "Pale Flame"
+    },
+    {
+     "id": "mla/story_feiersi_s1",
+     "label": "Lord of Inferno"
+    },
+    {
+     "id": "mla/hero_feiersi",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_feiersi_a1",
+     "label": "Battle — Shikigami Summoner"
+    },
+    {
+     "id": "mla/hero_feiersi_a2",
+     "label": "Battle — Blazing Demon"
+    },
+    {
+     "id": "mla/hero_feiersi_a3",
+     "label": "Battle — Infernal Skyfire"
+    },
+    {
+     "id": "mla/hero_feiersi_b1",
+     "label": "Battle — Pale Flame"
+    },
+    {
+     "id": "mla/hero_feiersi_s1",
+     "label": "Battle — Lord of Inferno"
+    }
+   ],
+   "name": "Valir",
+   "root": "mla/story_feiersi"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_muguangasita",
+     "label": "Default"
+    },
+    {
+     "id": "mla/hero_muguangasita",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_muguangasita_yingzi",
+     "label": "Battle (muguangasita_yingzi)"
+    }
+   ],
+   "name": "Vespertine Asta",
+   "root": "mla/story_muguangasita"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_FKSN",
+     "label": "Default"
+    },
+    {
+     "id": "mla/story_fankeshana_a1",
+     "label": "Imprisoner"
+    },
+    {
+     "id": "mla/story_fankeshana_a3",
+     "label": "Dark Glamour"
+    },
+    {
+     "id": "mla/story_fankeshana_b1",
+     "label": "Toxic Kiss"
+    },
+    {
+     "id": "mla/hero_fksn",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_fankeshana_a1",
+     "label": "Battle — Imprisoner"
+    },
+    {
+     "id": "mla/hero_fankeshana_a3",
+     "label": "Battle — Dark Glamour"
+    },
+    {
+     "id": "mla/hero_fankeshana_b1",
+     "label": "Battle — Toxic Kiss"
+    }
+   ],
+   "name": "Vexana",
+   "root": "mla/story_FKSN"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_tangwanwan",
+     "label": "Default"
+    },
+    {
+     "id": "mla/story_tangwanwan_a1",
+     "label": "Rime Chills"
+    },
+    {
+     "id": "mla/story_tangwanwan_a2",
+     "label": "Passion Splash"
+    },
+    {
+     "id": "mla/story_tangwanwan_a3",
+     "label": "Mellow Sunset"
+    },
+    {
+     "id": "mla/hero_tangwanwan",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_tangwanwan_a1",
+     "label": "Battle — Rime Chills"
+    },
+    {
+     "id": "mla/hero_tangwanwan_a2",
+     "label": "Battle — Passion Splash"
+    },
+    {
+     "id": "mla/hero_tangwanwan_a3",
+     "label": "Battle — Mellow Sunset"
+    }
+   ],
+   "name": "Wanwan",
+   "root": "mla/story_tangwanwan"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_fuguangfengmian",
+     "label": "Default"
+    },
+    {
+     "id": "mla/story_fuguangfengmian_a1",
+     "label": "Ethereal Void"
+    },
+    {
+     "id": "mla/head_fuguangfengmian",
+     "label": "Dynamic Avatar"
+    },
+    {
+     "id": "mla/hero_fuguangfengmian",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_fuguangfengmian_a1",
+     "label": "Battle — Ethereal Void"
+    },
+    {
+     "id": "mla/hero_fuguangfengmian_a1_chengyingjian",
+     "label": "Battle (fuguangfengmian_a1_chengyingjian)"
+    },
+    {
+     "id": "mla/hero_fuguangfengmian_a1_hanguangjian",
+     "label": "Battle (fuguangfengmian_a1_hanguangjian)"
+    },
+    {
+     "id": "mla/hero_fuguangfengmian_chengyingjian",
+     "label": "Battle (fuguangfengmian_chengyingjian)"
+    },
+    {
+     "id": "mla/hero_fuguangfengmian_hanguangjian",
+     "label": "Battle (fuguangfengmian_hanguangjian)"
+    }
+   ],
+   "name": "Wistful Feng",
+   "root": "mla/story_fuguangfengmian"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_AKS",
+     "label": "Default"
+    },
+    {
+     "id": "mla/story_aikesi_a2",
+     "label": "Flame Carnival"
+    },
+    {
+     "id": "mla/story_aikesi_a3",
+     "label": "Force of Vengeance"
+    },
+    {
+     "id": "mla/story_aikesi_b1",
+     "label": "Blue Storm"
+    },
+    {
+     "id": "mla/hero_aks_2",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_aikesi_a3_2",
+     "label": "Battle — Force of Vengeance"
+    },
+    {
+     "id": "mla/hero_aikesi_b1_2",
+     "label": "Battle — Blue Storm"
+    },
+    {
+     "id": "mla/hero_aks_1",
+     "label": "Battle (aks_1)"
+    },
+    {
+     "id": "mla/hero_aks_a1_1",
+     "label": "Battle (aks_a1_1)"
+    },
+    {
+     "id": "mla/hero_aks_a1_2",
+     "label": "Battle — Flame Carnival"
+    }
+   ],
+   "name": "X.Borg",
+   "root": "mla/story_AKS"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_yinuo",
+     "label": "Default"
+    },
+    {
+     "id": "mla/story_yinuo_a1",
+     "label": "Hellhound"
+    },
+    {
+     "id": "mla/hero_yinuo",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_yinuo_a1",
+     "label": "Battle — Hellhound"
+    }
+   ],
+   "name": "Xeno",
+   "root": "mla/story_yinuo"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_lishunchen",
+     "label": "Default"
+    },
+    {
+     "id": "mla/hero_lishunchen",
+     "label": "Battle — Default"
+    }
+   ],
+   "name": "Yi Sun-shin",
+   "root": "mla/story_lishunchen"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_heilongyuzhong",
+     "label": "Default"
+    },
+    {
+     "id": "mla/story_heilong_a1",
+     "label": "Inferno Giant"
+    },
+    {
+     "id": "mla/story_heilong_a2",
+     "label": "Searing Breath"
+    },
+    {
+     "id": "mla/story_heilongyuzhong_b1",
+     "label": "Emerald Dragon"
+    },
+    {
+     "id": "mla/hero_heilongyuzhong",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_heilongyuzhong_a1",
+     "label": "Battle — Inferno Giant"
+    },
+    {
+     "id": "mla/hero_heilongyuzhong_a2",
+     "label": "Battle — Searing Breath"
+    },
+    {
+     "id": "mla/hero_heilongyuzhong_b1",
+     "label": "Battle — Emerald Dragon"
+    },
+    {
+     "id": "mla/hero_heilongyuzhong_bianshen",
+     "label": "Battle (heilongyuzhong_bianshen)"
+    },
+    {
+     "id": "mla/hero_heilongyuzhong_bianshen_a1",
+     "label": "Battle (A1)"
+    },
+    {
+     "id": "mla/hero_heilongyuzhong_bianshen_a2",
+     "label": "Battle (A2)"
+    },
+    {
+     "id": "mla/hero_heilongyuzhong_bianshen_b1",
+     "label": "Battle (B1)"
+    }
+   ],
+   "name": "Yu Zhong",
+   "root": "mla/story_heilongyuzhong"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_youli",
+     "label": "Default"
+    },
+    {
+     "id": "mla/hero_youli",
+     "label": "Battle — Default"
+    }
+   ],
+   "name": "Yuri",
+   "root": "mla/story_youli"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_zhasike",
+     "label": "Default"
+    },
+    {
+     "id": "mla/story_zhasike_a1",
+     "label": "Nightmare Spirit"
+    },
+    {
+     "id": "mla/story_zhasike_b1",
+     "label": "Crystallized Predator"
+    },
+    {
+     "id": "mla/hero_zhasike",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_zhasike_a1",
+     "label": "Battle — Nightmare Spirit"
+    },
+    {
+     "id": "mla/hero_zhasike_b1",
+     "label": "Battle — Crystallized Predator"
+    }
+   ],
+   "name": "Zhask",
+   "root": "mla/story_zhasike"
+  },
+  {
+   "members": [
+    {
+     "id": "mla/story_zilong",
+     "label": "Default"
+    },
+    {
+     "id": "mla/story_zilong_a1",
+     "label": "Eastern Warrior"
+    },
+    {
+     "id": "mla/story_zilong_a2",
+     "label": "Dragon Chant"
+    },
+    {
+     "id": "mla/story_zilong_b1",
+     "label": "Elite Warrior"
+    },
+    {
+     "id": "mla/hero_zhaoyun",
+     "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_zhaoyun_a1",
+     "label": "Battle — Eastern Warrior"
+    },
+    {
+     "id": "mla/hero_zhaoyun_b1",
+     "label": "Battle — Elite Warrior"
+    },
+    {
+     "id": "mla/hero_zilong_a2",
+     "label": "Battle — Dragon Chant"
+    }
+   ],
+   "name": "Zilong",
+   "root": "mla/story_zilong"
+  }
+ ]
+}

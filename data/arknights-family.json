@@ -31,6 +31,34 @@
   {
    "members": [
     {
+     "id": "arknights/1033_swire2_ambiencesynesthesia_4",
+     "label": "Varian"
+    },
+    {
+     "id": "arknights/1033_swire2_nlc_1",
+     "label": "Varian"
+    }
+   ],
+   "name": "Swire the Elegant Wit",
+   "root": "arknights/1033_swire2_ambiencesynesthesia_4"
+  },
+  {
+   "members": [
+    {
+     "id": "arknights/1042_phatm2_sightseer_4",
+     "label": "Varian"
+    },
+    {
+     "id": "arknights/dyn_illust_1042_phatm2_sightseer_4",
+     "label": "Varian"
+    }
+   ],
+   "name": "Tragodia",
+   "root": "arknights/1042_phatm2_sightseer_4"
+  },
+  {
+   "members": [
+    {
      "id": "arknights/1044_hsgma2_whirlwind_11",
      "label": "Varian"
     },
@@ -69,6 +97,20 @@
    ],
    "name": "SilverAsh",
    "root": "arknights/172_svrash_ambiencesynesthesia_4"
+  },
+  {
+   "members": [
+    {
+     "id": "arknights/2025_shu_nlc_1",
+     "label": "Varian"
+    },
+    {
+     "id": "arknights/dyn_illust_2025_shu_nlc_1",
+     "label": "Varian"
+    }
+   ],
+   "name": "Shu",
+   "root": "arknights/2025_shu_nlc_1"
   },
   {
    "members": [
@@ -129,6 +171,20 @@
   {
    "members": [
     {
+     "id": "arknights/4098_vvana_epoque_59",
+     "label": "Varian"
+    },
+    {
+     "id": "arknights/dyn_illust_4098_vvana_epoque_59",
+     "label": "Varian"
+    }
+   ],
+   "name": "Viviana",
+   "root": "arknights/4098_vvana_epoque_59"
+  },
+  {
+   "members": [
+    {
      "id": "arknights/4133_logos_ambiencesynesthesia_6",
      "label": "Varian"
     },
@@ -139,20 +195,6 @@
    ],
    "name": "Logos",
    "root": "arknights/4133_logos_ambiencesynesthesia_6"
-  },
-  {
-   "members": [
-    {
-     "id": "arknights/4215_buddy",
-     "label": "Default"
-    },
-    {
-     "id": "arknights/4215_buddy_mh_2",
-     "label": "Varian"
-    }
-   ],
-   "name": "Rhodes Island Recon",
-   "root": "arknights/4215_buddy"
   },
   {
    "members": [
@@ -209,6 +251,20 @@
    ],
    "name": "Koromaru",
    "root": "arknights/4220_kormr"
+  },
+  {
+   "members": [
+    {
+     "id": "arknights/4247_oxi",
+     "label": "Default"
+    },
+    {
+     "id": "arknights/dyn_illust_4247_oxi",
+     "label": "Varian"
+    }
+   ],
+   "name": "Talulah",
+   "root": "arknights/4247_oxi"
   },
   {
    "members": [
@@ -2861,6 +2917,10 @@
      "label": "Default"
     },
     {
+     "id": "arknights/281_popka_sale_18",
+     "label": "The Bamboo Spiritualist"
+    },
+    {
      "id": "arknights/281_popka_witch_5",
      "label": "Witch's Swing"
     }
@@ -4001,6 +4061,20 @@
   {
    "members": [
     {
+     "id": "arknights/4026_vulpis",
+     "label": "Default"
+    },
+    {
+     "id": "arknights/4026_vulpis_epoque_55",
+     "label": "Out of Focus"
+    }
+   ],
+   "name": "Vulpisfoglia",
+   "root": "arknights/4026_vulpis"
+  },
+  {
+   "members": [
+    {
      "id": "arknights/4027_heyak",
      "label": "Default"
     },
@@ -5085,6 +5159,20 @@
   {
    "members": [
     {
+     "id": "arknights/4171_wulfen",
+     "label": "Default"
+    },
+    {
+     "id": "arknights/4171_wulfen_marthe_14",
+     "label": "Bouncing Rhythms"
+    }
+   ],
+   "name": "Wulfenite",
+   "root": "arknights/4171_wulfen"
+  },
+  {
+   "members": [
+    {
      "id": "arknights/4172_xingzh",
      "label": "Default"
     },
@@ -5275,6 +5363,20 @@
   {
    "members": [
     {
+     "id": "arknights/4207_branch",
+     "label": "Default"
+    },
+    {
+     "id": "arknights/4207_branch_yun_10",
+     "label": "Scent of the Mist"
+    }
+   ],
+   "name": "Веточки",
+   "root": "arknights/4207_branch"
+  },
+  {
+   "members": [
+    {
      "id": "arknights/420_flamtl",
      "label": "Default"
     },
@@ -5285,6 +5387,20 @@
    ],
    "name": "Flametail",
    "root": "arknights/420_flamtl"
+  },
+  {
+   "members": [
+    {
+     "id": "arknights/4215_buddy",
+     "label": "Default"
+    },
+    {
+     "id": "arknights/4215_buddy_mh_2",
+     "label": "Camping Time!"
+    }
+   ],
+   "name": "Rhodes Island Recon",
+   "root": "arknights/4215_buddy"
   },
   {
    "members": [
@@ -5863,6 +5979,20 @@
    ],
    "name": "Quercus",
    "root": "arknights/492_quercu"
+  },
+  {
+   "members": [
+    {
+     "id": "arknights/494_vendla",
+     "label": "Default"
+    },
+    {
+     "id": "arknights/494_vendla_game_10",
+     "label": "The Enigma of Roses"
+    }
+   ],
+   "name": "Vendela",
+   "root": "arknights/494_vendla"
   },
   {
    "members": [

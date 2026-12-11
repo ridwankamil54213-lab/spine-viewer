@@ -431,14 +431,18 @@ def main():
     ver_label = f"{cat['ver']} ({cat['build_time']})"
 
     if args.check or not args.apply:
+        have_n = d["have"]
+        if have_n == 0 and not (state.get("items") or {}) and os.path.isdir(args.out):
+            have_n = sum(1 for n in os.listdir(args.out)
+                         if not n.startswith("_") and os.path.isdir(os.path.join(args.out, n)))
         changed = bool(d["to_fetch"] or d["removed"])
         print(json.dumps({
             "ok": True,
             "changed": changed,
             "version": ver_label,
             "expected": len(pairs),
-            "have": d["have"],
-            "new": len(d["new"]),
+            "have": have_n,
+            "new": len(d["new"]) if d["have"] else max(0, len(pairs) - have_n),
             "updated": len(d["updated"]),
             "removed": len(d["removed"]),
         }))

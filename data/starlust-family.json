@@ -1,0 +1,1396 @@
+{
+  "families": [
+    {
+      "members": [
+        {
+          "id": "starlust/characterspine/assets_character_000007",
+          "label": "Standing · Unicorn"
+        },
+        {
+          "id": "starlust/characterspine/assets_character_001007",
+          "label": "Standing · Christmas Carol"
+        },
+        {
+          "id": "starlust/characterspine/assets_character_002007",
+          "label": "Standing · Bashful Sunbeam"
+        },
+        {
+          "id": "starlust/characterspine/assets_character_003007",
+          "label": "Standing · Socialite Housewife"
+        },
+        {
+          "id": "starlust/characterspine/assets_character_004007",
+          "label": "Standing · Heart of a Paladin"
+        },
+        {
+          "id": "starlust/cgcharacterspine/assets_cgcharacter_00100701",
+          "label": "CG · Before the Party"
+        },
+        {
+          "id": "starlust/cgcharacterspine/assets_cgcharacter_00300701",
+          "label": "CG · Famed Sex Doll"
+        },
+        {
+          "id": "starlust/cgcharacterspine/assets_cgcharacter_00400701",
+          "label": "CG · I Pledge This Body to You ♥"
+        },
+        {
+          "id": "starlust/role/assets_role_000007",
+          "label": "SD · Unicorn"
+        },
+        {
+          "id": "starlust/role/assets_role_001007",
+          "label": "SD · Christmas Carol"
+        },
+        {
+          "id": "starlust/role/assets_role_002007",
+          "label": "SD · Bashful Sunbeam"
+        },
+        {
+          "id": "starlust/role/assets_role_003007",
+          "label": "SD · Socialite Housewife"
+        },
+        {
+          "id": "starlust/role/assets_role_004007",
+          "label": "SD · Heart of a Paladin"
+        }
+      ],
+      "name": "Agnes",
+      "root": "starlust/characterspine/assets_character_000007"
+    },
+    {
+      "members": [
+        {
+          "id": "starlust/characterspine/assets_character_000003",
+          "label": "Standing · Killer Whale"
+        },
+        {
+          "id": "starlust/characterspine/assets_character_001003",
+          "label": "Standing · Christmas Cheer"
+        },
+        {
+          "id": "starlust/characterspine/assets_character_002003",
+          "label": "Standing · Queen of Monsters"
+        },
+        {
+          "id": "starlust/characterspine/assets_character_003003",
+          "label": "Standing · Starry Wedding Dress"
+        },
+        {
+          "id": "starlust/characterspine/assets_character_004003",
+          "label": "Standing · Lustrous Gold Shark"
+        },
+        {
+          "id": "starlust/characterspine/assets_character_005003",
+          "label": "Standing · Nightmare Strike"
+        },
+        {
+          "id": "starlust/characterspine/assets_character_costume_50031",
+          "label": "Costume · Sweet Dreams Arrive"
+        },
+        {
+          "id": "starlust/cgcharacterspine/assets_cgcharacter_00000301",
+          "label": "CG · Just Desserts"
+        },
+        {
+          "id": "starlust/role/assets_role_costume_50031",
+          "label": "SD · Sweet Dreams Arrive"
+        },
+        {
+          "id": "starlust/cgcharacterspine/assets_cgcharacter_00100301",
+          "label": "CG · Christmas Expedition"
+        },
+        {
+          "id": "starlust/cgcharacterspine/assets_cgcharacter_00200301",
+          "label": "CG · Face-off"
+        },
+        {
+          "id": "starlust/cgcharacterspine/assets_cgcharacter_00300301",
+          "label": "CG · Nightmare of the Bridal Chamber"
+        },
+        {
+          "id": "starlust/cgcharacterspine/assets_cgcharacter_00400301",
+          "label": "CG · Midnight Egg-Beating Training"
+        },
+        {
+          "id": "starlust/cgcharacterspine/assets_cgcharacter_00500301",
+          "label": "CG · Dilemma"
+        },
+        {
+          "id": "starlust/role/assets_role_000003",
+          "label": "SD · Killer Whale"
+        },
+        {
+          "id": "starlust/role/assets_role_001003",
+          "label": "SD · Christmas Cheer"
+        },
+        {
+          "id": "starlust/role/assets_role_002003",
+          "label": "SD · Queen of Monsters"
+        },
+        {
+          "id": "starlust/role/assets_role_003003",
+          "label": "SD · Starry Wedding Dress"
+        },
+        {
+          "id": "starlust/role/assets_role_004003",
+          "label": "SD · Lustrous Gold Shark"
+        },
+        {
+          "id": "starlust/role/assets_role_005003",
+          "label": "SD · Nightmare Strike"
+        }
+      ],
+      "name": "Allee Winter",
+      "root": "starlust/characterspine/assets_character_000003"
+    },
+    {
+      "members": [
+        {
+          "id": "starlust/characterspine/assets_character_000004",
+          "label": "Standing · Medusa Mimic"
+        },
+        {
+          "id": "starlust/characterspine/assets_character_000104",
+          "label": "Standing · Frostmoon Faerie"
+        },
+        {
+          "id": "starlust/characterspine/assets_character_001004",
+          "label": "Standing · Babylove"
+        },
+        {
+          "id": "starlust/characterspine/assets_character_002004",
+          "label": "Standing · Scorcher"
+        },
+        {
+          "id": "starlust/cgcharacterspine/assets_cgcharacter_00000401",
+          "label": "CG · Studying Earthlings"
+        },
+        {
+          "id": "starlust/cgcharacterspine/assets_cgcharacter_00010401",
+          "label": "CG · Path to Becoming a Womb Bed"
+        },
+        {
+          "id": "starlust/cgcharacterspine/assets_cgcharacter_00200401",
+          "label": "CG · Beach Sex"
+        },
+        {
+          "id": "starlust/role/assets_role_000004",
+          "label": "SD · Medusa Mimic"
+        },
+        {
+          "id": "starlust/role/assets_role_000104",
+          "label": "SD · Frostmoon Faerie"
+        },
+        {
+          "id": "starlust/role/assets_role_001004",
+          "label": "SD · Babylove"
+        },
+        {
+          "id": "starlust/role/assets_role_002004",
+          "label": "SD · Scorcher"
+        }
+      ],
+      "name": "Alluora",
+      "root": "starlust/characterspine/assets_character_000004"
+    },
+    {
+      "members": [
+        {
+          "id": "starlust/characterspine/assets_character_000012",
+          "label": "Standing · White Cub"
+        },
+        {
+          "id": "starlust/characterspine/assets_character_001012",
+          "label": "Standing · Cardio Boxer"
+        },
+        {
+          "id": "starlust/characterspine/assets_character_002012",
+          "label": "Standing · Cheery Captain"
+        },
+        {
+          "id": "starlust/characterspine/assets_character_003012",
+          "label": "Standing · Unbridled White"
+        },
+        {
+          "id": "starlust/characterspine/assets_character_004012",
+          "label": "Standing · Sweet Dream Guardian"
+        },
+        {
+          "id": "starlust/characterspine/assets_character_costume_40121",
+          "label": "Costume · Nightmare Raid"
+        },
+        {
+          "id": "starlust/cgcharacterspine/assets_cgcharacter_00001201",
+          "label": "CG · Punishment & Reward"
+        },
+        {
+          "id": "starlust/role/assets_role_costume_40121",
+          "label": "SD · Nightmare Raid"
+        },
+        {
+          "id": "starlust/cgcharacterspine/assets_cgcharacter_00101201",
+          "label": "CG · Special Combat Ops"
+        },
+        {
+          "id": "starlust/cgcharacterspine/assets_cgcharacter_00201201",
+          "label": "CG · Support Energy Perpetual Motion Machine"
+        },
+        {
+          "id": "starlust/cgcharacterspine/assets_cgcharacter_00301201",
+          "label": "CG · Daughter's Coming of Age"
+        },
+        {
+          "id": "starlust/cgcharacterspine/assets_cgcharacter_00401201",
+          "label": "CG · Sweet Dream Temptation"
+        },
+        {
+          "id": "starlust/role/assets_role_000012",
+          "label": "SD · White Cub"
+        },
+        {
+          "id": "starlust/role/assets_role_001012",
+          "label": "SD · Cardio Boxer"
+        },
+        {
+          "id": "starlust/role/assets_role_002012",
+          "label": "SD · Cheery Captain"
+        },
+        {
+          "id": "starlust/role/assets_role_003012",
+          "label": "SD · Unbridled White"
+        },
+        {
+          "id": "starlust/role/assets_role_004012",
+          "label": "SD · Sweet Dream Guardian"
+        }
+      ],
+      "name": "Annee Winter",
+      "root": "starlust/characterspine/assets_character_000012"
+    },
+    {
+      "members": [
+        {
+          "id": "starlust/characterspine/assets_character_000013",
+          "label": "Standing · Coral Mimic"
+        },
+        {
+          "id": "starlust/characterspine/assets_character_001013",
+          "label": "Standing · Sweetheart"
+        },
+        {
+          "id": "starlust/characterspine/assets_character_002013",
+          "label": "Standing · Shy Zombie"
+        },
+        {
+          "id": "starlust/characterspine/assets_character_003013",
+          "label": "Standing · Catgirl Agent"
+        },
+        {
+          "id": "starlust/characterspine/assets_character_004013",
+          "label": "Standing · Jade Amazon"
+        },
+        {
+          "id": "starlust/cgcharacterspine/assets_cgcharacter_00001301",
+          "label": "CG · Kitchen Serenade"
+        },
+        {
+          "id": "starlust/cgcharacterspine/assets_cgcharacter_00201301",
+          "label": "CG · Hypnotic Spirituality"
+        },
+        {
+          "id": "starlust/cgcharacterspine/assets_cgcharacter_00301301",
+          "label": "CG · Virgin Pole Dance Show"
+        },
+        {
+          "id": "starlust/cgcharacterspine/assets_cgcharacter_00401301",
+          "label": "CG · Goblin Punishment"
+        },
+        {
+          "id": "starlust/role/assets_role_000013",
+          "label": "SD · Coral Mimic"
+        },
+        {
+          "id": "starlust/role/assets_role_001013",
+          "label": "SD · Sweetheart"
+        },
+        {
+          "id": "starlust/role/assets_role_002013",
+          "label": "SD · Shy Zombie"
+        },
+        {
+          "id": "starlust/role/assets_role_003013",
+          "label": "SD · Catgirl Agent"
+        },
+        {
+          "id": "starlust/role/assets_role_004013",
+          "label": "SD · Jade Amazon"
+        }
+      ],
+      "name": "Astraea",
+      "root": "starlust/characterspine/assets_character_000013"
+    },
+    {
+      "members": [
+        {
+          "id": "starlust/characterspine/assets_character_000009",
+          "label": "Standing · Tarantula"
+        },
+        {
+          "id": "starlust/characterspine/assets_character_001009",
+          "label": "Standing · Summer Sparkle"
+        },
+        {
+          "id": "starlust/characterspine/assets_character_002009",
+          "label": "Standing · Scarlet Frost"
+        },
+        {
+          "id": "starlust/cgcharacterspine/assets_cgcharacter_00200901",
+          "label": "CG · Spider in Heat"
+        },
+        {
+          "id": "starlust/role/assets_role_000009",
+          "label": "SD · Tarantula"
+        },
+        {
+          "id": "starlust/role/assets_role_001009",
+          "label": "SD · Summer Sparkle"
+        },
+        {
+          "id": "starlust/role/assets_role_002009",
+          "label": "SD · Scarlet Frost"
+        }
+      ],
+      "name": "Bellina",
+      "root": "starlust/characterspine/assets_character_000009"
+    },
+    {
+      "members": [
+        {
+          "id": "starlust/characterspine/assets_character_000020",
+          "label": "Standing · Lanternfish Mimic"
+        },
+        {
+          "id": "starlust/characterspine/assets_character_001020",
+          "label": "Standing · Pure First Snow"
+        },
+        {
+          "id": "starlust/characterspine/assets_character_002020",
+          "label": "Standing · Blue Heart Protector"
+        },
+        {
+          "id": "starlust/characterspine/assets_character_003020",
+          "label": "Standing · Mimetic Crystal"
+        },
+        {
+          "id": "starlust/characterspine/assets_character_costume_30201",
+          "label": "Costume · Red Tide Joy"
+        },
+        {
+          "id": "starlust/role/assets_role_costume_30201",
+          "label": "SD · Red Tide Joy"
+        },
+        {
+          "id": "starlust/cgcharacterspine/assets_cgcharacter_00102001",
+          "label": "CG · Snow Ball Rescue Tale"
+        },
+        {
+          "id": "starlust/cgcharacterspine/assets_cgcharacter_00202001",
+          "label": "CG · Deep Waters"
+        },
+        {
+          "id": "starlust/cgcharacterspine/assets_cgcharacter_00302001",
+          "label": "CG · Accelerator Resonance"
+        },
+        {
+          "id": "starlust/role/assets_role_000020",
+          "label": "SD · Lanternfish Mimic"
+        },
+        {
+          "id": "starlust/role/assets_role_001020",
+          "label": "SD · Pure First Snow"
+        },
+        {
+          "id": "starlust/role/assets_role_002020",
+          "label": "SD · Blue Heart Protector"
+        },
+        {
+          "id": "starlust/role/assets_role_003020",
+          "label": "SD · Mimetic Crystal"
+        }
+      ],
+      "name": "Connie",
+      "root": "starlust/characterspine/assets_character_000020"
+    },
+    {
+      "members": [
+        {
+          "id": "starlust/characterspine/assets_character_000006",
+          "label": "Standing · Night Rabbit"
+        },
+        {
+          "id": "starlust/characterspine/assets_character_001006",
+          "label": "Standing · Invisible Monster"
+        },
+        {
+          "id": "starlust/characterspine/assets_character_002006",
+          "label": "Standing · Magical Red Riding Hood"
+        },
+        {
+          "id": "starlust/characterspine/assets_character_003006",
+          "label": "Standing · Jade Rabbit"
+        },
+        {
+          "id": "starlust/cgcharacterspine/assets_cgcharacter_00000601",
+          "label": "CG · The Magic Box"
+        },
+        {
+          "id": "starlust/cgcharacterspine/assets_cgcharacter_00100601",
+          "label": "CG · Mischievous Transparent Monster."
+        },
+        {
+          "id": "starlust/cgcharacterspine/assets_cgcharacter_00200601",
+          "label": "CG · Bunny Trapped in Wolf's Mouth"
+        },
+        {
+          "id": "starlust/cgcharacterspine/assets_cgcharacter_00300601",
+          "label": "CG · Top-Tier Nyotaimori Service"
+        },
+        {
+          "id": "starlust/role/assets_role_000006",
+          "label": "SD · Night Rabbit"
+        },
+        {
+          "id": "starlust/role/assets_role_001006",
+          "label": "SD · Invisible Monster"
+        },
+        {
+          "id": "starlust/role/assets_role_002006",
+          "label": "SD · Magical Red Riding Hood"
+        },
+        {
+          "id": "starlust/role/assets_role_003006",
+          "label": "SD · Jade Rabbit"
+        }
+      ],
+      "name": "Digi",
+      "root": "starlust/characterspine/assets_character_000006"
+    },
+    {
+      "members": [
+        {
+          "id": "starlust/characterspine/assets_character_000030",
+          "label": "Standing · Starfish Symbiote"
+        },
+        {
+          "id": "starlust/cgcharacterspine/assets_cgcharacter_00003001",
+          "label": "CG · Witch's Mystic Bird Hollow"
+        },
+        {
+          "id": "starlust/role/assets_role_000030",
+          "label": "SD · Starfish Symbiote"
+        }
+      ],
+      "name": "Hanarin",
+      "root": "starlust/characterspine/assets_character_000030"
+    },
+    {
+      "members": [
+        {
+          "id": "starlust/characterspine/assets_character_000010",
+          "label": "Standing · Hellhound"
+        },
+        {
+          "id": "starlust/characterspine/assets_character_001010",
+          "label": "Standing · Spring's Daylight"
+        },
+        {
+          "id": "starlust/characterspine/assets_character_002010",
+          "label": "Standing · Dark Night Queen"
+        },
+        {
+          "id": "starlust/characterspine/assets_character_003010",
+          "label": "Standing · Blade's Bride"
+        },
+        {
+          "id": "starlust/cgcharacterspine/assets_cgcharacter_00001001",
+          "label": "CG · By Your Side"
+        },
+        {
+          "id": "starlust/cgcharacterspine/assets_cgcharacter_00201001",
+          "label": "CG · Queen's Footjob"
+        },
+        {
+          "id": "starlust/cgcharacterspine/assets_cgcharacter_00301001",
+          "label": "CG · Momma's Love Exercises"
+        },
+        {
+          "id": "starlust/role/assets_role_000010",
+          "label": "SD · Hellhound"
+        },
+        {
+          "id": "starlust/role/assets_role_001010",
+          "label": "SD · Spring's Daylight"
+        },
+        {
+          "id": "starlust/role/assets_role_002010",
+          "label": "SD · Dark Night Queen"
+        },
+        {
+          "id": "starlust/role/assets_role_003010",
+          "label": "SD · Blade's Bride"
+        }
+      ],
+      "name": "Hilda",
+      "root": "starlust/characterspine/assets_character_000010"
+    },
+    {
+      "members": [
+        {
+          "id": "starlust/characterspine/assets_character_000028",
+          "label": "Standing · Archdemon"
+        },
+        {
+          "id": "starlust/cgcharacterspine/assets_cgcharacter_00002801",
+          "label": "CG · Twice the Joy"
+        },
+        {
+          "id": "starlust/role/assets_role_000028",
+          "label": "SD · Archdemon"
+        }
+      ],
+      "name": "Iblis",
+      "root": "starlust/characterspine/assets_character_000028"
+    },
+    {
+      "members": [
+        {
+          "id": "starlust/characterspine/assets_character_000033",
+          "label": "Standing · Explorer"
+        },
+        {
+          "id": "starlust/cgcharacterspine/assets_cgcharacter_00003301",
+          "label": "CG · Primordial Courtesan's Intimate Research"
+        },
+        {
+          "id": "starlust/role/assets_role_000033",
+          "label": "SD · Explorer"
+        }
+      ],
+      "name": "Inase",
+      "root": "starlust/characterspine/assets_character_000033"
+    },
+    {
+      "members": [
+        {
+          "id": "starlust/characterspine/assets_character_000002",
+          "label": "Standing · Cow Belle"
+        },
+        {
+          "id": "starlust/characterspine/assets_character_001002",
+          "label": "Standing · Christmas Pudding"
+        },
+        {
+          "id": "starlust/characterspine/assets_character_002002",
+          "label": "Standing · Walking Dead"
+        },
+        {
+          "id": "starlust/characterspine/assets_character_003002",
+          "label": "Standing · Lonely Housewife"
+        },
+        {
+          "id": "starlust/characterspine/assets_character_004002",
+          "label": "Standing · Shy Bunny Girl"
+        },
+        {
+          "id": "starlust/cgcharacterspine/assets_cgcharacter_00100201",
+          "label": "CG · The Polar Express"
+        },
+        {
+          "id": "starlust/cgcharacterspine/assets_cgcharacter_00200201",
+          "label": "CG · Night Assault"
+        },
+        {
+          "id": "starlust/cgcharacterspine/assets_cgcharacter_00300201",
+          "label": "CG · Nightcap Sex"
+        },
+        {
+          "id": "starlust/cgcharacterspine/assets_cgcharacter_00400201",
+          "label": "CG · Bunny Girl Housewife AV Debut"
+        },
+        {
+          "id": "starlust/role/assets_role_000002",
+          "label": "SD · Cow Belle"
+        },
+        {
+          "id": "starlust/role/assets_role_001002",
+          "label": "SD · Christmas Pudding"
+        },
+        {
+          "id": "starlust/role/assets_role_002002",
+          "label": "SD · Walking Dead"
+        },
+        {
+          "id": "starlust/role/assets_role_003002",
+          "label": "SD · Lonely Housewife"
+        },
+        {
+          "id": "starlust/role/assets_role_004002",
+          "label": "SD · Shy Bunny Girl"
+        }
+      ],
+      "name": "Jasmine",
+      "root": "starlust/characterspine/assets_character_000002"
+    },
+    {
+      "members": [
+        {
+          "id": "starlust/characterspine/assets_character_000026",
+          "label": "Standing · Maine Coon"
+        },
+        {
+          "id": "starlust/cgcharacterspine/assets_cgcharacter_00002601",
+          "label": "CG · One-on-One Training"
+        },
+        {
+          "id": "starlust/role/assets_role_000026",
+          "label": "SD · Maine Coon"
+        }
+      ],
+      "name": "Jay",
+      "root": "starlust/characterspine/assets_character_000026"
+    },
+    {
+      "members": [
+        {
+          "id": "starlust/characterspine/assets_character_000016",
+          "label": "Standing · Scorpion"
+        },
+        {
+          "id": "starlust/characterspine/assets_character_001016",
+          "label": "Standing · Gifted Student"
+        },
+        {
+          "id": "starlust/characterspine/assets_character_002016",
+          "label": "Standing · Fortress Scorpion"
+        },
+        {
+          "id": "starlust/characterspine/assets_character_003016",
+          "label": "Standing · Pole Dancer Bunny"
+        },
+        {
+          "id": "starlust/cgcharacterspine/assets_cgcharacter_00101601",
+          "label": "CG · After-School Tutoring"
+        },
+        {
+          "id": "starlust/cgcharacterspine/assets_cgcharacter_00201601",
+          "label": "CG · Gold Sands, Gaping Hole"
+        },
+        {
+          "id": "starlust/cgcharacterspine/assets_cgcharacter_00301601",
+          "label": "CG · Hard-Hitting Erotic Show"
+        },
+        {
+          "id": "starlust/role/assets_role_000016",
+          "label": "SD · Scorpion"
+        },
+        {
+          "id": "starlust/role/assets_role_001016",
+          "label": "SD · Gifted Student"
+        },
+        {
+          "id": "starlust/role/assets_role_002016",
+          "label": "SD · Fortress Scorpion"
+        },
+        {
+          "id": "starlust/role/assets_role_003016",
+          "label": "SD · Pole Dancer Bunny"
+        }
+      ],
+      "name": "Jeanine",
+      "root": "starlust/characterspine/assets_character_000016"
+    },
+    {
+      "members": [
+        {
+          "id": "starlust/characterspine/assets_character_000005",
+          "label": "Standing · Octopus Mimic"
+        },
+        {
+          "id": "starlust/characterspine/assets_character_001005",
+          "label": "Standing · Getting Into Shape"
+        },
+        {
+          "id": "starlust/characterspine/assets_character_002005",
+          "label": "Standing · Balmy Summer"
+        },
+        {
+          "id": "starlust/cgcharacterspine/assets_cgcharacter_00000501",
+          "label": "CG · A New Experience"
+        },
+        {
+          "id": "starlust/cgcharacterspine/assets_cgcharacter_00100501",
+          "label": "CG · Secret Training Routine"
+        },
+        {
+          "id": "starlust/cgcharacterspine/assets_cgcharacter_00200501",
+          "label": "CG · Floatie Drift"
+        },
+        {
+          "id": "starlust/role/assets_role_000005",
+          "label": "SD · Octopus Mimic"
+        },
+        {
+          "id": "starlust/role/assets_role_001005",
+          "label": "SD · Getting Into Shape"
+        },
+        {
+          "id": "starlust/role/assets_role_002005",
+          "label": "SD · Balmy Summer"
+        }
+      ],
+      "name": "Karell",
+      "root": "starlust/characterspine/assets_character_000005"
+    },
+    {
+      "members": [
+        {
+          "id": "starlust/characterspine/assets_character_000035",
+          "label": "Standing · Fallen Priestess"
+        },
+        {
+          "id": "starlust/cgcharacterspine/assets_cgcharacter_00003501",
+          "label": "CG · Core Overload"
+        },
+        {
+          "id": "starlust/role/assets_role_000035",
+          "label": "SD · Fallen Priestess"
+        }
+      ],
+      "name": "Karla",
+      "root": "starlust/characterspine/assets_character_000035"
+    },
+    {
+      "members": [
+        {
+          "id": "starlust/characterspine/assets_character_003005",
+          "label": "Standing · Adorable Heart Flutter"
+        },
+        {
+          "id": "starlust/characterspine/assets_character_004005",
+          "label": "Standing · Mimetic Crystal"
+        },
+        {
+          "id": "starlust/cgcharacterspine/assets_cgcharacter_00300501",
+          "label": "CG · Useless Maid Punishment"
+        },
+        {
+          "id": "starlust/cgcharacterspine/assets_cgcharacter_00400501",
+          "label": "CG · Sea Queen of the Stars"
+        },
+        {
+          "id": "starlust/role/assets_role_003005",
+          "label": "SD · Adorable Heart Flutter"
+        },
+        {
+          "id": "starlust/role/assets_role_004005",
+          "label": "SD · Mimetic Crystal"
+        }
+      ],
+      "name": "Karrell",
+      "root": "starlust/characterspine/assets_character_003005"
+    },
+    {
+      "members": [
+        {
+          "id": "starlust/characterspine/assets_character_000015",
+          "label": "Standing · Fox Tail"
+        },
+        {
+          "id": "starlust/characterspine/assets_character_001015",
+          "label": "Standing · Blossom Mist"
+        },
+        {
+          "id": "starlust/cgcharacterspine/assets_cgcharacter_00001501",
+          "label": "CG · Joy Behind the Mask"
+        },
+        {
+          "id": "starlust/cgcharacterspine/assets_cgcharacter_00101501",
+          "label": "CG · Little Fox Who Takes the Bait"
+        },
+        {
+          "id": "starlust/role/assets_role_000015",
+          "label": "SD · Fox Tail"
+        },
+        {
+          "id": "starlust/role/assets_role_001015",
+          "label": "SD · Blossom Mist"
+        }
+      ],
+      "name": "Leah",
+      "root": "starlust/characterspine/assets_character_000015"
+    },
+    {
+      "members": [
+        {
+          "id": "starlust/characterspine/assets_character_000029",
+          "label": "Standing · Most Reliable(♀)"
+        },
+        {
+          "id": "starlust/cgcharacterspine/assets_cgcharacter_00002901",
+          "label": "CG · Can't Resist Man"
+        },
+        {
+          "id": "starlust/role/assets_role_000029",
+          "label": "SD · Most Reliable(♀)"
+        }
+      ],
+      "name": "Lieutenant",
+      "root": "starlust/characterspine/assets_character_000029"
+    },
+    {
+      "members": [
+        {
+          "id": "starlust/characterspine/assets_character_000034",
+          "label": "Standing · Divine Grace"
+        },
+        {
+          "id": "starlust/cgcharacterspine/assets_cgcharacter_00003401",
+          "label": "CG · Discipline the Vesprine Elder ♥"
+        },
+        {
+          "id": "starlust/role/assets_role_000034",
+          "label": "SD · Divine Grace"
+        }
+      ],
+      "name": "Lynn",
+      "root": "starlust/characterspine/assets_character_000034"
+    },
+    {
+      "members": [
+        {
+          "id": "starlust/characterspine/assets_character_000021",
+          "label": "Standing · Sea Slug Symbiote"
+        },
+        {
+          "id": "starlust/role/assets_role_000021",
+          "label": "SD · Sea Slug Symbiote"
+        }
+      ],
+      "name": "Machi",
+      "root": "starlust/characterspine/assets_character_000021"
+    },
+    {
+      "members": [
+        {
+          "id": "starlust/characterspine/assets_character_000008",
+          "label": "Standing · Penguin"
+        },
+        {
+          "id": "starlust/characterspine/assets_character_000108",
+          "label": "Standing · Winterlight Saintess"
+        },
+        {
+          "id": "starlust/characterspine/assets_character_001008",
+          "label": "Standing · Office Newbie"
+        },
+        {
+          "id": "starlust/characterspine/assets_character_002008",
+          "label": "Standing · School Kingpin"
+        },
+        {
+          "id": "starlust/characterspine/assets_character_costume_1081",
+          "label": "Costume · Night Dancer"
+        },
+        {
+          "id": "starlust/cgcharacterspine/assets_cgcharacter_00000801",
+          "label": "CG · First Meeting"
+        },
+        {
+          "id": "starlust/role/assets_role_costume_1081",
+          "label": "SD · Night Dancer"
+        },
+        {
+          "id": "starlust/cgcharacterspine/assets_cgcharacter_00010801",
+          "label": "CG · Primordial God Tentacle Training"
+        },
+        {
+          "id": "starlust/cgcharacterspine/assets_cgcharacter_00200801",
+          "label": "CG · Bring It On"
+        },
+        {
+          "id": "starlust/role/assets_role_000008",
+          "label": "SD · Penguin"
+        },
+        {
+          "id": "starlust/role/assets_role_000108",
+          "label": "SD · Winterlight Saintess"
+        },
+        {
+          "id": "starlust/role/assets_role_001008",
+          "label": "SD · Office Newbie"
+        },
+        {
+          "id": "starlust/role/assets_role_002008",
+          "label": "SD · School Kingpin"
+        }
+      ],
+      "name": "Mandy",
+      "root": "starlust/characterspine/assets_character_000008"
+    },
+    {
+      "members": [
+        {
+          "id": "starlust/characterspine/assets_character_000011",
+          "label": "Standing · Coelacanth Mimic"
+        },
+        {
+          "id": "starlust/characterspine/assets_character_001011",
+          "label": "Standing · Spring Stroller"
+        },
+        {
+          "id": "starlust/characterspine/assets_character_002011",
+          "label": "Standing · Heart of Inspiration"
+        },
+        {
+          "id": "starlust/characterspine/assets_character_003011",
+          "label": "Standing · Cum-Draining Demon"
+        },
+        {
+          "id": "starlust/cgcharacterspine/assets_cgcharacter_00001101",
+          "label": "CG · Mimic Discipline"
+        },
+        {
+          "id": "starlust/cgcharacterspine/assets_cgcharacter_00201101",
+          "label": "CG · Support Power Transfer"
+        },
+        {
+          "id": "starlust/cgcharacterspine/assets_cgcharacter_00301101",
+          "label": "CG · Demonic Creaming Treatment"
+        },
+        {
+          "id": "starlust/role/assets_role_000011",
+          "label": "SD · Coelacanth Mimic"
+        },
+        {
+          "id": "starlust/role/assets_role_001011",
+          "label": "SD · Spring Stroller"
+        },
+        {
+          "id": "starlust/role/assets_role_002011",
+          "label": "SD · Heart of Inspiration"
+        },
+        {
+          "id": "starlust/role/assets_role_003011",
+          "label": "SD · Cum-Draining Demon"
+        }
+      ],
+      "name": "Maycea",
+      "root": "starlust/characterspine/assets_character_000011"
+    },
+    {
+      "members": [
+        {
+          "id": "starlust/characterspine/assets_character_000038",
+          "label": "Standing · Seahorse Mimic"
+        },
+        {
+          "id": "starlust/cgcharacterspine/assets_cgcharacter_00003801",
+          "label": "CG · Foolish Human...!"
+        },
+        {
+          "id": "starlust/role/assets_role_000038",
+          "label": "SD · Seahorse Mimic"
+        }
+      ],
+      "name": "Meilin",
+      "root": "starlust/characterspine/assets_character_000038"
+    },
+    {
+      "members": [
+        {
+          "id": "starlust/characterspine/assets_character_000032",
+          "label": "Standing · Sea Angel Mimic"
+        },
+        {
+          "id": "starlust/characterspine/assets_character_001032",
+          "label": "Standing · Forbidden Love"
+        },
+        {
+          "id": "starlust/cgcharacterspine/assets_cgcharacter_00003201",
+          "label": "CG · Her Chaotic Self"
+        },
+        {
+          "id": "starlust/cgcharacterspine/assets_cgcharacter_00103201",
+          "label": "CG · Memoir of a Blissful Night ♥"
+        },
+        {
+          "id": "starlust/role/assets_role_000032",
+          "label": "SD · Sea Angel Mimic"
+        },
+        {
+          "id": "starlust/role/assets_role_001032",
+          "label": "SD · Forbidden Love"
+        }
+      ],
+      "name": "Mi",
+      "root": "starlust/characterspine/assets_character_000032"
+    },
+    {
+      "members": [
+        {
+          "id": "starlust/characterspine/assets_character_000001",
+          "label": "Standing · Silver Owl"
+        },
+        {
+          "id": "starlust/characterspine/assets_character_001001",
+          "label": "Standing · Personal Secretary"
+        },
+        {
+          "id": "starlust/characterspine/assets_character_002001",
+          "label": "Standing · Silver Veil Oath"
+        },
+        {
+          "id": "starlust/characterspine/assets_character_003001",
+          "label": "Standing · Light Saintess"
+        },
+        {
+          "id": "starlust/characterspine/assets_character_004001",
+          "label": "Standing · Simulated Resonance"
+        },
+        {
+          "id": "starlust/characterspine/assets_character_costume_40011",
+          "label": "Costume · Mimetic Tranquil Tide"
+        },
+        {
+          "id": "starlust/cgcharacterspine/assets_cgcharacter_00000101",
+          "label": "CG · First Night with the Beloved"
+        },
+        {
+          "id": "starlust/role/assets_role_costume_40011",
+          "label": "SD · Mimetic Tranquil Tide"
+        },
+        {
+          "id": "starlust/cgcharacterspine/assets_cgcharacter_00200101",
+          "label": "CG · Dreams of a Wedding Night"
+        },
+        {
+          "id": "starlust/cgcharacterspine/assets_cgcharacter_00300101",
+          "label": "CG · Gigantor Demon Dick"
+        },
+        {
+          "id": "starlust/cgcharacterspine/assets_cgcharacter_00400101",
+          "label": "CG · Ultimate Sex"
+        },
+        {
+          "id": "starlust/role/assets_role_000001",
+          "label": "SD · Silver Owl"
+        },
+        {
+          "id": "starlust/role/assets_role_001001",
+          "label": "SD · Personal Secretary"
+        },
+        {
+          "id": "starlust/role/assets_role_002001",
+          "label": "SD · Silver Veil Oath"
+        },
+        {
+          "id": "starlust/role/assets_role_003001",
+          "label": "SD · Light Saintess"
+        },
+        {
+          "id": "starlust/role/assets_role_004001",
+          "label": "SD · Simulated Resonance"
+        }
+      ],
+      "name": "Mia",
+      "root": "starlust/characterspine/assets_character_000001"
+    },
+    {
+      "members": [
+        {
+          "id": "starlust/characterspine/assets_character_000017",
+          "label": "Standing · Sea Urchin Mimic"
+        },
+        {
+          "id": "starlust/characterspine/assets_character_001017",
+          "label": "Standing · Spring-Sea Blossom"
+        },
+        {
+          "id": "starlust/characterspine/assets_character_002017",
+          "label": "Standing · Love Strike"
+        },
+        {
+          "id": "starlust/characterspine/assets_character_003017",
+          "label": "Standing · Sweet Assassination"
+        },
+        {
+          "id": "starlust/cgcharacterspine/assets_cgcharacter_00101701",
+          "label": "CG · A Soupy Offering"
+        },
+        {
+          "id": "starlust/cgcharacterspine/assets_cgcharacter_00201701",
+          "label": "CG · Crude Maid Discipline"
+        },
+        {
+          "id": "starlust/cgcharacterspine/assets_cgcharacter_00301701",
+          "label": "CG · Team Succubus Invite ♥"
+        },
+        {
+          "id": "starlust/role/assets_role_000017",
+          "label": "SD · Sea Urchin Mimic"
+        },
+        {
+          "id": "starlust/role/assets_role_001017",
+          "label": "SD · Spring-Sea Blossom"
+        },
+        {
+          "id": "starlust/role/assets_role_002017",
+          "label": "SD · Love Strike"
+        },
+        {
+          "id": "starlust/role/assets_role_003017",
+          "label": "SD · Sweet Assassination"
+        }
+      ],
+      "name": "Mu",
+      "root": "starlust/characterspine/assets_character_000017"
+    },
+    {
+      "members": [
+        {
+          "id": "starlust/characterspine/assets_character_000027",
+          "label": "Standing · Bakeneko"
+        },
+        {
+          "id": "starlust/cgcharacterspine/assets_cgcharacter_00002701",
+          "label": "CG · Grand Sex Duel"
+        },
+        {
+          "id": "starlust/role/assets_role_000027",
+          "label": "SD · Bakeneko"
+        }
+      ],
+      "name": "Nana",
+      "root": "starlust/characterspine/assets_character_000027"
+    },
+    {
+      "members": [
+        {
+          "id": "starlust/characterspine/assets_character_000037",
+          "label": "Standing · Lion Fish Mimic"
+        },
+        {
+          "id": "starlust/cgcharacterspine/assets_cgcharacter_00003701",
+          "label": "CG · A Bet's a Bet"
+        },
+        {
+          "id": "starlust/role/assets_role_000037",
+          "label": "SD · Lion Fish Mimic"
+        }
+      ],
+      "name": "Natasha Xeni",
+      "root": "starlust/characterspine/assets_character_000037"
+    },
+    {
+      "members": [
+        {
+          "id": "starlust/characterspine/assets_character_000025",
+          "label": "Standing · Samoyed"
+        },
+        {
+          "id": "starlust/cgcharacterspine/assets_cgcharacter_00002501",
+          "label": "CG · Hot Spring Defender"
+        },
+        {
+          "id": "starlust/role/assets_role_000025",
+          "label": "SD · Samoyed"
+        }
+      ],
+      "name": "Pinpon",
+      "root": "starlust/characterspine/assets_character_000025"
+    },
+    {
+      "members": [
+        {
+          "id": "starlust/characterspine/assets_character_000014",
+          "label": "Standing · Faint Crow"
+        },
+        {
+          "id": "starlust/characterspine/assets_character_001014",
+          "label": "Standing · Night Hunter Wolf"
+        },
+        {
+          "id": "starlust/characterspine/assets_character_002014",
+          "label": "Standing · White Sand Priestess"
+        },
+        {
+          "id": "starlust/cgcharacterspine/assets_cgcharacter_00101401",
+          "label": "CG · A Cannibal Wolf"
+        },
+        {
+          "id": "starlust/cgcharacterspine/assets_cgcharacter_00201401",
+          "label": "CG · Pisces Ascending"
+        },
+        {
+          "id": "starlust/role/assets_role_000014",
+          "label": "SD · Faint Crow"
+        },
+        {
+          "id": "starlust/role/assets_role_001014",
+          "label": "SD · Night Hunter Wolf"
+        },
+        {
+          "id": "starlust/role/assets_role_002014",
+          "label": "SD · White Sand Priestess"
+        }
+      ],
+      "name": "Pyra",
+      "root": "starlust/characterspine/assets_character_000014"
+    },
+    {
+      "members": [
+        {
+          "id": "starlust/characterspine/assets_character_000024",
+          "label": "Standing · Wolf"
+        },
+        {
+          "id": "starlust/cgcharacterspine/assets_cgcharacter_00002401",
+          "label": "CG · Conquest, Traps!"
+        },
+        {
+          "id": "starlust/role/assets_role_000024",
+          "label": "SD · Wolf"
+        }
+      ],
+      "name": "Rami",
+      "root": "starlust/characterspine/assets_character_000024"
+    },
+    {
+      "members": [
+        {
+          "id": "starlust/characterspine/assets_character_000031",
+          "label": "Standing · Bat"
+        },
+        {
+          "id": "starlust/cgcharacterspine/assets_cgcharacter_00003101",
+          "label": "CG · Bad Doggies Shoot Outside♥"
+        },
+        {
+          "id": "starlust/role/assets_role_000031",
+          "label": "SD · Bat"
+        }
+      ],
+      "name": "RinRinka Okita",
+      "root": "starlust/characterspine/assets_character_000031"
+    },
+    {
+      "members": [
+        {
+          "id": "starlust/characterspine/assets_character_000036",
+          "label": "Standing · Unrivaled Senki"
+        },
+        {
+          "id": "starlust/cgcharacterspine/assets_cgcharacter_00003601",
+          "label": "CG · Performance Unleashed"
+        },
+        {
+          "id": "starlust/role/assets_role_000036",
+          "label": "SD · Unrivaled Senki"
+        }
+      ],
+      "name": "Ryu",
+      "root": "starlust/characterspine/assets_character_000036"
+    },
+    {
+      "members": [
+        {
+          "id": "starlust/characterspine/assets_character_000023",
+          "label": "Standing · Leaf Sheep Symbiote"
+        },
+        {
+          "id": "starlust/cgcharacterspine/assets_cgcharacter_00002301",
+          "label": "CG · Secret Livestream"
+        },
+        {
+          "id": "starlust/role/assets_role_000023",
+          "label": "SD · Leaf Sheep Symbiote"
+        }
+      ],
+      "name": "Senye Yezi",
+      "root": "starlust/characterspine/assets_character_000023"
+    },
+    {
+      "members": [
+        {
+          "id": "starlust/characterspine/assets_character_000019",
+          "label": "Standing · Shadow Frog"
+        },
+        {
+          "id": "starlust/characterspine/assets_character_001019",
+          "label": "Standing · Healing Angel"
+        },
+        {
+          "id": "starlust/characterspine/assets_character_002019",
+          "label": "Standing · Falling Shadow"
+        },
+        {
+          "id": "starlust/cgcharacterspine/assets_cgcharacter_00001901",
+          "label": "CG · Assassin Crisis"
+        },
+        {
+          "id": "starlust/cgcharacterspine/assets_cgcharacter_00101901",
+          "label": "CG · Secret X-Ray Check"
+        },
+        {
+          "id": "starlust/cgcharacterspine/assets_cgcharacter_00201901",
+          "label": "CG · Little Frog Who Accidentally Steps into the Trap"
+        },
+        {
+          "id": "starlust/role/assets_role_000019",
+          "label": "SD · Shadow Frog"
+        },
+        {
+          "id": "starlust/role/assets_role_001019",
+          "label": "SD · Healing Angel"
+        },
+        {
+          "id": "starlust/role/assets_role_002019",
+          "label": "SD · Falling Shadow"
+        }
+      ],
+      "name": "Tae Wu",
+      "root": "starlust/characterspine/assets_character_000019"
+    },
+    {
+      "members": [
+        {
+          "id": "starlust/characterspine/assets_character_000022",
+          "label": "Standing · Megalodon"
+        },
+        {
+          "id": "starlust/characterspine/assets_character_001022",
+          "label": "Standing · Hotsunshine Sun"
+        },
+        {
+          "id": "starlust/cgcharacterspine/assets_cgcharacter_00002201",
+          "label": "CG · Secret Date in the Cinema"
+        },
+        {
+          "id": "starlust/cgcharacterspine/assets_cgcharacter_00102201",
+          "label": "CG · Greedy Sharky Ashore♥"
+        },
+        {
+          "id": "starlust/role/assets_role_000022",
+          "label": "SD · Megalodon"
+        },
+        {
+          "id": "starlust/role/assets_role_001022",
+          "label": "SD · Hotsunshine Sun"
+        }
+      ],
+      "name": "Una",
+      "root": "starlust/characterspine/assets_character_000022"
+    }
+  ]
+}

@@ -3936,11 +3936,22 @@ async function loadAtlasPageCache(atlasText, atlasBase) {
 	// usual culprit).
 	// Parse each page's declared "size: W,H" so a page stored at a lower
 	// resolution can be detected (and scaled) before regions are resolved.
+	const atlasLines = atlasText.split(/\r?\n/);
+	const isPageLine = (idx) => {
+		const raw = atlasLines[idx];
+		const s = raw.trim();
+		if (!s || /^\s/.test(raw) || s.includes(":") || !/\.(png|jpe?g|webp)$/i.test(s)) return false;
+		for (let j = idx + 1; j < Math.min(atlasLines.length, idx + 4); j++) {
+			const nxt = atlasLines[j].trim();
+			if (nxt) return /^(size|format|filter|repeat|pma|scale):/i.test(nxt);
+		}
+		return false;
+	};
 	const declaredSizes = new Map();
 	let pendingPage = null;
-	for (const line of atlasText.split(/\r?\n/)) {
-		const s = line.trim();
-		if (/\.(png|jpe?g|webp)$/i.test(s) && !s.includes(" ")) {
+	for (let i = 0; i < atlasLines.length; i++) {
+		const s = atlasLines[i].trim();
+		if (isPageLine(i)) {
 			pendingPage = s;
 		} else if (pendingPage && !declaredSizes.has(pendingPage)) {
 			const m = s.match(/^size:\s*(\d+)\s*,\s*(\d+)/i);
@@ -3952,9 +3963,8 @@ async function loadAtlasPageCache(atlasText, atlasBase) {
 	}
 
 	const pageNames = [];
-	for (const line of atlasText.split(/\r?\n/)) {
-		const s = line.trim();
-		if (/\.(png|jpe?g|webp)$/i.test(s) && !s.includes(" ")) pageNames.push(s);
+	for (let i = 0; i < atlasLines.length; i++) {
+		if (isPageLine(i)) pageNames.push(atlasLines[i].trim());
 	}
 
 	// Per page: does any region actually fall outside the file?
@@ -3985,9 +3995,9 @@ async function loadAtlasPageCache(atlasText, atlasBase) {
 			const ph = rotated ? w : h;
 			return x + pw > bt.width || y + ph > bt.height;
 		};
-		for (const line of atlasText.split(/\r?\n/)) {
-			const s = line.trim();
-			if (/\.(png|jpe?g|webp)$/i.test(s) && !s.includes(" ")) {
+		for (let i = 0; i < atlasLines.length; i++) {
+			const s = atlasLines[i].trim();
+			if (isPageLine(i)) {
 				if (flush()) return true;
 				current = s;
 				pending = null;
@@ -8645,9 +8655,13 @@ const UPDATABLE = {
 	ivntight: "/api/update/ivntight",
 	arknights: "/api/update/arknights",
 	zonenova: "/api/update/zonenova",
+	sinphantom: "/api/update/sinphantom",
+	megahare: "/api/update/megahare",
+	guardiantales: "/api/update/guardiantales",
+	mbrace: "/api/update/mbrace",
+	mla: "/api/update/mla",
 	stellasora: "/api/update/stellasora",
 	"stellasora-l2d": "/api/update/stellasora",
-	"stellasora-3d": "/api/update/stellasora-3d",
 	girlwars: "/api/update/girlwars",
 	lostsword: "/api/update/lostsword",
 	"lostsword-video": "/api/update/lostsword-video",
@@ -8672,6 +8686,15 @@ const UPDATABLE = {
 	projectqt: "/api/update/projectqt",
 	sexdriveisekai: "/api/update/sexdriveisekai",
 	starlust: "/api/update/starlust",
+	stellaraffinity: "/api/update/stellaraffinity",
+	goddessparadise: "/api/update/goddessparadise",
+	deposegirls: "/api/update/deposegirls",
+	echocalypse: "/api/update/echocalypse",
+	"dotabyss-l2d": "/api/update/dotabyss-l2d",
+	siprj: "/api/update/siprj",
+	"siprj-l2d": "/api/update/siprj",
+	soultide: "/api/update/soultide",
+	"soultide-l2d": "/api/update/soultide",
 	talesofangels: "/api/update/talesofangels",
 	hazereverb: "/api/update/hazereverb",
 	destinychild: "/api/update/destinychild",
@@ -9506,7 +9529,7 @@ async function applyUpdate() {
 			const added = res.new_ids || res.new_models || [];
 			if (added.length) {
 				// Prefix harus sama dengan id model di library (“<game>/<folder>”).
-				const NEW_PREFIX = { shoujoukaisen: "shoujoukaisen", "mitao-utopia": "mitao-utopia", crosscore: "crosscore", catshinobi: "catshinobi", bd2: "bd2", ivntight: "ivntight", arknights: "arknights", zonenova: "zonenova", stellasora: "stellasora", "stellasora-l2d": "stellasora-l2d", "stellasora-3d": "stellasora-3d", lostsword: "lostsword", dragontravelers: "dragontravelers", nikke: "nikke", alliancesages: "alliancesages", mcs18: "mcs18", pokerfate: "pokerfate", eroera: "eroera", mercenary: "mercenary", projectqt: "projectqt", sexdriveisekai: "sexdriveisekai", starlust: "starlust", talesofangels: "talesofangels", hazereverb: "hazereverb", destinychild: "destinychild" };
+				const NEW_PREFIX = { shoujoukaisen: "shoujoukaisen", "mitao-utopia": "mitao-utopia", crosscore: "crosscore", catshinobi: "catshinobi", bd2: "bd2", ivntight: "ivntight", arknights: "arknights", zonenova: "zonenova", sinphantom: "sinphantom", megahare: "megahare", guardiantales: "guardiantales", mbrace: "mbrace", mla: "mla", stellasora: "stellasora", "stellasora-l2d": "stellasora-l2d", lostsword: "lostsword", dragontravelers: "dragontravelers", nikke: "nikke", alliancesages: "alliancesages", mcs18: "mcs18", pokerfate: "pokerfate", eroera: "eroera", mercenary: "mercenary", projectqt: "projectqt", sexdriveisekai: "sexdriveisekai", starlust: "starlust", stellaraffinity: "stellaraffinity", goddessparadise: "goddessparadise", deposegirls: "deposegirls", echocalypse: "echocalypse", "dotabyss-l2d": "dotabyss-l2d", siprj: "siprj", "siprj-l2d": "siprj-l2d", soultide: "soultide", "soultide-l2d": "soultide-l2d", talesofangels: "talesofangels", hazereverb: "hazereverb", destinychild: "destinychild" };
 				const prefix = NEW_PREFIX[updaterGame] || "arkrecode";
 				// new_ids sudah lengkap ("bd2/Alec/..." atau "bd2-char/..."),
 				// jadi jangan ditambahi prefix lagi.

@@ -1,0 +1,2267 @@
+{
+  "assets_cg_mob_048": {
+    "character": "Mi",
+    "kind": "mob",
+    "name": "Mi (CG)",
+    "source": "starlust"
+  },
+  "assets_cg_mob_063": {
+    "character": "Tutu Bunny",
+    "kind": "mob",
+    "name": "Tutu Bunny (CG)",
+    "source": "starlust"
+  },
+  "assets_cg_mob_074": {
+    "character": "Leaf Sheep Symbiote",
+    "kind": "mob",
+    "name": "Leaf Sheep Symbiote (CG)",
+    "source": "starlust"
+  },
+  "assets_cg_mob_108": {
+    "character": "Starfish Symbiote",
+    "kind": "mob",
+    "name": "Starfish Symbiote (CG)",
+    "source": "starlust"
+  },
+  "assets_cg_mob_113": {
+    "character": "Saileen",
+    "kind": "mob",
+    "name": "Saileen (CG)",
+    "source": "starlust"
+  },
+  "assets_cg_mob_118": {
+    "character": "Mob 118",
+    "kind": "mob",
+    "name": "Mob 118 (CG)",
+    "source": "starlust"
+  },
+  "assets_cgcharacter_00000101": {
+    "character": "Mia",
+    "kind": "cg",
+    "name": "Mia, the Silver Owl — First Night with the Beloved",
+    "skin": "First Night with the Beloved",
+    "source": "starlust"
+  },
+  "assets_cgcharacter_00000301": {
+    "character": "Allee Winter",
+    "kind": "cg",
+    "name": "Allee Winter, the Killer Whale — Just Desserts",
+    "skin": "Just Desserts",
+    "source": "starlust"
+  },
+  "assets_cgcharacter_00000401": {
+    "character": "Alluora",
+    "kind": "cg",
+    "name": "Alluora, the Medusa Mimic — Studying Earthlings",
+    "skin": "Studying Earthlings",
+    "source": "starlust"
+  },
+  "assets_cgcharacter_00000501": {
+    "character": "Karell",
+    "kind": "cg",
+    "name": "Karell, the Octopus Mimic — A New Experience",
+    "skin": "A New Experience",
+    "source": "starlust"
+  },
+  "assets_cgcharacter_00000601": {
+    "character": "Digi",
+    "kind": "cg",
+    "name": "Digi, the Night Rabbit — The Magic Box",
+    "skin": "The Magic Box",
+    "source": "starlust"
+  },
+  "assets_cgcharacter_00000801": {
+    "character": "Mandy",
+    "kind": "cg",
+    "name": "Mandy, the Penguin — First Meeting",
+    "skin": "First Meeting",
+    "source": "starlust"
+  },
+  "assets_cgcharacter_00001001": {
+    "character": "Hilda",
+    "kind": "cg",
+    "name": "Hilda, the Hellhound — By Your Side",
+    "skin": "By Your Side",
+    "source": "starlust"
+  },
+  "assets_cgcharacter_00001101": {
+    "character": "Maycea",
+    "kind": "cg",
+    "name": "Maycea, the Coelacanth Mimic — Mimic Discipline",
+    "skin": "Mimic Discipline",
+    "source": "starlust"
+  },
+  "assets_cgcharacter_00001201": {
+    "character": "Annee Winter",
+    "kind": "cg",
+    "name": "Annee Winter, the White Cub — Punishment & Reward",
+    "skin": "Punishment & Reward",
+    "source": "starlust"
+  },
+  "assets_cgcharacter_00001301": {
+    "character": "Astraea",
+    "kind": "cg",
+    "name": "Astraea, the Coral Mimic — Kitchen Serenade",
+    "skin": "Kitchen Serenade",
+    "source": "starlust"
+  },
+  "assets_cgcharacter_00001501": {
+    "character": "Leah",
+    "kind": "cg",
+    "name": "Leah, the Fox Tail — Joy Behind the Mask",
+    "skin": "Joy Behind the Mask",
+    "source": "starlust"
+  },
+  "assets_cgcharacter_00001901": {
+    "character": "Tae Wu",
+    "kind": "cg",
+    "name": "Tae Wu, the Shadow Frog — Assassin Crisis",
+    "skin": "Assassin Crisis",
+    "source": "starlust"
+  },
+  "assets_cgcharacter_00002201": {
+    "character": "Una",
+    "kind": "cg",
+    "name": "Una, the Megalodon — Secret Date in the Cinema",
+    "skin": "Secret Date in the Cinema",
+    "source": "starlust"
+  },
+  "assets_cgcharacter_00002301": {
+    "character": "Senye Yezi",
+    "kind": "cg",
+    "name": "Senye Yezi, Leaf Sheep Symbiote — Secret Livestream",
+    "skin": "Secret Livestream",
+    "source": "starlust"
+  },
+  "assets_cgcharacter_00002401": {
+    "character": "Rami",
+    "kind": "cg",
+    "name": "Rami, the Wolf — Conquest, Traps!",
+    "skin": "Conquest, Traps!",
+    "source": "starlust"
+  },
+  "assets_cgcharacter_00002501": {
+    "character": "Pinpon",
+    "kind": "cg",
+    "name": "Pinpon, the Samoyed — Hot Spring Defender",
+    "skin": "Hot Spring Defender",
+    "source": "starlust"
+  },
+  "assets_cgcharacter_00002601": {
+    "character": "Jay",
+    "kind": "cg",
+    "name": "Jay, the Maine Coon — One-on-One Training",
+    "skin": "One-on-One Training",
+    "source": "starlust"
+  },
+  "assets_cgcharacter_00002701": {
+    "character": "Nana",
+    "kind": "cg",
+    "name": "Nana, the Bakeneko — Grand Sex Duel",
+    "skin": "Grand Sex Duel",
+    "source": "starlust"
+  },
+  "assets_cgcharacter_00002801": {
+    "character": "Iblis",
+    "kind": "cg",
+    "name": "Iblis, the Archdemon — Twice the Joy",
+    "skin": "Twice the Joy",
+    "source": "starlust"
+  },
+  "assets_cgcharacter_00002901": {
+    "character": "Lieutenant",
+    "kind": "cg",
+    "name": "Lieutenant, the Most Reliable(♀) — Can't Resist Man",
+    "skin": "Can't Resist Man",
+    "source": "starlust"
+  },
+  "assets_cgcharacter_00003001": {
+    "character": "Hanarin",
+    "kind": "cg",
+    "name": "Hanarin, Starfish Symbiote — Witch's Mystic Bird Hollow",
+    "skin": "Witch's Mystic Bird Hollow",
+    "source": "starlust"
+  },
+  "assets_cgcharacter_00003101": {
+    "character": "RinRinka Okita",
+    "kind": "cg",
+    "name": "RinRinka Okita, the Bat — Bad Doggies Shoot Outside♥",
+    "skin": "Bad Doggies Shoot Outside♥",
+    "source": "starlust"
+  },
+  "assets_cgcharacter_00003201": {
+    "character": "Mi",
+    "kind": "cg",
+    "name": "Mi, the Sea Angel Mimic — Her Chaotic Self",
+    "skin": "Her Chaotic Self",
+    "source": "starlust"
+  },
+  "assets_cgcharacter_00003301": {
+    "character": "Inase",
+    "kind": "cg",
+    "name": "Inase, the Explorer — Primordial Courtesan's Intimate Research",
+    "skin": "Primordial Courtesan's Intimate Research",
+    "source": "starlust"
+  },
+  "assets_cgcharacter_00003401": {
+    "character": "Lynn",
+    "kind": "cg",
+    "name": "Lynn, the Divine Grace — Discipline the Vesprine Elder ♥",
+    "skin": "Discipline the Vesprine Elder ♥",
+    "source": "starlust"
+  },
+  "assets_cgcharacter_00003501": {
+    "character": "Karla",
+    "kind": "cg",
+    "name": "Karla, the Fallen Priestess — Core Overload",
+    "skin": "Core Overload",
+    "source": "starlust"
+  },
+  "assets_cgcharacter_00003601": {
+    "character": "Ryu",
+    "kind": "cg",
+    "name": "Ryu, the Unrivaled Senki — Performance Unleashed",
+    "skin": "Performance Unleashed",
+    "source": "starlust"
+  },
+  "assets_cgcharacter_00003701": {
+    "character": "Natasha Xeni",
+    "kind": "cg",
+    "name": "Natasha Xeni, the Lion Fish Mimic — A Bet's a Bet",
+    "skin": "A Bet's a Bet",
+    "source": "starlust"
+  },
+  "assets_cgcharacter_00003801": {
+    "character": "Meilin",
+    "kind": "cg",
+    "name": "Meilin, the Seahorse Mimic — Foolish Human...!",
+    "skin": "Foolish Human...!",
+    "source": "starlust"
+  },
+  "assets_cgcharacter_00010401": {
+    "character": "Alluora",
+    "kind": "cg",
+    "name": "Alluora, the Frostmoon Faerie — Path to Becoming a Womb Bed",
+    "skin": "Path to Becoming a Womb Bed",
+    "source": "starlust"
+  },
+  "assets_cgcharacter_00010801": {
+    "character": "Mandy",
+    "kind": "cg",
+    "name": "Mandy, the Winterlight Saintess — Primordial God Tentacle Training",
+    "skin": "Primordial God Tentacle Training",
+    "source": "starlust"
+  },
+  "assets_cgcharacter_00100201": {
+    "character": "Jasmine",
+    "kind": "cg",
+    "name": "Jasmine, the Christmas Pudding — The Polar Express",
+    "skin": "The Polar Express",
+    "source": "starlust"
+  },
+  "assets_cgcharacter_00100301": {
+    "character": "Allee Winter",
+    "kind": "cg",
+    "name": "Allee Winter, the Christmas Cheer — Christmas Expedition",
+    "skin": "Christmas Expedition",
+    "source": "starlust"
+  },
+  "assets_cgcharacter_00100501": {
+    "character": "Karell",
+    "kind": "cg",
+    "name": "Karell, Getting Into Shape — Secret Training Routine",
+    "skin": "Secret Training Routine",
+    "source": "starlust"
+  },
+  "assets_cgcharacter_00100601": {
+    "character": "Digi",
+    "kind": "cg",
+    "name": "Digi, the Invisible Monster — Mischievous Transparent Monster.",
+    "skin": "Mischievous Transparent Monster.",
+    "source": "starlust"
+  },
+  "assets_cgcharacter_00100701": {
+    "character": "Agnes",
+    "kind": "cg",
+    "name": "Agnes, the Christmas Carol — Before the Party",
+    "skin": "Before the Party",
+    "source": "starlust"
+  },
+  "assets_cgcharacter_00101201": {
+    "character": "Annee Winter",
+    "kind": "cg",
+    "name": "Annee Winter, the Cardio Boxer — Special Combat Ops",
+    "skin": "Special Combat Ops",
+    "source": "starlust"
+  },
+  "assets_cgcharacter_00101401": {
+    "character": "Pyra",
+    "kind": "cg",
+    "name": "Pyra, the Night Hunter Wolf — A Cannibal Wolf",
+    "skin": "A Cannibal Wolf",
+    "source": "starlust"
+  },
+  "assets_cgcharacter_00101501": {
+    "character": "Leah",
+    "kind": "cg",
+    "name": "Leah, the Blossom Mist — Little Fox Who Takes the Bait",
+    "skin": "Little Fox Who Takes the Bait",
+    "source": "starlust"
+  },
+  "assets_cgcharacter_00101601": {
+    "character": "Jeanine",
+    "kind": "cg",
+    "name": "Jeanine, the Gifted Student — After-School Tutoring",
+    "skin": "After-School Tutoring",
+    "source": "starlust"
+  },
+  "assets_cgcharacter_00101701": {
+    "character": "Mu",
+    "kind": "cg",
+    "name": "Mu, Spring-Sea Blossom — A Soupy Offering",
+    "skin": "A Soupy Offering",
+    "source": "starlust"
+  },
+  "assets_cgcharacter_00101901": {
+    "character": "Tae Wu",
+    "kind": "cg",
+    "name": "Tae Wu, the Healing Angel — Secret X-Ray Check",
+    "skin": "Secret X-Ray Check",
+    "source": "starlust"
+  },
+  "assets_cgcharacter_00102001": {
+    "character": "Connie",
+    "kind": "cg",
+    "name": "Connie, the Pure First Snow — Snow Ball Rescue Tale",
+    "skin": "Snow Ball Rescue Tale",
+    "source": "starlust"
+  },
+  "assets_cgcharacter_00102201": {
+    "character": "Una",
+    "kind": "cg",
+    "name": "Una, the Hotsunshine Sun — Greedy Sharky Ashore♥",
+    "skin": "Greedy Sharky Ashore♥",
+    "source": "starlust"
+  },
+  "assets_cgcharacter_00103201": {
+    "character": "Mi",
+    "kind": "cg",
+    "name": "Mi, the Forbidden Love — Memoir of a Blissful Night ♥",
+    "skin": "Memoir of a Blissful Night ♥",
+    "source": "starlust"
+  },
+  "assets_cgcharacter_00200101": {
+    "character": "Mia",
+    "kind": "cg",
+    "name": "Mia, Silver Veil Oath — Dreams of a Wedding Night",
+    "skin": "Dreams of a Wedding Night",
+    "source": "starlust"
+  },
+  "assets_cgcharacter_00200201": {
+    "character": "Jasmine",
+    "kind": "cg",
+    "name": "Jasmine, the Walking Dead — Night Assault",
+    "skin": "Night Assault",
+    "source": "starlust"
+  },
+  "assets_cgcharacter_00200301": {
+    "character": "Allee Winter",
+    "kind": "cg",
+    "name": "Allee Winter, Queen of Monsters — Face-off",
+    "skin": "Face-off",
+    "source": "starlust"
+  },
+  "assets_cgcharacter_00200401": {
+    "character": "Alluora",
+    "kind": "cg",
+    "name": "Alluora, the Scorcher — Beach Sex",
+    "skin": "Beach Sex",
+    "source": "starlust"
+  },
+  "assets_cgcharacter_00200501": {
+    "character": "Karell",
+    "kind": "cg",
+    "name": "Karell, the Balmy Summer — Floatie Drift",
+    "skin": "Floatie Drift",
+    "source": "starlust"
+  },
+  "assets_cgcharacter_00200601": {
+    "character": "Digi",
+    "kind": "cg",
+    "name": "Digi, the Magical Red Riding Hood — Bunny Trapped in Wolf's Mouth",
+    "skin": "Bunny Trapped in Wolf's Mouth",
+    "source": "starlust"
+  },
+  "assets_cgcharacter_00200801": {
+    "character": "Mandy",
+    "kind": "cg",
+    "name": "Mandy, the School Kingpin — Bring It On",
+    "skin": "Bring It On",
+    "source": "starlust"
+  },
+  "assets_cgcharacter_00200901": {
+    "character": "Bellina",
+    "kind": "cg",
+    "name": "Bellina, the Scarlet Frost — Spider in Heat",
+    "skin": "Spider in Heat",
+    "source": "starlust"
+  },
+  "assets_cgcharacter_00201001": {
+    "character": "Hilda",
+    "kind": "cg",
+    "name": "Hilda, the Dark Night Queen — Queen's Footjob",
+    "skin": "Queen's Footjob",
+    "source": "starlust"
+  },
+  "assets_cgcharacter_00201101": {
+    "character": "Maycea",
+    "kind": "cg",
+    "name": "Maycea, Heart of Inspiration — Support Power Transfer",
+    "skin": "Support Power Transfer",
+    "source": "starlust"
+  },
+  "assets_cgcharacter_00201201": {
+    "character": "Annee Winter",
+    "kind": "cg",
+    "name": "Annee Winter, Cheery Captain — Support Energy Perpetual Motion Machine",
+    "skin": "Support Energy Perpetual Motion Machine",
+    "source": "starlust"
+  },
+  "assets_cgcharacter_00201301": {
+    "character": "Astraea",
+    "kind": "cg",
+    "name": "Astraea, the Shy Zombie — Hypnotic Spirituality",
+    "skin": "Hypnotic Spirituality",
+    "source": "starlust"
+  },
+  "assets_cgcharacter_00201401": {
+    "character": "Pyra",
+    "kind": "cg",
+    "name": "Pyra, the White Sand Priestess — Pisces Ascending",
+    "skin": "Pisces Ascending",
+    "source": "starlust"
+  },
+  "assets_cgcharacter_00201601": {
+    "character": "Jeanine",
+    "kind": "cg",
+    "name": "Jeanine, Fortress Scorpion — Gold Sands, Gaping Hole",
+    "skin": "Gold Sands, Gaping Hole",
+    "source": "starlust"
+  },
+  "assets_cgcharacter_00201701": {
+    "character": "Mu",
+    "kind": "cg",
+    "name": "Mu, the Love Strike — Crude Maid Discipline",
+    "skin": "Crude Maid Discipline",
+    "source": "starlust"
+  },
+  "assets_cgcharacter_00201901": {
+    "character": "Tae Wu",
+    "kind": "cg",
+    "name": "Tae Wu, the Falling Shadow — Little Frog Who Accidentally Steps into the Trap",
+    "skin": "Little Frog Who Accidentally Steps into the Trap",
+    "source": "starlust"
+  },
+  "assets_cgcharacter_00202001": {
+    "character": "Connie",
+    "kind": "cg",
+    "name": "Connie, the Blue Heart Protector — Deep Waters",
+    "skin": "Deep Waters",
+    "source": "starlust"
+  },
+  "assets_cgcharacter_00300101": {
+    "character": "Mia",
+    "kind": "cg",
+    "name": "Mia, the Light Saintess — Gigantor Demon Dick",
+    "skin": "Gigantor Demon Dick",
+    "source": "starlust"
+  },
+  "assets_cgcharacter_00300201": {
+    "character": "Jasmine",
+    "kind": "cg",
+    "name": "Jasmine, Lonely Housewife — Nightcap Sex",
+    "skin": "Nightcap Sex",
+    "source": "starlust"
+  },
+  "assets_cgcharacter_00300301": {
+    "character": "Allee Winter",
+    "kind": "cg",
+    "name": "Allee Winter, Starry Wedding Dress — Nightmare of the Bridal Chamber",
+    "skin": "Nightmare of the Bridal Chamber",
+    "source": "starlust"
+  },
+  "assets_cgcharacter_00300501": {
+    "character": "Karrell",
+    "kind": "cg",
+    "name": "Karrell, the Adorable Heart Flutter — Useless Maid Punishment",
+    "skin": "Useless Maid Punishment",
+    "source": "starlust"
+  },
+  "assets_cgcharacter_00300601": {
+    "character": "Digi",
+    "kind": "cg",
+    "name": "Digi, the Jade Rabbit — Top-Tier Nyotaimori Service",
+    "skin": "Top-Tier Nyotaimori Service",
+    "source": "starlust"
+  },
+  "assets_cgcharacter_00300701": {
+    "character": "Agnes",
+    "kind": "cg",
+    "name": "Agnes, Socialite Housewife — Famed Sex Doll",
+    "skin": "Famed Sex Doll",
+    "source": "starlust"
+  },
+  "assets_cgcharacter_00301001": {
+    "character": "Hilda",
+    "kind": "cg",
+    "name": "Hilda, the Blade's Bride — Momma's Love Exercises",
+    "skin": "Momma's Love Exercises",
+    "source": "starlust"
+  },
+  "assets_cgcharacter_00301101": {
+    "character": "Maycea",
+    "kind": "cg",
+    "name": "Maycea, the Cum-Draining Demon — Demonic Creaming Treatment",
+    "skin": "Demonic Creaming Treatment",
+    "source": "starlust"
+  },
+  "assets_cgcharacter_00301201": {
+    "character": "Annee Winter",
+    "kind": "cg",
+    "name": "Annee Winter, the Unbridled White — Daughter's Coming of Age",
+    "skin": "Daughter's Coming of Age",
+    "source": "starlust"
+  },
+  "assets_cgcharacter_00301301": {
+    "character": "Astraea",
+    "kind": "cg",
+    "name": "Astraea, the Catgirl Agent — Virgin Pole Dance Show",
+    "skin": "Virgin Pole Dance Show",
+    "source": "starlust"
+  },
+  "assets_cgcharacter_00301601": {
+    "character": "Jeanine",
+    "kind": "cg",
+    "name": "Jeanine, the Pole Dancer Bunny — Hard-Hitting Erotic Show",
+    "skin": "Hard-Hitting Erotic Show",
+    "source": "starlust"
+  },
+  "assets_cgcharacter_00301701": {
+    "character": "Mu",
+    "kind": "cg",
+    "name": "Mu, Sweet Assassination — Team Succubus Invite ♥",
+    "skin": "Team Succubus Invite ♥",
+    "source": "starlust"
+  },
+  "assets_cgcharacter_00302001": {
+    "character": "Connie",
+    "kind": "cg",
+    "name": "Connie, the Mimetic Crystal — Accelerator Resonance",
+    "skin": "Accelerator Resonance",
+    "source": "starlust"
+  },
+  "assets_cgcharacter_00400101": {
+    "character": "Mia",
+    "kind": "cg",
+    "name": "Mia, the Simulated Resonance — Ultimate Sex",
+    "skin": "Ultimate Sex",
+    "source": "starlust"
+  },
+  "assets_cgcharacter_00400201": {
+    "character": "Jasmine",
+    "kind": "cg",
+    "name": "Jasmine, the Shy Bunny Girl — Bunny Girl Housewife AV Debut",
+    "skin": "Bunny Girl Housewife AV Debut",
+    "source": "starlust"
+  },
+  "assets_cgcharacter_00400301": {
+    "character": "Allee Winter",
+    "kind": "cg",
+    "name": "Allee Winter, the Lustrous Gold Shark — Midnight Egg-Beating Training",
+    "skin": "Midnight Egg-Beating Training",
+    "source": "starlust"
+  },
+  "assets_cgcharacter_00400501": {
+    "character": "Karrell",
+    "kind": "cg",
+    "name": "Karrell, the Mimetic Crystal — Sea Queen of the Stars",
+    "skin": "Sea Queen of the Stars",
+    "source": "starlust"
+  },
+  "assets_cgcharacter_00400701": {
+    "character": "Agnes",
+    "kind": "cg",
+    "name": "Agnes, Heart of a Paladin — I Pledge This Body to You ♥",
+    "skin": "I Pledge This Body to You ♥",
+    "source": "starlust"
+  },
+  "assets_cgcharacter_00401201": {
+    "character": "Annee Winter",
+    "kind": "cg",
+    "name": "Annee Winter, the Sweet Dream Guardian — Sweet Dream Temptation",
+    "skin": "Sweet Dream Temptation",
+    "source": "starlust"
+  },
+  "assets_cgcharacter_00401301": {
+    "character": "Astraea",
+    "kind": "cg",
+    "name": "Astraea, the Jade Amazon — Goblin Punishment",
+    "skin": "Goblin Punishment",
+    "source": "starlust"
+  },
+  "assets_cgcharacter_00500301": {
+    "character": "Allee Winter",
+    "kind": "cg",
+    "name": "Allee Winter, the Nightmare Strike — Dilemma",
+    "skin": "Dilemma",
+    "source": "starlust"
+  },
+  "assets_character_000001": {
+    "character": "Mia",
+    "kind": "standing",
+    "name": "Mia, the Silver Owl",
+    "skin": "Silver Owl",
+    "source": "starlust"
+  },
+  "assets_character_000002": {
+    "character": "Jasmine",
+    "kind": "standing",
+    "name": "Jasmine, the Cow Belle",
+    "skin": "Cow Belle",
+    "source": "starlust"
+  },
+  "assets_character_000003": {
+    "character": "Allee Winter",
+    "kind": "standing",
+    "name": "Allee Winter, the Killer Whale",
+    "skin": "Killer Whale",
+    "source": "starlust"
+  },
+  "assets_character_000004": {
+    "character": "Alluora",
+    "kind": "standing",
+    "name": "Alluora, the Medusa Mimic",
+    "skin": "Medusa Mimic",
+    "source": "starlust"
+  },
+  "assets_character_000005": {
+    "character": "Karell",
+    "kind": "standing",
+    "name": "Karell, the Octopus Mimic",
+    "skin": "Octopus Mimic",
+    "source": "starlust"
+  },
+  "assets_character_000006": {
+    "character": "Digi",
+    "kind": "standing",
+    "name": "Digi, the Night Rabbit",
+    "skin": "Night Rabbit",
+    "source": "starlust"
+  },
+  "assets_character_000007": {
+    "character": "Agnes",
+    "kind": "standing",
+    "name": "Agnes, the Unicorn",
+    "skin": "Unicorn",
+    "source": "starlust"
+  },
+  "assets_character_000008": {
+    "character": "Mandy",
+    "kind": "standing",
+    "name": "Mandy, the Penguin",
+    "skin": "Penguin",
+    "source": "starlust"
+  },
+  "assets_character_000009": {
+    "character": "Bellina",
+    "kind": "standing",
+    "name": "Bellina, the Tarantula",
+    "skin": "Tarantula",
+    "source": "starlust"
+  },
+  "assets_character_000010": {
+    "character": "Hilda",
+    "kind": "standing",
+    "name": "Hilda, the Hellhound",
+    "skin": "Hellhound",
+    "source": "starlust"
+  },
+  "assets_character_000011": {
+    "character": "Maycea",
+    "kind": "standing",
+    "name": "Maycea, the Coelacanth Mimic",
+    "skin": "Coelacanth Mimic",
+    "source": "starlust"
+  },
+  "assets_character_000012": {
+    "character": "Annee Winter",
+    "kind": "standing",
+    "name": "Annee Winter, the White Cub",
+    "skin": "White Cub",
+    "source": "starlust"
+  },
+  "assets_character_000013": {
+    "character": "Astraea",
+    "kind": "standing",
+    "name": "Astraea, the Coral Mimic",
+    "skin": "Coral Mimic",
+    "source": "starlust"
+  },
+  "assets_character_000014": {
+    "character": "Pyra",
+    "kind": "standing",
+    "name": "Pyra, the Faint Crow",
+    "skin": "Faint Crow",
+    "source": "starlust"
+  },
+  "assets_character_000015": {
+    "character": "Leah",
+    "kind": "standing",
+    "name": "Leah, the Fox Tail",
+    "skin": "Fox Tail",
+    "source": "starlust"
+  },
+  "assets_character_000016": {
+    "character": "Jeanine",
+    "kind": "standing",
+    "name": "Jeanine, the Scorpion",
+    "skin": "Scorpion",
+    "source": "starlust"
+  },
+  "assets_character_000017": {
+    "character": "Mu",
+    "kind": "standing",
+    "name": "Mu, the Sea Urchin Mimic",
+    "skin": "Sea Urchin Mimic",
+    "source": "starlust"
+  },
+  "assets_character_000019": {
+    "character": "Tae Wu",
+    "kind": "standing",
+    "name": "Tae Wu, the Shadow Frog",
+    "skin": "Shadow Frog",
+    "source": "starlust"
+  },
+  "assets_character_000020": {
+    "character": "Connie",
+    "kind": "standing",
+    "name": "Connie, the Lanternfish Mimic",
+    "skin": "Lanternfish Mimic",
+    "source": "starlust"
+  },
+  "assets_character_000021": {
+    "character": "Machi",
+    "kind": "standing",
+    "name": "Machi, Sea Slug Symbiote",
+    "skin": "Sea Slug Symbiote",
+    "source": "starlust"
+  },
+  "assets_character_000022": {
+    "character": "Una",
+    "kind": "standing",
+    "name": "Una, the Megalodon",
+    "skin": "Megalodon",
+    "source": "starlust"
+  },
+  "assets_character_000023": {
+    "character": "Senye Yezi",
+    "kind": "standing",
+    "name": "Senye Yezi, Leaf Sheep Symbiote",
+    "skin": "Leaf Sheep Symbiote",
+    "source": "starlust"
+  },
+  "assets_character_000024": {
+    "character": "Rami",
+    "kind": "standing",
+    "name": "Rami, the Wolf",
+    "skin": "Wolf",
+    "source": "starlust"
+  },
+  "assets_character_000025": {
+    "character": "Pinpon",
+    "kind": "standing",
+    "name": "Pinpon, the Samoyed",
+    "skin": "Samoyed",
+    "source": "starlust"
+  },
+  "assets_character_000026": {
+    "character": "Jay",
+    "kind": "standing",
+    "name": "Jay, the Maine Coon",
+    "skin": "Maine Coon",
+    "source": "starlust"
+  },
+  "assets_character_000027": {
+    "character": "Nana",
+    "kind": "standing",
+    "name": "Nana, the Bakeneko",
+    "skin": "Bakeneko",
+    "source": "starlust"
+  },
+  "assets_character_000028": {
+    "character": "Iblis",
+    "kind": "standing",
+    "name": "Iblis, the Archdemon",
+    "skin": "Archdemon",
+    "source": "starlust"
+  },
+  "assets_character_000029": {
+    "character": "Lieutenant",
+    "kind": "standing",
+    "name": "Lieutenant, the Most Reliable(♀)",
+    "skin": "Most Reliable(♀)",
+    "source": "starlust"
+  },
+  "assets_character_000030": {
+    "character": "Hanarin",
+    "kind": "standing",
+    "name": "Hanarin, Starfish Symbiote",
+    "skin": "Starfish Symbiote",
+    "source": "starlust"
+  },
+  "assets_character_000031": {
+    "character": "RinRinka Okita",
+    "kind": "standing",
+    "name": "RinRinka Okita, the Bat",
+    "skin": "Bat",
+    "source": "starlust"
+  },
+  "assets_character_000032": {
+    "character": "Mi",
+    "kind": "standing",
+    "name": "Mi, the Sea Angel Mimic",
+    "skin": "Sea Angel Mimic",
+    "source": "starlust"
+  },
+  "assets_character_000033": {
+    "character": "Inase",
+    "kind": "standing",
+    "name": "Inase, the Explorer",
+    "skin": "Explorer",
+    "source": "starlust"
+  },
+  "assets_character_000034": {
+    "character": "Lynn",
+    "kind": "standing",
+    "name": "Lynn, the Divine Grace",
+    "skin": "Divine Grace",
+    "source": "starlust"
+  },
+  "assets_character_000035": {
+    "character": "Karla",
+    "kind": "standing",
+    "name": "Karla, the Fallen Priestess",
+    "skin": "Fallen Priestess",
+    "source": "starlust"
+  },
+  "assets_character_000036": {
+    "character": "Ryu",
+    "kind": "standing",
+    "name": "Ryu, the Unrivaled Senki",
+    "skin": "Unrivaled Senki",
+    "source": "starlust"
+  },
+  "assets_character_000037": {
+    "character": "Natasha Xeni",
+    "kind": "standing",
+    "name": "Natasha Xeni, the Lion Fish Mimic",
+    "skin": "Lion Fish Mimic",
+    "source": "starlust"
+  },
+  "assets_character_000038": {
+    "character": "Meilin",
+    "kind": "standing",
+    "name": "Meilin, the Seahorse Mimic",
+    "skin": "Seahorse Mimic",
+    "source": "starlust"
+  },
+  "assets_character_000104": {
+    "character": "Alluora",
+    "kind": "standing",
+    "name": "Alluora, the Frostmoon Faerie",
+    "skin": "Frostmoon Faerie",
+    "source": "starlust"
+  },
+  "assets_character_000108": {
+    "character": "Mandy",
+    "kind": "standing",
+    "name": "Mandy, the Winterlight Saintess",
+    "skin": "Winterlight Saintess",
+    "source": "starlust"
+  },
+  "assets_character_001001": {
+    "character": "Mia",
+    "kind": "standing",
+    "name": "Mia, the Personal Secretary",
+    "skin": "Personal Secretary",
+    "source": "starlust"
+  },
+  "assets_character_001002": {
+    "character": "Jasmine",
+    "kind": "standing",
+    "name": "Jasmine, the Christmas Pudding",
+    "skin": "Christmas Pudding",
+    "source": "starlust"
+  },
+  "assets_character_001003": {
+    "character": "Allee Winter",
+    "kind": "standing",
+    "name": "Allee Winter, the Christmas Cheer",
+    "skin": "Christmas Cheer",
+    "source": "starlust"
+  },
+  "assets_character_001004": {
+    "character": "Alluora",
+    "kind": "standing",
+    "name": "Alluora, Babylove",
+    "skin": "Babylove",
+    "source": "starlust"
+  },
+  "assets_character_001005": {
+    "character": "Karell",
+    "kind": "standing",
+    "name": "Karell, Getting Into Shape",
+    "skin": "Getting Into Shape",
+    "source": "starlust"
+  },
+  "assets_character_001006": {
+    "character": "Digi",
+    "kind": "standing",
+    "name": "Digi, the Invisible Monster",
+    "skin": "Invisible Monster",
+    "source": "starlust"
+  },
+  "assets_character_001007": {
+    "character": "Agnes",
+    "kind": "standing",
+    "name": "Agnes, the Christmas Carol",
+    "skin": "Christmas Carol",
+    "source": "starlust"
+  },
+  "assets_character_001008": {
+    "character": "Mandy",
+    "kind": "standing",
+    "name": "Mandy, the Office Newbie",
+    "skin": "Office Newbie",
+    "source": "starlust"
+  },
+  "assets_character_001009": {
+    "character": "Bellina",
+    "kind": "standing",
+    "name": "Bellina, the Summer Sparkle",
+    "skin": "Summer Sparkle",
+    "source": "starlust"
+  },
+  "assets_character_001010": {
+    "character": "Hilda",
+    "kind": "standing",
+    "name": "Hilda, the Spring's Daylight",
+    "skin": "Spring's Daylight",
+    "source": "starlust"
+  },
+  "assets_character_001011": {
+    "character": "Maycea",
+    "kind": "standing",
+    "name": "Maycea, the Spring Stroller",
+    "skin": "Spring Stroller",
+    "source": "starlust"
+  },
+  "assets_character_001012": {
+    "character": "Annee Winter",
+    "kind": "standing",
+    "name": "Annee Winter, the Cardio Boxer",
+    "skin": "Cardio Boxer",
+    "source": "starlust"
+  },
+  "assets_character_001013": {
+    "character": "Astraea",
+    "kind": "standing",
+    "name": "Astraea, the Sweetheart",
+    "skin": "Sweetheart",
+    "source": "starlust"
+  },
+  "assets_character_001014": {
+    "character": "Pyra",
+    "kind": "standing",
+    "name": "Pyra, the Night Hunter Wolf",
+    "skin": "Night Hunter Wolf",
+    "source": "starlust"
+  },
+  "assets_character_001015": {
+    "character": "Leah",
+    "kind": "standing",
+    "name": "Leah, the Blossom Mist",
+    "skin": "Blossom Mist",
+    "source": "starlust"
+  },
+  "assets_character_001016": {
+    "character": "Jeanine",
+    "kind": "standing",
+    "name": "Jeanine, the Gifted Student",
+    "skin": "Gifted Student",
+    "source": "starlust"
+  },
+  "assets_character_001017": {
+    "character": "Mu",
+    "kind": "standing",
+    "name": "Mu, Spring-Sea Blossom",
+    "skin": "Spring-Sea Blossom",
+    "source": "starlust"
+  },
+  "assets_character_001019": {
+    "character": "Tae Wu",
+    "kind": "standing",
+    "name": "Tae Wu, the Healing Angel",
+    "skin": "Healing Angel",
+    "source": "starlust"
+  },
+  "assets_character_001020": {
+    "character": "Connie",
+    "kind": "standing",
+    "name": "Connie, the Pure First Snow",
+    "skin": "Pure First Snow",
+    "source": "starlust"
+  },
+  "assets_character_001022": {
+    "character": "Una",
+    "kind": "standing",
+    "name": "Una, the Hotsunshine Sun",
+    "skin": "Hotsunshine Sun",
+    "source": "starlust"
+  },
+  "assets_character_001032": {
+    "character": "Mi",
+    "kind": "standing",
+    "name": "Mi, the Forbidden Love",
+    "skin": "Forbidden Love",
+    "source": "starlust"
+  },
+  "assets_character_002001": {
+    "character": "Mia",
+    "kind": "standing",
+    "name": "Mia, Silver Veil Oath",
+    "skin": "Silver Veil Oath",
+    "source": "starlust"
+  },
+  "assets_character_002002": {
+    "character": "Jasmine",
+    "kind": "standing",
+    "name": "Jasmine, the Walking Dead",
+    "skin": "Walking Dead",
+    "source": "starlust"
+  },
+  "assets_character_002003": {
+    "character": "Allee Winter",
+    "kind": "standing",
+    "name": "Allee Winter, Queen of Monsters",
+    "skin": "Queen of Monsters",
+    "source": "starlust"
+  },
+  "assets_character_002004": {
+    "character": "Alluora",
+    "kind": "standing",
+    "name": "Alluora, the Scorcher",
+    "skin": "Scorcher",
+    "source": "starlust"
+  },
+  "assets_character_002005": {
+    "character": "Karell",
+    "kind": "standing",
+    "name": "Karell, the Balmy Summer",
+    "skin": "Balmy Summer",
+    "source": "starlust"
+  },
+  "assets_character_002006": {
+    "character": "Digi",
+    "kind": "standing",
+    "name": "Digi, the Magical Red Riding Hood",
+    "skin": "Magical Red Riding Hood",
+    "source": "starlust"
+  },
+  "assets_character_002007": {
+    "character": "Agnes",
+    "kind": "standing",
+    "name": "Agnes, the Bashful Sunbeam",
+    "skin": "Bashful Sunbeam",
+    "source": "starlust"
+  },
+  "assets_character_002008": {
+    "character": "Mandy",
+    "kind": "standing",
+    "name": "Mandy, the School Kingpin",
+    "skin": "School Kingpin",
+    "source": "starlust"
+  },
+  "assets_character_002009": {
+    "character": "Bellina",
+    "kind": "standing",
+    "name": "Bellina, the Scarlet Frost",
+    "skin": "Scarlet Frost",
+    "source": "starlust"
+  },
+  "assets_character_002010": {
+    "character": "Hilda",
+    "kind": "standing",
+    "name": "Hilda, the Dark Night Queen",
+    "skin": "Dark Night Queen",
+    "source": "starlust"
+  },
+  "assets_character_002011": {
+    "character": "Maycea",
+    "kind": "standing",
+    "name": "Maycea, Heart of Inspiration",
+    "skin": "Heart of Inspiration",
+    "source": "starlust"
+  },
+  "assets_character_002012": {
+    "character": "Annee Winter",
+    "kind": "standing",
+    "name": "Annee Winter, Cheery Captain",
+    "skin": "Cheery Captain",
+    "source": "starlust"
+  },
+  "assets_character_002013": {
+    "character": "Astraea",
+    "kind": "standing",
+    "name": "Astraea, the Shy Zombie",
+    "skin": "Shy Zombie",
+    "source": "starlust"
+  },
+  "assets_character_002014": {
+    "character": "Pyra",
+    "kind": "standing",
+    "name": "Pyra, the White Sand Priestess",
+    "skin": "White Sand Priestess",
+    "source": "starlust"
+  },
+  "assets_character_002016": {
+    "character": "Jeanine",
+    "kind": "standing",
+    "name": "Jeanine, Fortress Scorpion",
+    "skin": "Fortress Scorpion",
+    "source": "starlust"
+  },
+  "assets_character_002017": {
+    "character": "Mu",
+    "kind": "standing",
+    "name": "Mu, the Love Strike",
+    "skin": "Love Strike",
+    "source": "starlust"
+  },
+  "assets_character_002019": {
+    "character": "Tae Wu",
+    "kind": "standing",
+    "name": "Tae Wu, the Falling Shadow",
+    "skin": "Falling Shadow",
+    "source": "starlust"
+  },
+  "assets_character_002020": {
+    "character": "Connie",
+    "kind": "standing",
+    "name": "Connie, the Blue Heart Protector",
+    "skin": "Blue Heart Protector",
+    "source": "starlust"
+  },
+  "assets_character_003001": {
+    "character": "Mia",
+    "kind": "standing",
+    "name": "Mia, the Light Saintess",
+    "skin": "Light Saintess",
+    "source": "starlust"
+  },
+  "assets_character_003002": {
+    "character": "Jasmine",
+    "kind": "standing",
+    "name": "Jasmine, Lonely Housewife",
+    "skin": "Lonely Housewife",
+    "source": "starlust"
+  },
+  "assets_character_003003": {
+    "character": "Allee Winter",
+    "kind": "standing",
+    "name": "Allee Winter, Starry Wedding Dress",
+    "skin": "Starry Wedding Dress",
+    "source": "starlust"
+  },
+  "assets_character_003005": {
+    "character": "Karrell",
+    "kind": "standing",
+    "name": "Karrell, the Adorable Heart Flutter",
+    "skin": "Adorable Heart Flutter",
+    "source": "starlust"
+  },
+  "assets_character_003006": {
+    "character": "Digi",
+    "kind": "standing",
+    "name": "Digi, the Jade Rabbit",
+    "skin": "Jade Rabbit",
+    "source": "starlust"
+  },
+  "assets_character_003007": {
+    "character": "Agnes",
+    "kind": "standing",
+    "name": "Agnes, Socialite Housewife",
+    "skin": "Socialite Housewife",
+    "source": "starlust"
+  },
+  "assets_character_003010": {
+    "character": "Hilda",
+    "kind": "standing",
+    "name": "Hilda, the Blade's Bride",
+    "skin": "Blade's Bride",
+    "source": "starlust"
+  },
+  "assets_character_003011": {
+    "character": "Maycea",
+    "kind": "standing",
+    "name": "Maycea, the Cum-Draining Demon",
+    "skin": "Cum-Draining Demon",
+    "source": "starlust"
+  },
+  "assets_character_003012": {
+    "character": "Annee Winter",
+    "kind": "standing",
+    "name": "Annee Winter, the Unbridled White",
+    "skin": "Unbridled White",
+    "source": "starlust"
+  },
+  "assets_character_003013": {
+    "character": "Astraea",
+    "kind": "standing",
+    "name": "Astraea, the Catgirl Agent",
+    "skin": "Catgirl Agent",
+    "source": "starlust"
+  },
+  "assets_character_003016": {
+    "character": "Jeanine",
+    "kind": "standing",
+    "name": "Jeanine, the Pole Dancer Bunny",
+    "skin": "Pole Dancer Bunny",
+    "source": "starlust"
+  },
+  "assets_character_003017": {
+    "character": "Mu",
+    "kind": "standing",
+    "name": "Mu, Sweet Assassination",
+    "skin": "Sweet Assassination",
+    "source": "starlust"
+  },
+  "assets_character_003020": {
+    "character": "Connie",
+    "kind": "standing",
+    "name": "Connie, the Mimetic Crystal",
+    "skin": "Mimetic Crystal",
+    "source": "starlust"
+  },
+  "assets_character_004001": {
+    "character": "Mia",
+    "kind": "standing",
+    "name": "Mia, the Simulated Resonance",
+    "skin": "Simulated Resonance",
+    "source": "starlust"
+  },
+  "assets_character_004002": {
+    "character": "Jasmine",
+    "kind": "standing",
+    "name": "Jasmine, the Shy Bunny Girl",
+    "skin": "Shy Bunny Girl",
+    "source": "starlust"
+  },
+  "assets_character_004003": {
+    "character": "Allee Winter",
+    "kind": "standing",
+    "name": "Allee Winter, the Lustrous Gold Shark",
+    "skin": "Lustrous Gold Shark",
+    "source": "starlust"
+  },
+  "assets_character_004005": {
+    "character": "Karrell",
+    "kind": "standing",
+    "name": "Karrell, the Mimetic Crystal",
+    "skin": "Mimetic Crystal",
+    "source": "starlust"
+  },
+  "assets_character_004007": {
+    "character": "Agnes",
+    "kind": "standing",
+    "name": "Agnes, Heart of a Paladin",
+    "skin": "Heart of a Paladin",
+    "source": "starlust"
+  },
+  "assets_character_004012": {
+    "character": "Annee Winter",
+    "kind": "standing",
+    "name": "Annee Winter, the Sweet Dream Guardian",
+    "skin": "Sweet Dream Guardian",
+    "source": "starlust"
+  },
+  "assets_character_004013": {
+    "character": "Astraea",
+    "kind": "standing",
+    "name": "Astraea, the Jade Amazon",
+    "skin": "Jade Amazon",
+    "source": "starlust"
+  },
+  "assets_character_005003": {
+    "character": "Allee Winter",
+    "kind": "standing",
+    "name": "Allee Winter, the Nightmare Strike",
+    "skin": "Nightmare Strike",
+    "source": "starlust"
+  },
+  "assets_character_censor": {
+    "character": "Steam Censor Overlay",
+    "kind": "censor",
+    "name": "Steam Censor Overlay",
+    "source": "starlust"
+  },
+  "assets_character_costume_1081": {
+    "character": "Mandy",
+    "kind": "costume",
+    "name": "Mandy · Night Dancer",
+    "skin": "Night Dancer",
+    "source": "starlust"
+  },
+  "assets_character_costume_30201": {
+    "character": "Connie",
+    "kind": "costume",
+    "name": "Connie · Red Tide Joy",
+    "skin": "Red Tide Joy",
+    "source": "starlust"
+  },
+  "assets_character_costume_40011": {
+    "character": "Mia",
+    "kind": "costume",
+    "name": "Mia · Mimetic Tranquil Tide",
+    "skin": "Mimetic Tranquil Tide",
+    "source": "starlust"
+  },
+  "assets_character_costume_40121": {
+    "character": "Annee Winter",
+    "kind": "costume",
+    "name": "Annee Winter · Nightmare Raid",
+    "skin": "Nightmare Raid",
+    "source": "starlust"
+  },
+  "assets_character_costume_50031": {
+    "character": "Allee Winter",
+    "kind": "costume",
+    "name": "Allee Winter · Sweet Dreams Arrive",
+    "skin": "Sweet Dreams Arrive",
+    "source": "starlust"
+  },
+  "assets_retinue_3001": {
+    "character": "Godflame",
+    "kind": "retinue",
+    "name": "Godflame (Retinue)",
+    "source": "starlust"
+  },
+  "assets_retinue_3002": {
+    "character": "Goblin",
+    "kind": "retinue",
+    "name": "Goblin (Retinue)",
+    "source": "starlust"
+  },
+  "assets_retinue_3003": {
+    "character": "Leviathan",
+    "kind": "retinue",
+    "name": "Leviathan (Retinue)",
+    "source": "starlust"
+  },
+  "assets_retinue_3004": {
+    "character": "Redeemer",
+    "kind": "retinue",
+    "name": "Redeemer (Retinue)",
+    "source": "starlust"
+  },
+  "assets_retinue_3005": {
+    "character": "White Elf",
+    "kind": "retinue",
+    "name": "White Elf (Retinue)",
+    "source": "starlust"
+  },
+  "assets_retinue_3006": {
+    "character": "Winter Moon",
+    "kind": "retinue",
+    "name": "Winter Moon (Retinue)",
+    "source": "starlust"
+  },
+  "assets_retinue_3007": {
+    "character": "Assault",
+    "kind": "retinue",
+    "name": "Assault (Retinue)",
+    "source": "starlust"
+  },
+  "assets_retinue_3101": {
+    "character": "Void Hunter",
+    "kind": "retinue",
+    "name": "Void Hunter (Retinue)",
+    "source": "starlust"
+  },
+  "assets_retinue_3102": {
+    "character": "Alloy Scaletail",
+    "kind": "retinue",
+    "name": "Alloy Scaletail (Retinue)",
+    "source": "starlust"
+  },
+  "assets_retinue_3103": {
+    "character": "Arakna Bug",
+    "kind": "retinue",
+    "name": "Arakna Bug (Retinue)",
+    "source": "starlust"
+  },
+  "assets_retinue_3104": {
+    "character": "Void Oracle",
+    "kind": "retinue",
+    "name": "Void Oracle (Retinue)",
+    "source": "starlust"
+  },
+  "assets_retinue_3105": {
+    "character": "Reaper’s Call",
+    "kind": "retinue",
+    "name": "Reaper’s Call (Retinue)",
+    "source": "starlust"
+  },
+  "assets_retinue_3106": {
+    "character": "Luminous Synthetic",
+    "kind": "retinue",
+    "name": "Luminous Synthetic (Retinue)",
+    "source": "starlust"
+  },
+  "assets_retinue_3107": {
+    "character": "Kiss of Rot",
+    "kind": "retinue",
+    "name": "Kiss of Rot (Retinue)",
+    "source": "starlust"
+  },
+  "assets_retinue_3108": {
+    "character": "Queen's Stinger",
+    "kind": "retinue",
+    "name": "Queen's Stinger (Retinue)",
+    "source": "starlust"
+  },
+  "assets_retinue_3109": {
+    "character": "Doomsday Core",
+    "kind": "retinue",
+    "name": "Doomsday Core (Retinue)",
+    "source": "starlust"
+  },
+  "assets_retinue_3110": {
+    "character": "Mirror Phantom",
+    "kind": "retinue",
+    "name": "Mirror Phantom (Retinue)",
+    "source": "starlust"
+  },
+  "assets_retinue_3111": {
+    "character": "Falcon Scout",
+    "kind": "retinue",
+    "name": "Falcon Scout (Retinue)",
+    "source": "starlust"
+  },
+  "assets_retinue_3201": {
+    "character": "Spring Predator",
+    "kind": "retinue",
+    "name": "Spring Predator (Retinue)",
+    "source": "starlust"
+  },
+  "assets_retinue_3202": {
+    "character": "Mini Samoyed—Pinpon",
+    "kind": "retinue",
+    "name": "Mini Samoyed—Pinpon (Retinue)",
+    "source": "starlust"
+  },
+  "assets_retinue_3203": {
+    "character": "Mini Maine Coon—Jay",
+    "kind": "retinue",
+    "name": "Mini Maine Coon—Jay (Retinue)",
+    "source": "starlust"
+  },
+  "assets_retinue_3204": {
+    "character": "Frost Spirit",
+    "kind": "retinue",
+    "name": "Frost Spirit (Retinue)",
+    "source": "starlust"
+  },
+  "assets_retinue_3205": {
+    "character": "Iceborn Vanguard",
+    "kind": "retinue",
+    "name": "Iceborn Vanguard (Retinue)",
+    "source": "starlust"
+  },
+  "assets_retinue_3206": {
+    "character": "Demon Realm Mimic Bot - Bubu",
+    "kind": "retinue",
+    "name": "Demon Realm Mimic Bot - Bubu (Retinue)",
+    "source": "starlust"
+  },
+  "assets_retinue_3207": {
+    "character": "Demon Realm Mimic Bot - Momo",
+    "kind": "retinue",
+    "name": "Demon Realm Mimic Bot - Momo (Retinue)",
+    "source": "starlust"
+  },
+  "assets_retinue_3208": {
+    "character": "BatBat",
+    "kind": "retinue",
+    "name": "BatBat (Retinue)",
+    "source": "starlust"
+  },
+  "assets_retinue_3209": {
+    "character": "BatBat EX",
+    "kind": "retinue",
+    "name": "BatBat EX (Retinue)",
+    "source": "starlust"
+  },
+  "assets_retinue_3210": {
+    "character": "White Elf EX",
+    "kind": "retinue",
+    "name": "White Elf EX (Retinue)",
+    "source": "starlust"
+  },
+  "assets_retinue_3211": {
+    "character": "Leviathan EX",
+    "kind": "retinue",
+    "name": "Leviathan EX (Retinue)",
+    "source": "starlust"
+  },
+  "assets_retinue_3212": {
+    "character": "Ice Crystal Jellyfish",
+    "kind": "retinue",
+    "name": "Ice Crystal Jellyfish (Retinue)",
+    "source": "starlust"
+  },
+  "assets_role_000001": {
+    "character": "Mia",
+    "kind": "sd",
+    "name": "Mia, the Silver Owl (SD)",
+    "skin": "Silver Owl",
+    "source": "starlust"
+  },
+  "assets_role_000002": {
+    "character": "Jasmine",
+    "kind": "sd",
+    "name": "Jasmine, the Cow Belle (SD)",
+    "skin": "Cow Belle",
+    "source": "starlust"
+  },
+  "assets_role_000003": {
+    "character": "Allee Winter",
+    "kind": "sd",
+    "name": "Allee Winter, the Killer Whale (SD)",
+    "skin": "Killer Whale",
+    "source": "starlust"
+  },
+  "assets_role_000004": {
+    "character": "Alluora",
+    "kind": "sd",
+    "name": "Alluora, the Medusa Mimic (SD)",
+    "skin": "Medusa Mimic",
+    "source": "starlust"
+  },
+  "assets_role_000005": {
+    "character": "Karell",
+    "kind": "sd",
+    "name": "Karell, the Octopus Mimic (SD)",
+    "skin": "Octopus Mimic",
+    "source": "starlust"
+  },
+  "assets_role_000006": {
+    "character": "Digi",
+    "kind": "sd",
+    "name": "Digi, the Night Rabbit (SD)",
+    "skin": "Night Rabbit",
+    "source": "starlust"
+  },
+  "assets_role_000007": {
+    "character": "Agnes",
+    "kind": "sd",
+    "name": "Agnes, the Unicorn (SD)",
+    "skin": "Unicorn",
+    "source": "starlust"
+  },
+  "assets_role_000008": {
+    "character": "Mandy",
+    "kind": "sd",
+    "name": "Mandy, the Penguin (SD)",
+    "skin": "Penguin",
+    "source": "starlust"
+  },
+  "assets_role_000009": {
+    "character": "Bellina",
+    "kind": "sd",
+    "name": "Bellina, the Tarantula (SD)",
+    "skin": "Tarantula",
+    "source": "starlust"
+  },
+  "assets_role_000010": {
+    "character": "Hilda",
+    "kind": "sd",
+    "name": "Hilda, the Hellhound (SD)",
+    "skin": "Hellhound",
+    "source": "starlust"
+  },
+  "assets_role_000011": {
+    "character": "Maycea",
+    "kind": "sd",
+    "name": "Maycea, the Coelacanth Mimic (SD)",
+    "skin": "Coelacanth Mimic",
+    "source": "starlust"
+  },
+  "assets_role_000012": {
+    "character": "Annee Winter",
+    "kind": "sd",
+    "name": "Annee Winter, the White Cub (SD)",
+    "skin": "White Cub",
+    "source": "starlust"
+  },
+  "assets_role_000013": {
+    "character": "Astraea",
+    "kind": "sd",
+    "name": "Astraea, the Coral Mimic (SD)",
+    "skin": "Coral Mimic",
+    "source": "starlust"
+  },
+  "assets_role_000014": {
+    "character": "Pyra",
+    "kind": "sd",
+    "name": "Pyra, the Faint Crow (SD)",
+    "skin": "Faint Crow",
+    "source": "starlust"
+  },
+  "assets_role_000015": {
+    "character": "Leah",
+    "kind": "sd",
+    "name": "Leah, the Fox Tail (SD)",
+    "skin": "Fox Tail",
+    "source": "starlust"
+  },
+  "assets_role_000016": {
+    "character": "Jeanine",
+    "kind": "sd",
+    "name": "Jeanine, the Scorpion (SD)",
+    "skin": "Scorpion",
+    "source": "starlust"
+  },
+  "assets_role_000017": {
+    "character": "Mu",
+    "kind": "sd",
+    "name": "Mu, the Sea Urchin Mimic (SD)",
+    "skin": "Sea Urchin Mimic",
+    "source": "starlust"
+  },
+  "assets_role_000019": {
+    "character": "Tae Wu",
+    "kind": "sd",
+    "name": "Tae Wu, the Shadow Frog (SD)",
+    "skin": "Shadow Frog",
+    "source": "starlust"
+  },
+  "assets_role_000020": {
+    "character": "Connie",
+    "kind": "sd",
+    "name": "Connie, the Lanternfish Mimic (SD)",
+    "skin": "Lanternfish Mimic",
+    "source": "starlust"
+  },
+  "assets_role_000021": {
+    "character": "Machi",
+    "kind": "sd",
+    "name": "Machi, Sea Slug Symbiote (SD)",
+    "skin": "Sea Slug Symbiote",
+    "source": "starlust"
+  },
+  "assets_role_000022": {
+    "character": "Una",
+    "kind": "sd",
+    "name": "Una, the Megalodon (SD)",
+    "skin": "Megalodon",
+    "source": "starlust"
+  },
+  "assets_role_000023": {
+    "character": "Senye Yezi",
+    "kind": "sd",
+    "name": "Senye Yezi, Leaf Sheep Symbiote (SD)",
+    "skin": "Leaf Sheep Symbiote",
+    "source": "starlust"
+  },
+  "assets_role_000024": {
+    "character": "Rami",
+    "kind": "sd",
+    "name": "Rami, the Wolf (SD)",
+    "skin": "Wolf",
+    "source": "starlust"
+  },
+  "assets_role_000025": {
+    "character": "Pinpon",
+    "kind": "sd",
+    "name": "Pinpon, the Samoyed (SD)",
+    "skin": "Samoyed",
+    "source": "starlust"
+  },
+  "assets_role_000026": {
+    "character": "Jay",
+    "kind": "sd",
+    "name": "Jay, the Maine Coon (SD)",
+    "skin": "Maine Coon",
+    "source": "starlust"
+  },
+  "assets_role_000027": {
+    "character": "Nana",
+    "kind": "sd",
+    "name": "Nana, the Bakeneko (SD)",
+    "skin": "Bakeneko",
+    "source": "starlust"
+  },
+  "assets_role_000028": {
+    "character": "Iblis",
+    "kind": "sd",
+    "name": "Iblis, the Archdemon (SD)",
+    "skin": "Archdemon",
+    "source": "starlust"
+  },
+  "assets_role_000029": {
+    "character": "Lieutenant",
+    "kind": "sd",
+    "name": "Lieutenant, the Most Reliable(♀) (SD)",
+    "skin": "Most Reliable(♀)",
+    "source": "starlust"
+  },
+  "assets_role_000030": {
+    "character": "Hanarin",
+    "kind": "sd",
+    "name": "Hanarin, Starfish Symbiote (SD)",
+    "skin": "Starfish Symbiote",
+    "source": "starlust"
+  },
+  "assets_role_000031": {
+    "character": "RinRinka Okita",
+    "kind": "sd",
+    "name": "RinRinka Okita, the Bat (SD)",
+    "skin": "Bat",
+    "source": "starlust"
+  },
+  "assets_role_000032": {
+    "character": "Mi",
+    "kind": "sd",
+    "name": "Mi, the Sea Angel Mimic (SD)",
+    "skin": "Sea Angel Mimic",
+    "source": "starlust"
+  },
+  "assets_role_000033": {
+    "character": "Inase",
+    "kind": "sd",
+    "name": "Inase, the Explorer (SD)",
+    "skin": "Explorer",
+    "source": "starlust"
+  },
+  "assets_role_000034": {
+    "character": "Lynn",
+    "kind": "sd",
+    "name": "Lynn, the Divine Grace (SD)",
+    "skin": "Divine Grace",
+    "source": "starlust"
+  },
+  "assets_role_000035": {
+    "character": "Karla",
+    "kind": "sd",
+    "name": "Karla, the Fallen Priestess (SD)",
+    "skin": "Fallen Priestess",
+    "source": "starlust"
+  },
+  "assets_role_000036": {
+    "character": "Ryu",
+    "kind": "sd",
+    "name": "Ryu, the Unrivaled Senki (SD)",
+    "skin": "Unrivaled Senki",
+    "source": "starlust"
+  },
+  "assets_role_000037": {
+    "character": "Natasha Xeni",
+    "kind": "sd",
+    "name": "Natasha Xeni, the Lion Fish Mimic (SD)",
+    "skin": "Lion Fish Mimic",
+    "source": "starlust"
+  },
+  "assets_role_000038": {
+    "character": "Meilin",
+    "kind": "sd",
+    "name": "Meilin, the Seahorse Mimic (SD)",
+    "skin": "Seahorse Mimic",
+    "source": "starlust"
+  },
+  "assets_role_000104": {
+    "character": "Alluora",
+    "kind": "sd",
+    "name": "Alluora, the Frostmoon Faerie (SD)",
+    "skin": "Frostmoon Faerie",
+    "source": "starlust"
+  },
+  "assets_role_000108": {
+    "character": "Mandy",
+    "kind": "sd",
+    "name": "Mandy, the Winterlight Saintess (SD)",
+    "skin": "Winterlight Saintess",
+    "source": "starlust"
+  },
+  "assets_role_000901": {
+    "character": "SD Character 901",
+    "kind": "sd",
+    "name": "SD Character 901",
+    "source": "starlust"
+  },
+  "assets_role_001001": {
+    "character": "Mia",
+    "kind": "sd",
+    "name": "Mia, the Personal Secretary (SD)",
+    "skin": "Personal Secretary",
+    "source": "starlust"
+  },
+  "assets_role_001002": {
+    "character": "Jasmine",
+    "kind": "sd",
+    "name": "Jasmine, the Christmas Pudding (SD)",
+    "skin": "Christmas Pudding",
+    "source": "starlust"
+  },
+  "assets_role_001003": {
+    "character": "Allee Winter",
+    "kind": "sd",
+    "name": "Allee Winter, the Christmas Cheer (SD)",
+    "skin": "Christmas Cheer",
+    "source": "starlust"
+  },
+  "assets_role_001004": {
+    "character": "Alluora",
+    "kind": "sd",
+    "name": "Alluora, Babylove (SD)",
+    "skin": "Babylove",
+    "source": "starlust"
+  },
+  "assets_role_001005": {
+    "character": "Karell",
+    "kind": "sd",
+    "name": "Karell, Getting Into Shape (SD)",
+    "skin": "Getting Into Shape",
+    "source": "starlust"
+  },
+  "assets_role_001006": {
+    "character": "Digi",
+    "kind": "sd",
+    "name": "Digi, the Invisible Monster (SD)",
+    "skin": "Invisible Monster",
+    "source": "starlust"
+  },
+  "assets_role_001007": {
+    "character": "Agnes",
+    "kind": "sd",
+    "name": "Agnes, the Christmas Carol (SD)",
+    "skin": "Christmas Carol",
+    "source": "starlust"
+  },
+  "assets_role_001008": {
+    "character": "Mandy",
+    "kind": "sd",
+    "name": "Mandy, the Office Newbie (SD)",
+    "skin": "Office Newbie",
+    "source": "starlust"
+  },
+  "assets_role_001009": {
+    "character": "Bellina",
+    "kind": "sd",
+    "name": "Bellina, the Summer Sparkle (SD)",
+    "skin": "Summer Sparkle",
+    "source": "starlust"
+  },
+  "assets_role_001010": {
+    "character": "Hilda",
+    "kind": "sd",
+    "name": "Hilda, the Spring's Daylight (SD)",
+    "skin": "Spring's Daylight",
+    "source": "starlust"
+  },
+  "assets_role_001011": {
+    "character": "Maycea",
+    "kind": "sd",
+    "name": "Maycea, the Spring Stroller (SD)",
+    "skin": "Spring Stroller",
+    "source": "starlust"
+  },
+  "assets_role_001012": {
+    "character": "Annee Winter",
+    "kind": "sd",
+    "name": "Annee Winter, the Cardio Boxer (SD)",
+    "skin": "Cardio Boxer",
+    "source": "starlust"
+  },
+  "assets_role_001013": {
+    "character": "Astraea",
+    "kind": "sd",
+    "name": "Astraea, the Sweetheart (SD)",
+    "skin": "Sweetheart",
+    "source": "starlust"
+  },
+  "assets_role_001014": {
+    "character": "Pyra",
+    "kind": "sd",
+    "name": "Pyra, the Night Hunter Wolf (SD)",
+    "skin": "Night Hunter Wolf",
+    "source": "starlust"
+  },
+  "assets_role_001015": {
+    "character": "Leah",
+    "kind": "sd",
+    "name": "Leah, the Blossom Mist (SD)",
+    "skin": "Blossom Mist",
+    "source": "starlust"
+  },
+  "assets_role_001016": {
+    "character": "Jeanine",
+    "kind": "sd",
+    "name": "Jeanine, the Gifted Student (SD)",
+    "skin": "Gifted Student",
+    "source": "starlust"
+  },
+  "assets_role_001017": {
+    "character": "Mu",
+    "kind": "sd",
+    "name": "Mu, Spring-Sea Blossom (SD)",
+    "skin": "Spring-Sea Blossom",
+    "source": "starlust"
+  },
+  "assets_role_001019": {
+    "character": "Tae Wu",
+    "kind": "sd",
+    "name": "Tae Wu, the Healing Angel (SD)",
+    "skin": "Healing Angel",
+    "source": "starlust"
+  },
+  "assets_role_001020": {
+    "character": "Connie",
+    "kind": "sd",
+    "name": "Connie, the Pure First Snow (SD)",
+    "skin": "Pure First Snow",
+    "source": "starlust"
+  },
+  "assets_role_001022": {
+    "character": "Una",
+    "kind": "sd",
+    "name": "Una, the Hotsunshine Sun (SD)",
+    "skin": "Hotsunshine Sun",
+    "source": "starlust"
+  },
+  "assets_role_001032": {
+    "character": "Mi",
+    "kind": "sd",
+    "name": "Mi, the Forbidden Love (SD)",
+    "skin": "Forbidden Love",
+    "source": "starlust"
+  },
+  "assets_role_002001": {
+    "character": "Mia",
+    "kind": "sd",
+    "name": "Mia, Silver Veil Oath (SD)",
+    "skin": "Silver Veil Oath",
+    "source": "starlust"
+  },
+  "assets_role_002002": {
+    "character": "Jasmine",
+    "kind": "sd",
+    "name": "Jasmine, the Walking Dead (SD)",
+    "skin": "Walking Dead",
+    "source": "starlust"
+  },
+  "assets_role_002003": {
+    "character": "Allee Winter",
+    "kind": "sd",
+    "name": "Allee Winter, Queen of Monsters (SD)",
+    "skin": "Queen of Monsters",
+    "source": "starlust"
+  },
+  "assets_role_002004": {
+    "character": "Alluora",
+    "kind": "sd",
+    "name": "Alluora, the Scorcher (SD)",
+    "skin": "Scorcher",
+    "source": "starlust"
+  },
+  "assets_role_002005": {
+    "character": "Karell",
+    "kind": "sd",
+    "name": "Karell, the Balmy Summer (SD)",
+    "skin": "Balmy Summer",
+    "source": "starlust"
+  },
+  "assets_role_002006": {
+    "character": "Digi",
+    "kind": "sd",
+    "name": "Digi, the Magical Red Riding Hood (SD)",
+    "skin": "Magical Red Riding Hood",
+    "source": "starlust"
+  },
+  "assets_role_002007": {
+    "character": "Agnes",
+    "kind": "sd",
+    "name": "Agnes, the Bashful Sunbeam (SD)",
+    "skin": "Bashful Sunbeam",
+    "source": "starlust"
+  },
+  "assets_role_002008": {
+    "character": "Mandy",
+    "kind": "sd",
+    "name": "Mandy, the School Kingpin (SD)",
+    "skin": "School Kingpin",
+    "source": "starlust"
+  },
+  "assets_role_002009": {
+    "character": "Bellina",
+    "kind": "sd",
+    "name": "Bellina, the Scarlet Frost (SD)",
+    "skin": "Scarlet Frost",
+    "source": "starlust"
+  },
+  "assets_role_002010": {
+    "character": "Hilda",
+    "kind": "sd",
+    "name": "Hilda, the Dark Night Queen (SD)",
+    "skin": "Dark Night Queen",
+    "source": "starlust"
+  },
+  "assets_role_002011": {
+    "character": "Maycea",
+    "kind": "sd",
+    "name": "Maycea, Heart of Inspiration (SD)",
+    "skin": "Heart of Inspiration",
+    "source": "starlust"
+  },
+  "assets_role_002012": {
+    "character": "Annee Winter",
+    "kind": "sd",
+    "name": "Annee Winter, Cheery Captain (SD)",
+    "skin": "Cheery Captain",
+    "source": "starlust"
+  },
+  "assets_role_002013": {
+    "character": "Astraea",
+    "kind": "sd",
+    "name": "Astraea, the Shy Zombie (SD)",
+    "skin": "Shy Zombie",
+    "source": "starlust"
+  },
+  "assets_role_002014": {
+    "character": "Pyra",
+    "kind": "sd",
+    "name": "Pyra, the White Sand Priestess (SD)",
+    "skin": "White Sand Priestess",
+    "source": "starlust"
+  },
+  "assets_role_002016": {
+    "character": "Jeanine",
+    "kind": "sd",
+    "name": "Jeanine, Fortress Scorpion (SD)",
+    "skin": "Fortress Scorpion",
+    "source": "starlust"
+  },
+  "assets_role_002017": {
+    "character": "Mu",
+    "kind": "sd",
+    "name": "Mu, the Love Strike (SD)",
+    "skin": "Love Strike",
+    "source": "starlust"
+  },
+  "assets_role_002019": {
+    "character": "Tae Wu",
+    "kind": "sd",
+    "name": "Tae Wu, the Falling Shadow (SD)",
+    "skin": "Falling Shadow",
+    "source": "starlust"
+  },
+  "assets_role_002020": {
+    "character": "Connie",
+    "kind": "sd",
+    "name": "Connie, the Blue Heart Protector (SD)",
+    "skin": "Blue Heart Protector",
+    "source": "starlust"
+  },
+  "assets_role_003001": {
+    "character": "Mia",
+    "kind": "sd",
+    "name": "Mia, the Light Saintess (SD)",
+    "skin": "Light Saintess",
+    "source": "starlust"
+  },
+  "assets_role_003002": {
+    "character": "Jasmine",
+    "kind": "sd",
+    "name": "Jasmine, Lonely Housewife (SD)",
+    "skin": "Lonely Housewife",
+    "source": "starlust"
+  },
+  "assets_role_003003": {
+    "character": "Allee Winter",
+    "kind": "sd",
+    "name": "Allee Winter, Starry Wedding Dress (SD)",
+    "skin": "Starry Wedding Dress",
+    "source": "starlust"
+  },
+  "assets_role_003005": {
+    "character": "Karrell",
+    "kind": "sd",
+    "name": "Karrell, the Adorable Heart Flutter (SD)",
+    "skin": "Adorable Heart Flutter",
+    "source": "starlust"
+  },
+  "assets_role_003006": {
+    "character": "Digi",
+    "kind": "sd",
+    "name": "Digi, the Jade Rabbit (SD)",
+    "skin": "Jade Rabbit",
+    "source": "starlust"
+  },
+  "assets_role_003007": {
+    "character": "Agnes",
+    "kind": "sd",
+    "name": "Agnes, Socialite Housewife (SD)",
+    "skin": "Socialite Housewife",
+    "source": "starlust"
+  },
+  "assets_role_003010": {
+    "character": "Hilda",
+    "kind": "sd",
+    "name": "Hilda, the Blade's Bride (SD)",
+    "skin": "Blade's Bride",
+    "source": "starlust"
+  },
+  "assets_role_003011": {
+    "character": "Maycea",
+    "kind": "sd",
+    "name": "Maycea, the Cum-Draining Demon (SD)",
+    "skin": "Cum-Draining Demon",
+    "source": "starlust"
+  },
+  "assets_role_003012": {
+    "character": "Annee Winter",
+    "kind": "sd",
+    "name": "Annee Winter, the Unbridled White (SD)",
+    "skin": "Unbridled White",
+    "source": "starlust"
+  },
+  "assets_role_003013": {
+    "character": "Astraea",
+    "kind": "sd",
+    "name": "Astraea, the Catgirl Agent (SD)",
+    "skin": "Catgirl Agent",
+    "source": "starlust"
+  },
+  "assets_role_003016": {
+    "character": "Jeanine",
+    "kind": "sd",
+    "name": "Jeanine, the Pole Dancer Bunny (SD)",
+    "skin": "Pole Dancer Bunny",
+    "source": "starlust"
+  },
+  "assets_role_003017": {
+    "character": "Mu",
+    "kind": "sd",
+    "name": "Mu, Sweet Assassination (SD)",
+    "skin": "Sweet Assassination",
+    "source": "starlust"
+  },
+  "assets_role_003020": {
+    "character": "Connie",
+    "kind": "sd",
+    "name": "Connie, the Mimetic Crystal (SD)",
+    "skin": "Mimetic Crystal",
+    "source": "starlust"
+  },
+  "assets_role_004001": {
+    "character": "Mia",
+    "kind": "sd",
+    "name": "Mia, the Simulated Resonance (SD)",
+    "skin": "Simulated Resonance",
+    "source": "starlust"
+  },
+  "assets_role_004002": {
+    "character": "Jasmine",
+    "kind": "sd",
+    "name": "Jasmine, the Shy Bunny Girl (SD)",
+    "skin": "Shy Bunny Girl",
+    "source": "starlust"
+  },
+  "assets_role_004003": {
+    "character": "Allee Winter",
+    "kind": "sd",
+    "name": "Allee Winter, the Lustrous Gold Shark (SD)",
+    "skin": "Lustrous Gold Shark",
+    "source": "starlust"
+  },
+  "assets_role_004005": {
+    "character": "Karrell",
+    "kind": "sd",
+    "name": "Karrell, the Mimetic Crystal (SD)",
+    "skin": "Mimetic Crystal",
+    "source": "starlust"
+  },
+  "assets_role_004007": {
+    "character": "Agnes",
+    "kind": "sd",
+    "name": "Agnes, Heart of a Paladin (SD)",
+    "skin": "Heart of a Paladin",
+    "source": "starlust"
+  },
+  "assets_role_004012": {
+    "character": "Annee Winter",
+    "kind": "sd",
+    "name": "Annee Winter, the Sweet Dream Guardian (SD)",
+    "skin": "Sweet Dream Guardian",
+    "source": "starlust"
+  },
+  "assets_role_004013": {
+    "character": "Astraea",
+    "kind": "sd",
+    "name": "Astraea, the Jade Amazon (SD)",
+    "skin": "Jade Amazon",
+    "source": "starlust"
+  },
+  "assets_role_005003": {
+    "character": "Allee Winter",
+    "kind": "sd",
+    "name": "Allee Winter, the Nightmare Strike (SD)",
+    "skin": "Nightmare Strike",
+    "source": "starlust"
+  },
+  "assets_role_costume_1081": {
+    "character": "Mandy",
+    "kind": "sd",
+    "name": "Mandy · Night Dancer (SD)",
+    "skin": "Night Dancer",
+    "source": "starlust"
+  },
+  "assets_role_costume_30201": {
+    "character": "Connie",
+    "kind": "sd",
+    "name": "Connie · Red Tide Joy (SD)",
+    "skin": "Red Tide Joy",
+    "source": "starlust"
+  },
+  "assets_role_costume_40011": {
+    "character": "Mia",
+    "kind": "sd",
+    "name": "Mia · Mimetic Tranquil Tide (SD)",
+    "skin": "Mimetic Tranquil Tide",
+    "source": "starlust"
+  },
+  "assets_role_costume_40121": {
+    "character": "Annee Winter",
+    "kind": "sd",
+    "name": "Annee Winter · Nightmare Raid (SD)",
+    "skin": "Nightmare Raid",
+    "source": "starlust"
+  },
+  "assets_role_costume_50031": {
+    "character": "Allee Winter",
+    "kind": "sd",
+    "name": "Allee Winter · Sweet Dreams Arrive (SD)",
+    "skin": "Sweet Dreams Arrive",
+    "source": "starlust"
+  }
+}

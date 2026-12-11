@@ -1,0 +1,598 @@
+{
+ "families": [
+  {
+   "members": [
+    {
+     "id": "sinphantom/portrait_3001",
+     "label": "Portrait"
+    },
+    {
+     "id": "sinphantom/battle_3001",
+     "label": "Battle"
+    }
+   ],
+   "name": "Vivian",
+   "root": "sinphantom/portrait_3001"
+  },
+  {
+   "members": [
+    {
+     "id": "sinphantom/portrait_3002",
+     "label": "Portrait"
+    },
+    {
+     "id": "sinphantom/battle_3002",
+     "label": "Battle"
+    }
+   ],
+   "name": "Nini",
+   "root": "sinphantom/portrait_3002"
+  },
+  {
+   "members": [
+    {
+     "id": "sinphantom/portrait_3003",
+     "label": "Portrait"
+    },
+    {
+     "id": "sinphantom/battle_3003",
+     "label": "Battle"
+    }
+   ],
+   "name": "Meira",
+   "root": "sinphantom/portrait_3003"
+  },
+  {
+   "members": [
+    {
+     "id": "sinphantom/portrait_3004",
+     "label": "Portrait"
+    },
+    {
+     "id": "sinphantom/battle_3004",
+     "label": "Battle"
+    }
+   ],
+   "name": "Seris",
+   "root": "sinphantom/portrait_3004"
+  },
+  {
+   "members": [
+    {
+     "id": "sinphantom/portrait_3005",
+     "label": "Portrait"
+    },
+    {
+     "id": "sinphantom/battle_3005",
+     "label": "Battle"
+    }
+   ],
+   "name": "Kalavinka",
+   "root": "sinphantom/portrait_3005"
+  },
+  {
+   "members": [
+    {
+     "id": "sinphantom/portrait_3006",
+     "label": "Portrait"
+    },
+    {
+     "id": "sinphantom/battle_3006",
+     "label": "Battle"
+    }
+   ],
+   "name": "Leina",
+   "root": "sinphantom/portrait_3006"
+  },
+  {
+   "members": [
+    {
+     "id": "sinphantom/portrait_3007",
+     "label": "Portrait"
+    },
+    {
+     "id": "sinphantom/battle_3007",
+     "label": "Battle"
+    }
+   ],
+   "name": "Lucira",
+   "root": "sinphantom/portrait_3007"
+  },
+  {
+   "members": [
+    {
+     "id": "sinphantom/portrait_3008",
+     "label": "Portrait"
+    },
+    {
+     "id": "sinphantom/battle_3008",
+     "label": "Battle"
+    }
+   ],
+   "name": "Nyara",
+   "root": "sinphantom/portrait_3008"
+  },
+  {
+   "members": [
+    {
+     "id": "sinphantom/portrait_4001",
+     "label": "Portrait"
+    },
+    {
+     "id": "sinphantom/cg1_4001",
+     "label": "CG 1"
+    },
+    {
+     "id": "sinphantom/cg2_4001",
+     "label": "CG 2"
+    },
+    {
+     "id": "sinphantom/cg3_4001",
+     "label": "CG 3"
+    },
+    {
+     "id": "sinphantom/battle_4001",
+     "label": "Battle"
+    }
+   ],
+   "name": "Ling",
+   "root": "sinphantom/portrait_4001"
+  },
+  {
+   "members": [
+    {
+     "id": "sinphantom/portrait_4002",
+     "label": "Portrait"
+    },
+    {
+     "id": "sinphantom/cg1_4002",
+     "label": "CG 1"
+    },
+    {
+     "id": "sinphantom/cg2_4002",
+     "label": "CG 2"
+    },
+    {
+     "id": "sinphantom/battle_4002",
+     "label": "Battle"
+    }
+   ],
+   "name": "Mokuren Mitsumune",
+   "root": "sinphantom/portrait_4002"
+  },
+  {
+   "members": [
+    {
+     "id": "sinphantom/portrait_4003",
+     "label": "Portrait"
+    },
+    {
+     "id": "sinphantom/cg1_4003",
+     "label": "CG 1"
+    },
+    {
+     "id": "sinphantom/cg2_4003",
+     "label": "CG 2"
+    },
+    {
+     "id": "sinphantom/cg3_4003",
+     "label": "CG 3"
+    },
+    {
+     "id": "sinphantom/battle_4003",
+     "label": "Battle"
+    }
+   ],
+   "name": "Asano Akane",
+   "root": "sinphantom/portrait_4003"
+  },
+  {
+   "members": [
+    {
+     "id": "sinphantom/portrait_4004",
+     "label": "Portrait"
+    },
+    {
+     "id": "sinphantom/cg1_4004",
+     "label": "CG 1"
+    },
+    {
+     "id": "sinphantom/cg2_4004",
+     "label": "CG 2"
+    },
+    {
+     "id": "sinphantom/battle_4004",
+     "label": "Battle"
+    }
+   ],
+   "name": "Cao Yanshi",
+   "root": "sinphantom/portrait_4004"
+  },
+  {
+   "members": [
+    {
+     "id": "sinphantom/portrait_4005",
+     "label": "Portrait"
+    },
+    {
+     "id": "sinphantom/cg1_4005",
+     "label": "CG 1"
+    },
+    {
+     "id": "sinphantom/cg2_4005",
+     "label": "CG 2"
+    },
+    {
+     "id": "sinphantom/battle_4005",
+     "label": "Battle"
+    }
+   ],
+   "name": "Roxy Valentine",
+   "root": "sinphantom/portrait_4005"
+  },
+  {
+   "members": [
+    {
+     "id": "sinphantom/portrait_4006",
+     "label": "Portrait"
+    },
+    {
+     "id": "sinphantom/cg1_4006",
+     "label": "CG 1"
+    },
+    {
+     "id": "sinphantom/cg2_4006",
+     "label": "CG 2"
+    },
+    {
+     "id": "sinphantom/battle_4006",
+     "label": "Battle"
+    }
+   ],
+   "name": "Yuan Jade",
+   "root": "sinphantom/portrait_4006"
+  },
+  {
+   "members": [
+    {
+     "id": "sinphantom/portrait_4007",
+     "label": "Portrait"
+    },
+    {
+     "id": "sinphantom/cg1_4007",
+     "label": "CG 1"
+    },
+    {
+     "id": "sinphantom/cg2_4007",
+     "label": "CG 2"
+    },
+    {
+     "id": "sinphantom/battle_4007",
+     "label": "Battle"
+    }
+   ],
+   "name": "Cool Breeze",
+   "root": "sinphantom/portrait_4007"
+  },
+  {
+   "members": [
+    {
+     "id": "sinphantom/portrait_4008",
+     "label": "Portrait"
+    },
+    {
+     "id": "sinphantom/cg1_4008",
+     "label": "CG 1"
+    },
+    {
+     "id": "sinphantom/cg2_4008",
+     "label": "CG 2"
+    },
+    {
+     "id": "sinphantom/battle_4008",
+     "label": "Battle"
+    }
+   ],
+   "name": "Blue Lament",
+   "root": "sinphantom/portrait_4008"
+  },
+  {
+   "members": [
+    {
+     "id": "sinphantom/portrait_4009",
+     "label": "Portrait"
+    },
+    {
+     "id": "sinphantom/cg1_4009",
+     "label": "CG 1"
+    },
+    {
+     "id": "sinphantom/cg2_4009",
+     "label": "CG 2"
+    },
+    {
+     "id": "sinphantom/cg3_4009",
+     "label": "CG 3"
+    },
+    {
+     "id": "sinphantom/battle_4009",
+     "label": "Battle"
+    }
+   ],
+   "name": "Verena",
+   "root": "sinphantom/portrait_4009"
+  },
+  {
+   "members": [
+    {
+     "id": "sinphantom/portrait_4010",
+     "label": "Portrait"
+    },
+    {
+     "id": "sinphantom/cg1_4010",
+     "label": "CG 1"
+    },
+    {
+     "id": "sinphantom/cg2_4010",
+     "label": "CG 2"
+    },
+    {
+     "id": "sinphantom/battle_4010",
+     "label": "Battle"
+    }
+   ],
+   "name": "Sylvia Cross",
+   "root": "sinphantom/portrait_4010"
+  },
+  {
+   "members": [
+    {
+     "id": "sinphantom/portrait_4011",
+     "label": "Portrait"
+    },
+    {
+     "id": "sinphantom/cg1_4011",
+     "label": "CG 1"
+    },
+    {
+     "id": "sinphantom/cg2_4011",
+     "label": "CG 2"
+    },
+    {
+     "id": "sinphantom/battle_4011",
+     "label": "Battle"
+    }
+   ],
+   "name": "Ruka Soyogi",
+   "root": "sinphantom/portrait_4011"
+  },
+  {
+   "members": [
+    {
+     "id": "sinphantom/portrait_4012",
+     "label": "Portrait"
+    },
+    {
+     "id": "sinphantom/cg1_4012",
+     "label": "CG 1"
+    },
+    {
+     "id": "sinphantom/cg2_4012",
+     "label": "CG 2"
+    },
+    {
+     "id": "sinphantom/battle_4012",
+     "label": "Battle"
+    }
+   ],
+   "name": "Roka Zuikoin",
+   "root": "sinphantom/portrait_4012"
+  },
+  {
+   "members": [
+    {
+     "id": "sinphantom/portrait_4013",
+     "label": "Portrait"
+    },
+    {
+     "id": "sinphantom/cg1_4013",
+     "label": "CG 1"
+    },
+    {
+     "id": "sinphantom/cg2_4013",
+     "label": "CG 2"
+    },
+    {
+     "id": "sinphantom/cg3_4013",
+     "label": "CG 3"
+    },
+    {
+     "id": "sinphantom/battle_4013",
+     "label": "Battle"
+    }
+   ],
+   "name": "Kira",
+   "root": "sinphantom/portrait_4013"
+  },
+  {
+   "members": [
+    {
+     "id": "sinphantom/portrait_4014",
+     "label": "Portrait"
+    },
+    {
+     "id": "sinphantom/cg1_4014",
+     "label": "CG 1"
+    },
+    {
+     "id": "sinphantom/cg2_4014",
+     "label": "CG 2"
+    },
+    {
+     "id": "sinphantom/battle_4014",
+     "label": "Battle"
+    }
+   ],
+   "name": "Zhoga Lhamo",
+   "root": "sinphantom/portrait_4014"
+  },
+  {
+   "members": [
+    {
+     "id": "sinphantom/portrait_4015",
+     "label": "Portrait"
+    },
+    {
+     "id": "sinphantom/cg1_4015",
+     "label": "CG 1"
+    },
+    {
+     "id": "sinphantom/cg2_4015",
+     "label": "CG 2"
+    },
+    {
+     "id": "sinphantom/battle_4015",
+     "label": "Battle"
+    }
+   ],
+   "name": "Yip Tsz Ning",
+   "root": "sinphantom/portrait_4015"
+  },
+  {
+   "members": [
+    {
+     "id": "sinphantom/portrait_4016",
+     "label": "Portrait"
+    },
+    {
+     "id": "sinphantom/cg1_4016",
+     "label": "CG 1"
+    },
+    {
+     "id": "sinphantom/cg2_4016",
+     "label": "CG 2"
+    },
+    {
+     "id": "sinphantom/battle_4016",
+     "label": "Battle"
+    }
+   ],
+   "name": "Ching Li",
+   "root": "sinphantom/portrait_4016"
+  },
+  {
+   "members": [
+    {
+     "id": "sinphantom/portrait_4021",
+     "label": "Portrait"
+    },
+    {
+     "id": "sinphantom/cg1_4021",
+     "label": "CG 1"
+    },
+    {
+     "id": "sinphantom/cg2_4021",
+     "label": "CG 2"
+    },
+    {
+     "id": "sinphantom/battle_4021",
+     "label": "Battle"
+    }
+   ],
+   "name": "Aroya",
+   "root": "sinphantom/portrait_4021"
+  },
+  {
+   "members": [
+    {
+     "id": "sinphantom/portrait_4022",
+     "label": "Portrait"
+    },
+    {
+     "id": "sinphantom/cg1_4022",
+     "label": "CG 1"
+    },
+    {
+     "id": "sinphantom/cg2_4022",
+     "label": "CG 2"
+    },
+    {
+     "id": "sinphantom/battle_4022",
+     "label": "Battle"
+    }
+   ],
+   "name": "Ling Si",
+   "root": "sinphantom/portrait_4022"
+  },
+  {
+   "members": [
+    {
+     "id": "sinphantom/portrait_5001",
+     "label": "Portrait"
+    },
+    {
+     "id": "sinphantom/cg1_5001",
+     "label": "CG 1"
+    },
+    {
+     "id": "sinphantom/cg2_5001",
+     "label": "CG 2"
+    },
+    {
+     "id": "sinphantom/cg3_5001",
+     "label": "CG 3"
+    },
+    {
+     "id": "sinphantom/battle_5001",
+     "label": "Battle"
+    }
+   ],
+   "name": "Fan Hongxiao",
+   "root": "sinphantom/portrait_5001"
+  },
+  {
+   "members": [
+    {
+     "id": "sinphantom/portrait_5002",
+     "label": "Portrait"
+    },
+    {
+     "id": "sinphantom/cg1_5002",
+     "label": "CG 1"
+    },
+    {
+     "id": "sinphantom/cg2_5002",
+     "label": "CG 2"
+    },
+    {
+     "id": "sinphantom/battle_5002",
+     "label": "Battle"
+    }
+   ],
+   "name": "Xie Jingshu",
+   "root": "sinphantom/portrait_5002"
+  },
+  {
+   "members": [
+    {
+     "id": "sinphantom/portrait_5003",
+     "label": "Portrait"
+    },
+    {
+     "id": "sinphantom/cg1_5003",
+     "label": "CG 1"
+    },
+    {
+     "id": "sinphantom/cg2_5003",
+     "label": "CG 2"
+    },
+    {
+     "id": "sinphantom/battle_5003",
+     "label": "Battle"
+    }
+   ],
+   "name": "Lillian",
+   "root": "sinphantom/portrait_5003"
+  }
+ ]
+}

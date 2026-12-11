@@ -1,0 +1,2204 @@
+{
+ "adela_noble": {
+  "character": "Adela Noble",
+  "name": "Adela Noble",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "adela_noble_myth": {
+  "character": "Adela Noble",
+  "name": "Adela Noble (Myth)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Myth"
+ },
+ "admiral": {
+  "character": "Admiral",
+  "name": "Admiral",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "admiral_kong": {
+  "character": "Admiral",
+  "name": "Admiral (Kong Art)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Kong Art"
+ },
+ "admiral_space_ace": {
+  "character": "Admiral Space Ace",
+  "name": "Admiral Space Ace",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "akayuki": {
+  "character": "Akayuki",
+  "name": "Akayuki",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "akayuki_kong": {
+  "character": "Akayuki",
+  "name": "Akayuki (Kong Art)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Kong Art"
+ },
+ "alicia": {
+  "character": "Alicia",
+  "name": "Alicia",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "alicia_yuusha": {
+  "character": "Alicia Yuusha",
+  "name": "Alicia Yuusha",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "alpaca_girl": {
+  "character": "Alpaca Girl",
+  "name": "Alpaca Girl",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "alpaca_girl_cheerleader": {
+  "character": "Alpaca Girl Cheerleader",
+  "name": "Alpaca Girl Cheerleader",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "alpaca_girl_kong": {
+  "character": "Alpaca Girl",
+  "name": "Alpaca Girl (Kong Art)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Kong Art"
+ },
+ "bakeneko": {
+  "character": "Bakeneko",
+  "name": "Bakeneko",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "bakeneko_myth": {
+  "character": "Bakeneko",
+  "name": "Bakeneko (Myth)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Myth"
+ },
+ "battleball_girl": {
+  "character": "Battleball Girl",
+  "name": "Battleball Girl",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "battleball_girl_kong": {
+  "character": "Battleball Girl",
+  "name": "Battleball Girl (Kong Art)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Kong Art"
+ },
+ "battleball_pitcher": {
+  "character": "Battleball Pitcher",
+  "name": "Battleball Pitcher",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "battleball_pitcher_myth": {
+  "character": "Battleball Pitcher",
+  "name": "Battleball Pitcher (Myth)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Myth"
+ },
+ "blue_dragon": {
+  "character": "Blue Dragon",
+  "name": "Blue Dragon",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "boatracing_girl": {
+  "character": "Boatracing Girl",
+  "name": "Boatracing Girl",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "bounty_hunter": {
+  "character": "Bounty Hunter",
+  "name": "Bounty Hunter",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "bridge_driver": {
+  "character": "Bridge Driver",
+  "name": "Bridge Driver",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "bridge_driver_myth": {
+  "character": "Bridge Driver",
+  "name": "Bridge Driver (Myth)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Myth"
+ },
+ "bridge_messenger": {
+  "character": "Bridge Messenger",
+  "name": "Bridge Messenger",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "bridge_messenger_myth": {
+  "character": "Bridge Messenger",
+  "name": "Bridge Messenger (Myth)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Myth"
+ },
+ "captain_rabbit": {
+  "character": "Captain Rabbit",
+  "name": "Captain Rabbit",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "captain_rabbit_kong": {
+  "character": "Captain Rabbit",
+  "name": "Captain Rabbit (Kong Art)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Kong Art"
+ },
+ "caravan_lisa": {
+  "character": "Caravan Lisa",
+  "name": "Caravan Lisa",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "caravan_lisa_kong": {
+  "character": "Caravan Lisa",
+  "name": "Caravan Lisa (Kong Art)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Kong Art"
+ },
+ "caravan_maria": {
+  "character": "Caravan Maria",
+  "name": "Caravan Maria",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "caravan_maria_kong": {
+  "character": "Caravan Maria",
+  "name": "Caravan Maria (Kong Art)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Kong Art"
+ },
+ "carp_girl": {
+  "character": "Carp Girl",
+  "name": "Carp Girl",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "carp_girl_myth": {
+  "character": "Carp Girl",
+  "name": "Carp Girl (Myth)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Myth"
+ },
+ "china_chef": {
+  "character": "China Chef",
+  "name": "China Chef",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "china_chef_kong": {
+  "character": "China Chef",
+  "name": "China Chef (Kong Art)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Kong Art"
+ },
+ "china_hero_both": {
+  "character": "China Hero Both",
+  "name": "China Hero Both",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "china_hero_both_kong": {
+  "character": "China Hero Both",
+  "name": "China Hero Both (Kong Art)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Kong Art"
+ },
+ "china_hero_boy": {
+  "character": "China Hero Boy",
+  "name": "China Hero Boy",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "china_hero_boy_ascent": {
+  "character": "China Hero Boy",
+  "name": "China Hero Boy (Ascent)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Ascent"
+ },
+ "china_hero_boy_kong": {
+  "character": "China Hero Boy",
+  "name": "China Hero Boy (Kong Art)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Kong Art"
+ },
+ "china_hero_girl": {
+  "character": "China Hero Girl",
+  "name": "China Hero Girl",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "china_hero_girl_ascent": {
+  "character": "China Hero Girl",
+  "name": "China Hero Girl (Ascent)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Ascent"
+ },
+ "china_hero_girl_kong": {
+  "character": "China Hero Girl",
+  "name": "China Hero Girl (Kong Art)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Kong Art"
+ },
+ "cyborg_monk": {
+  "character": "Cyborg Monk",
+  "name": "Cyborg Monk",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "dai": {
+  "character": "Dai",
+  "name": "Dai",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "dai_kong": {
+  "character": "Dai",
+  "name": "Dai (Kong Art)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Kong Art"
+ },
+ "dancing_archer": {
+  "character": "Dancing Archer",
+  "name": "Dancing Archer",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "dancing_archer_kong": {
+  "character": "Dancing Archer",
+  "name": "Dancing Archer (Kong Art)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Kong Art"
+ },
+ "dancing_archer_star_night": {
+  "character": "Dancing Archer Star Night",
+  "name": "Dancing Archer Star Night",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "demon_brother": {
+  "character": "Demon Brother",
+  "name": "Demon Brother",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "demon_brother_kong": {
+  "character": "Demon Brother",
+  "name": "Demon Brother (Kong Art)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Kong Art"
+ },
+ "demon_ceo": {
+  "character": "Demon CEO",
+  "name": "Demon CEO",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "demon_ceo_heart_queen": {
+  "character": "Demon CEO Heart Queen",
+  "name": "Demon CEO Heart Queen",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "demon_ceo_kong": {
+  "character": "Demon CEO",
+  "name": "Demon CEO (Kong Art)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Kong Art"
+ },
+ "demon_engineer": {
+  "character": "Demon Engineer",
+  "name": "Demon Engineer",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "demon_engineer_bunny_android": {
+  "character": "Demon Engineer Bunny Android",
+  "name": "Demon Engineer Bunny Android",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "demon_governor": {
+  "character": "Demon Governor",
+  "name": "Demon Governor",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "demon_inspector": {
+  "character": "Demon Inspector",
+  "name": "Demon Inspector",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "demon_operator": {
+  "character": "Demon Operator",
+  "name": "Demon Operator",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "demon_powergirl": {
+  "character": "Demon Powergirl",
+  "name": "Demon Powergirl",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "demon_powergirl_pymon_pajamas": {
+  "character": "Demon Powergirl Pymon Pajamas",
+  "name": "Demon Powergirl Pymon Pajamas",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "demon_sister": {
+  "character": "Demon Sister",
+  "name": "Demon Sister",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "demon_sister_kong": {
+  "character": "Demon Sister",
+  "name": "Demon Sister (Kong Art)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Kong Art"
+ },
+ "demon_slayer": {
+  "character": "Demon Slayer",
+  "name": "Demon Slayer",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "demon_slayer_house_breaker": {
+  "character": "Demon Slayer House Breaker",
+  "name": "Demon Slayer House Breaker",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "desert_slave": {
+  "character": "Desert Slave",
+  "name": "Desert Slave",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "desert_slave_kong": {
+  "character": "Desert Slave",
+  "name": "Desert Slave (Kong Art)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Kong Art"
+ },
+ "desertelf_hunter": {
+  "character": "Desertelf Hunter",
+  "name": "Desertelf Hunter",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "doctor_bear": {
+  "character": "Doctor Bear",
+  "name": "Doctor Bear",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "dokkaebi": {
+  "character": "Dokkaebi",
+  "name": "Dokkaebi",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "dokkaebi_myth": {
+  "character": "Dokkaebi",
+  "name": "Dokkaebi (Myth)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Myth"
+ },
+ "doll_girl": {
+  "character": "Doll Girl",
+  "name": "Doll Girl",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "doll_girl_kong": {
+  "character": "Doll Girl",
+  "name": "Doll Girl (Kong Art)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Kong Art"
+ },
+ "doll_girl_tiger": {
+  "character": "Doll Girl Tiger",
+  "name": "Doll Girl Tiger",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "dragon_boy": {
+  "character": "Dragon Boy",
+  "name": "Dragon Boy",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "dragon_boy_kong": {
+  "character": "Dragon Boy",
+  "name": "Dragon Boy (Kong Art)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Kong Art"
+ },
+ "dragon_daughter": {
+  "character": "Dragon Daughter",
+  "name": "Dragon Daughter",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "dummy_beast": {
+  "character": "Dummy Beast",
+  "name": "Dummy Beast",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "dummy_beast_kong": {
+  "character": "Dummy Beast",
+  "name": "Dummy Beast (Kong Art)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Kong Art"
+ },
+ "dummy_boy": {
+  "character": "Dummy Boy",
+  "name": "Dummy Boy",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "dummy_boy_kong": {
+  "character": "Dummy Boy",
+  "name": "Dummy Boy (Kong Art)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Kong Art"
+ },
+ "dummy_girl": {
+  "character": "Dummy Girl",
+  "name": "Dummy Girl",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "dummy_girl_kong": {
+  "character": "Dummy Girl",
+  "name": "Dummy Girl (Kong Art)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Kong Art"
+ },
+ "dungeon_ailie": {
+  "character": "Dungeon Ailie",
+  "name": "Dungeon Ailie",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "dungeon_succubus_a": {
+  "character": "Dungeon Succubus A",
+  "name": "Dungeon Succubus A",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "eight_tail": {
+  "character": "Eight Tail",
+  "name": "Eight Tail",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "eight_tail_hammock": {
+  "character": "Eight Tail Hammock",
+  "name": "Eight Tail Hammock",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "eight_tail_kong": {
+  "character": "Eight Tail",
+  "name": "Eight Tail (Kong Art)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Kong Art"
+ },
+ "eleanor": {
+  "character": "Eleanor",
+  "name": "Eleanor",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "eleanor_kong": {
+  "character": "Eleanor",
+  "name": "Eleanor (Kong Art)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Kong Art"
+ },
+ "elf_archer": {
+  "character": "Elf Archer",
+  "name": "Elf Archer",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "elf_boy": {
+  "character": "Elf Boy",
+  "name": "Elf Boy",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "eternal_flame": {
+  "character": "Eternal Flame",
+  "name": "Eternal Flame",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "eternal_flame_myth": {
+  "character": "Eternal Flame",
+  "name": "Eternal Flame (Myth)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Myth"
+ },
+ "eugene": {
+  "character": "Eugene",
+  "name": "Eugene",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "eugene_kong": {
+  "character": "Eugene",
+  "name": "Eugene (Kong Art)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Kong Art"
+ },
+ "eugene_myth": {
+  "character": "Eugene",
+  "name": "Eugene (Myth)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Myth"
+ },
+ "exorcist_girl": {
+  "character": "Exorcist Girl",
+  "name": "Exorcist Girl",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "fallen_queen": {
+  "character": "Fallen Queen",
+  "name": "Fallen Queen",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "fallen_queen_myth": {
+  "character": "Fallen Queen",
+  "name": "Fallen Queen (Myth)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Myth"
+ },
+ "fallen_queen_wedding": {
+  "character": "Fallen Queen Wedding",
+  "name": "Fallen Queen Wedding",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "fern": {
+  "character": "Fern",
+  "name": "Fern",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "festival_girl": {
+  "character": "Festival Girl",
+  "name": "Festival Girl",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "festival_girl_kong": {
+  "character": "Festival Girl",
+  "name": "Festival Girl (Kong Art)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Kong Art"
+ },
+ "festival_girl_spring_picnic": {
+  "character": "Festival Girl Spring Picnic",
+  "name": "Festival Girl Spring Picnic",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "fire_bishop": {
+  "character": "Fire Bishop",
+  "name": "Fire Bishop",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "fire_bishop_kong": {
+  "character": "Fire Bishop",
+  "name": "Fire Bishop (Kong Art)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Kong Art"
+ },
+ "fire_harpy": {
+  "character": "Fire Harpy",
+  "name": "Fire Harpy",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "fire_harpy_kong": {
+  "character": "Fire Harpy",
+  "name": "Fire Harpy (Kong Art)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Kong Art"
+ },
+ "fire_harpy_mecha": {
+  "character": "Fire Harpy Mecha",
+  "name": "Fire Harpy Mecha",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "fire_harpy_myth": {
+  "character": "Fire Harpy",
+  "name": "Fire Harpy (Myth)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Myth"
+ },
+ "first_bishop": {
+  "character": "First Bishop",
+  "name": "First Bishop",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "first_bishop_myth": {
+  "character": "First Bishop",
+  "name": "First Bishop (Myth)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Myth"
+ },
+ "flower_girl": {
+  "character": "Flower Girl",
+  "name": "Flower Girl",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "flower_girl_kong": {
+  "character": "Flower Girl",
+  "name": "Flower Girl (Kong Art)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Kong Art"
+ },
+ "forest_elf": {
+  "character": "Forest Elf",
+  "name": "Forest Elf",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "fox_shikigami": {
+  "character": "Fox Shikigami",
+  "name": "Fox Shikigami",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "fox_shikigami_myth": {
+  "character": "Fox Shikigami",
+  "name": "Fox Shikigami (Myth)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Myth"
+ },
+ "frieren": {
+  "character": "Frieren",
+  "name": "Frieren",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "future_knight": {
+  "character": "Future Knight",
+  "name": "Future Knight",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "future_knight_cyberpunk": {
+  "character": "Future Knight Cyberpunk",
+  "name": "Future Knight Cyberpunk",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "future_knight_kong": {
+  "character": "Future Knight",
+  "name": "Future Knight (Kong Art)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Kong Art"
+ },
+ "future_princess": {
+  "character": "Future Princess",
+  "name": "Future Princess",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "future_princess_kong": {
+  "character": "Future Princess",
+  "name": "Future Princess (Kong Art)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Kong Art"
+ },
+ "future_princess_maestra": {
+  "character": "Future Princess Maestra",
+  "name": "Future Princess Maestra",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "future_princess_noble": {
+  "character": "Future Princess Noble",
+  "name": "Future Princess Noble",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "future_princess_seal_pajamas": {
+  "character": "Future Princess Seal Pajamas",
+  "name": "Future Princess Seal Pajamas",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "future_princess_seal_pajamas_kong": {
+  "character": "Future Princess Seal Pajamas",
+  "name": "Future Princess Seal Pajamas (Kong Art)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Kong Art"
+ },
+ "garam": {
+  "character": "Garam",
+  "name": "Garam",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "garam_black_hunter": {
+  "character": "Garam Black Hunter",
+  "name": "Garam Black Hunter",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "garam_kong": {
+  "character": "Garam",
+  "name": "Garam (Kong Art)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Kong Art"
+ },
+ "ghost_buster": {
+  "character": "Ghost Buster",
+  "name": "Ghost Buster",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "ghost_buster_kong": {
+  "character": "Ghost Buster",
+  "name": "Ghost Buster (Kong Art)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Kong Art"
+ },
+ "ghost_girl": {
+  "character": "Ghost Girl",
+  "name": "Ghost Girl",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "ghost_guard_female": {
+  "character": "Ghost Guard Female",
+  "name": "Ghost Guard Female",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "gnome_doctor": {
+  "character": "Gnome Doctor",
+  "name": "Gnome Doctor",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "gnome_doctor_myth": {
+  "character": "Gnome Doctor",
+  "name": "Gnome Doctor (Myth)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Myth"
+ },
+ "goat_girl": {
+  "character": "Goat Girl",
+  "name": "Goat Girl",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "golem_rider": {
+  "character": "Golem Rider",
+  "name": "Golem Rider",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "golem_rider_kong": {
+  "character": "Golem Rider",
+  "name": "Golem Rider (Kong Art)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Kong Art"
+ },
+ "gourry": {
+  "character": "Gourry",
+  "name": "Gourry",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "grimreaper": {
+  "character": "Grimreaper",
+  "name": "Grimreaper",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "guardian_angel": {
+  "character": "Guardian Angel",
+  "name": "Guardian Angel",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "guardian_bob": {
+  "character": "Guardian Bob",
+  "name": "Guardian Bob",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "guardian_linda": {
+  "character": "Guardian Linda",
+  "name": "Guardian Linda",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "half_vampire": {
+  "character": "Half Vampire",
+  "name": "Half Vampire",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "half_vampire_halloween": {
+  "character": "Half Vampire Halloween",
+  "name": "Half Vampire Halloween",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "half_vampire_kong": {
+  "character": "Half Vampire",
+  "name": "Half Vampire (Kong Art)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Kong Art"
+ },
+ "hana": {
+  "character": "Hana",
+  "name": "Hana",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "hana_beachball": {
+  "character": "Hana Beachball",
+  "name": "Hana Beachball",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "hana_kong": {
+  "character": "Hana",
+  "name": "Hana (Kong Art)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Kong Art"
+ },
+ "hero_ai": {
+  "character": "Hero AI",
+  "name": "Hero AI",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "hunter_boy": {
+  "character": "Hunter Boy",
+  "name": "Hunter Boy",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "hunter_girl": {
+  "character": "Hunter Girl",
+  "name": "Hunter Girl",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "hyper": {
+  "character": "Hyper",
+  "name": "Hyper",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "hyper_kong": {
+  "character": "Hyper",
+  "name": "Hyper (Kong Art)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Kong Art"
+ },
+ "idol": {
+  "character": "Idol",
+  "name": "Idol",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "idol_captain": {
+  "character": "Idol Captain",
+  "name": "Idol Captain",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "idol_captain_kong": {
+  "character": "Idol Captain",
+  "name": "Idol Captain (Kong Art)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Kong Art"
+ },
+ "idol_captain_myth": {
+  "character": "Idol Captain",
+  "name": "Idol Captain (Myth)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Myth"
+ },
+ "innuit": {
+  "character": "Innuit",
+  "name": "Innuit",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "innuit_ascent": {
+  "character": "Innuit",
+  "name": "Innuit (Ascent)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Ascent"
+ },
+ "innuit_kong": {
+  "character": "Innuit",
+  "name": "Innuit (Kong Art)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Kong Art"
+ },
+ "invader_knight": {
+  "character": "Invader Knight",
+  "name": "Invader Knight",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "invader_knight_dead_cell": {
+  "character": "Invader Knight Dead Cell",
+  "name": "Invader Knight Dead Cell",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "invader_knight_kong": {
+  "character": "Invader Knight",
+  "name": "Invader Knight (Kong Art)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Kong Art"
+ },
+ "invader_knight_myth": {
+  "character": "Invader Knight",
+  "name": "Invader Knight (Myth)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Myth"
+ },
+ "jade_shaman": {
+  "character": "Jade Shaman",
+  "name": "Jade Shaman",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "kamael": {
+  "character": "Kamael",
+  "name": "Kamael",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "kamael_cursed": {
+  "character": "Kamael Cursed",
+  "name": "Kamael Cursed",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "kamael_kong": {
+  "character": "Kamael",
+  "name": "Kamael (Kong Art)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Kong Art"
+ },
+ "kamael_myth": {
+  "character": "Kamael",
+  "name": "Kamael (Myth)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Myth"
+ },
+ "klen": {
+  "character": "Klen",
+  "name": "Klen",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "knight_autumn_wind": {
+  "character": "Knight Autumn Wind",
+  "name": "Knight Autumn Wind",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "knight_both": {
+  "character": "Knight Both",
+  "name": "Knight Both",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "knight_both_kong": {
+  "character": "Knight Both",
+  "name": "Knight Both (Kong Art)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Kong Art"
+ },
+ "knight_bukubu": {
+  "character": "Knight Bukubu",
+  "name": "Knight Bukubu",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "knight_captain": {
+  "character": "Knight Captain",
+  "name": "Knight Captain",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "knight_captain_kong": {
+  "character": "Knight Captain",
+  "name": "Knight Captain (Kong Art)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Kong Art"
+ },
+ "knight_female": {
+  "character": "Knight Female",
+  "name": "Knight Female",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "knight_female_ascent": {
+  "character": "Knight Female",
+  "name": "Knight Female (Ascent)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Ascent"
+ },
+ "knight_female_kong": {
+  "character": "Knight Female",
+  "name": "Knight Female (Kong Art)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Kong Art"
+ },
+ "knight_male": {
+  "character": "Knight Male",
+  "name": "Knight Male",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "knight_male_ascent": {
+  "character": "Knight Male",
+  "name": "Knight Male (Ascent)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Ascent"
+ },
+ "knight_male_kong": {
+  "character": "Knight Male",
+  "name": "Knight Male (Kong Art)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Kong Art"
+ },
+ "kunoichi": {
+  "character": "Kunoichi",
+  "name": "Kunoichi",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "kunoichi_kong": {
+  "character": "Kunoichi",
+  "name": "Kunoichi (Kong Art)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Kong Art"
+ },
+ "lady_thief": {
+  "character": "Lady Thief",
+  "name": "Lady Thief",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "lady_thief_kong": {
+  "character": "Lady Thief",
+  "name": "Lady Thief (Kong Art)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Kong Art"
+ },
+ "lady_thief_myth": {
+  "character": "Lady Thief",
+  "name": "Lady Thief (Myth)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Myth"
+ },
+ "lady_thief_racing": {
+  "character": "Lady Thief Racing",
+  "name": "Lady Thief Racing",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "leaf_fairy": {
+  "character": "Leaf Fairy",
+  "name": "Leaf Fairy",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "leaf_fairy_kong": {
+  "character": "Leaf Fairy",
+  "name": "Leaf Fairy (Kong Art)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Kong Art"
+ },
+ "legendary_hero": {
+  "character": "Legendary Hero",
+  "name": "Legendary Hero",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "legendary_hero_kong": {
+  "character": "Legendary Hero",
+  "name": "Legendary Hero (Kong Art)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Kong Art"
+ },
+ "legendary_hero_myth": {
+  "character": "Legendary Hero",
+  "name": "Legendary Hero (Myth)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Myth"
+ },
+ "legendary_hero_old": {
+  "character": "Legendary Hero Old",
+  "name": "Legendary Hero Old",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "librarian": {
+  "character": "Librarian",
+  "name": "Librarian",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "librarian_kong": {
+  "character": "Librarian",
+  "name": "Librarian (Kong Art)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Kong Art"
+ },
+ "lifeguard_yuze": {
+  "character": "Lifeguard Yuze",
+  "name": "Lifeguard Yuze",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "lifeguard_yuze_kong": {
+  "character": "Lifeguard Yuze",
+  "name": "Lifeguard Yuze (Kong Art)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Kong Art"
+ },
+ "lina": {
+  "character": "Lina",
+  "name": "Lina",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "maam": {
+  "character": "Maam",
+  "name": "Maam",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "maam_kong": {
+  "character": "Maam",
+  "name": "Maam (Kong Art)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Kong Art"
+ },
+ "mad_scientist": {
+  "character": "Mad Scientist",
+  "name": "Mad Scientist",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "mad_scientist_ascent": {
+  "character": "Mad Scientist",
+  "name": "Mad Scientist (Ascent)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Ascent"
+ },
+ "mad_scientist_kong": {
+  "character": "Mad Scientist",
+  "name": "Mad Scientist (Kong Art)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Kong Art"
+ },
+ "mad_scientist_myth": {
+  "character": "Mad Scientist",
+  "name": "Mad Scientist (Myth)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Myth"
+ },
+ "magical_girl": {
+  "character": "Magical Girl",
+  "name": "Magical Girl",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "magical_girl_myth": {
+  "character": "Magical Girl",
+  "name": "Magical Girl (Myth)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Myth"
+ },
+ "maid": {
+  "character": "Maid",
+  "name": "Maid",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "maid_kong": {
+  "character": "Maid",
+  "name": "Maid (Kong Art)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Kong Art"
+ },
+ "maiden": {
+  "character": "Maiden",
+  "name": "Maiden",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "maiden_kong": {
+  "character": "Maiden",
+  "name": "Maiden (Kong Art)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Kong Art"
+ },
+ "mecha_android": {
+  "character": "Mecha Android",
+  "name": "Mecha Android",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "mecha_android_kong": {
+  "character": "Mecha Android",
+  "name": "Mecha Android (Kong Art)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Kong Art"
+ },
+ "mercenary": {
+  "character": "Mercenary",
+  "name": "Mercenary",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "mercenary_kong": {
+  "character": "Mercenary",
+  "name": "Mercenary (Kong Art)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Kong Art"
+ },
+ "mercenary_myth": {
+  "character": "Mercenary",
+  "name": "Mercenary (Myth)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Myth"
+ },
+ "mermaid": {
+  "character": "Mermaid",
+  "name": "Mermaid",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "mermaid_spy": {
+  "character": "Mermaid Spy",
+  "name": "Mermaid Spy",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "mermaid_spy_myth": {
+  "character": "Mermaid Spy",
+  "name": "Mermaid Spy (Myth)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Myth"
+ },
+ "milkyway_girl": {
+  "character": "Milkyway Girl",
+  "name": "Milkyway Girl",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "monk_disciple": {
+  "character": "Monk Disciple",
+  "name": "Monk Disciple",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "ms_chrome": {
+  "character": "Ms Chrome",
+  "name": "Ms Chrome",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "ms_chrome_kong": {
+  "character": "Ms Chrome",
+  "name": "Ms Chrome (Kong Art)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Kong Art"
+ },
+ "ms_student_bad_female": {
+  "character": "Ms Student Bad Female",
+  "name": "Ms Student Bad Female",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "ms_student_president": {
+  "character": "Ms Student President",
+  "name": "Ms Student President",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "mugger": {
+  "character": "Mugger",
+  "name": "Mugger",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "musketeer": {
+  "character": "Musketeer",
+  "name": "Musketeer",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "necromancer": {
+  "character": "Necromancer",
+  "name": "Necromancer",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "necromancer_high_templar": {
+  "character": "Necromancer High Templar",
+  "name": "Necromancer High Templar",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "necromancer_kong": {
+  "character": "Necromancer",
+  "name": "Necromancer (Kong Art)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Kong Art"
+ },
+ "nelluru": {
+  "character": "Nelluru",
+  "name": "Nelluru",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "ninja_leader": {
+  "character": "Ninja Leader",
+  "name": "Ninja Leader",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "noble_man": {
+  "character": "Noble Man",
+  "name": "Noble Man",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "panda_girl": {
+  "character": "Panda Girl",
+  "name": "Panda Girl",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "panda_girl_myth": {
+  "character": "Panda Girl",
+  "name": "Panda Girl (Myth)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Myth"
+ },
+ "party_mad_panda": {
+  "character": "Party Mad Panda",
+  "name": "Party Mad Panda",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "party_mad_panda_kong": {
+  "character": "Party Mad Panda",
+  "name": "Party Mad Panda (Kong Art)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Kong Art"
+ },
+ "parvati": {
+  "character": "Parvati",
+  "name": "Parvati",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "parvati_kong": {
+  "character": "Parvati",
+  "name": "Parvati (Kong Art)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Kong Art"
+ },
+ "pet": {
+  "character": "Pet",
+  "name": "Pet",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "pet_kong": {
+  "character": "Pet",
+  "name": "Pet (Kong Art)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Kong Art"
+ },
+ "pirate": {
+  "character": "Pirate",
+  "name": "Pirate",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "pirate_kong": {
+  "character": "Pirate",
+  "name": "Pirate (Kong Art)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Kong Art"
+ },
+ "pixy_girl": {
+  "character": "Pixy Girl",
+  "name": "Pixy Girl",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "plague_doctor": {
+  "character": "Plague Doctor",
+  "name": "Plague Doctor",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "plitvice": {
+  "character": "Plitvice",
+  "name": "Plitvice",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "plitvice_dark_queen": {
+  "character": "Plitvice Dark Queen",
+  "name": "Plitvice Dark Queen",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "plitvice_kong": {
+  "character": "Plitvice",
+  "name": "Plitvice (Kong Art)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Kong Art"
+ },
+ "popp": {
+  "character": "Popp",
+  "name": "Popp",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "popp_kong": {
+  "character": "Popp",
+  "name": "Popp (Kong Art)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Kong Art"
+ },
+ "priestess": {
+  "character": "Priestess",
+  "name": "Priestess",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "priestess_kong": {
+  "character": "Priestess",
+  "name": "Priestess (Kong Art)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Kong Art"
+ },
+ "priestess_raincoat": {
+  "character": "Priestess Raincoat",
+  "name": "Priestess Raincoat",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "redhood": {
+  "character": "Redhood",
+  "name": "Redhood",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "redhood_ascent": {
+  "character": "Redhood",
+  "name": "Redhood (Ascent)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Ascent"
+ },
+ "redhood_kong": {
+  "character": "Redhood",
+  "name": "Redhood (Kong Art)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Kong Art"
+ },
+ "robot_tanker": {
+  "character": "Robot Tanker",
+  "name": "Robot Tanker",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "robot_tanker_kong": {
+  "character": "Robot Tanker",
+  "name": "Robot Tanker (Kong Art)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Kong Art"
+ },
+ "rudolph": {
+  "character": "Rudolph",
+  "name": "Rudolph",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "rudolph_kong": {
+  "character": "Rudolph",
+  "name": "Rudolph (Kong Art)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Kong Art"
+ },
+ "saintess": {
+  "character": "Saintess",
+  "name": "Saintess",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "saintess_kong": {
+  "character": "Saintess",
+  "name": "Saintess (Kong Art)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Kong Art"
+ },
+ "saintess_myth": {
+  "character": "Saintess",
+  "name": "Saintess (Myth)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Myth"
+ },
+ "sapa_dragontalon_minion": {
+  "character": "Sapa Dragontalon Minion",
+  "name": "Sapa Dragontalon Minion",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "sea_witch": {
+  "character": "Sea Witch",
+  "name": "Sea Witch",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "sea_witch_kong": {
+  "character": "Sea Witch",
+  "name": "Sea Witch (Kong Art)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Kong Art"
+ },
+ "second_bishop": {
+  "character": "Second Bishop",
+  "name": "Second Bishop",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "second_bishop_myth": {
+  "character": "Second Bishop",
+  "name": "Second Bishop (Myth)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Myth"
+ },
+ "secret_agent": {
+  "character": "Secret Agent",
+  "name": "Secret Agent",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "sheep_girl": {
+  "character": "Sheep Girl",
+  "name": "Sheep Girl",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "sheep_girl_kong": {
+  "character": "Sheep Girl",
+  "name": "Sheep Girl (Kong Art)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Kong Art"
+ },
+ "shop_girl": {
+  "character": "Shop Girl",
+  "name": "Shop Girl",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "shuran": {
+  "character": "Shuran",
+  "name": "Shuran",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "slime_milim": {
+  "character": "Slime Milim",
+  "name": "Slime Milim",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "slime_rimuru": {
+  "character": "Slime Rimuru",
+  "name": "Slime Rimuru",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "slime_shuna": {
+  "character": "Slime Shuna",
+  "name": "Slime Shuna",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "sniper": {
+  "character": "Sniper",
+  "name": "Sniper",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "sniper_kong": {
+  "character": "Sniper",
+  "name": "Sniper (Kong Art)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Kong Art"
+ },
+ "soulpower_girl": {
+  "character": "Soulpower Girl",
+  "name": "Soulpower Girl",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "squirrel_girl": {
+  "character": "Squirrel Girl",
+  "name": "Squirrel Girl",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "squirrel_girl_myth": {
+  "character": "Squirrel Girl",
+  "name": "Squirrel Girl (Myth)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Myth"
+ },
+ "stark": {
+  "character": "Stark",
+  "name": "Stark",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "steam_knight": {
+  "character": "Steam Knight",
+  "name": "Steam Knight",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "steam_knight_kong": {
+  "character": "Steam Knight",
+  "name": "Steam Knight (Kong Art)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Kong Art"
+ },
+ "steam_princess": {
+  "character": "Steam Princess",
+  "name": "Steam Princess",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "steam_princess_kong": {
+  "character": "Steam Princess",
+  "name": "Steam Princess (Kong Art)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Kong Art"
+ },
+ "store_angel": {
+  "character": "Store Angel",
+  "name": "Store Angel",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "store_angel_kong": {
+  "character": "Store Angel",
+  "name": "Store Angel (Kong Art)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Kong Art"
+ },
+ "store_angel_myth": {
+  "character": "Store Angel",
+  "name": "Store Angel (Myth)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Myth"
+ },
+ "store_angel_teacher": {
+  "character": "Store Angel Teacher",
+  "name": "Store Angel Teacher",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "streamer": {
+  "character": "Streamer",
+  "name": "Streamer",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "streamer_girl": {
+  "character": "Streamer Girl",
+  "name": "Streamer Girl",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "succubus": {
+  "character": "Succubus",
+  "name": "Succubus",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "succubus_kong": {
+  "character": "Succubus",
+  "name": "Succubus (Kong Art)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Kong Art"
+ },
+ "succubus_noble": {
+  "character": "Succubus Noble",
+  "name": "Succubus Noble",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "succubus_noble_kong": {
+  "character": "Succubus Noble",
+  "name": "Succubus Noble (Kong Art)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Kong Art"
+ },
+ "succubus_noble_myth": {
+  "character": "Succubus Noble",
+  "name": "Succubus Noble (Myth)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Myth"
+ },
+ "succubus_noble_safeguard": {
+  "character": "Succubus Noble Safeguard",
+  "name": "Succubus Noble Safeguard",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "succubus_researcher": {
+  "character": "Succubus Researcher",
+  "name": "Succubus Researcher",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "summer_amy": {
+  "character": "Summer Amy",
+  "name": "Summer Amy",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "summer_android": {
+  "character": "Summer Android",
+  "name": "Summer Android",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "summer_android_kong": {
+  "character": "Summer Android",
+  "name": "Summer Android (Kong Art)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Kong Art"
+ },
+ "summer_android_myth": {
+  "character": "Summer Android",
+  "name": "Summer Android (Myth)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Myth"
+ },
+ "summer_loraine": {
+  "character": "Summer Loraine",
+  "name": "Summer Loraine",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "summer_loraine_kong": {
+  "character": "Summer Loraine",
+  "name": "Summer Loraine (Kong Art)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Kong Art"
+ },
+ "summer_rie": {
+  "character": "Summer Rie",
+  "name": "Summer Rie",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "summer_rie_myth": {
+  "character": "Summer Rie",
+  "name": "Summer Rie (Myth)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Myth"
+ },
+ "summer_shapira": {
+  "character": "Summer Shapira",
+  "name": "Summer Shapira",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "sunyeo": {
+  "character": "Sunyeo",
+  "name": "Sunyeo",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "sunyeo_fire_power": {
+  "character": "Sunyeo Fire Power",
+  "name": "Sunyeo Fire Power",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "sunyeo_myth": {
+  "character": "Sunyeo",
+  "name": "Sunyeo (Myth)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Myth"
+ },
+ "surfer_sohee": {
+  "character": "Surfer Sohee",
+  "name": "Surfer Sohee",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "surfer_sohee_kong": {
+  "character": "Surfer Sohee",
+  "name": "Surfer Sohee (Kong Art)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Kong Art"
+ },
+ "survivor": {
+  "character": "Survivor",
+  "name": "Survivor",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "survivor_kong": {
+  "character": "Survivor",
+  "name": "Survivor (Kong Art)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Kong Art"
+ },
+ "swindler": {
+  "character": "Swindler",
+  "name": "Swindler",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "swindler_kong": {
+  "character": "Swindler",
+  "name": "Swindler (Kong Art)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Kong Art"
+ },
+ "tanker": {
+  "character": "Tanker",
+  "name": "Tanker",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "tanker_ascent": {
+  "character": "Tanker",
+  "name": "Tanker (Ascent)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Ascent"
+ },
+ "tanker_kong": {
+  "character": "Tanker",
+  "name": "Tanker (Kong Art)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Kong Art"
+ },
+ "teatan_fighter_a": {
+  "character": "Teatan Fighter A",
+  "name": "Teatan Fighter A",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "teatan_fighter_b": {
+  "character": "Teatan Fighter B",
+  "name": "Teatan Fighter B",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "teatan_hero": {
+  "character": "Teatan Hero",
+  "name": "Teatan Hero",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "teatan_hero_kong": {
+  "character": "Teatan Hero",
+  "name": "Teatan Hero (Kong Art)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Kong Art"
+ },
+ "teatan_ninja": {
+  "character": "Teatan Ninja",
+  "name": "Teatan Ninja",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "teatan_robot_marty_junior": {
+  "character": "Teatan Robot Marty Junior",
+  "name": "Teatan Robot Marty Junior",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "teatan_zaco": {
+  "character": "Teatan Zaco",
+  "name": "Teatan Zaco",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "trioboss": {
+  "character": "Trioboss",
+  "name": "Trioboss",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "trouble_shooter": {
+  "character": "Trouble Shooter",
+  "name": "Trouble Shooter",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "twins_android": {
+  "character": "Twins Android",
+  "name": "Twins Android",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "twins_android_myth": {
+  "character": "Twins Android",
+  "name": "Twins Android (Myth)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Myth"
+ },
+ "uptown_lancer_girl": {
+  "character": "Uptown Lancer Girl",
+  "name": "Uptown Lancer Girl",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "uptown_lancer_girl_kong": {
+  "character": "Uptown Lancer Girl",
+  "name": "Uptown Lancer Girl (Kong Art)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Kong Art"
+ },
+ "valentine_ameris": {
+  "character": "Valentine Ameris",
+  "name": "Valentine Ameris",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "vampire_captain": {
+  "character": "Vampire Captain",
+  "name": "Vampire Captain",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "vampire_lord": {
+  "character": "Vampire Lord",
+  "name": "Vampire Lord",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "vampire_lord_kong": {
+  "character": "Vampire Lord",
+  "name": "Vampire Lord (Kong Art)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Kong Art"
+ },
+ "vampire_noble": {
+  "character": "Vampire Noble",
+  "name": "Vampire Noble",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "vampire_noble_ascent": {
+  "character": "Vampire Noble",
+  "name": "Vampire Noble (Ascent)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Ascent"
+ },
+ "vampire_noble_kong": {
+  "character": "Vampire Noble",
+  "name": "Vampire Noble (Kong Art)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Kong Art"
+ },
+ "vampire_noble_white": {
+  "character": "Vampire Noble White",
+  "name": "Vampire Noble White",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "vellenus": {
+  "character": "Vellenus",
+  "name": "Vellenus",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "viking": {
+  "character": "Viking",
+  "name": "Viking",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "viking_kong": {
+  "character": "Viking",
+  "name": "Viking (Kong Art)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Kong Art"
+ },
+ "villain_android": {
+  "character": "Villain Android",
+  "name": "Villain Android",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "villain_android_kong": {
+  "character": "Villain Android",
+  "name": "Villain Android (Kong Art)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Kong Art"
+ },
+ "villain_redhood": {
+  "character": "Villain Redhood",
+  "name": "Villain Redhood",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "villain_redhood_kong": {
+  "character": "Villain Redhood",
+  "name": "Villain Redhood (Kong Art)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Kong Art"
+ },
+ "villain_redhood_myth": {
+  "character": "Villain Redhood",
+  "name": "Villain Redhood (Myth)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Myth"
+ },
+ "watcher": {
+  "character": "Watcher",
+  "name": "Watcher",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "white_beast": {
+  "character": "White Beast",
+  "name": "White Beast",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "white_druid": {
+  "character": "White Druid",
+  "name": "White Druid",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "white_druid_black_tiger": {
+  "character": "White Druid Black Tiger",
+  "name": "White Druid Black Tiger",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "white_druid_kong": {
+  "character": "White Druid",
+  "name": "White Druid (Kong Art)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Kong Art"
+ },
+ "whiteday_girgas": {
+  "character": "Whiteday Girgas",
+  "name": "Whiteday Girgas",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "whitetiger_baby": {
+  "character": "Whitetiger Baby",
+  "name": "Whitetiger Baby",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "witch_coco": {
+  "character": "Witch Coco",
+  "name": "Witch Coco",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "witch_coco_kong": {
+  "character": "Witch Coco",
+  "name": "Witch Coco (Kong Art)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Kong Art"
+ },
+ "witch_coco_pharaoh": {
+  "character": "Witch Coco Pharaoh",
+  "name": "Witch Coco Pharaoh",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "wrestler": {
+  "character": "Wrestler",
+  "name": "Wrestler",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "wrestler_myth": {
+  "character": "Wrestler",
+  "name": "Wrestler (Myth)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Myth"
+ },
+ "wyverns_purple": {
+  "character": "Wyverns Purple",
+  "name": "Wyverns Purple",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ },
+ "wyverns_purple_myth": {
+  "character": "Wyverns Purple",
+  "name": "Wyverns Purple (Myth)",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Myth"
+ },
+ "xellos": {
+  "character": "Xellos",
+  "name": "Xellos",
+  "source": "Guardian Tales CDN (iOS ASTC v3.55.0)",
+  "variant": "Default"
+ }
+}

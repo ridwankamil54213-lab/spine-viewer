@@ -440,6 +440,11 @@ def main():
 
 	_log(f"total bundle: {len(jobs)} | sudah dipindai: {len(done)} | "
 	     f"{'rescan semua' if a.rescan else 'baru'}: {len(pending)}")
+	disk_models = (
+		sum(1 for n in os.listdir(OUT)
+		    if not n.startswith("_") and os.path.isdir(os.path.join(OUT, n)))
+		if os.path.isdir(OUT) else 0
+	)
 	result = {
 		"ok": True,
 		"version": ver,
@@ -448,6 +453,7 @@ def main():
 		"rescan": bool(a.rescan),
 		"total": len(jobs),
 		"installed": len(done),
+		"models_have": disk_models,
 		"new": len(pending),
 		"catalogHashes": {k: v[:12] for k, v in sorted(hashes.items())},
 		"ids": [f for _, f in pending[:60]],

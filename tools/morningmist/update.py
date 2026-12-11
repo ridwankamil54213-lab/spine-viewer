@@ -226,7 +226,9 @@ def main() -> int:
     result = {"ok": True, "game": "morningmist", "head": head,
               "installedHead": state.get("head"), "hasUpdate": has_update}
     if args.check:
-        result.update({"expected": state.get("models", 0), "have": state.get("models", 0),
+        disk_n = sum(1 for _ in DEST.glob("*/*.moc3")) if DEST.exists() else 0
+        have_n = state.get("models") or disk_n
+        result.update({"expected": have_n, "have": have_n,
                        "new": 1 if has_update else 0,
                        "message": "Ada pembaruan Morning Mist." if has_update
                                   else "Morning Mist sudah mutakhir."})

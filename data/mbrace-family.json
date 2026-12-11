@@ -1,0 +1,726 @@
+{
+ "families": [
+  {
+   "members": [
+    {
+     "id": "mbrace/card_017_attack",
+     "label": "Attack"
+    },
+    {
+     "id": "mbrace/card_017_bg",
+     "label": "BG"
+    }
+   ],
+   "name": "Card 017",
+   "root": "mbrace/card_017_attack"
+  },
+  {
+   "members": [
+    {
+     "id": "mbrace/gacha_normal_gacha_animation",
+     "label": "Normal"
+    },
+    {
+     "id": "mbrace/gacha_rare_gacha_animation",
+     "label": "Rare"
+    }
+   ],
+   "name": "Gacha Animation",
+   "root": "mbrace/gacha_normal_gacha_animation"
+  },
+  {
+   "members": [
+    {
+     "id": "mbrace/avg_hcg_2_spine1",
+     "label": "Scene 1"
+    },
+    {
+     "id": "mbrace/avg_hcg_2_spine2",
+     "label": "Scene 2"
+    }
+   ],
+   "name": "HCG 2",
+   "root": "mbrace/avg_hcg_2_spine1"
+  },
+  {
+   "members": [
+    {
+     "id": "mbrace/avg_hcg_main_2_spine1",
+     "label": "Scene 1"
+    },
+    {
+     "id": "mbrace/avg_hcg_main_2_spine2",
+     "label": "Scene 2"
+    },
+    {
+     "id": "mbrace/avg_hcg_main_2_spine3",
+     "label": "Scene 3"
+    }
+   ],
+   "name": "HCG Main 2",
+   "root": "mbrace/avg_hcg_main_2_spine1"
+  },
+  {
+   "members": [
+    {
+     "id": "mbrace/char_1001_lv1",
+     "label": "Standing Lv1"
+    },
+    {
+     "id": "mbrace/char_1001_s01_lv1",
+     "label": "Secretary's Seduction · Lv1"
+    },
+    {
+     "id": "mbrace/char_1001",
+     "label": "Battle"
+    },
+    {
+     "id": "mbrace/char_1001_s01",
+     "label": "Secretary's Seduction · Battle"
+    }
+   ],
+   "name": "Hanya",
+   "root": "mbrace/char_1001_lv1"
+  },
+  {
+   "members": [
+    {
+     "id": "mbrace/char_1002_lv1",
+     "label": "Standing Lv1"
+    },
+    {
+     "id": "mbrace/char_1002_s01_lv1",
+     "label": "Temptation over Drinks · Lv1"
+    },
+    {
+     "id": "mbrace/char_1002",
+     "label": "Battle"
+    },
+    {
+     "id": "mbrace/char_1002_s01",
+     "label": "Temptation over Drinks · Battle"
+    }
+   ],
+   "name": "Eileen",
+   "root": "mbrace/char_1002_lv1"
+  },
+  {
+   "members": [
+    {
+     "id": "mbrace/char_1003_lv1",
+     "label": "Standing Lv1"
+    },
+    {
+     "id": "mbrace/char_1003_s01_lv1",
+     "label": "Summer Carnival · Lv1"
+    },
+    {
+     "id": "mbrace/lobby_entry_streamevent_04_1003",
+     "label": "Lobby Banner #4"
+    },
+    {
+     "id": "mbrace/char_1003",
+     "label": "Battle"
+    },
+    {
+     "id": "mbrace/char_1003_s01",
+     "label": "Summer Carnival · Battle"
+    }
+   ],
+   "name": "Muse",
+   "root": "mbrace/char_1003_lv1"
+  },
+  {
+   "members": [
+    {
+     "id": "mbrace/char_1004_lv1",
+     "label": "Standing Lv1"
+    },
+    {
+     "id": "mbrace/se_1004_standa",
+     "label": "Stream Event · One-Day Maid Molly"
+    },
+    {
+     "id": "mbrace/lobby_entry_streamevent_03_1004",
+     "label": "Lobby Banner #3"
+    },
+    {
+     "id": "mbrace/char_1004",
+     "label": "Battle"
+    }
+   ],
+   "name": "Molly",
+   "root": "mbrace/char_1004_lv1"
+  },
+  {
+   "members": [
+    {
+     "id": "mbrace/char_1005_lv1",
+     "label": "Standing Lv1"
+    },
+    {
+     "id": "mbrace/char_1005_s01_lv1",
+     "label": "Sex Ed Policewoman · Lv1"
+    },
+    {
+     "id": "mbrace/se_1005_standa",
+     "label": "Stream Event · Mysterious Vixen Invitation"
+    },
+    {
+     "id": "mbrace/lobby_entry_streamevent_01_1005",
+     "label": "Lobby Banner #1"
+    },
+    {
+     "id": "mbrace/char_1005",
+     "label": "Battle"
+    },
+    {
+     "id": "mbrace/char_1005_s01",
+     "label": "Sex Ed Policewoman · Battle"
+    }
+   ],
+   "name": "Kyra",
+   "root": "mbrace/char_1005_lv1"
+  },
+  {
+   "members": [
+    {
+     "id": "mbrace/char_1006_lv1",
+     "label": "Standing Lv1"
+    },
+    {
+     "id": "mbrace/char_1006",
+     "label": "Battle"
+    }
+   ],
+   "name": "Eve",
+   "root": "mbrace/char_1006_lv1"
+  },
+  {
+   "members": [
+    {
+     "id": "mbrace/char_1007_lv1",
+     "label": "Standing Lv1"
+    },
+    {
+     "id": "mbrace/char_1007_s01_lv1",
+     "label": "Personal Maid · Lv1"
+    },
+    {
+     "id": "mbrace/char_1007",
+     "label": "Battle"
+    },
+    {
+     "id": "mbrace/char_1007_s01",
+     "label": "Personal Maid · Battle"
+    }
+   ],
+   "name": "Anna",
+   "root": "mbrace/char_1007_lv1"
+  },
+  {
+   "members": [
+    {
+     "id": "mbrace/char_1008_lv1",
+     "label": "Standing Lv1"
+    },
+    {
+     "id": "mbrace/char_1008",
+     "label": "Battle"
+    }
+   ],
+   "name": "Ivy",
+   "root": "mbrace/char_1008_lv1"
+  },
+  {
+   "members": [
+    {
+     "id": "mbrace/char_1009_lv1",
+     "label": "Standing Lv1"
+    },
+    {
+     "id": "mbrace/char_1009",
+     "label": "Battle"
+    }
+   ],
+   "name": "Raven",
+   "root": "mbrace/char_1009_lv1"
+  },
+  {
+   "members": [
+    {
+     "id": "mbrace/char_1010_lv1",
+     "label": "Standing Lv1"
+    },
+    {
+     "id": "mbrace/char_1010_s01_lv1",
+     "label": "Seductive Experiment · Lv1"
+    },
+    {
+     "id": "mbrace/char_1010",
+     "label": "Battle"
+    },
+    {
+     "id": "mbrace/char_1010_s01",
+     "label": "Seductive Experiment · Battle"
+    }
+   ],
+   "name": "Seraphina",
+   "root": "mbrace/char_1010_lv1"
+  },
+  {
+   "members": [
+    {
+     "id": "mbrace/char_1011_lv1",
+     "label": "Standing Lv1"
+    },
+    {
+     "id": "mbrace/char_1011",
+     "label": "Battle"
+    }
+   ],
+   "name": "Aurora",
+   "root": "mbrace/char_1011_lv1"
+  },
+  {
+   "members": [
+    {
+     "id": "mbrace/char_1012_lv1",
+     "label": "Standing Lv1"
+    },
+    {
+     "id": "mbrace/char_1012",
+     "label": "Battle"
+    }
+   ],
+   "name": "Rin",
+   "root": "mbrace/char_1012_lv1"
+  },
+  {
+   "members": [
+    {
+     "id": "mbrace/char_1013_lv1",
+     "label": "Standing Lv1"
+    },
+    {
+     "id": "mbrace/char_1013",
+     "label": "Battle"
+    }
+   ],
+   "name": "Narcissa",
+   "root": "mbrace/char_1013_lv1"
+  },
+  {
+   "members": [
+    {
+     "id": "mbrace/char_1014_lv1",
+     "label": "Standing Lv1"
+    },
+    {
+     "id": "mbrace/char_1014_s01_lv1",
+     "label": "Rhythm Party · Lv1"
+    },
+    {
+     "id": "mbrace/se_1014_standa",
+     "label": "Stream Event · Deus Ex Machina Rendezvous"
+    },
+    {
+     "id": "mbrace/lobby_entry_streamevent_02_1014",
+     "label": "Lobby Banner #2"
+    },
+    {
+     "id": "mbrace/char_1014",
+     "label": "Battle"
+    },
+    {
+     "id": "mbrace/char_1014_s01",
+     "label": "Rhythm Party · Battle"
+    }
+   ],
+   "name": "Deus",
+   "root": "mbrace/char_1014_lv1"
+  },
+  {
+   "members": [
+    {
+     "id": "mbrace/char_1015_lv1",
+     "label": "Standing Lv1"
+    },
+    {
+     "id": "mbrace/char_1015",
+     "label": "Battle"
+    }
+   ],
+   "name": "Flora",
+   "root": "mbrace/char_1015_lv1"
+  },
+  {
+   "members": [
+    {
+     "id": "mbrace/char_1016_lv1",
+     "label": "Standing Lv1"
+    },
+    {
+     "id": "mbrace/char_1016_s01_lv1",
+     "label": "Beloved Plaything · Lv1"
+    },
+    {
+     "id": "mbrace/lobby_entry_streamevent_06_1016",
+     "label": "Lobby Banner #6"
+    },
+    {
+     "id": "mbrace/char_1016",
+     "label": "Battle"
+    },
+    {
+     "id": "mbrace/char_1016_s01",
+     "label": "Beloved Plaything · Battle"
+    }
+   ],
+   "name": "Emma",
+   "root": "mbrace/char_1016_lv1"
+  },
+  {
+   "members": [
+    {
+     "id": "mbrace/char_1017_lv1",
+     "label": "Standing Lv1"
+    },
+    {
+     "id": "mbrace/char_1017",
+     "label": "Battle"
+    }
+   ],
+   "name": "Kelly",
+   "root": "mbrace/char_1017_lv1"
+  },
+  {
+   "members": [
+    {
+     "id": "mbrace/char_1018_lv1",
+     "label": "Standing Lv1"
+    },
+    {
+     "id": "mbrace/char_1018",
+     "label": "Battle"
+    },
+    {
+     "id": "mbrace/char_1018_s01",
+     "label": "Evening Gown Trap · Battle"
+    }
+   ],
+   "name": "Calliope",
+   "root": "mbrace/char_1018_lv1"
+  },
+  {
+   "members": [
+    {
+     "id": "mbrace/char_1019_lv1",
+     "label": "Standing Lv1"
+    },
+    {
+     "id": "mbrace/char_1019",
+     "label": "Battle"
+    }
+   ],
+   "name": "Amy",
+   "root": "mbrace/char_1019_lv1"
+  },
+  {
+   "members": [
+    {
+     "id": "mbrace/char_1020_lv1",
+     "label": "Standing Lv1"
+    },
+    {
+     "id": "mbrace/char_1020",
+     "label": "Battle"
+    }
+   ],
+   "name": "Sylvia",
+   "root": "mbrace/char_1020_lv1"
+  },
+  {
+   "members": [
+    {
+     "id": "mbrace/char_1021_lv1",
+     "label": "Standing Lv1"
+    },
+    {
+     "id": "mbrace/char_1021",
+     "label": "Battle"
+    }
+   ],
+   "name": "Luna",
+   "root": "mbrace/char_1021_lv1"
+  },
+  {
+   "members": [
+    {
+     "id": "mbrace/char_1022_lv1",
+     "label": "Standing Lv1"
+    },
+    {
+     "id": "mbrace/char_1022",
+     "label": "Battle"
+    }
+   ],
+   "name": "Hero 1022",
+   "root": "mbrace/char_1022_lv1"
+  },
+  {
+   "members": [
+    {
+     "id": "mbrace/char_1023_lv1",
+     "label": "Standing Lv1"
+    },
+    {
+     "id": "mbrace/char_1023",
+     "label": "Battle"
+    }
+   ],
+   "name": "Ruka",
+   "root": "mbrace/char_1023_lv1"
+  },
+  {
+   "members": [
+    {
+     "id": "mbrace/char_2001_lv1",
+     "label": "Standing Lv1"
+    },
+    {
+     "id": "mbrace/char_2001_lv2",
+     "label": "Standing Lv2"
+    },
+    {
+     "id": "mbrace/char_2001",
+     "label": "Battle"
+    }
+   ],
+   "name": "Verthandi",
+   "root": "mbrace/char_2001_lv1"
+  },
+  {
+   "members": [
+    {
+     "id": "mbrace/char_2002_lv1",
+     "label": "Standing Lv1"
+    },
+    {
+     "id": "mbrace/char_2002_lv2",
+     "label": "Standing Lv2"
+    },
+    {
+     "id": "mbrace/char_2002",
+     "label": "Battle"
+    }
+   ],
+   "name": "Antikythera",
+   "root": "mbrace/char_2002_lv1"
+  },
+  {
+   "members": [
+    {
+     "id": "mbrace/char_2003_lv1",
+     "label": "Standing Lv1"
+    },
+    {
+     "id": "mbrace/char_2003_lv2",
+     "label": "Standing Lv2"
+    },
+    {
+     "id": "mbrace/char_2003",
+     "label": "Battle"
+    }
+   ],
+   "name": "Homunculus",
+   "root": "mbrace/char_2003_lv1"
+  },
+  {
+   "members": [
+    {
+     "id": "mbrace/char_2004_lv1",
+     "label": "Standing Lv1"
+    },
+    {
+     "id": "mbrace/char_2004_lv2",
+     "label": "Standing Lv2"
+    }
+   ],
+   "name": "Elizabeth Mary",
+   "root": "mbrace/char_2004_lv1"
+  },
+  {
+   "members": [
+    {
+     "id": "mbrace/char_3001_lv1",
+     "label": "Standing Lv1"
+    },
+    {
+     "id": "mbrace/char_3001",
+     "label": "Battle"
+    }
+   ],
+   "name": "Minion 3001",
+   "root": "mbrace/char_3001_lv1"
+  },
+  {
+   "members": [
+    {
+     "id": "mbrace/char_3002_lv1",
+     "label": "Standing Lv1"
+    },
+    {
+     "id": "mbrace/char_3002",
+     "label": "Battle"
+    }
+   ],
+   "name": "Minion 3002",
+   "root": "mbrace/char_3002_lv1"
+  },
+  {
+   "members": [
+    {
+     "id": "mbrace/char_3003_lv1",
+     "label": "Standing Lv1"
+    },
+    {
+     "id": "mbrace/char_3003",
+     "label": "Battle"
+    }
+   ],
+   "name": "Minion 3003",
+   "root": "mbrace/char_3003_lv1"
+  },
+  {
+   "members": [
+    {
+     "id": "mbrace/char_3004_lv1",
+     "label": "Standing Lv1"
+    },
+    {
+     "id": "mbrace/char_3004",
+     "label": "Battle"
+    }
+   ],
+   "name": "Minion 3004",
+   "root": "mbrace/char_3004_lv1"
+  },
+  {
+   "members": [
+    {
+     "id": "mbrace/char_3005_lv1",
+     "label": "Standing Lv1"
+    },
+    {
+     "id": "mbrace/char_3005",
+     "label": "Battle"
+    }
+   ],
+   "name": "Minion 3005",
+   "root": "mbrace/char_3005_lv1"
+  },
+  {
+   "members": [
+    {
+     "id": "mbrace/char_3006_lv1",
+     "label": "Standing Lv1"
+    },
+    {
+     "id": "mbrace/char_3006",
+     "label": "Battle"
+    }
+   ],
+   "name": "Minion 3006",
+   "root": "mbrace/char_3006_lv1"
+  },
+  {
+   "members": [
+    {
+     "id": "mbrace/char_5001",
+     "label": "Battle"
+    },
+    {
+     "id": "mbrace/char_5001_a_mobs",
+     "label": "Mob A"
+    },
+    {
+     "id": "mbrace/char_5001_b_mobs",
+     "label": "Mob B"
+    },
+    {
+     "id": "mbrace/char_5001_c_mobs",
+     "label": "Mob C"
+    },
+    {
+     "id": "mbrace/char_5001_d_mobs",
+     "label": "Mob D"
+    }
+   ],
+   "name": "Queen Slime",
+   "root": "mbrace/char_5001"
+  },
+  {
+   "members": [
+    {
+     "id": "mbrace/char_5002",
+     "label": "Battle"
+    },
+    {
+     "id": "mbrace/char_5002_a_mobs",
+     "label": "Mob A"
+    },
+    {
+     "id": "mbrace/char_5002_b_mobs",
+     "label": "Mob B"
+    }
+   ],
+   "name": "Nidhogg",
+   "root": "mbrace/char_5002"
+  },
+  {
+   "members": [
+    {
+     "id": "mbrace/char_5003",
+     "label": "Battle"
+    },
+    {
+     "id": "mbrace/char_5003_a_mobs",
+     "label": "Mob A"
+    },
+    {
+     "id": "mbrace/char_5003_b_mobs",
+     "label": "Mob B"
+    }
+   ],
+   "name": "Xingtian",
+   "root": "mbrace/char_5003"
+  },
+  {
+   "members": [
+    {
+     "id": "mbrace/char_5004",
+     "label": "Battle"
+    },
+    {
+     "id": "mbrace/char_5004_a_mobs",
+     "label": "Mob A"
+    },
+    {
+     "id": "mbrace/char_5004_b_mobs",
+     "label": "Mob B"
+    },
+    {
+     "id": "mbrace/char_5004_c_mobs",
+     "label": "Mob C"
+    },
+    {
+     "id": "mbrace/char_5004_d_mobs",
+     "label": "Mob D"
+    }
+   ],
+   "name": "Boss 5004",
+   "root": "mbrace/char_5004"
+  }
+ ]
+}

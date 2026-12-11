@@ -1,0 +1,812 @@
+{
+ "avg_hcg_1_spine1": {
+  "character": "HCG 1",
+  "name": "HCG 1 — Scene 1",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Scene 1"
+ },
+ "avg_hcg_2_spine1": {
+  "character": "HCG 2",
+  "name": "HCG 2 — Scene 1",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Scene 1"
+ },
+ "avg_hcg_2_spine2": {
+  "character": "HCG 2",
+  "name": "HCG 2 — Scene 2",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Scene 2"
+ },
+ "avg_hcg_main_2_spine1": {
+  "character": "HCG Main 2",
+  "name": "HCG Main 2 — Scene 1",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Scene 1"
+ },
+ "avg_hcg_main_2_spine2": {
+  "character": "HCG Main 2",
+  "name": "HCG Main 2 — Scene 2",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Scene 2"
+ },
+ "avg_hcg_main_2_spine3": {
+  "character": "HCG Main 2",
+  "name": "HCG Main 2 — Scene 3",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Scene 3"
+ },
+ "card_016_attack": {
+  "character": "Card 016",
+  "name": "Card 016 — Attack",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Attack"
+ },
+ "card_017_attack": {
+  "character": "Card 017",
+  "name": "Card 017 — Attack",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Attack"
+ },
+ "card_017_bg": {
+  "character": "Card 017",
+  "name": "Card 017 — BG",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "BG"
+ },
+ "char_1001": {
+  "character": "Hanya",
+  "name": "Hanya — Battle",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Battle"
+ },
+ "char_1001_lv1": {
+  "character": "Hanya",
+  "name": "Hanya",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Standing Lv1"
+ },
+ "char_1001_s01": {
+  "character": "Hanya",
+  "name": "Hanya — Secretary's Seduction · Battle",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Secretary's Seduction · Battle"
+ },
+ "char_1001_s01_lv1": {
+  "character": "Hanya",
+  "name": "Hanya — Secretary's Seduction · Lv1",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Secretary's Seduction · Lv1"
+ },
+ "char_1002": {
+  "character": "Eileen",
+  "name": "Eileen — Battle",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Battle"
+ },
+ "char_1002_lv1": {
+  "character": "Eileen",
+  "name": "Eileen",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Standing Lv1"
+ },
+ "char_1002_s01": {
+  "character": "Eileen",
+  "name": "Eileen — Temptation over Drinks · Battle",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Temptation over Drinks · Battle"
+ },
+ "char_1002_s01_lv1": {
+  "character": "Eileen",
+  "name": "Eileen — Temptation over Drinks · Lv1",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Temptation over Drinks · Lv1"
+ },
+ "char_1003": {
+  "character": "Muse",
+  "name": "Muse — Battle",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Battle"
+ },
+ "char_1003_lv1": {
+  "character": "Muse",
+  "name": "Muse",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Standing Lv1"
+ },
+ "char_1003_s01": {
+  "character": "Muse",
+  "name": "Muse — Summer Carnival · Battle",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Summer Carnival · Battle"
+ },
+ "char_1003_s01_lv1": {
+  "character": "Muse",
+  "name": "Muse — Summer Carnival · Lv1",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Summer Carnival · Lv1"
+ },
+ "char_1004": {
+  "character": "Molly",
+  "name": "Molly — Battle",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Battle"
+ },
+ "char_1004_lv1": {
+  "character": "Molly",
+  "name": "Molly",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Standing Lv1"
+ },
+ "char_1005": {
+  "character": "Kyra",
+  "name": "Kyra — Battle",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Battle"
+ },
+ "char_1005_lv1": {
+  "character": "Kyra",
+  "name": "Kyra",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Standing Lv1"
+ },
+ "char_1005_s01": {
+  "character": "Kyra",
+  "name": "Kyra — Sex Ed Policewoman · Battle",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Sex Ed Policewoman · Battle"
+ },
+ "char_1005_s01_lv1": {
+  "character": "Kyra",
+  "name": "Kyra — Sex Ed Policewoman · Lv1",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Sex Ed Policewoman · Lv1"
+ },
+ "char_1006": {
+  "character": "Eve",
+  "name": "Eve — Battle",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Battle"
+ },
+ "char_1006_lv1": {
+  "character": "Eve",
+  "name": "Eve",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Standing Lv1"
+ },
+ "char_1007": {
+  "character": "Anna",
+  "name": "Anna — Battle",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Battle"
+ },
+ "char_1007_lv1": {
+  "character": "Anna",
+  "name": "Anna",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Standing Lv1"
+ },
+ "char_1007_s01": {
+  "character": "Anna",
+  "name": "Anna — Personal Maid · Battle",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Personal Maid · Battle"
+ },
+ "char_1007_s01_lv1": {
+  "character": "Anna",
+  "name": "Anna — Personal Maid · Lv1",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Personal Maid · Lv1"
+ },
+ "char_1008": {
+  "character": "Ivy",
+  "name": "Ivy — Battle",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Battle"
+ },
+ "char_1008_lv1": {
+  "character": "Ivy",
+  "name": "Ivy",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Standing Lv1"
+ },
+ "char_1009": {
+  "character": "Raven",
+  "name": "Raven — Battle",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Battle"
+ },
+ "char_1009_lv1": {
+  "character": "Raven",
+  "name": "Raven",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Standing Lv1"
+ },
+ "char_1010": {
+  "character": "Seraphina",
+  "name": "Seraphina — Battle",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Battle"
+ },
+ "char_1010_lv1": {
+  "character": "Seraphina",
+  "name": "Seraphina",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Standing Lv1"
+ },
+ "char_1010_s01": {
+  "character": "Seraphina",
+  "name": "Seraphina — Seductive Experiment · Battle",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Seductive Experiment · Battle"
+ },
+ "char_1010_s01_lv1": {
+  "character": "Seraphina",
+  "name": "Seraphina — Seductive Experiment · Lv1",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Seductive Experiment · Lv1"
+ },
+ "char_1011": {
+  "character": "Aurora",
+  "name": "Aurora — Battle",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Battle"
+ },
+ "char_1011_lv1": {
+  "character": "Aurora",
+  "name": "Aurora",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Standing Lv1"
+ },
+ "char_1012": {
+  "character": "Rin",
+  "name": "Rin — Battle",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Battle"
+ },
+ "char_1012_lv1": {
+  "character": "Rin",
+  "name": "Rin",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Standing Lv1"
+ },
+ "char_1013": {
+  "character": "Narcissa",
+  "name": "Narcissa — Battle",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Battle"
+ },
+ "char_1013_lv1": {
+  "character": "Narcissa",
+  "name": "Narcissa",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Standing Lv1"
+ },
+ "char_1014": {
+  "character": "Deus",
+  "name": "Deus — Battle",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Battle"
+ },
+ "char_1014_lv1": {
+  "character": "Deus",
+  "name": "Deus",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Standing Lv1"
+ },
+ "char_1014_s01": {
+  "character": "Deus",
+  "name": "Deus — Rhythm Party · Battle",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Rhythm Party · Battle"
+ },
+ "char_1014_s01_lv1": {
+  "character": "Deus",
+  "name": "Deus — Rhythm Party · Lv1",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Rhythm Party · Lv1"
+ },
+ "char_1015": {
+  "character": "Flora",
+  "name": "Flora — Battle",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Battle"
+ },
+ "char_1015_lv1": {
+  "character": "Flora",
+  "name": "Flora",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Standing Lv1"
+ },
+ "char_1016": {
+  "character": "Emma",
+  "name": "Emma — Battle",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Battle"
+ },
+ "char_1016_lv1": {
+  "character": "Emma",
+  "name": "Emma",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Standing Lv1"
+ },
+ "char_1016_s01": {
+  "character": "Emma",
+  "name": "Emma — Beloved Plaything · Battle",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Beloved Plaything · Battle"
+ },
+ "char_1016_s01_lv1": {
+  "character": "Emma",
+  "name": "Emma — Beloved Plaything · Lv1",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Beloved Plaything · Lv1"
+ },
+ "char_1017": {
+  "character": "Kelly",
+  "name": "Kelly — Battle",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Battle"
+ },
+ "char_1017_lv1": {
+  "character": "Kelly",
+  "name": "Kelly",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Standing Lv1"
+ },
+ "char_1018": {
+  "character": "Calliope",
+  "name": "Calliope — Battle",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Battle"
+ },
+ "char_1018_lv1": {
+  "character": "Calliope",
+  "name": "Calliope",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Standing Lv1"
+ },
+ "char_1018_s01": {
+  "character": "Calliope",
+  "name": "Calliope — Evening Gown Trap · Battle",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Evening Gown Trap · Battle"
+ },
+ "char_1019": {
+  "character": "Amy",
+  "name": "Amy — Battle",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Battle"
+ },
+ "char_1019_lv1": {
+  "character": "Amy",
+  "name": "Amy",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Standing Lv1"
+ },
+ "char_1020": {
+  "character": "Sylvia",
+  "name": "Sylvia — Battle",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Battle"
+ },
+ "char_1020_lv1": {
+  "character": "Sylvia",
+  "name": "Sylvia",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Standing Lv1"
+ },
+ "char_1021": {
+  "character": "Luna",
+  "name": "Luna — Battle",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Battle"
+ },
+ "char_1021_lv1": {
+  "character": "Luna",
+  "name": "Luna",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Standing Lv1"
+ },
+ "char_1022": {
+  "character": "Hero 1022",
+  "name": "Hero 1022 — Battle",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Battle"
+ },
+ "char_1022_lv1": {
+  "character": "Hero 1022",
+  "name": "Hero 1022",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Standing Lv1"
+ },
+ "char_1023": {
+  "character": "Ruka",
+  "name": "Ruka — Battle",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Battle"
+ },
+ "char_1023_lv1": {
+  "character": "Ruka",
+  "name": "Ruka",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Standing Lv1"
+ },
+ "char_1024": {
+  "character": "Roxana",
+  "name": "Roxana — Battle",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Battle"
+ },
+ "char_1025": {
+  "character": "Hero 1025",
+  "name": "Hero 1025 — Battle",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Battle"
+ },
+ "char_1028": {
+  "character": "Hero 1028",
+  "name": "Hero 1028 — Battle",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Battle"
+ },
+ "char_2001": {
+  "character": "Verthandi",
+  "name": "Verthandi — Battle",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Battle"
+ },
+ "char_2001_lv1": {
+  "character": "Verthandi",
+  "name": "Verthandi",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Standing Lv1"
+ },
+ "char_2001_lv2": {
+  "character": "Verthandi",
+  "name": "Verthandi — Standing Lv2",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Standing Lv2"
+ },
+ "char_2002": {
+  "character": "Antikythera",
+  "name": "Antikythera — Battle",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Battle"
+ },
+ "char_2002_lv1": {
+  "character": "Antikythera",
+  "name": "Antikythera",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Standing Lv1"
+ },
+ "char_2002_lv2": {
+  "character": "Antikythera",
+  "name": "Antikythera — Standing Lv2",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Standing Lv2"
+ },
+ "char_2003": {
+  "character": "Homunculus",
+  "name": "Homunculus — Battle",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Battle"
+ },
+ "char_2003_lv1": {
+  "character": "Homunculus",
+  "name": "Homunculus",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Standing Lv1"
+ },
+ "char_2003_lv2": {
+  "character": "Homunculus",
+  "name": "Homunculus — Standing Lv2",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Standing Lv2"
+ },
+ "char_2004_lv1": {
+  "character": "Elizabeth Mary",
+  "name": "Elizabeth Mary",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Standing Lv1"
+ },
+ "char_2004_lv2": {
+  "character": "Elizabeth Mary",
+  "name": "Elizabeth Mary — Standing Lv2",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Standing Lv2"
+ },
+ "char_2005_lv1": {
+  "character": "Galatea",
+  "name": "Galatea",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Standing Lv1"
+ },
+ "char_2006_lv1": {
+  "character": "Goddess 2006",
+  "name": "Goddess 2006",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Standing Lv1"
+ },
+ "char_3001": {
+  "character": "Minion 3001",
+  "name": "Minion 3001 — Battle",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Battle"
+ },
+ "char_3001_lv1": {
+  "character": "Minion 3001",
+  "name": "Minion 3001",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Standing Lv1"
+ },
+ "char_3002": {
+  "character": "Minion 3002",
+  "name": "Minion 3002 — Battle",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Battle"
+ },
+ "char_3002_lv1": {
+  "character": "Minion 3002",
+  "name": "Minion 3002",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Standing Lv1"
+ },
+ "char_3003": {
+  "character": "Minion 3003",
+  "name": "Minion 3003 — Battle",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Battle"
+ },
+ "char_3003_lv1": {
+  "character": "Minion 3003",
+  "name": "Minion 3003",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Standing Lv1"
+ },
+ "char_3004": {
+  "character": "Minion 3004",
+  "name": "Minion 3004 — Battle",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Battle"
+ },
+ "char_3004_lv1": {
+  "character": "Minion 3004",
+  "name": "Minion 3004",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Standing Lv1"
+ },
+ "char_3005": {
+  "character": "Minion 3005",
+  "name": "Minion 3005 — Battle",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Battle"
+ },
+ "char_3005_lv1": {
+  "character": "Minion 3005",
+  "name": "Minion 3005",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Standing Lv1"
+ },
+ "char_3006": {
+  "character": "Minion 3006",
+  "name": "Minion 3006 — Battle",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Battle"
+ },
+ "char_3006_lv1": {
+  "character": "Minion 3006",
+  "name": "Minion 3006",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Standing Lv1"
+ },
+ "char_4001_lv1": {
+  "character": "Unit 4001",
+  "name": "Unit 4001",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Standing Lv1"
+ },
+ "char_5001": {
+  "character": "Queen Slime",
+  "name": "Queen Slime — Battle",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Battle"
+ },
+ "char_5001_a_mobs": {
+  "character": "Queen Slime",
+  "name": "Queen Slime — Mob A",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Mob A"
+ },
+ "char_5001_b_mobs": {
+  "character": "Queen Slime",
+  "name": "Queen Slime — Mob B",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Mob B"
+ },
+ "char_5001_c_mobs": {
+  "character": "Queen Slime",
+  "name": "Queen Slime — Mob C",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Mob C"
+ },
+ "char_5001_d_mobs": {
+  "character": "Queen Slime",
+  "name": "Queen Slime — Mob D",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Mob D"
+ },
+ "char_5002": {
+  "character": "Nidhogg",
+  "name": "Nidhogg — Battle",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Battle"
+ },
+ "char_5002_a_mobs": {
+  "character": "Nidhogg",
+  "name": "Nidhogg — Mob A",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Mob A"
+ },
+ "char_5002_b_mobs": {
+  "character": "Nidhogg",
+  "name": "Nidhogg — Mob B",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Mob B"
+ },
+ "char_5003": {
+  "character": "Xingtian",
+  "name": "Xingtian — Battle",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Battle"
+ },
+ "char_5003_a_mobs": {
+  "character": "Xingtian",
+  "name": "Xingtian — Mob A",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Mob A"
+ },
+ "char_5003_b_mobs": {
+  "character": "Xingtian",
+  "name": "Xingtian — Mob B",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Mob B"
+ },
+ "char_5004": {
+  "character": "Boss 5004",
+  "name": "Boss 5004 — Battle",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Battle"
+ },
+ "char_5004_a_mobs": {
+  "character": "Boss 5004",
+  "name": "Boss 5004 — Mob A",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Mob A"
+ },
+ "char_5004_b_mobs": {
+  "character": "Boss 5004",
+  "name": "Boss 5004 — Mob B",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Mob B"
+ },
+ "char_5004_c_mobs": {
+  "character": "Boss 5004",
+  "name": "Boss 5004 — Mob C",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Mob C"
+ },
+ "char_5004_d_mobs": {
+  "character": "Boss 5004",
+  "name": "Boss 5004 — Mob D",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Mob D"
+ },
+ "char_5101": {
+  "character": "Mob 5101",
+  "name": "Mob 5101 — Battle",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Battle"
+ },
+ "char_5102": {
+  "character": "Mob 5102",
+  "name": "Mob 5102 — Battle",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Battle"
+ },
+ "char_5103": {
+  "character": "Mob 5103",
+  "name": "Mob 5103 — Battle",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Battle"
+ },
+ "char_5104": {
+  "character": "Mob 5104",
+  "name": "Mob 5104 — Battle",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Battle"
+ },
+ "char_5105": {
+  "character": "Mob 5105",
+  "name": "Mob 5105 — Battle",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Battle"
+ },
+ "char_5106": {
+  "character": "Mob 5106",
+  "name": "Mob 5106 — Battle",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Battle"
+ },
+ "char_5107": {
+  "character": "Mob 5107",
+  "name": "Mob 5107 — Battle",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Battle"
+ },
+ "char_centertower": {
+  "character": "Center Tower",
+  "name": "Center Tower",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Structure"
+ },
+ "gacha_normal_gacha_animation": {
+  "character": "Gacha Animation",
+  "name": "Gacha Animation — Normal",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Normal"
+ },
+ "gacha_rare_gacha_animation": {
+  "character": "Gacha Animation",
+  "name": "Gacha Animation — Rare",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Rare"
+ },
+ "lobby_entry_streamevent_01_1005": {
+  "character": "Kyra",
+  "name": "Kyra — Lobby Banner #1",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Lobby Banner #1"
+ },
+ "lobby_entry_streamevent_02_1014": {
+  "character": "Deus",
+  "name": "Deus — Lobby Banner #2",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Lobby Banner #2"
+ },
+ "lobby_entry_streamevent_03_1004": {
+  "character": "Molly",
+  "name": "Molly — Lobby Banner #3",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Lobby Banner #3"
+ },
+ "lobby_entry_streamevent_04_1003": {
+  "character": "Muse",
+  "name": "Muse — Lobby Banner #4",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Lobby Banner #4"
+ },
+ "lobby_entry_streamevent_06_1016": {
+  "character": "Emma",
+  "name": "Emma — Lobby Banner #6",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Lobby Banner #6"
+ },
+ "se_1004_standa": {
+  "character": "Molly",
+  "name": "Molly — Stream Event · One-Day Maid Molly",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Stream Event · One-Day Maid Molly"
+ },
+ "se_1005_standa": {
+  "character": "Kyra",
+  "name": "Kyra — Stream Event · Mysterious Vixen Invitation",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Stream Event · Mysterious Vixen Invitation"
+ },
+ "se_1014_standa": {
+  "character": "Deus",
+  "name": "Deus — Stream Event · Deus Ex Machina Rendezvous",
+  "source": "M:Brace CDN (Localization.csv)",
+  "variant": "Stream Event · Deus Ex Machina Rendezvous"
+ }
+}

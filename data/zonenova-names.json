@@ -424,10 +424,26 @@
   "variant": "CG 1"
  },
  "cg1_4062": {
-  "character": "Secret Archduke - Nahema",
+  "character": "Nahema",
   "id": "4062",
   "kind": "CG",
-  "name": "Secret Archduke - Nahema — CG 1",
+  "name": "Nahema — CG 1",
+  "source": "Zone Nova master-data translation_ds",
+  "variant": "CG 1"
+ },
+ "cg1_4063": {
+  "character": "Paimon",
+  "id": "4063",
+  "kind": "CG",
+  "name": "Paimon — CG 1",
+  "source": "Zone Nova master-data translation_ds",
+  "variant": "CG 1"
+ },
+ "cg1_4064": {
+  "character": "Yua",
+  "id": "4064",
+  "kind": "CG",
+  "name": "Yua — CG 1",
   "source": "Zone Nova master-data translation_ds",
   "variant": "CG 1"
  },
@@ -864,10 +880,26 @@
   "variant": "CG 2"
  },
  "cg2_4062": {
-  "character": "Secret Archduke - Nahema",
+  "character": "Nahema",
   "id": "4062",
   "kind": "CG",
-  "name": "Secret Archduke - Nahema — CG 2",
+  "name": "Nahema — CG 2",
+  "source": "Zone Nova master-data translation_ds",
+  "variant": "CG 2"
+ },
+ "cg2_4063": {
+  "character": "Paimon",
+  "id": "4063",
+  "kind": "CG",
+  "name": "Paimon — CG 2",
+  "source": "Zone Nova master-data translation_ds",
+  "variant": "CG 2"
+ },
+ "cg2_4064": {
+  "character": "Yua",
+  "id": "4064",
+  "kind": "CG",
+  "name": "Yua — CG 2",
   "source": "Zone Nova master-data translation_ds",
   "variant": "CG 2"
  },
@@ -1480,10 +1512,26 @@
   "variant": "Portrait"
  },
  "portrait_4062": {
-  "character": "Secret Archduke - Nahema",
+  "character": "Nahema",
   "id": "4062",
   "kind": "Portrait",
-  "name": "Secret Archduke - Nahema — Portrait",
+  "name": "Nahema — Portrait",
+  "source": "Zone Nova master-data translation_ds",
+  "variant": "Portrait"
+ },
+ "portrait_4063": {
+  "character": "Paimon",
+  "id": "4063",
+  "kind": "Portrait",
+  "name": "Paimon — Portrait",
+  "source": "Zone Nova master-data translation_ds",
+  "variant": "Portrait"
+ },
+ "portrait_4064": {
+  "character": "Yua",
+  "id": "4064",
+  "kind": "Portrait",
+  "name": "Yua — Portrait",
   "source": "Zone Nova master-data translation_ds",
   "variant": "Portrait"
  },

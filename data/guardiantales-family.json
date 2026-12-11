@@ -1,0 +1,1720 @@
+{
+ "families": [
+  {
+   "members": [
+    {
+     "id": "guardiantales/adela_noble",
+     "label": "Default"
+    },
+    {
+     "id": "guardiantales/adela_noble_myth",
+     "label": "Myth"
+    }
+   ],
+   "name": "Adela Noble",
+   "root": "guardiantales/adela_noble"
+  },
+  {
+   "members": [
+    {
+     "id": "guardiantales/admiral",
+     "label": "Default"
+    },
+    {
+     "id": "guardiantales/admiral_kong",
+     "label": "Kong Art"
+    }
+   ],
+   "name": "Admiral",
+   "root": "guardiantales/admiral"
+  },
+  {
+   "members": [
+    {
+     "id": "guardiantales/akayuki",
+     "label": "Default"
+    },
+    {
+     "id": "guardiantales/akayuki_kong",
+     "label": "Kong Art"
+    }
+   ],
+   "name": "Akayuki",
+   "root": "guardiantales/akayuki"
+  },
+  {
+   "members": [
+    {
+     "id": "guardiantales/alpaca_girl",
+     "label": "Default"
+    },
+    {
+     "id": "guardiantales/alpaca_girl_kong",
+     "label": "Kong Art"
+    }
+   ],
+   "name": "Alpaca Girl",
+   "root": "guardiantales/alpaca_girl"
+  },
+  {
+   "members": [
+    {
+     "id": "guardiantales/bakeneko",
+     "label": "Default"
+    },
+    {
+     "id": "guardiantales/bakeneko_myth",
+     "label": "Myth"
+    }
+   ],
+   "name": "Bakeneko",
+   "root": "guardiantales/bakeneko"
+  },
+  {
+   "members": [
+    {
+     "id": "guardiantales/battleball_girl",
+     "label": "Default"
+    },
+    {
+     "id": "guardiantales/battleball_girl_kong",
+     "label": "Kong Art"
+    }
+   ],
+   "name": "Battleball Girl",
+   "root": "guardiantales/battleball_girl"
+  },
+  {
+   "members": [
+    {
+     "id": "guardiantales/battleball_pitcher",
+     "label": "Default"
+    },
+    {
+     "id": "guardiantales/battleball_pitcher_myth",
+     "label": "Myth"
+    }
+   ],
+   "name": "Battleball Pitcher",
+   "root": "guardiantales/battleball_pitcher"
+  },
+  {
+   "members": [
+    {
+     "id": "guardiantales/bridge_driver",
+     "label": "Default"
+    },
+    {
+     "id": "guardiantales/bridge_driver_myth",
+     "label": "Myth"
+    }
+   ],
+   "name": "Bridge Driver",
+   "root": "guardiantales/bridge_driver"
+  },
+  {
+   "members": [
+    {
+     "id": "guardiantales/bridge_messenger",
+     "label": "Default"
+    },
+    {
+     "id": "guardiantales/bridge_messenger_myth",
+     "label": "Myth"
+    }
+   ],
+   "name": "Bridge Messenger",
+   "root": "guardiantales/bridge_messenger"
+  },
+  {
+   "members": [
+    {
+     "id": "guardiantales/captain_rabbit",
+     "label": "Default"
+    },
+    {
+     "id": "guardiantales/captain_rabbit_kong",
+     "label": "Kong Art"
+    }
+   ],
+   "name": "Captain Rabbit",
+   "root": "guardiantales/captain_rabbit"
+  },
+  {
+   "members": [
+    {
+     "id": "guardiantales/caravan_lisa",
+     "label": "Default"
+    },
+    {
+     "id": "guardiantales/caravan_lisa_kong",
+     "label": "Kong Art"
+    }
+   ],
+   "name": "Caravan Lisa",
+   "root": "guardiantales/caravan_lisa"
+  },
+  {
+   "members": [
+    {
+     "id": "guardiantales/caravan_maria",
+     "label": "Default"
+    },
+    {
+     "id": "guardiantales/caravan_maria_kong",
+     "label": "Kong Art"
+    }
+   ],
+   "name": "Caravan Maria",
+   "root": "guardiantales/caravan_maria"
+  },
+  {
+   "members": [
+    {
+     "id": "guardiantales/carp_girl",
+     "label": "Default"
+    },
+    {
+     "id": "guardiantales/carp_girl_myth",
+     "label": "Myth"
+    }
+   ],
+   "name": "Carp Girl",
+   "root": "guardiantales/carp_girl"
+  },
+  {
+   "members": [
+    {
+     "id": "guardiantales/china_chef",
+     "label": "Default"
+    },
+    {
+     "id": "guardiantales/china_chef_kong",
+     "label": "Kong Art"
+    }
+   ],
+   "name": "China Chef",
+   "root": "guardiantales/china_chef"
+  },
+  {
+   "members": [
+    {
+     "id": "guardiantales/china_hero_both",
+     "label": "Default"
+    },
+    {
+     "id": "guardiantales/china_hero_both_kong",
+     "label": "Kong Art"
+    }
+   ],
+   "name": "China Hero Both",
+   "root": "guardiantales/china_hero_both"
+  },
+  {
+   "members": [
+    {
+     "id": "guardiantales/china_hero_boy",
+     "label": "Default"
+    },
+    {
+     "id": "guardiantales/china_hero_boy_kong",
+     "label": "Kong Art"
+    },
+    {
+     "id": "guardiantales/china_hero_boy_ascent",
+     "label": "Ascent"
+    }
+   ],
+   "name": "China Hero Boy",
+   "root": "guardiantales/china_hero_boy"
+  },
+  {
+   "members": [
+    {
+     "id": "guardiantales/china_hero_girl",
+     "label": "Default"
+    },
+    {
+     "id": "guardiantales/china_hero_girl_kong",
+     "label": "Kong Art"
+    },
+    {
+     "id": "guardiantales/china_hero_girl_ascent",
+     "label": "Ascent"
+    }
+   ],
+   "name": "China Hero Girl",
+   "root": "guardiantales/china_hero_girl"
+  },
+  {
+   "members": [
+    {
+     "id": "guardiantales/dai",
+     "label": "Default"
+    },
+    {
+     "id": "guardiantales/dai_kong",
+     "label": "Kong Art"
+    }
+   ],
+   "name": "Dai",
+   "root": "guardiantales/dai"
+  },
+  {
+   "members": [
+    {
+     "id": "guardiantales/dancing_archer",
+     "label": "Default"
+    },
+    {
+     "id": "guardiantales/dancing_archer_kong",
+     "label": "Kong Art"
+    }
+   ],
+   "name": "Dancing Archer",
+   "root": "guardiantales/dancing_archer"
+  },
+  {
+   "members": [
+    {
+     "id": "guardiantales/demon_brother",
+     "label": "Default"
+    },
+    {
+     "id": "guardiantales/demon_brother_kong",
+     "label": "Kong Art"
+    }
+   ],
+   "name": "Demon Brother",
+   "root": "guardiantales/demon_brother"
+  },
+  {
+   "members": [
+    {
+     "id": "guardiantales/demon_ceo",
+     "label": "Default"
+    },
+    {
+     "id": "guardiantales/demon_ceo_kong",
+     "label": "Kong Art"
+    }
+   ],
+   "name": "Demon CEO",
+   "root": "guardiantales/demon_ceo"
+  },
+  {
+   "members": [
+    {
+     "id": "guardiantales/demon_sister",
+     "label": "Default"
+    },
+    {
+     "id": "guardiantales/demon_sister_kong",
+     "label": "Kong Art"
+    }
+   ],
+   "name": "Demon Sister",
+   "root": "guardiantales/demon_sister"
+  },
+  {
+   "members": [
+    {
+     "id": "guardiantales/desert_slave",
+     "label": "Default"
+    },
+    {
+     "id": "guardiantales/desert_slave_kong",
+     "label": "Kong Art"
+    }
+   ],
+   "name": "Desert Slave",
+   "root": "guardiantales/desert_slave"
+  },
+  {
+   "members": [
+    {
+     "id": "guardiantales/dokkaebi",
+     "label": "Default"
+    },
+    {
+     "id": "guardiantales/dokkaebi_myth",
+     "label": "Myth"
+    }
+   ],
+   "name": "Dokkaebi",
+   "root": "guardiantales/dokkaebi"
+  },
+  {
+   "members": [
+    {
+     "id": "guardiantales/doll_girl",
+     "label": "Default"
+    },
+    {
+     "id": "guardiantales/doll_girl_kong",
+     "label": "Kong Art"
+    }
+   ],
+   "name": "Doll Girl",
+   "root": "guardiantales/doll_girl"
+  },
+  {
+   "members": [
+    {
+     "id": "guardiantales/dragon_boy",
+     "label": "Default"
+    },
+    {
+     "id": "guardiantales/dragon_boy_kong",
+     "label": "Kong Art"
+    }
+   ],
+   "name": "Dragon Boy",
+   "root": "guardiantales/dragon_boy"
+  },
+  {
+   "members": [
+    {
+     "id": "guardiantales/dummy_beast",
+     "label": "Default"
+    },
+    {
+     "id": "guardiantales/dummy_beast_kong",
+     "label": "Kong Art"
+    }
+   ],
+   "name": "Dummy Beast",
+   "root": "guardiantales/dummy_beast"
+  },
+  {
+   "members": [
+    {
+     "id": "guardiantales/dummy_boy",
+     "label": "Default"
+    },
+    {
+     "id": "guardiantales/dummy_boy_kong",
+     "label": "Kong Art"
+    }
+   ],
+   "name": "Dummy Boy",
+   "root": "guardiantales/dummy_boy"
+  },
+  {
+   "members": [
+    {
+     "id": "guardiantales/dummy_girl",
+     "label": "Default"
+    },
+    {
+     "id": "guardiantales/dummy_girl_kong",
+     "label": "Kong Art"
+    }
+   ],
+   "name": "Dummy Girl",
+   "root": "guardiantales/dummy_girl"
+  },
+  {
+   "members": [
+    {
+     "id": "guardiantales/eight_tail",
+     "label": "Default"
+    },
+    {
+     "id": "guardiantales/eight_tail_kong",
+     "label": "Kong Art"
+    }
+   ],
+   "name": "Eight Tail",
+   "root": "guardiantales/eight_tail"
+  },
+  {
+   "members": [
+    {
+     "id": "guardiantales/eleanor",
+     "label": "Default"
+    },
+    {
+     "id": "guardiantales/eleanor_kong",
+     "label": "Kong Art"
+    }
+   ],
+   "name": "Eleanor",
+   "root": "guardiantales/eleanor"
+  },
+  {
+   "members": [
+    {
+     "id": "guardiantales/eternal_flame",
+     "label": "Default"
+    },
+    {
+     "id": "guardiantales/eternal_flame_myth",
+     "label": "Myth"
+    }
+   ],
+   "name": "Eternal Flame",
+   "root": "guardiantales/eternal_flame"
+  },
+  {
+   "members": [
+    {
+     "id": "guardiantales/eugene",
+     "label": "Default"
+    },
+    {
+     "id": "guardiantales/eugene_kong",
+     "label": "Kong Art"
+    },
+    {
+     "id": "guardiantales/eugene_myth",
+     "label": "Myth"
+    }
+   ],
+   "name": "Eugene",
+   "root": "guardiantales/eugene"
+  },
+  {
+   "members": [
+    {
+     "id": "guardiantales/fallen_queen",
+     "label": "Default"
+    },
+    {
+     "id": "guardiantales/fallen_queen_myth",
+     "label": "Myth"
+    }
+   ],
+   "name": "Fallen Queen",
+   "root": "guardiantales/fallen_queen"
+  },
+  {
+   "members": [
+    {
+     "id": "guardiantales/festival_girl",
+     "label": "Default"
+    },
+    {
+     "id": "guardiantales/festival_girl_kong",
+     "label": "Kong Art"
+    }
+   ],
+   "name": "Festival Girl",
+   "root": "guardiantales/festival_girl"
+  },
+  {
+   "members": [
+    {
+     "id": "guardiantales/fire_bishop",
+     "label": "Default"
+    },
+    {
+     "id": "guardiantales/fire_bishop_kong",
+     "label": "Kong Art"
+    }
+   ],
+   "name": "Fire Bishop",
+   "root": "guardiantales/fire_bishop"
+  },
+  {
+   "members": [
+    {
+     "id": "guardiantales/fire_harpy",
+     "label": "Default"
+    },
+    {
+     "id": "guardiantales/fire_harpy_kong",
+     "label": "Kong Art"
+    },
+    {
+     "id": "guardiantales/fire_harpy_myth",
+     "label": "Myth"
+    }
+   ],
+   "name": "Fire Harpy",
+   "root": "guardiantales/fire_harpy"
+  },
+  {
+   "members": [
+    {
+     "id": "guardiantales/first_bishop",
+     "label": "Default"
+    },
+    {
+     "id": "guardiantales/first_bishop_myth",
+     "label": "Myth"
+    }
+   ],
+   "name": "First Bishop",
+   "root": "guardiantales/first_bishop"
+  },
+  {
+   "members": [
+    {
+     "id": "guardiantales/flower_girl",
+     "label": "Default"
+    },
+    {
+     "id": "guardiantales/flower_girl_kong",
+     "label": "Kong Art"
+    }
+   ],
+   "name": "Flower Girl",
+   "root": "guardiantales/flower_girl"
+  },
+  {
+   "members": [
+    {
+     "id": "guardiantales/fox_shikigami",
+     "label": "Default"
+    },
+    {
+     "id": "guardiantales/fox_shikigami_myth",
+     "label": "Myth"
+    }
+   ],
+   "name": "Fox Shikigami",
+   "root": "guardiantales/fox_shikigami"
+  },
+  {
+   "members": [
+    {
+     "id": "guardiantales/future_knight",
+     "label": "Default"
+    },
+    {
+     "id": "guardiantales/future_knight_kong",
+     "label": "Kong Art"
+    }
+   ],
+   "name": "Future Knight",
+   "root": "guardiantales/future_knight"
+  },
+  {
+   "members": [
+    {
+     "id": "guardiantales/future_princess",
+     "label": "Default"
+    },
+    {
+     "id": "guardiantales/future_princess_kong",
+     "label": "Kong Art"
+    }
+   ],
+   "name": "Future Princess",
+   "root": "guardiantales/future_princess"
+  },
+  {
+   "members": [
+    {
+     "id": "guardiantales/future_princess_seal_pajamas",
+     "label": "Default"
+    },
+    {
+     "id": "guardiantales/future_princess_seal_pajamas_kong",
+     "label": "Kong Art"
+    }
+   ],
+   "name": "Future Princess Seal Pajamas",
+   "root": "guardiantales/future_princess_seal_pajamas"
+  },
+  {
+   "members": [
+    {
+     "id": "guardiantales/garam",
+     "label": "Default"
+    },
+    {
+     "id": "guardiantales/garam_kong",
+     "label": "Kong Art"
+    }
+   ],
+   "name": "Garam",
+   "root": "guardiantales/garam"
+  },
+  {
+   "members": [
+    {
+     "id": "guardiantales/ghost_buster",
+     "label": "Default"
+    },
+    {
+     "id": "guardiantales/ghost_buster_kong",
+     "label": "Kong Art"
+    }
+   ],
+   "name": "Ghost Buster",
+   "root": "guardiantales/ghost_buster"
+  },
+  {
+   "members": [
+    {
+     "id": "guardiantales/gnome_doctor",
+     "label": "Default"
+    },
+    {
+     "id": "guardiantales/gnome_doctor_myth",
+     "label": "Myth"
+    }
+   ],
+   "name": "Gnome Doctor",
+   "root": "guardiantales/gnome_doctor"
+  },
+  {
+   "members": [
+    {
+     "id": "guardiantales/golem_rider",
+     "label": "Default"
+    },
+    {
+     "id": "guardiantales/golem_rider_kong",
+     "label": "Kong Art"
+    }
+   ],
+   "name": "Golem Rider",
+   "root": "guardiantales/golem_rider"
+  },
+  {
+   "members": [
+    {
+     "id": "guardiantales/half_vampire",
+     "label": "Default"
+    },
+    {
+     "id": "guardiantales/half_vampire_kong",
+     "label": "Kong Art"
+    }
+   ],
+   "name": "Half Vampire",
+   "root": "guardiantales/half_vampire"
+  },
+  {
+   "members": [
+    {
+     "id": "guardiantales/hana",
+     "label": "Default"
+    },
+    {
+     "id": "guardiantales/hana_kong",
+     "label": "Kong Art"
+    }
+   ],
+   "name": "Hana",
+   "root": "guardiantales/hana"
+  },
+  {
+   "members": [
+    {
+     "id": "guardiantales/hyper",
+     "label": "Default"
+    },
+    {
+     "id": "guardiantales/hyper_kong",
+     "label": "Kong Art"
+    }
+   ],
+   "name": "Hyper",
+   "root": "guardiantales/hyper"
+  },
+  {
+   "members": [
+    {
+     "id": "guardiantales/idol_captain",
+     "label": "Default"
+    },
+    {
+     "id": "guardiantales/idol_captain_kong",
+     "label": "Kong Art"
+    },
+    {
+     "id": "guardiantales/idol_captain_myth",
+     "label": "Myth"
+    }
+   ],
+   "name": "Idol Captain",
+   "root": "guardiantales/idol_captain"
+  },
+  {
+   "members": [
+    {
+     "id": "guardiantales/innuit",
+     "label": "Default"
+    },
+    {
+     "id": "guardiantales/innuit_kong",
+     "label": "Kong Art"
+    },
+    {
+     "id": "guardiantales/innuit_ascent",
+     "label": "Ascent"
+    }
+   ],
+   "name": "Innuit",
+   "root": "guardiantales/innuit"
+  },
+  {
+   "members": [
+    {
+     "id": "guardiantales/invader_knight",
+     "label": "Default"
+    },
+    {
+     "id": "guardiantales/invader_knight_kong",
+     "label": "Kong Art"
+    },
+    {
+     "id": "guardiantales/invader_knight_myth",
+     "label": "Myth"
+    }
+   ],
+   "name": "Invader Knight",
+   "root": "guardiantales/invader_knight"
+  },
+  {
+   "members": [
+    {
+     "id": "guardiantales/kamael",
+     "label": "Default"
+    },
+    {
+     "id": "guardiantales/kamael_kong",
+     "label": "Kong Art"
+    },
+    {
+     "id": "guardiantales/kamael_myth",
+     "label": "Myth"
+    }
+   ],
+   "name": "Kamael",
+   "root": "guardiantales/kamael"
+  },
+  {
+   "members": [
+    {
+     "id": "guardiantales/knight_both",
+     "label": "Default"
+    },
+    {
+     "id": "guardiantales/knight_both_kong",
+     "label": "Kong Art"
+    }
+   ],
+   "name": "Knight Both",
+   "root": "guardiantales/knight_both"
+  },
+  {
+   "members": [
+    {
+     "id": "guardiantales/knight_captain",
+     "label": "Default"
+    },
+    {
+     "id": "guardiantales/knight_captain_kong",
+     "label": "Kong Art"
+    }
+   ],
+   "name": "Knight Captain",
+   "root": "guardiantales/knight_captain"
+  },
+  {
+   "members": [
+    {
+     "id": "guardiantales/knight_female",
+     "label": "Default"
+    },
+    {
+     "id": "guardiantales/knight_female_kong",
+     "label": "Kong Art"
+    },
+    {
+     "id": "guardiantales/knight_female_ascent",
+     "label": "Ascent"
+    }
+   ],
+   "name": "Knight Female",
+   "root": "guardiantales/knight_female"
+  },
+  {
+   "members": [
+    {
+     "id": "guardiantales/knight_male",
+     "label": "Default"
+    },
+    {
+     "id": "guardiantales/knight_male_kong",
+     "label": "Kong Art"
+    },
+    {
+     "id": "guardiantales/knight_male_ascent",
+     "label": "Ascent"
+    }
+   ],
+   "name": "Knight Male",
+   "root": "guardiantales/knight_male"
+  },
+  {
+   "members": [
+    {
+     "id": "guardiantales/kunoichi",
+     "label": "Default"
+    },
+    {
+     "id": "guardiantales/kunoichi_kong",
+     "label": "Kong Art"
+    }
+   ],
+   "name": "Kunoichi",
+   "root": "guardiantales/kunoichi"
+  },
+  {
+   "members": [
+    {
+     "id": "guardiantales/lady_thief",
+     "label": "Default"
+    },
+    {
+     "id": "guardiantales/lady_thief_kong",
+     "label": "Kong Art"
+    },
+    {
+     "id": "guardiantales/lady_thief_myth",
+     "label": "Myth"
+    }
+   ],
+   "name": "Lady Thief",
+   "root": "guardiantales/lady_thief"
+  },
+  {
+   "members": [
+    {
+     "id": "guardiantales/leaf_fairy",
+     "label": "Default"
+    },
+    {
+     "id": "guardiantales/leaf_fairy_kong",
+     "label": "Kong Art"
+    }
+   ],
+   "name": "Leaf Fairy",
+   "root": "guardiantales/leaf_fairy"
+  },
+  {
+   "members": [
+    {
+     "id": "guardiantales/legendary_hero",
+     "label": "Default"
+    },
+    {
+     "id": "guardiantales/legendary_hero_kong",
+     "label": "Kong Art"
+    },
+    {
+     "id": "guardiantales/legendary_hero_myth",
+     "label": "Myth"
+    }
+   ],
+   "name": "Legendary Hero",
+   "root": "guardiantales/legendary_hero"
+  },
+  {
+   "members": [
+    {
+     "id": "guardiantales/librarian",
+     "label": "Default"
+    },
+    {
+     "id": "guardiantales/librarian_kong",
+     "label": "Kong Art"
+    }
+   ],
+   "name": "Librarian",
+   "root": "guardiantales/librarian"
+  },
+  {
+   "members": [
+    {
+     "id": "guardiantales/lifeguard_yuze",
+     "label": "Default"
+    },
+    {
+     "id": "guardiantales/lifeguard_yuze_kong",
+     "label": "Kong Art"
+    }
+   ],
+   "name": "Lifeguard Yuze",
+   "root": "guardiantales/lifeguard_yuze"
+  },
+  {
+   "members": [
+    {
+     "id": "guardiantales/maam",
+     "label": "Default"
+    },
+    {
+     "id": "guardiantales/maam_kong",
+     "label": "Kong Art"
+    }
+   ],
+   "name": "Maam",
+   "root": "guardiantales/maam"
+  },
+  {
+   "members": [
+    {
+     "id": "guardiantales/mad_scientist",
+     "label": "Default"
+    },
+    {
+     "id": "guardiantales/mad_scientist_kong",
+     "label": "Kong Art"
+    },
+    {
+     "id": "guardiantales/mad_scientist_ascent",
+     "label": "Ascent"
+    },
+    {
+     "id": "guardiantales/mad_scientist_myth",
+     "label": "Myth"
+    }
+   ],
+   "name": "Mad Scientist",
+   "root": "guardiantales/mad_scientist"
+  },
+  {
+   "members": [
+    {
+     "id": "guardiantales/magical_girl",
+     "label": "Default"
+    },
+    {
+     "id": "guardiantales/magical_girl_myth",
+     "label": "Myth"
+    }
+   ],
+   "name": "Magical Girl",
+   "root": "guardiantales/magical_girl"
+  },
+  {
+   "members": [
+    {
+     "id": "guardiantales/maid",
+     "label": "Default"
+    },
+    {
+     "id": "guardiantales/maid_kong",
+     "label": "Kong Art"
+    }
+   ],
+   "name": "Maid",
+   "root": "guardiantales/maid"
+  },
+  {
+   "members": [
+    {
+     "id": "guardiantales/maiden",
+     "label": "Default"
+    },
+    {
+     "id": "guardiantales/maiden_kong",
+     "label": "Kong Art"
+    }
+   ],
+   "name": "Maiden",
+   "root": "guardiantales/maiden"
+  },
+  {
+   "members": [
+    {
+     "id": "guardiantales/mecha_android",
+     "label": "Default"
+    },
+    {
+     "id": "guardiantales/mecha_android_kong",
+     "label": "Kong Art"
+    }
+   ],
+   "name": "Mecha Android",
+   "root": "guardiantales/mecha_android"
+  },
+  {
+   "members": [
+    {
+     "id": "guardiantales/mercenary",
+     "label": "Default"
+    },
+    {
+     "id": "guardiantales/mercenary_kong",
+     "label": "Kong Art"
+    },
+    {
+     "id": "guardiantales/mercenary_myth",
+     "label": "Myth"
+    }
+   ],
+   "name": "Mercenary",
+   "root": "guardiantales/mercenary"
+  },
+  {
+   "members": [
+    {
+     "id": "guardiantales/mermaid_spy",
+     "label": "Default"
+    },
+    {
+     "id": "guardiantales/mermaid_spy_myth",
+     "label": "Myth"
+    }
+   ],
+   "name": "Mermaid Spy",
+   "root": "guardiantales/mermaid_spy"
+  },
+  {
+   "members": [
+    {
+     "id": "guardiantales/ms_chrome",
+     "label": "Default"
+    },
+    {
+     "id": "guardiantales/ms_chrome_kong",
+     "label": "Kong Art"
+    }
+   ],
+   "name": "Ms Chrome",
+   "root": "guardiantales/ms_chrome"
+  },
+  {
+   "members": [
+    {
+     "id": "guardiantales/necromancer",
+     "label": "Default"
+    },
+    {
+     "id": "guardiantales/necromancer_kong",
+     "label": "Kong Art"
+    }
+   ],
+   "name": "Necromancer",
+   "root": "guardiantales/necromancer"
+  },
+  {
+   "members": [
+    {
+     "id": "guardiantales/panda_girl",
+     "label": "Default"
+    },
+    {
+     "id": "guardiantales/panda_girl_myth",
+     "label": "Myth"
+    }
+   ],
+   "name": "Panda Girl",
+   "root": "guardiantales/panda_girl"
+  },
+  {
+   "members": [
+    {
+     "id": "guardiantales/party_mad_panda",
+     "label": "Default"
+    },
+    {
+     "id": "guardiantales/party_mad_panda_kong",
+     "label": "Kong Art"
+    }
+   ],
+   "name": "Party Mad Panda",
+   "root": "guardiantales/party_mad_panda"
+  },
+  {
+   "members": [
+    {
+     "id": "guardiantales/parvati",
+     "label": "Default"
+    },
+    {
+     "id": "guardiantales/parvati_kong",
+     "label": "Kong Art"
+    }
+   ],
+   "name": "Parvati",
+   "root": "guardiantales/parvati"
+  },
+  {
+   "members": [
+    {
+     "id": "guardiantales/pet",
+     "label": "Default"
+    },
+    {
+     "id": "guardiantales/pet_kong",
+     "label": "Kong Art"
+    }
+   ],
+   "name": "Pet",
+   "root": "guardiantales/pet"
+  },
+  {
+   "members": [
+    {
+     "id": "guardiantales/pirate",
+     "label": "Default"
+    },
+    {
+     "id": "guardiantales/pirate_kong",
+     "label": "Kong Art"
+    }
+   ],
+   "name": "Pirate",
+   "root": "guardiantales/pirate"
+  },
+  {
+   "members": [
+    {
+     "id": "guardiantales/plitvice",
+     "label": "Default"
+    },
+    {
+     "id": "guardiantales/plitvice_kong",
+     "label": "Kong Art"
+    }
+   ],
+   "name": "Plitvice",
+   "root": "guardiantales/plitvice"
+  },
+  {
+   "members": [
+    {
+     "id": "guardiantales/popp",
+     "label": "Default"
+    },
+    {
+     "id": "guardiantales/popp_kong",
+     "label": "Kong Art"
+    }
+   ],
+   "name": "Popp",
+   "root": "guardiantales/popp"
+  },
+  {
+   "members": [
+    {
+     "id": "guardiantales/priestess",
+     "label": "Default"
+    },
+    {
+     "id": "guardiantales/priestess_kong",
+     "label": "Kong Art"
+    }
+   ],
+   "name": "Priestess",
+   "root": "guardiantales/priestess"
+  },
+  {
+   "members": [
+    {
+     "id": "guardiantales/redhood",
+     "label": "Default"
+    },
+    {
+     "id": "guardiantales/redhood_kong",
+     "label": "Kong Art"
+    },
+    {
+     "id": "guardiantales/redhood_ascent",
+     "label": "Ascent"
+    }
+   ],
+   "name": "Redhood",
+   "root": "guardiantales/redhood"
+  },
+  {
+   "members": [
+    {
+     "id": "guardiantales/robot_tanker",
+     "label": "Default"
+    },
+    {
+     "id": "guardiantales/robot_tanker_kong",
+     "label": "Kong Art"
+    }
+   ],
+   "name": "Robot Tanker",
+   "root": "guardiantales/robot_tanker"
+  },
+  {
+   "members": [
+    {
+     "id": "guardiantales/rudolph",
+     "label": "Default"
+    },
+    {
+     "id": "guardiantales/rudolph_kong",
+     "label": "Kong Art"
+    }
+   ],
+   "name": "Rudolph",
+   "root": "guardiantales/rudolph"
+  },
+  {
+   "members": [
+    {
+     "id": "guardiantales/saintess",
+     "label": "Default"
+    },
+    {
+     "id": "guardiantales/saintess_kong",
+     "label": "Kong Art"
+    },
+    {
+     "id": "guardiantales/saintess_myth",
+     "label": "Myth"
+    }
+   ],
+   "name": "Saintess",
+   "root": "guardiantales/saintess"
+  },
+  {
+   "members": [
+    {
+     "id": "guardiantales/sea_witch",
+     "label": "Default"
+    },
+    {
+     "id": "guardiantales/sea_witch_kong",
+     "label": "Kong Art"
+    }
+   ],
+   "name": "Sea Witch",
+   "root": "guardiantales/sea_witch"
+  },
+  {
+   "members": [
+    {
+     "id": "guardiantales/second_bishop",
+     "label": "Default"
+    },
+    {
+     "id": "guardiantales/second_bishop_myth",
+     "label": "Myth"
+    }
+   ],
+   "name": "Second Bishop",
+   "root": "guardiantales/second_bishop"
+  },
+  {
+   "members": [
+    {
+     "id": "guardiantales/sheep_girl",
+     "label": "Default"
+    },
+    {
+     "id": "guardiantales/sheep_girl_kong",
+     "label": "Kong Art"
+    }
+   ],
+   "name": "Sheep Girl",
+   "root": "guardiantales/sheep_girl"
+  },
+  {
+   "members": [
+    {
+     "id": "guardiantales/sniper",
+     "label": "Default"
+    },
+    {
+     "id": "guardiantales/sniper_kong",
+     "label": "Kong Art"
+    }
+   ],
+   "name": "Sniper",
+   "root": "guardiantales/sniper"
+  },
+  {
+   "members": [
+    {
+     "id": "guardiantales/squirrel_girl",
+     "label": "Default"
+    },
+    {
+     "id": "guardiantales/squirrel_girl_myth",
+     "label": "Myth"
+    }
+   ],
+   "name": "Squirrel Girl",
+   "root": "guardiantales/squirrel_girl"
+  },
+  {
+   "members": [
+    {
+     "id": "guardiantales/steam_knight",
+     "label": "Default"
+    },
+    {
+     "id": "guardiantales/steam_knight_kong",
+     "label": "Kong Art"
+    }
+   ],
+   "name": "Steam Knight",
+   "root": "guardiantales/steam_knight"
+  },
+  {
+   "members": [
+    {
+     "id": "guardiantales/steam_princess",
+     "label": "Default"
+    },
+    {
+     "id": "guardiantales/steam_princess_kong",
+     "label": "Kong Art"
+    }
+   ],
+   "name": "Steam Princess",
+   "root": "guardiantales/steam_princess"
+  },
+  {
+   "members": [
+    {
+     "id": "guardiantales/store_angel",
+     "label": "Default"
+    },
+    {
+     "id": "guardiantales/store_angel_kong",
+     "label": "Kong Art"
+    },
+    {
+     "id": "guardiantales/store_angel_myth",
+     "label": "Myth"
+    }
+   ],
+   "name": "Store Angel",
+   "root": "guardiantales/store_angel"
+  },
+  {
+   "members": [
+    {
+     "id": "guardiantales/succubus",
+     "label": "Default"
+    },
+    {
+     "id": "guardiantales/succubus_kong",
+     "label": "Kong Art"
+    }
+   ],
+   "name": "Succubus",
+   "root": "guardiantales/succubus"
+  },
+  {
+   "members": [
+    {
+     "id": "guardiantales/succubus_noble",
+     "label": "Default"
+    },
+    {
+     "id": "guardiantales/succubus_noble_kong",
+     "label": "Kong Art"
+    },
+    {
+     "id": "guardiantales/succubus_noble_myth",
+     "label": "Myth"
+    }
+   ],
+   "name": "Succubus Noble",
+   "root": "guardiantales/succubus_noble"
+  },
+  {
+   "members": [
+    {
+     "id": "guardiantales/summer_android",
+     "label": "Default"
+    },
+    {
+     "id": "guardiantales/summer_android_kong",
+     "label": "Kong Art"
+    },
+    {
+     "id": "guardiantales/summer_android_myth",
+     "label": "Myth"
+    }
+   ],
+   "name": "Summer Android",
+   "root": "guardiantales/summer_android"
+  },
+  {
+   "members": [
+    {
+     "id": "guardiantales/summer_loraine",
+     "label": "Default"
+    },
+    {
+     "id": "guardiantales/summer_loraine_kong",
+     "label": "Kong Art"
+    }
+   ],
+   "name": "Summer Loraine",
+   "root": "guardiantales/summer_loraine"
+  },
+  {
+   "members": [
+    {
+     "id": "guardiantales/summer_rie",
+     "label": "Default"
+    },
+    {
+     "id": "guardiantales/summer_rie_myth",
+     "label": "Myth"
+    }
+   ],
+   "name": "Summer Rie",
+   "root": "guardiantales/summer_rie"
+  },
+  {
+   "members": [
+    {
+     "id": "guardiantales/sunyeo",
+     "label": "Default"
+    },
+    {
+     "id": "guardiantales/sunyeo_myth",
+     "label": "Myth"
+    }
+   ],
+   "name": "Sunyeo",
+   "root": "guardiantales/sunyeo"
+  },
+  {
+   "members": [
+    {
+     "id": "guardiantales/surfer_sohee",
+     "label": "Default"
+    },
+    {
+     "id": "guardiantales/surfer_sohee_kong",
+     "label": "Kong Art"
+    }
+   ],
+   "name": "Surfer Sohee",
+   "root": "guardiantales/surfer_sohee"
+  },
+  {
+   "members": [
+    {
+     "id": "guardiantales/survivor",
+     "label": "Default"
+    },
+    {
+     "id": "guardiantales/survivor_kong",
+     "label": "Kong Art"
+    }
+   ],
+   "name": "Survivor",
+   "root": "guardiantales/survivor"
+  },
+  {
+   "members": [
+    {
+     "id": "guardiantales/swindler",
+     "label": "Default"
+    },
+    {
+     "id": "guardiantales/swindler_kong",
+     "label": "Kong Art"
+    }
+   ],
+   "name": "Swindler",
+   "root": "guardiantales/swindler"
+  },
+  {
+   "members": [
+    {
+     "id": "guardiantales/tanker",
+     "label": "Default"
+    },
+    {
+     "id": "guardiantales/tanker_kong",
+     "label": "Kong Art"
+    },
+    {
+     "id": "guardiantales/tanker_ascent",
+     "label": "Ascent"
+    }
+   ],
+   "name": "Tanker",
+   "root": "guardiantales/tanker"
+  },
+  {
+   "members": [
+    {
+     "id": "guardiantales/teatan_hero",
+     "label": "Default"
+    },
+    {
+     "id": "guardiantales/teatan_hero_kong",
+     "label": "Kong Art"
+    }
+   ],
+   "name": "Teatan Hero",
+   "root": "guardiantales/teatan_hero"
+  },
+  {
+   "members": [
+    {
+     "id": "guardiantales/twins_android",
+     "label": "Default"
+    },
+    {
+     "id": "guardiantales/twins_android_myth",
+     "label": "Myth"
+    }
+   ],
+   "name": "Twins Android",
+   "root": "guardiantales/twins_android"
+  },
+  {
+   "members": [
+    {
+     "id": "guardiantales/uptown_lancer_girl",
+     "label": "Default"
+    },
+    {
+     "id": "guardiantales/uptown_lancer_girl_kong",
+     "label": "Kong Art"
+    }
+   ],
+   "name": "Uptown Lancer Girl",
+   "root": "guardiantales/uptown_lancer_girl"
+  },
+  {
+   "members": [
+    {
+     "id": "guardiantales/vampire_lord",
+     "label": "Default"
+    },
+    {
+     "id": "guardiantales/vampire_lord_kong",
+     "label": "Kong Art"
+    }
+   ],
+   "name": "Vampire Lord",
+   "root": "guardiantales/vampire_lord"
+  },
+  {
+   "members": [
+    {
+     "id": "guardiantales/vampire_noble",
+     "label": "Default"
+    },
+    {
+     "id": "guardiantales/vampire_noble_kong",
+     "label": "Kong Art"
+    },
+    {
+     "id": "guardiantales/vampire_noble_ascent",
+     "label": "Ascent"
+    }
+   ],
+   "name": "Vampire Noble",
+   "root": "guardiantales/vampire_noble"
+  },
+  {
+   "members": [
+    {
+     "id": "guardiantales/viking",
+     "label": "Default"
+    },
+    {
+     "id": "guardiantales/viking_kong",
+     "label": "Kong Art"
+    }
+   ],
+   "name": "Viking",
+   "root": "guardiantales/viking"
+  },
+  {
+   "members": [
+    {
+     "id": "guardiantales/villain_android",
+     "label": "Default"
+    },
+    {
+     "id": "guardiantales/villain_android_kong",
+     "label": "Kong Art"
+    }
+   ],
+   "name": "Villain Android",
+   "root": "guardiantales/villain_android"
+  },
+  {
+   "members": [
+    {
+     "id": "guardiantales/villain_redhood",
+     "label": "Default"
+    },
+    {
+     "id": "guardiantales/villain_redhood_kong",
+     "label": "Kong Art"
+    },
+    {
+     "id": "guardiantales/villain_redhood_myth",
+     "label": "Myth"
+    }
+   ],
+   "name": "Villain Redhood",
+   "root": "guardiantales/villain_redhood"
+  },
+  {
+   "members": [
+    {
+     "id": "guardiantales/white_druid",
+     "label": "Default"
+    },
+    {
+     "id": "guardiantales/white_druid_kong",
+     "label": "Kong Art"
+    }
+   ],
+   "name": "White Druid",
+   "root": "guardiantales/white_druid"
+  },
+  {
+   "members": [
+    {
+     "id": "guardiantales/witch_coco",
+     "label": "Default"
+    },
+    {
+     "id": "guardiantales/witch_coco_kong",
+     "label": "Kong Art"
+    }
+   ],
+   "name": "Witch Coco",
+   "root": "guardiantales/witch_coco"
+  },
+  {
+   "members": [
+    {
+     "id": "guardiantales/wrestler",
+     "label": "Default"
+    },
+    {
+     "id": "guardiantales/wrestler_myth",
+     "label": "Myth"
+    }
+   ],
+   "name": "Wrestler",
+   "root": "guardiantales/wrestler"
+  },
+  {
+   "members": [
+    {
+     "id": "guardiantales/wyverns_purple",
+     "label": "Default"
+    },
+    {
+     "id": "guardiantales/wyverns_purple_myth",
+     "label": "Myth"
+    }
+   ],
+   "name": "Wyverns Purple",
+   "root": "guardiantales/wyverns_purple"
+  }
+ ]
+}

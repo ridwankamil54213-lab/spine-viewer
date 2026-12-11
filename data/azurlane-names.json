@@ -150,6 +150,30 @@
   "skinName": "Acrobatic Archery",
   "type": "spinePlus"
  },
+ "anninvwang_3": {
+  "displayName": "安妮女王复仇号 — 堕翼之诱",
+  "id": null,
+  "shipName": "安妮女王复仇号",
+  "skinName": "堕翼之诱",
+  "source": "ww-rm/azurlane_spinepainting",
+  "type": "spine"
+ },
+ "antu": {
+  "displayName": "安土 — 安土",
+  "id": null,
+  "shipName": "安土",
+  "skinName": "安土",
+  "source": "ww-rm/azurlane_spinepainting",
+  "type": "spine"
+ },
+ "antu_3": {
+  "displayName": "安土 — 午夜的瑰色电梯",
+  "id": null,
+  "shipName": "安土",
+  "skinName": "午夜的瑰色电梯",
+  "source": "ww-rm/azurlane_spinepainting",
+  "type": "spine"
+ },
  "aogusite_3": {
   "displayName": "August von Parseval — The Unhulde's Midday Respite",
   "id": "499062",
@@ -192,6 +216,14 @@
   "id": "807021",
   "shipName": "Painlevé",
   "skinName": "Team Stretching",
+  "type": "spine"
+ },
+ "banerwei_4": {
+  "displayName": "伴尔维 — 风中的纯白絮语",
+  "id": null,
+  "shipName": "伴尔维",
+  "skinName": "风中的纯白絮语",
+  "source": "ww-rm/azurlane_spinepainting",
   "type": "spine"
  },
  "bawu_2": {
@@ -243,6 +275,14 @@
   "shipName": "Bogatyr",
   "skinName": "Emotional Data Maintenance",
   "type": "spinePlus"
+ },
+ "bote": {
+  "displayName": "威廉·D·波特 — 威廉·D·波特",
+  "id": null,
+  "shipName": "威廉·D·波特",
+  "skinName": "威廉·D·波特",
+  "source": "ww-rm/azurlane_spinepainting",
+  "type": "spine"
  },
  "bote_2": {
   "displayName": "William D. Porter — The Daredevil's Maidly Service",
@@ -439,6 +479,14 @@
   "skinName": "Violet Enrapturement",
   "type": "spine"
  },
+ "gezi": {
+  "displayName": "葛兹·冯·伯利欣根 — 葛兹·冯·伯利欣根",
+  "id": null,
+  "shipName": "葛兹·冯·伯利欣根",
+  "skinName": "葛兹·冯·伯利欣根",
+  "source": "ww-rm/azurlane_spinepainting",
+  "type": "spine"
+ },
  "guandao": {
   "displayName": "Guam",
   "id": "118020",
@@ -524,6 +572,30 @@
   "skinName": "Playing Blind ♥",
   "type": "spine"
  },
+ "hu": {
+  "displayName": "虎 — 虎",
+  "id": null,
+  "shipName": "虎",
+  "skinName": "虎",
+  "source": "ww-rm/azurlane_spinepainting",
+  "type": "spine"
+ },
+ "hu_2": {
+  "displayName": "虎 — 临水的辰星",
+  "id": null,
+  "shipName": "虎",
+  "skinName": "临水的辰星",
+  "source": "ww-rm/azurlane_spinepainting",
+  "type": "spine"
+ },
+ "hu_2_asmr": {
+  "displayName": "虎 — 临水的辰星",
+  "id": null,
+  "shipName": "虎",
+  "skinName": "临水的辰星",
+  "source": "ww-rm/azurlane_spinepainting",
+  "type": "spine"
+ },
  "huajia_2": {
   "displayName": "Hwah Jah — The Festive Undead",
   "id": "506021",
@@ -571,6 +643,14 @@
   "id": "204035",
   "shipName": "Hood",
   "skinName": "Elegance Meant for One",
+  "type": "spine"
+ },
+ "i14_2": {
+  "displayName": "伊14 — 千面皆虚无",
+  "id": null,
+  "shipName": "伊14",
+  "skinName": "千面皆虚无",
+  "source": "ww-rm/azurlane_spinepainting",
   "type": "spine"
  },
  "i404": {
@@ -623,6 +703,14 @@
   "skinName": "Troubled Seas",
   "type": "spine"
  },
+ "jinluhao_4": {
+  "displayName": "金鹿号 — 微笑的白色魅影",
+  "id": null,
+  "shipName": "金鹿号",
+  "skinName": "微笑的白色魅影",
+  "source": "ww-rm/azurlane_spinepainting",
+  "type": "spine"
+ },
  "jinshi": {
   "displayName": "Gouden Leeuw",
   "id": "1199010",
@@ -643,6 +731,14 @@
   "id": "802033",
   "shipName": "Guichen",
   "skinName": "Milk&Kiss",
+  "type": "spine"
+ },
+ "jumeihuali_2": {
+  "displayName": "美莉艾拉 天使空降队/美花莉 — 献给幸运的你",
+  "id": null,
+  "shipName": "美莉艾拉 天使空降队/美花莉",
+  "skinName": "献给幸运的你",
+  "source": "ww-rm/azurlane_spinepainting",
   "type": "spine"
  },
  "kaiersheng_2": {
@@ -693,6 +789,14 @@
   "id": "705091",
   "shipName": "Kazan",
   "skinName": "The Warm Morning Sunshine",
+  "type": "spine"
+ },
+ "keliaopeitela_3": {
+  "displayName": "克利奥佩特拉 — 清凉的祝福试炼",
+  "id": null,
+  "shipName": "克利奥佩特拉",
+  "skinName": "清凉的祝福试炼",
+  "source": "ww-rm/azurlane_spinepainting",
   "type": "spine"
  },
  "kewei_5": {
@@ -767,6 +871,22 @@
   "skinName": "Summer Vacation Time",
   "type": "spine"
  },
+ "liekexingdunii": {
+  "displayName": "列克星敦II — 列克星敦II",
+  "id": null,
+  "shipName": "列克星敦II",
+  "skinName": "列克星敦II",
+  "source": "ww-rm/azurlane_spinepainting",
+  "type": "spine"
+ },
+ "lilisha_2": {
+  "displayName": "莉莉艾露 天使空降队/理理沙 — 身心皆奉",
+  "id": null,
+  "shipName": "莉莉艾露 天使空降队/理理沙",
+  "skinName": "身心皆奉",
+  "source": "ww-rm/azurlane_spinepainting",
+  "type": "spine"
+ },
  "linghangyuan3_2": {
   "displayName": "Data Set: My Countless Selves — Data Set: My Countless Selves",
   "id": "9900021",
@@ -830,6 +950,14 @@
   "skinName": "Ambitious Showcase",
   "type": "spine"
  },
+ "makesi": {
+  "displayName": "马克斯·殷麦曼 — 马克斯·殷麦曼",
+  "id": null,
+  "shipName": "马克斯·殷麦曼",
+  "skinName": "马克斯·殷麦曼",
+  "source": "ww-rm/azurlane_spinepainting",
+  "type": "spine"
+ },
  "maoxianhao_2": {
   "displayName": "Adventure — Master of the Safe House",
   "id": "9600161",
@@ -887,6 +1015,14 @@
   "shipName": "Morrison",
   "skinName": "Technology or Ninjutsu?",
   "type": "spinePlus"
+ },
+ "mosike": {
+  "displayName": "莫斯科 — 莫斯科",
+  "id": null,
+  "shipName": "莫斯科",
+  "skinName": "莫斯科",
+  "source": "ww-rm/azurlane_spinepainting",
+  "type": "spine"
  },
  "mosike_2": {
   "displayName": "Moskva — Awaiting the Next Move",
@@ -1010,6 +1146,14 @@
   "id": "11500031",
   "shipName": "Kotori Itsuka",
   "skinName": "Waterside Goddess",
+  "type": "spine"
+ },
+ "qisheng_3": {
+  "displayName": "七省 — 秽翼天使",
+  "id": null,
+  "shipName": "七省",
+  "skinName": "秽翼天使",
+  "source": "ww-rm/azurlane_spinepainting",
   "type": "spine"
  },
  "shengdiyage_g": {
@@ -1136,6 +1280,14 @@
   "skinName": "The Fox Spirit Descends On Heavenly Winds",
   "type": "spinePlus"
  },
+ "tiejiaohao_2": {
+  "displayName": "铁角号 — 迷惘的堕天使",
+  "id": null,
+  "shipName": "铁角号",
+  "skinName": "迷惘的堕天使",
+  "source": "ww-rm/azurlane_spinepainting",
+  "type": "spine"
+ },
  "tuzuo_3": {
   "displayName": "Tosa — A Glimpse of Greatness",
   "id": "305082",
@@ -1143,11 +1295,27 @@
   "skinName": "A Glimpse of Greatness",
   "type": "spine"
  },
+ "u2501": {
+  "displayName": "U-2501 — U-2501",
+  "id": null,
+  "shipName": "U-2501",
+  "skinName": "U-2501",
+  "source": "ww-rm/azurlane_spinepainting",
+  "type": "spine"
+ },
  "u96_4": {
   "displayName": "U-96 — Wolfen Dolly",
   "id": "408093",
   "shipName": "U-96",
   "skinName": "Wolfen Dolly",
+  "type": "spine"
+ },
+ "waerpalaisuo": {
+  "displayName": "瓦尔帕莱索 — 瓦尔帕莱索",
+  "id": null,
+  "shipName": "瓦尔帕莱索",
+  "skinName": "瓦尔帕莱索",
+  "source": "ww-rm/azurlane_spinepainting",
   "type": "spine"
  },
  "weida_2": {
@@ -1230,12 +1398,28 @@
   "skinName": "An Enchanting Sip",
   "type": "spine"
  },
+ "xianghe_4": {
+  "displayName": "翔鹤 — 飞雪织缘",
+  "id": null,
+  "shipName": "翔鹤",
+  "skinName": "飞雪织缘",
+  "source": "ww-rm/azurlane_spinepainting",
+  "type": "spine"
+ },
  "xili_g": {
   "displayName": "Yuudachi — Yuudachi (Retrofit)",
   "id": "301149",
   "shipName": "Yuudachi",
   "skinName": "Yuudachi (Retrofit)",
   "source": "nagami-moe",
+  "type": "spine"
+ },
+ "xinaoerliang_3": {
+  "displayName": "新奥尔良 — 深夜的亲密触诊",
+  "id": null,
+  "shipName": "新奥尔良",
+  "skinName": "深夜的亲密触诊",
+  "source": "ww-rm/azurlane_spinepainting",
   "type": "spine"
  },
  "xingdengbao": {
@@ -1259,6 +1443,14 @@
   "shipName": "Shinano",
   "skinName": "Shinano",
   "source": "nagami-moe",
+  "type": "spine"
+ },
+ "xinuopu_2": {
+  "displayName": "锡诺普 — 沉溺妄想",
+  "id": null,
+  "shipName": "锡诺普",
+  "skinName": "沉溺妄想",
+  "source": "ww-rm/azurlane_spinepainting",
   "type": "spine"
  },
  "xinzexi": {
@@ -1374,6 +1566,14 @@
   "id": "403112",
   "shipName": "Yorck",
   "skinName": "Late-Night Companion",
+  "type": "spine"
+ },
+ "yueke_ger_4": {
+  "displayName": "约克 — 幻夜绮舞",
+  "id": null,
+  "shipName": "约克",
+  "skinName": "幻夜绮舞",
+  "source": "ww-rm/azurlane_spinepainting",
   "type": "spine"
  },
  "yuekechengii": {

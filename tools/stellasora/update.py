@@ -285,6 +285,13 @@ def main():
     l2d = l2d_jobs(models, charid.keys())
     expected = len(spine) + len(l2d)
     installed = set(saved.get("installed") or [])
+    if not installed:
+        for d in (SPINE_OUT, L2D_OUT):
+            if os.path.isdir(d):
+                installed.update(
+                    n for n in os.listdir(d)
+                    if not n.startswith("_") and os.path.isdir(os.path.join(d, n))
+                )
     result = {
         "ok": True, "version": ver,
         "previous": saved.get("version") or None,

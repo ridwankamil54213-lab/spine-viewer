@@ -582,10 +582,6 @@ const GAME_ROOTS = [
 	// resolveGame cocokkan startsWith, jadi "-l2d" harus lebih dulu.
 	// Live2D Cubism 4 dideteksi server dari .moc3; Spine event 4.2.43
 	// memakai runtime spine-pixi-v7-42. Lihat tools/stellasora/.
-	// Model 3D (glTF/GLB) Stella Sora — root terpisah dari Spine/Live2D karena
-	// runtime-nya three.js, bukan pixi-spine / Cubism. `format: "model3d"`
-	// dipasang scanModels() saat melihat model.glb, bukan di sini.
-	{ match: "stellasora-3d", key: "stellasora-3d", label: "Stella Sora — 3D" },
 	{ match: "stellasora-l2d", key: "stellasora-l2d", label: "Stella Sora — Live2D" },
 	{
 		match: "stellasora",
@@ -603,6 +599,54 @@ const GAME_ROOTS = [
 		key: "zonenova",
 		label: "Zone Nova (禁域战姬)",
 		spineRuntime: "4.1",
+		pmaDefault: false,
+	},
+	// The S.I.N. Phantom (EROLABS): Spine 4.1.24 dari CDN resmi (arsitektur
+	// identik Zone Nova: config future-step.net -> katalog XOR -> master-data
+	// AES -> .ab UtS/UnityFS). Tekstur straight-alpha.
+	{
+		match: "sinphantom",
+		key: "sinphantom",
+		label: "The S.I.N. Phantom",
+		spineRuntime: "4.1",
+		pmaDefault: false,
+	},
+	// Megaha:Re (Nutaku WebGL): Spine 4.2.43 straight-alpha (_StraightAlphaInput: 1.0)
+	// dari CDN resmi Addressables (decoy prefix sebelum header UnityFS).
+	{
+		match: "megahare",
+		key: "megahare",
+		label: "Megaha:Re",
+		spineRuntime: "4.2",
+		pmaDefault: false,
+	},
+	// Guardian Tales (Kong Studios / Kakao Games): ilustrasi hero Spine 3.8.87
+	// (illusts/* + ondemand/illusts/*_kong) dari CDN publik iOS ASTC.
+	// Tekstur premultiplied alpha (pmaDefault: true).
+	{
+		match: "guardiantales",
+		key: "guardiantales",
+		label: "Guardian Tales",
+		spineRuntime: "3.8",
+		pmaDefault: true,
+	},
+	// M:Brace (Nutaku WebGL / Qookia / Aeons Studio): Spine 4.1.19 PMA
+	// dari katalog publik tp-en-prod.tpmm.cc + CDN CloudFront (ZipCrypto + EEAB).
+	{
+		match: "mbrace",
+		key: "mbrace",
+		label: "M:Brace",
+		spineRuntime: "4.1",
+		pmaDefault: true,
+	},
+	// Mobile Legends: Adventure (Moonton, com.moonton.mobilehero): Spine 3.6.53
+	// dari CDN publik iOS ETC2 (akmcdn.mbheroes.com/ios_res_version/<ver>/),
+	// dikonversi ke Spine 3.8.99 binary dengan spine-converter. Tekstur straight-alpha.
+	{
+		match: "mla",
+		key: "mla",
+		label: "Mobile Legends: Adventure",
+		spineRuntime: "3.8",
 		pmaDefault: false,
 	},
 	// Make Drama (MAD) — standing / affection / desire / pleasure rigs from the
@@ -1137,42 +1181,39 @@ const GAME_ROOTS = [
 		spineRuntime: "4.2",
 		pmaDefault: true,
 	},
-	// DotAbyss (jp.co.fanzagames.dotabyss_x_a). Unity IL2CPP + Addressables,
-	// but the bundles are NOT under files/aa/ like most Addressables titles —
-	// they are UnityWebRequest cache entries:
-	//   /sdcard/Android/data/<pkg>/files/UnityCache/Shared/<hash>/<hash>/__data
-	// 668 of those (~187 MB). Filenames carry no extension, so find them by
-	// their UnityFS magic.
-	//
-	// Extracted with the upstream tool at
-	//   github.com/tengwan7/DataTable -> DotAbyss/{UnityCatalogReader,ExtractSpine}.py
-	// UnityCatalogReader turns the binary catalog into assets.json (71k keys),
-	// which ExtractSpine uses to name output folders.
-	//
-	// Spine 4.1.23 — the LAST format @pixi-spine supports, so no extra runtime
-	// is needed here (unlike Stellar Affinity's 4.2).
-	//
-	// pmaDefault: true — all 66 atlases declare `pma:true`.
-	//
-	// Quirk: some skeletons keep their .skel in a different bundle from their
-	// .atlas, so a single pass leaves folders half-empty. 11 models still have
-	// no texture at all (the game never downloaded those units), and are
-	// skipped rather than imported broken.
 	{
-		match: "dotabyss",
-		key: "dotabyss",
-		label: "DotAbyss",
-		spineRuntime: "4.1",
-		pmaDefault: true,
+		match: "goddessparadise",
+		key: "goddessparadise",
+		label: "Goddess Paradise",
+		pmaDefault: false,
 	},
-	// DotAbyss Live2D Cubism models, extracted from the game's Addressables
-	// bundles (see /root/dotabyss/LIVE2D-FINDINGS.md). Cubism 4 models are
-	// rendered by pixi-live2d-display, not pixi-spine, so `format: "live2d"`
-	// is set by the scanner and the viewer routes them separately.
 	{
 		match: "dotabyss-l2d",
 		key: "dotabyss-l2d",
-		label: "DotAbyss Live2D",
+		label: "DotAbyss X — Live2D",
+	},
+	{
+		match: "siprj-l2d",
+		key: "siprj-l2d",
+		label: "STELLAR IDOL PROJECT X — Live2D",
+	},
+	{
+		match: "siprj",
+		key: "siprj",
+		label: "STELLAR IDOL PROJECT X — Spine",
+		spineRuntime: "4.2",
+		pmaDefault: true,
+	},
+	{
+		match: "soultide-l2d",
+		key: "soultide-l2d",
+		label: "堕夜魔偶 — Live2D",
+	},
+	{
+		match: "soultide",
+		key: "soultide",
+		label: "堕夜魔偶 — Spine",
+		pmaDefault: false,
 	},
 	// Craving Quest / Lusty Odyssey (ERO LABS). Pak share dari Live2DHub
 	// (topik 4791, "【绅士冒险】spine文件分享"): per karakter satu folder
@@ -4305,9 +4346,14 @@ function attachCharacters(models) {
 	for (const cfg of [
 		{ game: "arknights", names: "arknights-names.json", family: "arknights-family.json" },
 		{ game: "zonenova", names: "zonenova-names.json", family: "zonenova-family.json" },
+		{ game: "sinphantom", names: "sinphantom-names.json", family: "sinphantom-family.json" },
+		{ game: "megahare", names: "megahare-names.json", family: "megahare-family.json" },
+		{ game: "guardiantales", names: "guardiantales-names.json", family: "guardiantales-family.json" },
+		{ game: "mbrace", names: "mbrace-names.json", family: "mbrace-family.json" },
+		{ game: "mla", names: "mla-names.json", family: "mla-family.json" },
+		{ game: "starlust", names: "starlust-names.json", family: "starlust-family.json" },
 		{ game: "stellasora", names: "stellasora-names.json", family: "stellasora-family.json" },
 		{ game: "stellasora-l2d", names: "stellasora-l2d-names.json", family: "stellasora-l2d-family.json" },
-		{ game: "stellasora-3d", names: "stellasora-3d-names.json", family: "stellasora-3d-family.json" },
 		{ game: "gfl-live2d", names: "gfl-live2d-names.json", family: "gfl-live2d-family.json" },
 		{ game: "destinychild", names: "destinychild-names.json", family: "destinychild-family.json" },
 		{ game: "morningmist", names: "morningmist-names.json", family: "morningmist-family.json" },
@@ -4759,16 +4805,39 @@ const UPDATERS = {
 		py: "/srv/venv-spine/bin/python",
 		rescan: true,
 	},
-	// Model 3D Stella Sora (glTF/GLB dari StellaSoraWiki/StellaSoraModels).
-	// Satu updater menulis assets/stellasora-3d/ + nama/family + thumbnail.
-	"stellasora-3d": {
-		script: path.join(ROOT, "tools", "model3d", "update.py"),
-		py: "/srv/venv-spine/bin/python",
-		rescan: true,
-	},
 	// Zone Nova: config server -> katalog XOR -> master-data AES -> 188 .ab.
 	zonenova: {
 		script: path.join(ROOT, "tools", "zonenova", "update.py"),
+		py: "/srv/venv-spine/bin/python",
+		rescan: true,
+	},
+	// The S.I.N. Phantom: config projectsin -> katalog XOR -> master-data AES -> .ab.
+	sinphantom: {
+		script: path.join(ROOT, "tools", "sinphantom", "update.py"),
+		py: "/srv/venv-spine/bin/python",
+		rescan: true,
+	},
+	// Megaha:Re (Nutaku): settings.json -> catalog_1.25.0.bin -> CalcHashName SHA-256 -> UnityFS.
+	megahare: {
+		script: path.join(ROOT, "tools", "megahare", "update.py"),
+		py: "/srv/venv-spine/bin/python",
+		rescan: true,
+	},
+	// Guardian Tales: CDN publik iOS ASTC (AssetBundleManifest -> illusts/* + ondemand/illusts/*).
+	guardiantales: {
+		script: path.join(ROOT, "tools", "guardiantales", "update.py"),
+		py: "/srv/venv-spine/bin/python",
+		rescan: true,
+	},
+	// M:Brace: katalog publik tp-en-prod.tpmm.cc -> ZipCrypto ("test") + EEAB -> UnityFS.
+	mbrace: {
+		script: path.join(ROOT, "tools", "mbrace", "update.py"),
+		py: "/srv/venv-spine/bin/python",
+		rescan: true,
+	},
+	// Mobile Legends: Adventure: CDN publik akmcdn.mbheroes.com (ios_res_version -> Antm -> ETC2 -> Spine 3.8.99).
+	mla: {
+		script: path.join(ROOT, "tools", "mla", "update.py"),
 		py: "/srv/venv-spine/bin/python",
 		rescan: true,
 	},
@@ -4820,6 +4889,41 @@ const UPDATERS = {
 	},
 	starlust: {
 		script: path.join(ROOT, "tools", "starlust", "update.py"),
+		py: "/srv/venv-spine/bin/python",
+		rescan: true,
+	},
+	stellaraffinity: {
+		script: path.join(ROOT, "tools", "stellaraffinity", "update.py"),
+		py: "/srv/venv-spine/bin/python",
+		rescan: true,
+	},
+	goddessparadise: {
+		script: path.join(ROOT, "tools", "goddessparadise", "update.py"),
+		py: "/srv/venv-spine/bin/python",
+		rescan: true,
+	},
+	deposegirls: {
+		script: path.join(ROOT, "tools", "deposegirls", "update.py"),
+		py: "/srv/venv-spine/bin/python",
+		rescan: true,
+	},
+	echocalypse: {
+		script: path.join(ROOT, "tools", "echocalypse", "update.py"),
+		py: "/srv/venv-spine/bin/python",
+		rescan: true,
+	},
+	"dotabyss-l2d": {
+		script: path.join(ROOT, "tools", "dotabyss-l2d", "update.py"),
+		py: "/srv/venv-spine/bin/python",
+		rescan: true,
+	},
+	siprj: {
+		script: path.join(ROOT, "tools", "siprj", "update.py"),
+		py: "/srv/venv-spine/bin/python",
+		rescan: true,
+	},
+	soultide: {
+		script: path.join(ROOT, "tools", "soultide", "update.py"),
 		py: "/srv/venv-spine/bin/python",
 		rescan: true,
 	},
@@ -5226,16 +5330,20 @@ function healthRow(game, result, prev) {
 	// mengirim `ok` sama sekali, dan jumlah model bisa bernama have /
 	// models_have / installed. Yang menandakan kegagalan itu field `error`
 	// dari runUpdater (timeout / JSON rusak) ATAU ok:false eksplisit.
-	const error = r.error || r.message ||
-		(r.ok === false ? (r.reason || "Pembaru melaporkan ok:false.") : null);
+	// Catatan: beberapa updater (gfl-live2d, morningmist) mengirim `message`
+	// informatif bersama `ok: true` — itu bukan error.
+	const error = r.error ||
+		(r.ok === false ? (r.message || r.reason || "Pembaru melaporkan ok:false.") : null);
+	const fallbackVer = r.head ? String(r.head).slice(0, 12)
+		: r.assetHead ? String(r.assetHead).slice(0, 12) : null;
 	return {
 		game,
 		label: healthLabel(game),
 		ok: r.ok !== false && !error,
 		error: error || null,
-		version: r.version ?? null,
+		version: r.version ?? fallbackVer,
 		previous: r.previous ?? null,
-		changed: !!r.changed,
+		changed: !!(r.changed || r.hasUpdate),
 		expected: r.expected ?? r.models_total ?? r.total ?? null,
 		have: r.have ?? r.models_have ?? r.installed ?? null,
 		new: Number.isFinite(r.new) ? r.new : null,

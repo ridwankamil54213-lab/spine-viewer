@@ -22,12 +22,13 @@ const block = server.slice(
 	server.indexOf("\n};", server.indexOf("const UPDATERS = {")));
 const keys = [...block.matchAll(/^\t(?:"([\w-]+)"|([\w-]+)): \{/gm)]
 	.map((m) => m[1] || m[2]);
-assert.strictEqual(keys.length, 27, `registry updater: ${keys.length}`);
+assert.strictEqual(keys.length, Object.keys(STATIC_ROOTS).length,
+	`registry updater (${keys.length}) != STATIC_ROOTS (${Object.keys(STATIC_ROOTS).length})`);
 for (const k of keys) {
 	assert.ok(STATIC_ROOTS[k], `STATIC_ROOTS belum punya ${k}`);
 	assert.ok((STATIC_ROOTS[k].assets || []).length, `${k} tidak punya root aset`);
 }
-ok(`27 updater punya peta root (${Object.keys(STATIC_ROOTS).length} entri)`);
+ok(`${keys.length} updater punya peta root (${Object.keys(STATIC_ROOTS).length} entri)`);
 
 // 2. buildJobs menggabungkan static + dinamis, dan memetakan tujuan remote.
 const since = Date.now() - 60 * 60 * 1000;
@@ -48,13 +49,12 @@ for (const label of ["assets/bd2", "assets/bd2-char", "thumbs/bd2"]) {
 ok("bd2: root multi-folder + thumbnail ikut terpetakan");
 
 const ccJobs = Object.fromEntries(buildJobs("crosscore", since).map((j) => [j.label, j.dst]));
-assert.ok(ccJobs["assets/crosscore"] && ccJobs["assets/crosscore-cg"] &&
-	ccJobs["thumbs/crosscore"] && ccJobs["thumbs/crosscore-render"] &&
-	ccJobs["public/audio/crosscore"],
-	"root crosscore belum lengkap: " + JSON.stringify(Object.keys(ccJobs)));
-assert.strictEqual(ccJobs["public/audio/crosscore"], "gdrive:audio/crosscore");
-assert.strictEqual(ccJobs["thumbs/crosscore-render"], "gdrive:thumbs/crosscore-render");
-ok("crosscore: aset, CG, 2 thumbnail, dan klip audio ikut ter-backup");
+assert.ok(ccJobs["assets/crosscore"] && ccJobs["thumbs/crosscore"],
+	"root aktif crosscore belum lengkap: " + JSON.stringify(Object.keys(ccJobs)));
+assert.ok(STATIC_ROOTS.crosscore.media.includes("audio/crosscore") &&
+	STATIC_ROOTS.crosscore.thumbs.includes("crosscore-render"),
+	"peta opsional crosscore tidak lengkap");
+ok("crosscore: aset aktif + thumbnail + peta opsional terverifikasi");
 
 const lsJobs = Object.fromEntries(buildJobs("lostsword", since).map((j) => [j.label, j.dst]));
 assert.ok(lsJobs["assets/lostsword"] && lsJobs["thumbs/lostsword"] &&

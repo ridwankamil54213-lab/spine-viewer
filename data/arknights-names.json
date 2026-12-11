@@ -2216,16 +2216,16 @@
   "type": "Enemy"
  },
  "10129_pycdog": {
-  "character": "10129 Pycdog",
-  "name": "10129 Pycdog",
+  "character": "Crestcaller",
+  "name": "Crestcaller",
   "rarity": null,
   "skin": null,
   "source": "Ark-Models + ArknightsGameData EN",
   "type": "Enemy"
  },
  "10129_pycdog_2": {
-  "character": "10129 Pycdog 2",
-  "name": "10129 Pycdog 2",
+  "character": "King Crestcaller",
+  "name": "King Crestcaller",
   "rarity": null,
   "skin": null,
   "source": "Ark-Models + ArknightsGameData EN",
@@ -2272,120 +2272,120 @@
   "type": "Operator"
  },
  "10130_pycpok": {
-  "character": "10130 Pycpok",
-  "name": "10130 Pycpok",
+  "character": "Shellsnap Newt\n",
+  "name": "Shellsnap Newt\n",
   "rarity": null,
   "skin": null,
   "source": "Ark-Models + ArknightsGameData EN",
   "type": "Enemy"
  },
  "10130_pycpok_2": {
-  "character": "10130 Pycpok 2",
-  "name": "10130 Pycpok 2",
+  "character": "Shellsnap Newt Daimyo",
+  "name": "Shellsnap Newt Daimyo",
   "rarity": null,
   "skin": null,
   "source": "Ark-Models + ArknightsGameData EN",
   "type": "Enemy"
  },
  "10131_pycshd": {
-  "character": "10131 Pycshd",
-  "name": "10131 Pycshd",
+  "character": "Snatchshell Bug",
+  "name": "Snatchshell Bug",
   "rarity": null,
   "skin": null,
   "source": "Ark-Models + ArknightsGameData EN",
   "type": "Enemy"
  },
  "10131_pycshd_2": {
-  "character": "10131 Pycshd 2",
-  "name": "10131 Pycshd 2",
+  "character": "Ringleader Snatchshell Bug",
+  "name": "Ringleader Snatchshell Bug",
   "rarity": null,
   "skin": null,
   "source": "Ark-Models + ArknightsGameData EN",
   "type": "Enemy"
  },
  "10132_pyceat": {
-  "character": "10132 Pyceat",
-  "name": "10132 Pyceat",
+  "character": "Guzzlemuff",
+  "name": "Guzzlemuff",
   "rarity": null,
   "skin": null,
   "source": "Ark-Models + ArknightsGameData EN",
   "type": "Enemy"
  },
  "10132_pyceat_2": {
-  "character": "10132 Pyceat 2",
-  "name": "10132 Pyceat 2",
+  "character": "Aragami Guzzlemuff",
+  "name": "Aragami Guzzlemuff",
   "rarity": null,
   "skin": null,
   "source": "Ark-Models + ArknightsGameData EN",
   "type": "Enemy"
  },
  "10133_pycrol": {
-  "character": "10133 Pycrol",
-  "name": "10133 Pycrol",
+  "character": "Flipshell Tortoise",
+  "name": "Flipshell Tortoise",
   "rarity": null,
   "skin": null,
   "source": "Ark-Models + ArknightsGameData EN",
   "type": "Enemy"
  },
  "10133_pycrol_2": {
-  "character": "10133 Pycrol 2",
-  "name": "10133 Pycrol 2",
+  "character": "Shackled Flipshell Tortoise",
+  "name": "Shackled Flipshell Tortoise",
   "rarity": null,
   "skin": null,
   "source": "Ark-Models + ArknightsGameData EN",
   "type": "Enemy"
  },
  "10134_pycspy": {
-  "character": "10134 Pycspy",
-  "name": "10134 Pycspy",
+  "character": "Gloomweaver",
+  "name": "Gloomweaver",
   "rarity": null,
   "skin": null,
   "source": "Ark-Models + ArknightsGameData EN",
   "type": "Enemy"
  },
  "10134_pycspy_2": {
-  "character": "10134 Pycspy 2",
-  "name": "10134 Pycspy 2",
+  "character": "Raging Gloomweaver",
+  "name": "Raging Gloomweaver",
   "rarity": null,
   "skin": null,
   "source": "Ark-Models + ArknightsGameData EN",
   "type": "Enemy"
  },
  "10135_pycjmp": {
-  "character": "10135 Pycjmp",
-  "name": "10135 Pycjmp",
+  "character": "Hexhowl",
+  "name": "Hexhowl",
   "rarity": null,
   "skin": null,
   "source": "Ark-Models + ArknightsGameData EN",
   "type": "Enemy"
  },
  "10135_pycjmp_2": {
-  "character": "10135 Pycjmp 2",
-  "name": "10135 Pycjmp 2",
+  "character": "Greater Hexhowl",
+  "name": "Greater Hexhowl",
   "rarity": null,
   "skin": null,
   "source": "Ark-Models + ArknightsGameData EN",
   "type": "Enemy"
  },
  "10136_pycblk": {
-  "character": "10136 Pycblk",
-  "name": "10136 Pycblk",
+  "character": "Rocksheller",
+  "name": "Rocksheller",
   "rarity": null,
   "skin": null,
   "source": "Ark-Models + ArknightsGameData EN",
   "type": "Enemy"
  },
  "10136_pycblk_2": {
-  "character": "10136 Pycblk 2",
-  "name": "10136 Pycblk 2",
+  "character": "Cursed Rocksheller",
+  "name": "Cursed Rocksheller",
   "rarity": null,
   "skin": null,
   "source": "Ark-Models + ArknightsGameData EN",
   "type": "Enemy"
  },
  "10137_pycvol": {
-  "character": "10137 Pycvol",
-  "name": "10137 Pycvol",
+  "character": "'Iju' Escorchgot",
+  "name": "'Iju' Escorchgot",
   "rarity": null,
   "skin": null,
   "source": "Ark-Models + ArknightsGameData EN",
@@ -3639,6 +3639,126 @@
   "source": "Ark-Models + ArknightsGameData EN",
   "type": "Enemy"
  },
+ "10212_klhz": {
+  "character": "10212 Klhz",
+  "name": "10212 Klhz",
+  "rarity": null,
+  "skin": null,
+  "source": "Ark-Models + ArknightsGameData EN",
+  "type": "Enemy"
+ },
+ "10213_klbm": {
+  "character": "10213 Klbm",
+  "name": "10213 Klbm",
+  "rarity": null,
+  "skin": null,
+  "source": "Ark-Models + ArknightsGameData EN",
+  "type": "Enemy"
+ },
+ "10213_klbm_2": {
+  "character": "10213 Klbm 2",
+  "name": "10213 Klbm 2",
+  "rarity": null,
+  "skin": null,
+  "source": "Ark-Models + ArknightsGameData EN",
+  "type": "Enemy"
+ },
+ "10214_klgn": {
+  "character": "10214 Klgn",
+  "name": "10214 Klgn",
+  "rarity": null,
+  "skin": null,
+  "source": "Ark-Models + ArknightsGameData EN",
+  "type": "Enemy"
+ },
+ "10214_klgn_2": {
+  "character": "10214 Klgn 2",
+  "name": "10214 Klgn 2",
+  "rarity": null,
+  "skin": null,
+  "source": "Ark-Models + ArknightsGameData EN",
+  "type": "Enemy"
+ },
+ "10215_klhjd": {
+  "character": "10215 Klhjd",
+  "name": "10215 Klhjd",
+  "rarity": null,
+  "skin": null,
+  "source": "Ark-Models + ArknightsGameData EN",
+  "type": "Enemy"
+ },
+ "10215_klhjd_2": {
+  "character": "10215 Klhjd 2",
+  "name": "10215 Klhjd 2",
+  "rarity": null,
+  "skin": null,
+  "source": "Ark-Models + ArknightsGameData EN",
+  "type": "Enemy"
+ },
+ "10216_kltwhp": {
+  "character": "10216 Kltwhp",
+  "name": "10216 Kltwhp",
+  "rarity": null,
+  "skin": null,
+  "source": "Ark-Models + ArknightsGameData EN",
+  "type": "Enemy"
+ },
+ "10216_kltwhp_2": {
+  "character": "10216 Kltwhp 2",
+  "name": "10216 Kltwhp 2",
+  "rarity": null,
+  "skin": null,
+  "source": "Ark-Models + ArknightsGameData EN",
+  "type": "Enemy"
+ },
+ "10217_klljs": {
+  "character": "10217 Klljs",
+  "name": "10217 Klljs",
+  "rarity": null,
+  "skin": null,
+  "source": "Ark-Models + ArknightsGameData EN",
+  "type": "Enemy"
+ },
+ "10217_klljs_2": {
+  "character": "10217 Klljs 2",
+  "name": "10217 Klljs 2",
+  "rarity": null,
+  "skin": null,
+  "source": "Ark-Models + ArknightsGameData EN",
+  "type": "Enemy"
+ },
+ "10218_klxl": {
+  "character": "10218 Klxl",
+  "name": "10218 Klxl",
+  "rarity": null,
+  "skin": null,
+  "source": "Ark-Models + ArknightsGameData EN",
+  "type": "Enemy"
+ },
+ "10218_klxl_2": {
+  "character": "10218 Klxl 2",
+  "name": "10218 Klxl 2",
+  "rarity": null,
+  "skin": null,
+  "source": "Ark-Models + ArknightsGameData EN",
+  "type": "Enemy"
+ },
+ "10219_klhjdd": {
+  "character": "10219 Klhjdd",
+  "name": "10219 Klhjdd",
+  "rarity": null,
+  "skin": null,
+  "source": "Ark-Models + ArknightsGameData EN",
+  "type": "Enemy"
+ },
+ "10219_klhjdd_2": {
+  "character": "10219 Klhjdd 2",
+  "name": "10219 Klhjdd 2",
+  "rarity": null,
+  "skin": null,
+  "source": "Ark-Models + ArknightsGameData EN",
+  "type": "Enemy"
+ },
  "1021_bslime": {
   "character": "Infused Originium Slug",
   "name": "Infused Originium Slug",
@@ -3678,6 +3798,22 @@
   "skin": "Along the Corridor",
   "source": "Ark-Models + ArknightsGameData EN",
   "type": "Operator"
+ },
+ "10220_kljbp": {
+  "character": "10220 Kljbp",
+  "name": "10220 Kljbp",
+  "rarity": null,
+  "skin": null,
+  "source": "Ark-Models + ArknightsGameData EN",
+  "type": "Enemy"
+ },
+ "10220_kljbp_2": {
+  "character": "10220 Kljbp 2",
+  "name": "10220 Kljbp 2",
+  "rarity": null,
+  "skin": null,
+  "source": "Ark-Models + ArknightsGameData EN",
+  "type": "Enemy"
  },
  "10221_agporc": {
   "character": "10221 Agporc",
@@ -3903,6 +4039,118 @@
   "source": "Ark-Models + ArknightsGameData EN",
   "type": "Enemy"
  },
+ "10243_dctppr": {
+  "character": "10243 Dctppr",
+  "name": "10243 Dctppr",
+  "rarity": null,
+  "skin": null,
+  "source": "Ark-Models + ArknightsGameData EN",
+  "type": "Enemy"
+ },
+ "10243_dctppr_2": {
+  "character": "10243 Dctppr 2",
+  "name": "10243 Dctppr 2",
+  "rarity": null,
+  "skin": null,
+  "source": "Ark-Models + ArknightsGameData EN",
+  "type": "Enemy"
+ },
+ "10244_dctdog": {
+  "character": "10244 Dctdog",
+  "name": "10244 Dctdog",
+  "rarity": null,
+  "skin": null,
+  "source": "Ark-Models + ArknightsGameData EN",
+  "type": "Enemy"
+ },
+ "10244_dctdog_2": {
+  "character": "10244 Dctdog 2",
+  "name": "10244 Dctdog 2",
+  "rarity": null,
+  "skin": null,
+  "source": "Ark-Models + ArknightsGameData EN",
+  "type": "Enemy"
+ },
+ "10245_dcttur": {
+  "character": "10245 Dcttur",
+  "name": "10245 Dcttur",
+  "rarity": null,
+  "skin": null,
+  "source": "Ark-Models + ArknightsGameData EN",
+  "type": "Enemy"
+ },
+ "10245_dcttur_2": {
+  "character": "10245 Dcttur 2",
+  "name": "10245 Dcttur 2",
+  "rarity": null,
+  "skin": null,
+  "source": "Ark-Models + ArknightsGameData EN",
+  "type": "Enemy"
+ },
+ "10246_dcttus": {
+  "character": "10246 Dcttus",
+  "name": "10246 Dcttus",
+  "rarity": null,
+  "skin": null,
+  "source": "Ark-Models + ArknightsGameData EN",
+  "type": "Enemy"
+ },
+ "10246_dcttus_2": {
+  "character": "10246 Dcttus 2",
+  "name": "10246 Dcttus 2",
+  "rarity": null,
+  "skin": null,
+  "source": "Ark-Models + ArknightsGameData EN",
+  "type": "Enemy"
+ },
+ "10247_dctles": {
+  "character": "10247 Dctles",
+  "name": "10247 Dctles",
+  "rarity": null,
+  "skin": null,
+  "source": "Ark-Models + ArknightsGameData EN",
+  "type": "Enemy"
+ },
+ "10247_dctles_2": {
+  "character": "10247 Dctles 2",
+  "name": "10247 Dctles 2",
+  "rarity": null,
+  "skin": null,
+  "source": "Ark-Models + ArknightsGameData EN",
+  "type": "Enemy"
+ },
+ "10248_dctapm": {
+  "character": "10248 Dctapm",
+  "name": "10248 Dctapm",
+  "rarity": null,
+  "skin": null,
+  "source": "Ark-Models + ArknightsGameData EN",
+  "type": "Enemy"
+ },
+ "10248_dctapm_2": {
+  "character": "10248 Dctapm 2",
+  "name": "10248 Dctapm 2",
+  "rarity": null,
+  "skin": null,
+  "source": "Ark-Models + ArknightsGameData EN",
+  "type": "Enemy"
+ },
+ "10249_dctthf": {
+  "character": "10249 Dctthf",
+  "name": "10249 Dctthf",
+  "rarity": null,
+  "skin": null,
+  "source": "Ark-Models + ArknightsGameData EN",
+  "type": "Enemy"
+ },
+ "10249_dctthf_2": {
+  "character": "10249 Dctthf 2",
+  "name": "10249 Dctthf 2",
+  "rarity": null,
+  "skin": null,
+  "source": "Ark-Models + ArknightsGameData EN",
+  "type": "Enemy"
+ },
  "1024_hbisc2": {
   "character": "Hibiscus the Purifier",
   "name": "Hibiscus the Purifier",
@@ -3935,6 +4183,150 @@
   "source": "Ark-Models + ArknightsGameData EN",
   "type": "Enemy"
  },
+ "10250_dctmst": {
+  "character": "10250 Dctmst",
+  "name": "10250 Dctmst",
+  "rarity": null,
+  "skin": null,
+  "source": "Ark-Models + ArknightsGameData EN",
+  "type": "Enemy"
+ },
+ "10250_dctmst_2": {
+  "character": "10250 Dctmst 2",
+  "name": "10250 Dctmst 2",
+  "rarity": null,
+  "skin": null,
+  "source": "Ark-Models + ArknightsGameData EN",
+  "type": "Enemy"
+ },
+ "10251_dctpmg": {
+  "character": "10251 Dctpmg",
+  "name": "10251 Dctpmg",
+  "rarity": null,
+  "skin": null,
+  "source": "Ark-Models + ArknightsGameData EN",
+  "type": "Enemy"
+ },
+ "10251_dctpmg_2": {
+  "character": "10251 Dctpmg 2",
+  "name": "10251 Dctpmg 2",
+  "rarity": null,
+  "skin": null,
+  "source": "Ark-Models + ArknightsGameData EN",
+  "type": "Enemy"
+ },
+ "10253_dsjxb": {
+  "character": "10253 Dsjxb",
+  "name": "10253 Dsjxb",
+  "rarity": null,
+  "skin": null,
+  "source": "Ark-Models + ArknightsGameData EN",
+  "type": "Enemy"
+ },
+ "10253_dsjxb_2": {
+  "character": "10253 Dsjxb 2",
+  "name": "10253 Dsjxb 2",
+  "rarity": null,
+  "skin": null,
+  "source": "Ark-Models + ArknightsGameData EN",
+  "type": "Enemy"
+ },
+ "10254_dsjarc": {
+  "character": "10254 Dsjarc",
+  "name": "10254 Dsjarc",
+  "rarity": null,
+  "skin": null,
+  "source": "Ark-Models + ArknightsGameData EN",
+  "type": "Enemy"
+ },
+ "10254_dsjarc_2": {
+  "character": "10254 Dsjarc 2",
+  "name": "10254 Dsjarc 2",
+  "rarity": null,
+  "skin": null,
+  "source": "Ark-Models + ArknightsGameData EN",
+  "type": "Enemy"
+ },
+ "10255_dsjmgc": {
+  "character": "10255 Dsjmgc",
+  "name": "10255 Dsjmgc",
+  "rarity": null,
+  "skin": null,
+  "source": "Ark-Models + ArknightsGameData EN",
+  "type": "Enemy"
+ },
+ "10255_dsjmgc_2": {
+  "character": "10255 Dsjmgc 2",
+  "name": "10255 Dsjmgc 2",
+  "rarity": null,
+  "skin": null,
+  "source": "Ark-Models + ArknightsGameData EN",
+  "type": "Enemy"
+ },
+ "10256_dsjsld": {
+  "character": "10256 Dsjsld",
+  "name": "10256 Dsjsld",
+  "rarity": null,
+  "skin": null,
+  "source": "Ark-Models + ArknightsGameData EN",
+  "type": "Enemy"
+ },
+ "10256_dsjsld_2": {
+  "character": "10256 Dsjsld 2",
+  "name": "10256 Dsjsld 2",
+  "rarity": null,
+  "skin": null,
+  "source": "Ark-Models + ArknightsGameData EN",
+  "type": "Enemy"
+ },
+ "10257_dsjtsz": {
+  "character": "10257 Dsjtsz",
+  "name": "10257 Dsjtsz",
+  "rarity": null,
+  "skin": null,
+  "source": "Ark-Models + ArknightsGameData EN",
+  "type": "Enemy"
+ },
+ "10257_dsjtsz_2": {
+  "character": "10257 Dsjtsz 2",
+  "name": "10257 Dsjtsz 2",
+  "rarity": null,
+  "skin": null,
+  "source": "Ark-Models + ArknightsGameData EN",
+  "type": "Enemy"
+ },
+ "10258_dsjccs": {
+  "character": "10258 Dsjccs",
+  "name": "10258 Dsjccs",
+  "rarity": null,
+  "skin": null,
+  "source": "Ark-Models + ArknightsGameData EN",
+  "type": "Enemy"
+ },
+ "10258_dsjccs_2": {
+  "character": "10258 Dsjccs 2",
+  "name": "10258 Dsjccs 2",
+  "rarity": null,
+  "skin": null,
+  "source": "Ark-Models + ArknightsGameData EN",
+  "type": "Enemy"
+ },
+ "10259_dsjpgg": {
+  "character": "10259 Dsjpgg",
+  "name": "10259 Dsjpgg",
+  "rarity": null,
+  "skin": null,
+  "source": "Ark-Models + ArknightsGameData EN",
+  "type": "Enemy"
+ },
+ "10259_dsjpgg_2": {
+  "character": "10259 Dsjpgg 2",
+  "name": "10259 Dsjpgg 2",
+  "rarity": null,
+  "skin": null,
+  "source": "Ark-Models + ArknightsGameData EN",
+  "type": "Enemy"
+ },
  "1025_reveng": {
   "character": "Avenger",
   "name": "Avenger",
@@ -3946,6 +4338,54 @@
  "1025_reveng_2": {
   "character": "Hateful Avenger",
   "name": "Hateful Avenger",
+  "rarity": null,
+  "skin": null,
+  "source": "Ark-Models + ArknightsGameData EN",
+  "type": "Enemy"
+ },
+ "10260_dsjzds": {
+  "character": "10260 Dsjzds",
+  "name": "10260 Dsjzds",
+  "rarity": null,
+  "skin": null,
+  "source": "Ark-Models + ArknightsGameData EN",
+  "type": "Enemy"
+ },
+ "10260_dsjzds_2": {
+  "character": "10260 Dsjzds 2",
+  "name": "10260 Dsjzds 2",
+  "rarity": null,
+  "skin": null,
+  "source": "Ark-Models + ArknightsGameData EN",
+  "type": "Enemy"
+ },
+ "10261_dsjcmd": {
+  "character": "10261 Dsjcmd",
+  "name": "10261 Dsjcmd",
+  "rarity": null,
+  "skin": null,
+  "source": "Ark-Models + ArknightsGameData EN",
+  "type": "Enemy"
+ },
+ "10261_dsjcmd_2": {
+  "character": "10261 Dsjcmd 2",
+  "name": "10261 Dsjcmd 2",
+  "rarity": null,
+  "skin": null,
+  "source": "Ark-Models + ArknightsGameData EN",
+  "type": "Enemy"
+ },
+ "10262_dsjred": {
+  "character": "10262 Dsjred",
+  "name": "10262 Dsjred",
+  "rarity": null,
+  "skin": null,
+  "source": "Ark-Models + ArknightsGameData EN",
+  "type": "Enemy"
+ },
+ "10263_dsjblk": {
+  "character": "10263 Dsjblk",
+  "name": "10263 Dsjblk",
   "rarity": null,
   "skin": null,
   "source": "Ark-Models + ArknightsGameData EN",
@@ -4239,6 +4679,14 @@
   "source": "Ark-Models + ArknightsGameData EN",
   "type": "Operator"
  },
+ "1033_swire2_nlc_1": {
+  "character": "Swire the Elegant Wit",
+  "name": "Swire the Elegant Wit — Skin 1",
+  "rarity": 6,
+  "skin": null,
+  "source": "Ark-Models + ArknightsGameData EN",
+  "type": "Operator"
+ },
  "1034_jesca2": {
   "character": "Jessica the Liberated",
   "name": "Jessica the Liberated",
@@ -4471,6 +4919,14 @@
   "source": "Ark-Models + ArknightsGameData EN",
   "type": "Operator"
  },
+ "1040_blaze2_nlc_1": {
+  "character": "Blaze the Igniting Spark",
+  "name": "Blaze the Igniting Spark — Skin 1",
+  "rarity": 6,
+  "skin": null,
+  "source": "Ark-Models + ArknightsGameData EN",
+  "type": "Operator"
+ },
  "1040_blaze2_winter_5": {
   "character": "Blaze the Igniting Spark",
   "name": "Blaze the Igniting Spark — Homecoming Night",
@@ -4538,6 +4994,14 @@
  "1042_phatm2": {
   "character": "Tragodia",
   "name": "Tragodia",
+  "rarity": 6,
+  "skin": null,
+  "source": "Ark-Models + ArknightsGameData EN",
+  "type": "Operator"
+ },
+ "1042_phatm2_sightseer_4": {
+  "character": "Tragodia",
+  "name": "Tragodia — Skin 4",
   "rarity": 6,
   "skin": null,
   "source": "Ark-Models + ArknightsGameData EN",
@@ -4631,6 +5095,14 @@
   "source": "Ark-Models + ArknightsGameData EN",
   "type": "Operator"
  },
+ "1045_svash2_sale_20": {
+  "character": "SilverAsh the Reignfrost",
+  "name": "SilverAsh the Reignfrost — Skin 20",
+  "rarity": 6,
+  "skin": null,
+  "source": "Ark-Models + ArknightsGameData EN",
+  "type": "Operator"
+ },
  "1046_agent": {
   "character": "Infantry",
   "name": "Infantry",
@@ -4666,6 +5138,14 @@
  "1047_halo2": {
   "character": "Astgenne the Lightchaser",
   "name": "Astgenne the Lightchaser",
+  "rarity": 6,
+  "skin": null,
+  "source": "Ark-Models + ArknightsGameData EN",
+  "type": "Operator"
+ },
+ "1047_halo2_striker_4": {
+  "character": "Astgenne the Lightchaser",
+  "name": "Astgenne the Lightchaser — Skin 4",
   "rarity": 6,
   "skin": null,
   "source": "Ark-Models + ArknightsGameData EN",
@@ -12800,8 +13280,8 @@
   "type": "Enemy"
  },
  "1573_pyczog": {
-  "character": "1573 Pyczog",
-  "name": "1573 Pyczog",
+  "character": "Lord of Thunder",
+  "name": "Lord of Thunder",
   "rarity": null,
   "skin": null,
   "source": "Ark-Models + ArknightsGameData EN",
@@ -12975,6 +13455,14 @@
   "source": "Ark-Models + ArknightsGameData EN",
   "type": "Enemy"
  },
+ "1594_presaint": {
+  "character": "1594 Presaint",
+  "name": "1594 Presaint",
+  "rarity": null,
+  "skin": null,
+  "source": "Ark-Models + ArknightsGameData EN",
+  "type": "Enemy"
+ },
  "1595_agbmes": {
   "character": "1595 Agbmes",
   "name": "1595 Agbmes",
@@ -12999,6 +13487,14 @@
   "source": "Ark-Models + ArknightsGameData EN",
   "type": "Enemy"
  },
+ "1599_dctwch": {
+  "character": "1599 Dctwch",
+  "name": "1599 Dctwch",
+  "rarity": null,
+  "skin": null,
+  "source": "Ark-Models + ArknightsGameData EN",
+  "type": "Enemy"
+ },
  "159_peacok": {
   "character": "Conviction",
   "name": "Conviction",
@@ -13014,6 +13510,38 @@
   "skin": "Your Superconvicting Friend",
   "source": "Ark-Models + ArknightsGameData EN",
   "type": "Operator"
+ },
+ "1602_blksnk": {
+  "character": "1602 Blksnk",
+  "name": "1602 Blksnk",
+  "rarity": null,
+  "skin": null,
+  "source": "Ark-Models + ArknightsGameData EN",
+  "type": "Enemy"
+ },
+ "1602_blksnk2": {
+  "character": "1602 Blksnk2",
+  "name": "1602 Blksnk2",
+  "rarity": null,
+  "skin": null,
+  "source": "Ark-Models + ArknightsGameData EN",
+  "type": "Enemy"
+ },
+ "1603_hlystp": {
+  "character": "1603 Hlystp",
+  "name": "1603 Hlystp",
+  "rarity": null,
+  "skin": null,
+  "source": "Ark-Models + ArknightsGameData EN",
+  "type": "Enemy"
+ },
+ "1603_hlystp2": {
+  "character": "1603 Hlystp2",
+  "name": "1603 Hlystp2",
+  "rarity": null,
+  "skin": null,
+  "source": "Ark-Models + ArknightsGameData EN",
+  "type": "Enemy"
  },
  "163_hpsts": {
   "character": "Vulcan",
@@ -13396,6 +13924,14 @@
   "name": "Hellagur — Octopath Illusion",
   "rarity": 6,
   "skin": "Octopath Illusion",
+  "source": "Ark-Models + ArknightsGameData EN",
+  "type": "Operator"
+ },
+ "188_helage_snow_9": {
+  "character": "Hellagur",
+  "name": "Hellagur — Skin 9",
+  "rarity": 6,
+  "skin": null,
   "source": "Ark-Models + ArknightsGameData EN",
   "type": "Operator"
  },
@@ -13858,6 +14394,14 @@
  "194_leto": {
   "character": "Лето",
   "name": "Лето",
+  "rarity": 5,
+  "skin": null,
+  "source": "Ark-Models + ArknightsGameData EN",
+  "type": "Operator"
+ },
+ "194_leto_sightseer_4": {
+  "character": "Лето",
+  "name": "Лето — Skin 4",
   "rarity": 5,
   "skin": null,
   "source": "Ark-Models + ArknightsGameData EN",
@@ -14340,6 +14884,14 @@
   "name": "Shu — Spring Feast",
   "rarity": 6,
   "skin": "Spring Feast",
+  "source": "Ark-Models + ArknightsGameData EN",
+  "type": "Operator"
+ },
+ "2025_shu_nlc_1": {
+  "character": "Shu",
+  "name": "Shu — Skin 1",
+  "rarity": 6,
+  "skin": null,
   "source": "Ark-Models + ArknightsGameData EN",
   "type": "Operator"
  },
@@ -15535,6 +16087,30 @@
   "source": "Ark-Models + ArknightsGameData EN",
   "type": "Enemy"
  },
+ "2157_shadvr": {
+  "character": "2157 Shadvr",
+  "name": "2157 Shadvr",
+  "rarity": null,
+  "skin": null,
+  "source": "Ark-Models + ArknightsGameData EN",
+  "type": "Enemy"
+ },
+ "2158_sheagl": {
+  "character": "2158 Sheagl",
+  "name": "2158 Sheagl",
+  "rarity": null,
+  "skin": null,
+  "source": "Ark-Models + ArknightsGameData EN",
+  "type": "Enemy"
+ },
+ "2159_shjagr": {
+  "character": "2159 Shjagr",
+  "name": "2159 Shjagr",
+  "rarity": null,
+  "skin": null,
+  "source": "Ark-Models + ArknightsGameData EN",
+  "type": "Enemy"
+ },
  "215_mantic": {
   "character": "Manticore",
   "name": "Manticore",
@@ -15882,6 +16458,14 @@
  "248_mgllan": {
   "character": "Magallan",
   "name": "Magallan",
+  "rarity": 6,
+  "skin": null,
+  "source": "Ark-Models + ArknightsGameData EN",
+  "type": "Operator"
+ },
+ "248_mgllan_epoque_60": {
+  "character": "Magallan",
+  "name": "Magallan — Skin 60",
   "rarity": 6,
   "skin": null,
   "source": "Ark-Models + ArknightsGameData EN",
@@ -16273,9 +16857,9 @@
  },
  "281_popka_sale_18": {
   "character": "Popukar",
-  "name": "Popukar — Skin 18",
+  "name": "Popukar — The Bamboo Spiritualist",
   "rarity": 3,
-  "skin": null,
+  "skin": "The Bamboo Spiritualist",
   "source": "Ark-Models + ArknightsGameData EN",
   "type": "Operator"
  },
@@ -18225,9 +18809,9 @@
  },
  "4026_vulpis_epoque_55": {
   "character": "Vulpisfoglia",
-  "name": "Vulpisfoglia — Skin 55",
+  "name": "Vulpisfoglia — Out of Focus",
   "rarity": 6,
-  "skin": null,
+  "skin": "Out of Focus",
   "source": "Ark-Models + ArknightsGameData EN",
   "type": "Operator"
  },
@@ -18468,6 +19052,14 @@
   "name": "Horn — To Effloresce Whitely",
   "rarity": 6,
   "skin": "To Effloresce Whitely",
+  "source": "Ark-Models + ArknightsGameData EN",
+  "type": "Operator"
+ },
+ "4039_horn_epoque_59": {
+  "character": "Horn",
+  "name": "Horn — Skin 59",
+  "rarity": 6,
+  "skin": null,
   "source": "Ark-Models + ArknightsGameData EN",
   "type": "Operator"
  },
@@ -18808,16 +19400,16 @@
   "type": "Operator"
  },
  "4054_musupm": {
-  "character": "4054 Musupm",
-  "name": "4054 Musupm",
+  "character": "Magic FC Shooter",
+  "name": "Magic FC Shooter",
   "rarity": null,
   "skin": null,
   "source": "Ark-Models + ArknightsGameData EN",
   "type": "Enemy"
  },
  "4054_musupm_2": {
-  "character": "4054 Musupm 2",
-  "name": "4054 Musupm 2",
+  "character": "Magic FC Arcane Shooter",
+  "name": "Magic FC Arcane Shooter",
   "rarity": null,
   "skin": null,
   "source": "Ark-Models + ArknightsGameData EN",
@@ -18848,32 +19440,32 @@
   "type": "Operator"
  },
  "4055_musupb": {
-  "character": "4055 Musupb",
-  "name": "4055 Musupb",
+  "character": "Magic FC Goalie",
+  "name": "Magic FC Goalie",
   "rarity": null,
   "skin": null,
   "source": "Ark-Models + ArknightsGameData EN",
   "type": "Enemy"
  },
  "4055_musupb_2": {
-  "character": "4055 Musupb 2",
-  "name": "4055 Musupb 2",
+  "character": "Magic FC Arcane Goalie",
+  "name": "Magic FC Arcane Goalie",
   "rarity": null,
   "skin": null,
   "source": "Ark-Models + ArknightsGameData EN",
   "type": "Enemy"
  },
  "4056_musupg": {
-  "character": "4056 Musupg",
-  "name": "4056 Musupg",
+  "character": "Magic FC Hitter",
+  "name": "Magic FC Hitter",
   "rarity": null,
   "skin": null,
   "source": "Ark-Models + ArknightsGameData EN",
   "type": "Enemy"
  },
  "4056_musupg_2": {
-  "character": "4056 Musupg 2",
-  "name": "4056 Musupg 2",
+  "character": "Magic FC Arcane Hitter",
+  "name": "Magic FC Arcane Hitter",
   "rarity": null,
   "skin": null,
   "source": "Ark-Models + ArknightsGameData EN",
@@ -18888,32 +19480,32 @@
   "type": "Operator"
  },
  "4057_mugoam": {
-  "character": "4057 Mugoam",
-  "name": "4057 Mugoam",
+  "character": "Team Goalkeeper-First Shooter",
+  "name": "Team Goalkeeper-First Shooter",
   "rarity": null,
   "skin": null,
   "source": "Ark-Models + ArknightsGameData EN",
   "type": "Enemy"
  },
  "4057_mugoam_2": {
-  "character": "4057 Mugoam 2",
-  "name": "4057 Mugoam 2",
+  "character": "Team Goalkeeper-First Loyal Shooter",
+  "name": "Team Goalkeeper-First Loyal Shooter",
   "rarity": null,
   "skin": null,
   "source": "Ark-Models + ArknightsGameData EN",
   "type": "Enemy"
  },
  "4058_mugoab": {
-  "character": "4058 Mugoab",
-  "name": "4058 Mugoab",
+  "character": "Team Goalkeeper-First Goalie",
+  "name": "Team Goalkeeper-First Goalie",
   "rarity": null,
   "skin": null,
   "source": "Ark-Models + ArknightsGameData EN",
   "type": "Enemy"
  },
  "4058_mugoab_2": {
-  "character": "4058 Mugoab 2",
-  "name": "4058 Mugoab 2",
+  "character": "Team Goalkeeper-First All-Rounder Goalie",
+  "name": "Team Goalkeeper-First All-Rounder Goalie",
   "rarity": null,
   "skin": null,
   "source": "Ark-Models + ArknightsGameData EN",
@@ -18936,16 +19528,16 @@
   "type": "Operator"
  },
  "4059_mugoag": {
-  "character": "4059 Mugoag",
-  "name": "4059 Mugoag",
+  "character": "Team Goalkeeper-First Hitter",
+  "name": "Team Goalkeeper-First Hitter",
   "rarity": null,
   "skin": null,
   "source": "Ark-Models + ArknightsGameData EN",
   "type": "Enemy"
  },
  "4059_mugoag_2": {
-  "character": "4059 Mugoag 2",
-  "name": "4059 Mugoag 2",
+  "character": "Team Goalkeeper-First Loyal Hitter",
+  "name": "Team Goalkeeper-First Loyal Hitter",
   "rarity": null,
   "skin": null,
   "source": "Ark-Models + ArknightsGameData EN",
@@ -18968,48 +19560,48 @@
   "type": "Operator"
  },
  "4060_mulinm": {
-  "character": "4060 Mulinm",
-  "name": "4060 Mulinm",
+  "character": "Straight Line Club Shooter",
+  "name": "Straight Line Club Shooter",
   "rarity": null,
   "skin": null,
   "source": "Ark-Models + ArknightsGameData EN",
   "type": "Enemy"
  },
  "4060_mulinm_2": {
-  "character": "4060 Mulinm 2",
-  "name": "4060 Mulinm 2",
+  "character": "Straight Line Club Determined Shooter",
+  "name": "Straight Line Club Determined Shooter",
   "rarity": null,
   "skin": null,
   "source": "Ark-Models + ArknightsGameData EN",
   "type": "Enemy"
  },
  "4061_mulinb": {
-  "character": "4061 Mulinb",
-  "name": "4061 Mulinb",
+  "character": "Straight Line Club Goalie",
+  "name": "Straight Line Club Goalie",
   "rarity": null,
   "skin": null,
   "source": "Ark-Models + ArknightsGameData EN",
   "type": "Enemy"
  },
  "4061_mulinb_2": {
-  "character": "4061 Mulinb 2",
-  "name": "4061 Mulinb 2",
+  "character": "Straight Line Club Determined Goalie",
+  "name": "Straight Line Club Determined Goalie",
   "rarity": null,
   "skin": null,
   "source": "Ark-Models + ArknightsGameData EN",
   "type": "Enemy"
  },
  "4062_muling": {
-  "character": "4062 Muling",
-  "name": "4062 Muling",
+  "character": "Straight Line Club Hitter",
+  "name": "Straight Line Club Hitter",
   "rarity": null,
   "skin": null,
   "source": "Ark-Models + ArknightsGameData EN",
   "type": "Enemy"
  },
  "4062_muling_2": {
-  "character": "4062 Muling 2",
-  "name": "4062 Muling 2",
+  "character": "Straight Line Club Determined Hitter",
+  "name": "Straight Line Club Determined Hitter",
   "rarity": null,
   "skin": null,
   "source": "Ark-Models + ArknightsGameData EN",
@@ -19032,8 +19624,8 @@
   "type": "Operator"
  },
  "4063_muflyb": {
-  "character": "4063 Muflyb",
-  "name": "4063 Muflyb",
+  "character": "Floating Charged Ball",
+  "name": "Floating Charged Ball",
   "rarity": null,
   "skin": null,
   "source": "Ark-Models + ArknightsGameData EN",
@@ -19080,8 +19672,8 @@
   "type": "Operator"
  },
  "4064_mupenb": {
-  "character": "4064 Mupenb",
-  "name": "4064 Mupenb",
+  "character": "Decisive Moment Ball",
+  "name": "Decisive Moment Ball",
   "rarity": null,
   "skin": null,
   "source": "Ark-Models + ArknightsGameData EN",
@@ -19396,6 +19988,14 @@
   "name": "Viviana — Sent from Ognisko",
   "rarity": 6,
   "skin": "Sent from Ognisko",
+  "source": "Ark-Models + ArknightsGameData EN",
+  "type": "Operator"
+ },
+ "4098_vvana_epoque_59": {
+  "character": "Viviana",
+  "name": "Viviana — Skin 59",
+  "rarity": 6,
+  "skin": null,
   "source": "Ark-Models + ArknightsGameData EN",
   "type": "Operator"
  },
@@ -19999,6 +20599,14 @@
   "source": "Ark-Models + ArknightsGameData EN",
   "type": "Operator"
  },
+ "4152_morphs": {
+  "character": "Morpheus",
+  "name": "Morpheus",
+  "rarity": 6,
+  "skin": null,
+  "source": "Ark-Models + ArknightsGameData EN",
+  "type": "Operator"
+ },
  "4155_talr": {
   "character": "Figurino",
   "name": "Figurino",
@@ -20034,6 +20642,14 @@
  "4162_cathy": {
   "character": "Catherine",
   "name": "Catherine",
+  "rarity": 5,
+  "skin": null,
+  "source": "Ark-Models + ArknightsGameData EN",
+  "type": "Operator"
+ },
+ "4162_cathy_kitchen_5": {
+  "character": "Catherine",
+  "name": "Catherine — Skin 5",
   "rarity": 5,
   "skin": null,
   "source": "Ark-Models + ArknightsGameData EN",
@@ -20087,6 +20703,14 @@
   "source": "Ark-Models + ArknightsGameData EN",
   "type": "Operator"
  },
+ "4169_caledo": {
+  "character": "Caleido",
+  "name": "Caleido",
+  "rarity": 5,
+  "skin": null,
+  "source": "Ark-Models + ArknightsGameData EN",
+  "type": "Operator"
+ },
  "416_zumama": {
   "character": "Eunectes",
   "name": "Eunectes",
@@ -20103,6 +20727,14 @@
   "source": "Ark-Models + ArknightsGameData EN",
   "type": "Operator"
  },
+ "4170_hdbell": {
+  "character": "Herdbells",
+  "name": "Herdbells",
+  "rarity": 4,
+  "skin": null,
+  "source": "Ark-Models + ArknightsGameData EN",
+  "type": "Operator"
+ },
  "4171_wulfen": {
   "character": "Wulfenite",
   "name": "Wulfenite",
@@ -20113,9 +20745,9 @@
  },
  "4171_wulfen_marthe_14": {
   "character": "Wulfenite",
-  "name": "Wulfenite — Skin 14",
+  "name": "Wulfenite — Bouncing Rhythms",
   "rarity": 5,
-  "skin": null,
+  "skin": "Bouncing Rhythms",
   "source": "Ark-Models + ArknightsGameData EN",
   "type": "Operator"
  },
@@ -20170,6 +20802,14 @@
  "4178_alanna": {
   "character": "Alanna",
   "name": "Alanna",
+  "rarity": 5,
+  "skin": null,
+  "source": "Ark-Models + ArknightsGameData EN",
+  "type": "Operator"
+ },
+ "4178_alanna_race_3": {
+  "character": "Alanna",
+  "name": "Alanna — Skin 3",
   "rarity": 5,
   "skin": null,
   "source": "Ark-Models + ArknightsGameData EN",
@@ -20431,9 +21071,25 @@
   "source": "Ark-Models + ArknightsGameData EN",
   "type": "Operator"
  },
+ "4203_kichi_epoque_61": {
+  "character": "Kichisei",
+  "name": "Kichisei — Skin 61",
+  "rarity": 5,
+  "skin": null,
+  "source": "Ark-Models + ArknightsGameData EN",
+  "type": "Operator"
+ },
  "4204_mantra": {
   "character": "Mantra",
   "name": "Mantra",
+  "rarity": 6,
+  "skin": null,
+  "source": "Ark-Models + ArknightsGameData EN",
+  "type": "Operator"
+ },
+ "4204_mantra_sightseer_4": {
+  "character": "Mantra",
+  "name": "Mantra — Skin 4",
   "rarity": 6,
   "skin": null,
   "source": "Ark-Models + ArknightsGameData EN",
@@ -20449,9 +21105,9 @@
  },
  "4207_branch_yun_10": {
   "character": "Веточки",
-  "name": "Веточки — Skin 10",
+  "name": "Веточки — Scent of the Mist",
   "rarity": 5,
-  "skin": null,
+  "skin": "Scent of the Mist",
   "source": "Ark-Models + ArknightsGameData EN",
   "type": "Operator"
  },
@@ -20521,9 +21177,9 @@
  },
  "4215_buddy_mh_2": {
   "character": "Rhodes Island Recon",
-  "name": "Rhodes Island Recon — Skin 2",
+  "name": "Rhodes Island Recon — Camping Time!",
   "rarity": 1,
-  "skin": null,
+  "skin": "Camping Time!",
   "source": "Ark-Models + ArknightsGameData EN",
   "type": "Operator"
  },
@@ -20772,6 +21428,54 @@
   "name": "Blemishine — Moon Catastrborn",
   "rarity": 6,
   "skin": "Moon Catastrborn",
+  "source": "Ark-Models + ArknightsGameData EN",
+  "type": "Operator"
+ },
+ "4240_roland": {
+  "character": "Roland",
+  "name": "Roland",
+  "rarity": 5,
+  "skin": null,
+  "source": "Ark-Models + ArknightsGameData EN",
+  "type": "Operator"
+ },
+ "4241_renatu": {
+  "character": "Renature",
+  "name": "Renature",
+  "rarity": 5,
+  "skin": null,
+  "source": "Ark-Models + ArknightsGameData EN",
+  "type": "Operator"
+ },
+ "4244_tocka": {
+  "character": "Тоска",
+  "name": "Тоска",
+  "rarity": 6,
+  "skin": null,
+  "source": "Ark-Models + ArknightsGameData EN",
+  "type": "Operator"
+ },
+ "4245_alga": {
+  "character": "Ольга",
+  "name": "Ольга",
+  "rarity": 5,
+  "skin": null,
+  "source": "Ark-Models + ArknightsGameData EN",
+  "type": "Operator"
+ },
+ "4246_dminon": {
+  "character": "Территория",
+  "name": "Территория",
+  "rarity": 6,
+  "skin": null,
+  "source": "Ark-Models + ArknightsGameData EN",
+  "type": "Operator"
+ },
+ "4247_oxi": {
+  "character": "Talulah",
+  "name": "Talulah",
+  "rarity": 6,
+  "skin": null,
   "source": "Ark-Models + ArknightsGameData EN",
   "type": "Operator"
  },
@@ -21489,9 +22193,9 @@
  },
  "494_vendla_game_10": {
   "character": "Vendela",
-  "name": "Vendela — Skin 10",
+  "name": "Vendela — The Enigma of Roses",
   "rarity": 5,
-  "skin": null,
+  "skin": "The Enigma of Roses",
   "source": "Ark-Models + ArknightsGameData EN",
   "type": "Operator"
  },
@@ -22218,6 +22922,54 @@
  "5507_arctolm": {
   "character": "Fountain 'Soda Knight'",
   "name": "Fountain 'Soda Knight'",
+  "rarity": null,
+  "skin": null,
+  "source": "Ark-Models + ArknightsGameData EN",
+  "type": "Enemy"
+ },
+ "5508_hrgyfsh": {
+  "character": "5508 Hrgyfsh",
+  "name": "5508 Hrgyfsh",
+  "rarity": null,
+  "skin": null,
+  "source": "Ark-Models + ArknightsGameData EN",
+  "type": "Enemy"
+ },
+ "5509_revfish": {
+  "character": "5509 Revfish",
+  "name": "5509 Revfish",
+  "rarity": null,
+  "skin": null,
+  "source": "Ark-Models + ArknightsGameData EN",
+  "type": "Enemy"
+ },
+ "5511_bigfish": {
+  "character": "5511 Bigfish",
+  "name": "5511 Bigfish",
+  "rarity": null,
+  "skin": null,
+  "source": "Ark-Models + ArknightsGameData EN",
+  "type": "Enemy"
+ },
+ "5512_stkslm": {
+  "character": "5512 Stkslm",
+  "name": "5512 Stkslm",
+  "rarity": null,
+  "skin": null,
+  "source": "Ark-Models + ArknightsGameData EN",
+  "type": "Enemy"
+ },
+ "5513_porter": {
+  "character": "5513 Porter",
+  "name": "5513 Porter",
+  "rarity": null,
+  "skin": null,
+  "source": "Ark-Models + ArknightsGameData EN",
+  "type": "Enemy"
+ },
+ "5514_poslam": {
+  "character": "5514 Poslam",
+  "name": "5514 Poslam",
   "rarity": null,
   "skin": null,
   "source": "Ark-Models + ArknightsGameData EN",
@@ -24111,6 +24863,78 @@
   "source": "Ark-Models + ArknightsGameData EN",
   "type": "Enemy"
  },
+ "9024_acsgnt": {
+  "character": "9024 Acsgnt",
+  "name": "9024 Acsgnt",
+  "rarity": null,
+  "skin": null,
+  "source": "Ark-Models + ArknightsGameData EN",
+  "type": "Enemy"
+ },
+ "9025_aclts": {
+  "character": "9025 Aclts",
+  "name": "9025 Aclts",
+  "rarity": null,
+  "skin": null,
+  "source": "Ark-Models + ArknightsGameData EN",
+  "type": "Enemy"
+ },
+ "9026_acltm": {
+  "character": "9026 Acltm",
+  "name": "9026 Acltm",
+  "rarity": null,
+  "skin": null,
+  "source": "Ark-Models + ArknightsGameData EN",
+  "type": "Enemy"
+ },
+ "9027_acfnca": {
+  "character": "9027 Acfnca",
+  "name": "9027 Acfnca",
+  "rarity": null,
+  "skin": null,
+  "source": "Ark-Models + ArknightsGameData EN",
+  "type": "Enemy"
+ },
+ "9028_acfncb": {
+  "character": "9028 Acfncb",
+  "name": "9028 Acfncb",
+  "rarity": null,
+  "skin": null,
+  "source": "Ark-Models + ArknightsGameData EN",
+  "type": "Enemy"
+ },
+ "9029_acfnc": {
+  "character": "9029 Acfnc",
+  "name": "9029 Acfnc",
+  "rarity": null,
+  "skin": null,
+  "source": "Ark-Models + ArknightsGameData EN",
+  "type": "Enemy"
+ },
+ "9029_acfnc_2": {
+  "character": "9029 Acfnc 2",
+  "name": "9029 Acfnc 2",
+  "rarity": null,
+  "skin": null,
+  "source": "Ark-Models + ArknightsGameData EN",
+  "type": "Enemy"
+ },
+ "9030_acpara": {
+  "character": "9030 Acpara",
+  "name": "9030 Acpara",
+  "rarity": null,
+  "skin": null,
+  "source": "Ark-Models + ArknightsGameData EN",
+  "type": "Enemy"
+ },
+ "9031_acrefd": {
+  "character": "9031 Acrefd",
+  "name": "9031 Acrefd",
+  "rarity": null,
+  "skin": null,
+  "source": "Ark-Models + ArknightsGameData EN",
+  "type": "Enemy"
+ },
  "9032_aclionk": {
   "character": "Alistair, Final Flame of the Empire",
   "name": "Alistair, Final Flame of the Empire",
@@ -24122,6 +24946,70 @@
  "9033_acdeer": {
   "character": "'Samivilinn,' the Resolution of the Very North",
   "name": "'Samivilinn,' the Resolution of the Very North",
+  "rarity": null,
+  "skin": null,
+  "source": "Ark-Models + ArknightsGameData EN",
+  "type": "Enemy"
+ },
+ "9034_acblk": {
+  "character": "9034 Acblk",
+  "name": "9034 Acblk",
+  "rarity": null,
+  "skin": null,
+  "source": "Ark-Models + ArknightsGameData EN",
+  "type": "Enemy"
+ },
+ "9035_acspider": {
+  "character": "9035 Acspider",
+  "name": "9035 Acspider",
+  "rarity": null,
+  "skin": null,
+  "source": "Ark-Models + ArknightsGameData EN",
+  "type": "Enemy"
+ },
+ "9035_acspider_2": {
+  "character": "9035 Acspider 2",
+  "name": "9035 Acspider 2",
+  "rarity": null,
+  "skin": null,
+  "source": "Ark-Models + ArknightsGameData EN",
+  "type": "Enemy"
+ },
+ "9037_aceel": {
+  "character": "9037 Aceel",
+  "name": "9037 Aceel",
+  "rarity": null,
+  "skin": null,
+  "source": "Ark-Models + ArknightsGameData EN",
+  "type": "Enemy"
+ },
+ "9037_aceel_2": {
+  "character": "9037 Aceel 2",
+  "name": "9037 Aceel 2",
+  "rarity": null,
+  "skin": null,
+  "source": "Ark-Models + ArknightsGameData EN",
+  "type": "Enemy"
+ },
+ "9038_achest": {
+  "character": "9038 Achest",
+  "name": "9038 Achest",
+  "rarity": null,
+  "skin": null,
+  "source": "Ark-Models + ArknightsGameData EN",
+  "type": "Enemy"
+ },
+ "9039_acrefm": {
+  "character": "9039 Acrefm",
+  "name": "9039 Acrefm",
+  "rarity": null,
+  "skin": null,
+  "source": "Ark-Models + ArknightsGameData EN",
+  "type": "Enemy"
+ },
+ "9040_accrit": {
+  "character": "9040 Accrit",
+  "name": "9040 Accrit",
   "rarity": null,
   "skin": null,
   "source": "Ark-Models + ArknightsGameData EN",
@@ -24399,6 +25287,14 @@
   "source": "Ark-Models + ArknightsGameData EN",
   "type": "DynIllust"
  },
+ "dyn_illust_1042_phatm2_sightseer_4": {
+  "character": "Tragodia",
+  "name": "Tragodia — Dynamic Illust",
+  "rarity": 6,
+  "skin": null,
+  "source": "Ark-Models + ArknightsGameData EN",
+  "type": "DynIllust"
+ },
  "dyn_illust_1044_hsgma2": {
   "character": "Hoshiguma the Breacher",
   "name": "Hoshiguma the Breacher — Dynamic Illust",
@@ -24596,6 +25492,14 @@
   "name": "Shu — Dynamic Illust · Spring Feast",
   "rarity": 6,
   "skin": "Spring Feast",
+  "source": "Ark-Models + ArknightsGameData EN",
+  "type": "DynIllust"
+ },
+ "dyn_illust_2025_shu_nlc_1": {
+  "character": "Shu",
+  "name": "Shu — Dynamic Illust",
+  "rarity": 6,
+  "skin": null,
   "source": "Ark-Models + ArknightsGameData EN",
   "type": "DynIllust"
  },
@@ -24815,6 +25719,14 @@
   "source": "Ark-Models + ArknightsGameData EN",
   "type": "DynIllust"
  },
+ "dyn_illust_4098_vvana_epoque_59": {
+  "character": "Viviana",
+  "name": "Viviana — Dynamic Illust",
+  "rarity": 6,
+  "skin": null,
+  "source": "Ark-Models + ArknightsGameData EN",
+  "type": "DynIllust"
+ },
  "dyn_illust_4116_blkkgt_witch_5": {
   "character": "Degenbrecher",
   "name": "Degenbrecher — Dynamic Illust · The Shadow of the Dark Moon",
@@ -24868,6 +25780,14 @@
   "name": "Haruka — Dynamic Illust · Stranded in Utopia",
   "rarity": 6,
   "skin": "Stranded in Utopia",
+  "source": "Ark-Models + ArknightsGameData EN",
+  "type": "DynIllust"
+ },
+ "dyn_illust_4247_oxi": {
+  "character": "Talulah",
+  "name": "Talulah — Dynamic Illust",
+  "rarity": 6,
+  "skin": null,
   "source": "Ark-Models + ArknightsGameData EN",
   "type": "DynIllust"
  },

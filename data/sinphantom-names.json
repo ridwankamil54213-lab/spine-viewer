@@ -1,0 +1,850 @@
+{
+ "battle_3001": {
+  "character": "Vivian",
+  "id": "3001",
+  "kind": "Battle",
+  "name": "Vivian — Battle",
+  "source": "The S.I.N. Phantom master-data translation_ds",
+  "variant": "Battle"
+ },
+ "battle_3002": {
+  "character": "Nini",
+  "id": "3002",
+  "kind": "Battle",
+  "name": "Nini — Battle",
+  "source": "The S.I.N. Phantom master-data translation_ds",
+  "variant": "Battle"
+ },
+ "battle_3003": {
+  "character": "Meira",
+  "id": "3003",
+  "kind": "Battle",
+  "name": "Meira — Battle",
+  "source": "The S.I.N. Phantom master-data translation_ds",
+  "variant": "Battle"
+ },
+ "battle_3004": {
+  "character": "Seris",
+  "id": "3004",
+  "kind": "Battle",
+  "name": "Seris — Battle",
+  "source": "The S.I.N. Phantom master-data translation_ds",
+  "variant": "Battle"
+ },
+ "battle_3005": {
+  "character": "Kalavinka",
+  "id": "3005",
+  "kind": "Battle",
+  "name": "Kalavinka — Battle",
+  "source": "The S.I.N. Phantom master-data translation_ds",
+  "variant": "Battle"
+ },
+ "battle_3006": {
+  "character": "Leina",
+  "id": "3006",
+  "kind": "Battle",
+  "name": "Leina — Battle",
+  "source": "The S.I.N. Phantom master-data translation_ds",
+  "variant": "Battle"
+ },
+ "battle_3007": {
+  "character": "Lucira",
+  "id": "3007",
+  "kind": "Battle",
+  "name": "Lucira — Battle",
+  "source": "The S.I.N. Phantom master-data translation_ds",
+  "variant": "Battle"
+ },
+ "battle_3008": {
+  "character": "Nyara",
+  "id": "3008",
+  "kind": "Battle",
+  "name": "Nyara — Battle",
+  "source": "The S.I.N. Phantom master-data translation_ds",
+  "variant": "Battle"
+ },
+ "battle_4001": {
+  "character": "Ling",
+  "id": "4001",
+  "kind": "Battle",
+  "name": "Ling — Battle",
+  "source": "The S.I.N. Phantom master-data translation_ds",
+  "variant": "Battle"
+ },
+ "battle_4002": {
+  "character": "Mokuren Mitsumune",
+  "id": "4002",
+  "kind": "Battle",
+  "name": "Mokuren Mitsumune — Battle",
+  "source": "The S.I.N. Phantom master-data translation_ds",
+  "variant": "Battle"
+ },
+ "battle_4003": {
+  "character": "Asano Akane",
+  "id": "4003",
+  "kind": "Battle",
+  "name": "Asano Akane — Battle",
+  "source": "The S.I.N. Phantom master-data translation_ds",
+  "variant": "Battle"
+ },
+ "battle_4004": {
+  "character": "Cao Yanshi",
+  "id": "4004",
+  "kind": "Battle",
+  "name": "Cao Yanshi — Battle",
+  "source": "The S.I.N. Phantom master-data translation_ds",
+  "variant": "Battle"
+ },
+ "battle_4005": {
+  "character": "Roxy Valentine",
+  "id": "4005",
+  "kind": "Battle",
+  "name": "Roxy Valentine — Battle",
+  "source": "The S.I.N. Phantom master-data translation_ds",
+  "variant": "Battle"
+ },
+ "battle_4006": {
+  "character": "Yuan Jade",
+  "id": "4006",
+  "kind": "Battle",
+  "name": "Yuan Jade — Battle",
+  "source": "The S.I.N. Phantom master-data translation_ds",
+  "variant": "Battle"
+ },
+ "battle_4007": {
+  "character": "Cool Breeze",
+  "id": "4007",
+  "kind": "Battle",
+  "name": "Cool Breeze — Battle",
+  "source": "The S.I.N. Phantom master-data translation_ds",
+  "variant": "Battle"
+ },
+ "battle_4008": {
+  "character": "Blue Lament",
+  "id": "4008",
+  "kind": "Battle",
+  "name": "Blue Lament — Battle",
+  "source": "The S.I.N. Phantom master-data translation_ds",
+  "variant": "Battle"
+ },
+ "battle_4009": {
+  "character": "Verena",
+  "id": "4009",
+  "kind": "Battle",
+  "name": "Verena — Battle",
+  "source": "The S.I.N. Phantom master-data translation_ds",
+  "variant": "Battle"
+ },
+ "battle_4010": {
+  "character": "Sylvia Cross",
+  "id": "4010",
+  "kind": "Battle",
+  "name": "Sylvia Cross — Battle",
+  "source": "The S.I.N. Phantom master-data translation_ds",
+  "variant": "Battle"
+ },
+ "battle_4011": {
+  "character": "Ruka Soyogi",
+  "id": "4011",
+  "kind": "Battle",
+  "name": "Ruka Soyogi — Battle",
+  "source": "The S.I.N. Phantom master-data translation_ds",
+  "variant": "Battle"
+ },
+ "battle_4012": {
+  "character": "Roka Zuikoin",
+  "id": "4012",
+  "kind": "Battle",
+  "name": "Roka Zuikoin — Battle",
+  "source": "The S.I.N. Phantom master-data translation_ds",
+  "variant": "Battle"
+ },
+ "battle_4013": {
+  "character": "Kira",
+  "id": "4013",
+  "kind": "Battle",
+  "name": "Kira — Battle",
+  "source": "The S.I.N. Phantom master-data translation_ds",
+  "variant": "Battle"
+ },
+ "battle_4014": {
+  "character": "Zhoga Lhamo",
+  "id": "4014",
+  "kind": "Battle",
+  "name": "Zhoga Lhamo — Battle",
+  "source": "The S.I.N. Phantom master-data translation_ds",
+  "variant": "Battle"
+ },
+ "battle_4015": {
+  "character": "Yip Tsz Ning",
+  "id": "4015",
+  "kind": "Battle",
+  "name": "Yip Tsz Ning — Battle",
+  "source": "The S.I.N. Phantom master-data translation_ds",
+  "variant": "Battle"
+ },
+ "battle_4016": {
+  "character": "Ching Li",
+  "id": "4016",
+  "kind": "Battle",
+  "name": "Ching Li — Battle",
+  "source": "The S.I.N. Phantom master-data translation_ds",
+  "variant": "Battle"
+ },
+ "battle_4021": {
+  "character": "Aroya",
+  "id": "4021",
+  "kind": "Battle",
+  "name": "Aroya — Battle",
+  "source": "The S.I.N. Phantom master-data translation_ds",
+  "variant": "Battle"
+ },
+ "battle_4022": {
+  "character": "Ling Si",
+  "id": "4022",
+  "kind": "Battle",
+  "name": "Ling Si — Battle",
+  "source": "The S.I.N. Phantom master-data translation_ds",
+  "variant": "Battle"
+ },
+ "battle_5001": {
+  "character": "Fan Hongxiao",
+  "id": "5001",
+  "kind": "Battle",
+  "name": "Fan Hongxiao — Battle",
+  "source": "The S.I.N. Phantom master-data translation_ds",
+  "variant": "Battle"
+ },
+ "battle_5002": {
+  "character": "Xie Jingshu",
+  "id": "5002",
+  "kind": "Battle",
+  "name": "Xie Jingshu — Battle",
+  "source": "The S.I.N. Phantom master-data translation_ds",
+  "variant": "Battle"
+ },
+ "battle_5003": {
+  "character": "Lillian",
+  "id": "5003",
+  "kind": "Battle",
+  "name": "Lillian — Battle",
+  "source": "The S.I.N. Phantom master-data translation_ds",
+  "variant": "Battle"
+ },
+ "cg1_4001": {
+  "character": "Ling",
+  "id": "4001",
+  "kind": "CG",
+  "name": "Ling — CG 1",
+  "source": "The S.I.N. Phantom master-data translation_ds",
+  "variant": "CG 1"
+ },
+ "cg1_4002": {
+  "character": "Mokuren Mitsumune",
+  "id": "4002",
+  "kind": "CG",
+  "name": "Mokuren Mitsumune — CG 1",
+  "source": "The S.I.N. Phantom master-data translation_ds",
+  "variant": "CG 1"
+ },
+ "cg1_4003": {
+  "character": "Asano Akane",
+  "id": "4003",
+  "kind": "CG",
+  "name": "Asano Akane — CG 1",
+  "source": "The S.I.N. Phantom master-data translation_ds",
+  "variant": "CG 1"
+ },
+ "cg1_4004": {
+  "character": "Cao Yanshi",
+  "id": "4004",
+  "kind": "CG",
+  "name": "Cao Yanshi — CG 1",
+  "source": "The S.I.N. Phantom master-data translation_ds",
+  "variant": "CG 1"
+ },
+ "cg1_4005": {
+  "character": "Roxy Valentine",
+  "id": "4005",
+  "kind": "CG",
+  "name": "Roxy Valentine — CG 1",
+  "source": "The S.I.N. Phantom master-data translation_ds",
+  "variant": "CG 1"
+ },
+ "cg1_4006": {
+  "character": "Yuan Jade",
+  "id": "4006",
+  "kind": "CG",
+  "name": "Yuan Jade — CG 1",
+  "source": "The S.I.N. Phantom master-data translation_ds",
+  "variant": "CG 1"
+ },
+ "cg1_4007": {
+  "character": "Cool Breeze",
+  "id": "4007",
+  "kind": "CG",
+  "name": "Cool Breeze — CG 1",
+  "source": "The S.I.N. Phantom master-data translation_ds",
+  "variant": "CG 1"
+ },
+ "cg1_4008": {
+  "character": "Blue Lament",
+  "id": "4008",
+  "kind": "CG",
+  "name": "Blue Lament — CG 1",
+  "source": "The S.I.N. Phantom master-data translation_ds",
+  "variant": "CG 1"
+ },
+ "cg1_4009": {
+  "character": "Verena",
+  "id": "4009",
+  "kind": "CG",
+  "name": "Verena — CG 1",
+  "source": "The S.I.N. Phantom master-data translation_ds",
+  "variant": "CG 1"
+ },
+ "cg1_4010": {
+  "character": "Sylvia Cross",
+  "id": "4010",
+  "kind": "CG",
+  "name": "Sylvia Cross — CG 1",
+  "source": "The S.I.N. Phantom master-data translation_ds",
+  "variant": "CG 1"
+ },
+ "cg1_4011": {
+  "character": "Ruka Soyogi",
+  "id": "4011",
+  "kind": "CG",
+  "name": "Ruka Soyogi — CG 1",
+  "source": "The S.I.N. Phantom master-data translation_ds",
+  "variant": "CG 1"
+ },
+ "cg1_4012": {
+  "character": "Roka Zuikoin",
+  "id": "4012",
+  "kind": "CG",
+  "name": "Roka Zuikoin — CG 1",
+  "source": "The S.I.N. Phantom master-data translation_ds",
+  "variant": "CG 1"
+ },
+ "cg1_4013": {
+  "character": "Kira",
+  "id": "4013",
+  "kind": "CG",
+  "name": "Kira — CG 1",
+  "source": "The S.I.N. Phantom master-data translation_ds",
+  "variant": "CG 1"
+ },
+ "cg1_4014": {
+  "character": "Zhoga Lhamo",
+  "id": "4014",
+  "kind": "CG",
+  "name": "Zhoga Lhamo — CG 1",
+  "source": "The S.I.N. Phantom master-data translation_ds",
+  "variant": "CG 1"
+ },
+ "cg1_4015": {
+  "character": "Yip Tsz Ning",
+  "id": "4015",
+  "kind": "CG",
+  "name": "Yip Tsz Ning — CG 1",
+  "source": "The S.I.N. Phantom master-data translation_ds",
+  "variant": "CG 1"
+ },
+ "cg1_4016": {
+  "character": "Ching Li",
+  "id": "4016",
+  "kind": "CG",
+  "name": "Ching Li — CG 1",
+  "source": "The S.I.N. Phantom master-data translation_ds",
+  "variant": "CG 1"
+ },
+ "cg1_4021": {
+  "character": "Aroya",
+  "id": "4021",
+  "kind": "CG",
+  "name": "Aroya — CG 1",
+  "source": "The S.I.N. Phantom master-data translation_ds",
+  "variant": "CG 1"
+ },
+ "cg1_4022": {
+  "character": "Ling Si",
+  "id": "4022",
+  "kind": "CG",
+  "name": "Ling Si — CG 1",
+  "source": "The S.I.N. Phantom master-data translation_ds",
+  "variant": "CG 1"
+ },
+ "cg1_5001": {
+  "character": "Fan Hongxiao",
+  "id": "5001",
+  "kind": "CG",
+  "name": "Fan Hongxiao — CG 1",
+  "source": "The S.I.N. Phantom master-data translation_ds",
+  "variant": "CG 1"
+ },
+ "cg1_5002": {
+  "character": "Xie Jingshu",
+  "id": "5002",
+  "kind": "CG",
+  "name": "Xie Jingshu — CG 1",
+  "source": "The S.I.N. Phantom master-data translation_ds",
+  "variant": "CG 1"
+ },
+ "cg1_5003": {
+  "character": "Lillian",
+  "id": "5003",
+  "kind": "CG",
+  "name": "Lillian — CG 1",
+  "source": "The S.I.N. Phantom master-data translation_ds",
+  "variant": "CG 1"
+ },
+ "cg2_4001": {
+  "character": "Ling",
+  "id": "4001",
+  "kind": "CG",
+  "name": "Ling — CG 2",
+  "source": "The S.I.N. Phantom master-data translation_ds",
+  "variant": "CG 2"
+ },
+ "cg2_4002": {
+  "character": "Mokuren Mitsumune",
+  "id": "4002",
+  "kind": "CG",
+  "name": "Mokuren Mitsumune — CG 2",
+  "source": "The S.I.N. Phantom master-data translation_ds",
+  "variant": "CG 2"
+ },
+ "cg2_4003": {
+  "character": "Asano Akane",
+  "id": "4003",
+  "kind": "CG",
+  "name": "Asano Akane — CG 2",
+  "source": "The S.I.N. Phantom master-data translation_ds",
+  "variant": "CG 2"
+ },
+ "cg2_4004": {
+  "character": "Cao Yanshi",
+  "id": "4004",
+  "kind": "CG",
+  "name": "Cao Yanshi — CG 2",
+  "source": "The S.I.N. Phantom master-data translation_ds",
+  "variant": "CG 2"
+ },
+ "cg2_4005": {
+  "character": "Roxy Valentine",
+  "id": "4005",
+  "kind": "CG",
+  "name": "Roxy Valentine — CG 2",
+  "source": "The S.I.N. Phantom master-data translation_ds",
+  "variant": "CG 2"
+ },
+ "cg2_4006": {
+  "character": "Yuan Jade",
+  "id": "4006",
+  "kind": "CG",
+  "name": "Yuan Jade — CG 2",
+  "source": "The S.I.N. Phantom master-data translation_ds",
+  "variant": "CG 2"
+ },
+ "cg2_4007": {
+  "character": "Cool Breeze",
+  "id": "4007",
+  "kind": "CG",
+  "name": "Cool Breeze — CG 2",
+  "source": "The S.I.N. Phantom master-data translation_ds",
+  "variant": "CG 2"
+ },
+ "cg2_4008": {
+  "character": "Blue Lament",
+  "id": "4008",
+  "kind": "CG",
+  "name": "Blue Lament — CG 2",
+  "source": "The S.I.N. Phantom master-data translation_ds",
+  "variant": "CG 2"
+ },
+ "cg2_4009": {
+  "character": "Verena",
+  "id": "4009",
+  "kind": "CG",
+  "name": "Verena — CG 2",
+  "source": "The S.I.N. Phantom master-data translation_ds",
+  "variant": "CG 2"
+ },
+ "cg2_4010": {
+  "character": "Sylvia Cross",
+  "id": "4010",
+  "kind": "CG",
+  "name": "Sylvia Cross — CG 2",
+  "source": "The S.I.N. Phantom master-data translation_ds",
+  "variant": "CG 2"
+ },
+ "cg2_4011": {
+  "character": "Ruka Soyogi",
+  "id": "4011",
+  "kind": "CG",
+  "name": "Ruka Soyogi — CG 2",
+  "source": "The S.I.N. Phantom master-data translation_ds",
+  "variant": "CG 2"
+ },
+ "cg2_4012": {
+  "character": "Roka Zuikoin",
+  "id": "4012",
+  "kind": "CG",
+  "name": "Roka Zuikoin — CG 2",
+  "source": "The S.I.N. Phantom master-data translation_ds",
+  "variant": "CG 2"
+ },
+ "cg2_4013": {
+  "character": "Kira",
+  "id": "4013",
+  "kind": "CG",
+  "name": "Kira — CG 2",
+  "source": "The S.I.N. Phantom master-data translation_ds",
+  "variant": "CG 2"
+ },
+ "cg2_4014": {
+  "character": "Zhoga Lhamo",
+  "id": "4014",
+  "kind": "CG",
+  "name": "Zhoga Lhamo — CG 2",
+  "source": "The S.I.N. Phantom master-data translation_ds",
+  "variant": "CG 2"
+ },
+ "cg2_4015": {
+  "character": "Yip Tsz Ning",
+  "id": "4015",
+  "kind": "CG",
+  "name": "Yip Tsz Ning — CG 2",
+  "source": "The S.I.N. Phantom master-data translation_ds",
+  "variant": "CG 2"
+ },
+ "cg2_4016": {
+  "character": "Ching Li",
+  "id": "4016",
+  "kind": "CG",
+  "name": "Ching Li — CG 2",
+  "source": "The S.I.N. Phantom master-data translation_ds",
+  "variant": "CG 2"
+ },
+ "cg2_4021": {
+  "character": "Aroya",
+  "id": "4021",
+  "kind": "CG",
+  "name": "Aroya — CG 2",
+  "source": "The S.I.N. Phantom master-data translation_ds",
+  "variant": "CG 2"
+ },
+ "cg2_4022": {
+  "character": "Ling Si",
+  "id": "4022",
+  "kind": "CG",
+  "name": "Ling Si — CG 2",
+  "source": "The S.I.N. Phantom master-data translation_ds",
+  "variant": "CG 2"
+ },
+ "cg2_5001": {
+  "character": "Fan Hongxiao",
+  "id": "5001",
+  "kind": "CG",
+  "name": "Fan Hongxiao — CG 2",
+  "source": "The S.I.N. Phantom master-data translation_ds",
+  "variant": "CG 2"
+ },
+ "cg2_5002": {
+  "character": "Xie Jingshu",
+  "id": "5002",
+  "kind": "CG",
+  "name": "Xie Jingshu — CG 2",
+  "source": "The S.I.N. Phantom master-data translation_ds",
+  "variant": "CG 2"
+ },
+ "cg2_5003": {
+  "character": "Lillian",
+  "id": "5003",
+  "kind": "CG",
+  "name": "Lillian — CG 2",
+  "source": "The S.I.N. Phantom master-data translation_ds",
+  "variant": "CG 2"
+ },
+ "cg3_4001": {
+  "character": "Ling",
+  "id": "4001",
+  "kind": "CG",
+  "name": "Ling — CG 3",
+  "source": "The S.I.N. Phantom master-data translation_ds",
+  "variant": "CG 3"
+ },
+ "cg3_4003": {
+  "character": "Asano Akane",
+  "id": "4003",
+  "kind": "CG",
+  "name": "Asano Akane — CG 3",
+  "source": "The S.I.N. Phantom master-data translation_ds",
+  "variant": "CG 3"
+ },
+ "cg3_4009": {
+  "character": "Verena",
+  "id": "4009",
+  "kind": "CG",
+  "name": "Verena — CG 3",
+  "source": "The S.I.N. Phantom master-data translation_ds",
+  "variant": "CG 3"
+ },
+ "cg3_4013": {
+  "character": "Kira",
+  "id": "4013",
+  "kind": "CG",
+  "name": "Kira — CG 3",
+  "source": "The S.I.N. Phantom master-data translation_ds",
+  "variant": "CG 3"
+ },
+ "cg3_5001": {
+  "character": "Fan Hongxiao",
+  "id": "5001",
+  "kind": "CG",
+  "name": "Fan Hongxiao — CG 3",
+  "source": "The S.I.N. Phantom master-data translation_ds",
+  "variant": "CG 3"
+ },
+ "portrait_3001": {
+  "character": "Vivian",
+  "id": "3001",
+  "kind": "Portrait",
+  "name": "Vivian — Portrait",
+  "source": "The S.I.N. Phantom master-data translation_ds",
+  "variant": "Portrait"
+ },
+ "portrait_3002": {
+  "character": "Nini",
+  "id": "3002",
+  "kind": "Portrait",
+  "name": "Nini — Portrait",
+  "source": "The S.I.N. Phantom master-data translation_ds",
+  "variant": "Portrait"
+ },
+ "portrait_3003": {
+  "character": "Meira",
+  "id": "3003",
+  "kind": "Portrait",
+  "name": "Meira — Portrait",
+  "source": "The S.I.N. Phantom master-data translation_ds",
+  "variant": "Portrait"
+ },
+ "portrait_3004": {
+  "character": "Seris",
+  "id": "3004",
+  "kind": "Portrait",
+  "name": "Seris — Portrait",
+  "source": "The S.I.N. Phantom master-data translation_ds",
+  "variant": "Portrait"
+ },
+ "portrait_3005": {
+  "character": "Kalavinka",
+  "id": "3005",
+  "kind": "Portrait",
+  "name": "Kalavinka — Portrait",
+  "source": "The S.I.N. Phantom master-data translation_ds",
+  "variant": "Portrait"
+ },
+ "portrait_3006": {
+  "character": "Leina",
+  "id": "3006",
+  "kind": "Portrait",
+  "name": "Leina — Portrait",
+  "source": "The S.I.N. Phantom master-data translation_ds",
+  "variant": "Portrait"
+ },
+ "portrait_3007": {
+  "character": "Lucira",
+  "id": "3007",
+  "kind": "Portrait",
+  "name": "Lucira — Portrait",
+  "source": "The S.I.N. Phantom master-data translation_ds",
+  "variant": "Portrait"
+ },
+ "portrait_3008": {
+  "character": "Nyara",
+  "id": "3008",
+  "kind": "Portrait",
+  "name": "Nyara — Portrait",
+  "source": "The S.I.N. Phantom master-data translation_ds",
+  "variant": "Portrait"
+ },
+ "portrait_4001": {
+  "character": "Ling",
+  "id": "4001",
+  "kind": "Portrait",
+  "name": "Ling — Portrait",
+  "source": "The S.I.N. Phantom master-data translation_ds",
+  "variant": "Portrait"
+ },
+ "portrait_4002": {
+  "character": "Mokuren Mitsumune",
+  "id": "4002",
+  "kind": "Portrait",
+  "name": "Mokuren Mitsumune — Portrait",
+  "source": "The S.I.N. Phantom master-data translation_ds",
+  "variant": "Portrait"
+ },
+ "portrait_4003": {
+  "character": "Asano Akane",
+  "id": "4003",
+  "kind": "Portrait",
+  "name": "Asano Akane — Portrait",
+  "source": "The S.I.N. Phantom master-data translation_ds",
+  "variant": "Portrait"
+ },
+ "portrait_4004": {
+  "character": "Cao Yanshi",
+  "id": "4004",
+  "kind": "Portrait",
+  "name": "Cao Yanshi — Portrait",
+  "source": "The S.I.N. Phantom master-data translation_ds",
+  "variant": "Portrait"
+ },
+ "portrait_4005": {
+  "character": "Roxy Valentine",
+  "id": "4005",
+  "kind": "Portrait",
+  "name": "Roxy Valentine — Portrait",
+  "source": "The S.I.N. Phantom master-data translation_ds",
+  "variant": "Portrait"
+ },
+ "portrait_4006": {
+  "character": "Yuan Jade",
+  "id": "4006",
+  "kind": "Portrait",
+  "name": "Yuan Jade — Portrait",
+  "source": "The S.I.N. Phantom master-data translation_ds",
+  "variant": "Portrait"
+ },
+ "portrait_4007": {
+  "character": "Cool Breeze",
+  "id": "4007",
+  "kind": "Portrait",
+  "name": "Cool Breeze — Portrait",
+  "source": "The S.I.N. Phantom master-data translation_ds",
+  "variant": "Portrait"
+ },
+ "portrait_4008": {
+  "character": "Blue Lament",
+  "id": "4008",
+  "kind": "Portrait",
+  "name": "Blue Lament — Portrait",
+  "source": "The S.I.N. Phantom master-data translation_ds",
+  "variant": "Portrait"
+ },
+ "portrait_4009": {
+  "character": "Verena",
+  "id": "4009",
+  "kind": "Portrait",
+  "name": "Verena — Portrait",
+  "source": "The S.I.N. Phantom master-data translation_ds",
+  "variant": "Portrait"
+ },
+ "portrait_4010": {
+  "character": "Sylvia Cross",
+  "id": "4010",
+  "kind": "Portrait",
+  "name": "Sylvia Cross — Portrait",
+  "source": "The S.I.N. Phantom master-data translation_ds",
+  "variant": "Portrait"
+ },
+ "portrait_4011": {
+  "character": "Ruka Soyogi",
+  "id": "4011",
+  "kind": "Portrait",
+  "name": "Ruka Soyogi — Portrait",
+  "source": "The S.I.N. Phantom master-data translation_ds",
+  "variant": "Portrait"
+ },
+ "portrait_4012": {
+  "character": "Roka Zuikoin",
+  "id": "4012",
+  "kind": "Portrait",
+  "name": "Roka Zuikoin — Portrait",
+  "source": "The S.I.N. Phantom master-data translation_ds",
+  "variant": "Portrait"
+ },
+ "portrait_4013": {
+  "character": "Kira",
+  "id": "4013",
+  "kind": "Portrait",
+  "name": "Kira — Portrait",
+  "source": "The S.I.N. Phantom master-data translation_ds",
+  "variant": "Portrait"
+ },
+ "portrait_4014": {
+  "character": "Zhoga Lhamo",
+  "id": "4014",
+  "kind": "Portrait",
+  "name": "Zhoga Lhamo — Portrait",
+  "source": "The S.I.N. Phantom master-data translation_ds",
+  "variant": "Portrait"
+ },
+ "portrait_4015": {
+  "character": "Yip Tsz Ning",
+  "id": "4015",
+  "kind": "Portrait",
+  "name": "Yip Tsz Ning — Portrait",
+  "source": "The S.I.N. Phantom master-data translation_ds",
+  "variant": "Portrait"
+ },
+ "portrait_4016": {
+  "character": "Ching Li",
+  "id": "4016",
+  "kind": "Portrait",
+  "name": "Ching Li — Portrait",
+  "source": "The S.I.N. Phantom master-data translation_ds",
+  "variant": "Portrait"
+ },
+ "portrait_4021": {
+  "character": "Aroya",
+  "id": "4021",
+  "kind": "Portrait",
+  "name": "Aroya — Portrait",
+  "source": "The S.I.N. Phantom master-data translation_ds",
+  "variant": "Portrait"
+ },
+ "portrait_4022": {
+  "character": "Ling Si",
+  "id": "4022",
+  "kind": "Portrait",
+  "name": "Ling Si — Portrait",
+  "source": "The S.I.N. Phantom master-data translation_ds",
+  "variant": "Portrait"
+ },
+ "portrait_5001": {
+  "character": "Fan Hongxiao",
+  "id": "5001",
+  "kind": "Portrait",
+  "name": "Fan Hongxiao — Portrait",
+  "source": "The S.I.N. Phantom master-data translation_ds",
+  "variant": "Portrait"
+ },
+ "portrait_5002": {
+  "character": "Xie Jingshu",
+  "id": "5002",
+  "kind": "Portrait",
+  "name": "Xie Jingshu — Portrait",
+  "source": "The S.I.N. Phantom master-data translation_ds",
+  "variant": "Portrait"
+ },
+ "portrait_5003": {
+  "character": "Lillian",
+  "id": "5003",
+  "kind": "Portrait",
+  "name": "Lillian — Portrait",
+  "source": "The S.I.N. Phantom master-data translation_ds",
+  "variant": "Portrait"
+ },
+ "portrait_5004": {
+  "character": "Vanessa",
+  "id": "5004",
+  "kind": "Portrait",
+  "name": "Vanessa — Portrait",
+  "source": "The S.I.N. Phantom master-data translation_ds",
+  "variant": "Portrait"
+ }
+}

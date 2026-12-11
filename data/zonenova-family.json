@@ -993,8 +993,44 @@
      "label": "CG 2"
     }
    ],
-   "name": "Secret Archduke - Nahema",
+   "name": "Nahema",
    "root": "zonenova/portrait_4062"
+  },
+  {
+   "members": [
+    {
+     "id": "zonenova/portrait_4063",
+     "label": "Portrait"
+    },
+    {
+     "id": "zonenova/cg1_4063",
+     "label": "CG 1"
+    },
+    {
+     "id": "zonenova/cg2_4063",
+     "label": "CG 2"
+    }
+   ],
+   "name": "Paimon",
+   "root": "zonenova/portrait_4063"
+  },
+  {
+   "members": [
+    {
+     "id": "zonenova/portrait_4064",
+     "label": "Portrait"
+    },
+    {
+     "id": "zonenova/cg1_4064",
+     "label": "CG 1"
+    },
+    {
+     "id": "zonenova/cg2_4064",
+     "label": "CG 2"
+    }
+   ],
+   "name": "Yua",
+   "root": "zonenova/portrait_4064"
   },
   {
    "members": [
