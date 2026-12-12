@@ -134,6 +134,7 @@ const STATIC_ROOTS = {
 	soultide: { assets: ["soultide", "soultide-l2d"] },
 	ragnador: { assets: ["ragnador"] },
 	tenkafuma: { assets: ["tenkafuma"] },
+	cherrytale: { assets: ["cherrytale"] },
 	"mad-drama": { assets: ["mad-drama"] },
 	muvluv: { assets: ["muvluv"] },
 	epic7: {

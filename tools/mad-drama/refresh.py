@@ -102,10 +102,10 @@ def unit_for(skin: dict, units: dict) -> str | None:
 
 def asset_bases(unit: str, cdn: dict) -> list[str]:
     fam = cdn["families"]["skins"]
-    owner = cdn["owner"]
     bucket = fam["buckets"].get(fam["units"].get(unit))
     if not bucket:
         return []
+    owner = bucket.get("owner") or cdn["owner"]
     repo, ref, folder = bucket["repo"], bucket["ref"], fam["dir"]
     js = f"{cdn['base'].rstrip('/')}/{owner}/{repo}@{ref}/{folder}/{unit}"
     raw = f"https://raw.githubusercontent.com/{owner}/{repo}/{ref}/{folder}/{unit}"

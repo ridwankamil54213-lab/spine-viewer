@@ -4944,6 +4944,11 @@ const UPDATERS = {
 		py: "/srv/venv-spine/bin/python",
 		rescan: true,
 	},
+	cherrytale: {
+		script: path.join(ROOT, "tools", "cherrytale", "update.py"),
+		py: "/srv/venv-spine/bin/python",
+		rescan: true,
+	},
 	// Chaos Zero Nightmare kini memakai aset game-side di assets/chaoszero/
 	// (lihat GAME_ROOTS). Pembaru pustaka komunitas czn-rigs + czn-cutins-cg
 	// sengaja dinonaktifkan supaya "Perbarui aset" tidak mengunduh ulang folder
