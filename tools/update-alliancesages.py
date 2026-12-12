@@ -36,7 +36,8 @@ import time
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 # Muat ekstraktor (nama berkasnya bertanda hubung, jadi lewat importlib).
-STATE_DEFAULT = "/opt/alliancesages"
+ROOT = os.path.dirname(HERE)
+STATE_DEFAULT = os.path.join(ROOT, "data")
 
 _spec = importlib.util.spec_from_file_location(
     "extract_alliancesages",
@@ -46,7 +47,7 @@ ex = importlib.util.module_from_spec(_spec)
 _spec.loader.exec_module(ex)
 
 STATE_DIR = os.environ.get("ALLIANCESAGES_STATE", STATE_DEFAULT)
-STATE_FILE = os.path.join(STATE_DIR, "state.json")
+STATE_FILE = os.path.join(STATE_DIR, "alliancesages-state.json")
 
 # kelompok -> direktori keluaran
 TARGETS = {
@@ -84,10 +85,11 @@ def diff(entries, state, kind):
     for e in entries:
         fn = e["filename"]
         sz = int(e.get("size", 0))
+        crc = e.get("crc")
         prev = old.get(fn)
         if prev is None or prev.get("kind") != kind:
             new.append(e)
-        elif int(prev.get("size", -1)) != sz:
+        elif int(prev.get("size", -1)) != sz or (crc is not None and prev.get("crc") != crc):
             changed.append(e)
         else:
             same += 1
@@ -132,7 +134,7 @@ def apply_update(kinds, limit=0):
         out = TARGETS[kind]
         entries = ex.list_bundles(kind)
         new, changed, same = diff(entries, state, kind)
-        targets = sorted(new + changed, key=lambda x: x["filename"])
+        targets = sorted(new + changed, key=lambda x: ("/" in x["filename"], x["filename"]))
         if limit:
             targets = targets[:limit]
         os.makedirs(out, exist_ok=True)
@@ -152,14 +154,20 @@ def apply_update(kinds, limit=0):
                 code = ex.http(f"{ex.BASE}/{fn}", dest=fp)
                 if code != "200":
                     print(f"  [{kind} {i}] GAGAL unduh {fn}: http {code}", flush=True)
+                    if os.path.exists(fp):
+                        os.unlink(fp)
                     skipped += 1
                     continue
             try:
                 n = ex.extract_bundle(fp, out)
             except Exception as err:
                 print(f"  [{kind} {i}] GAGAL ekstrak {fn}: {err}", flush=True)
+                if os.path.exists(fp):
+                    os.unlink(fp)
                 skipped += 1
                 continue
+            if os.path.exists(fp):
+                os.unlink(fp)
             ok += 1
             models += n
             st = state.setdefault("bundles", {})

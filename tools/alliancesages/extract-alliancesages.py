@@ -28,8 +28,9 @@ import UnityPy
 UnityPy.config.FALLBACK_UNITY_VERSION = "6000.0.58f2"
 
 BASE = "https://euwv.0577ai.com/ob/update/android"
-OUT = "/opt/spine-viewer/assets/alliancesages"
-OUT_CG = "/opt/spine-viewer/assets/alliancesages-cg"
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+OUT = os.path.join(ROOT, "assets", "alliancesages")
+OUT_CG = os.path.join(ROOT, "assets", "alliancesages-cg")
 CACHE = "/opt/alliancesages/bundles"
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
 
@@ -51,23 +52,23 @@ def list_bundles(kind="char"):
     """Entri `filelist` untuk model:
       * kind="char" -> bundle karakter (spinechar[NN], spinecharb/m, spineskinNN)
       * kind="cg"   -> bundle CG spine (hscene[NN], cgNN, memorycardspineNN)
-    Entri bertanggal (`2026/0922/x`) adalah rilis lama; yang tanpa tanggal adalah
-    versi terkini, jadi hanya nama-dasar itu yang dipakai.
+    Entri bertanggal (`2026/0922/x`, `2026/1027/x`, ...) adalah patch inkremental
+    yang berisi model baru/diperbarui — ikut disertakan dan diurutkan SETELAH
+    bundle dasar secara kronologis agar patch terbaru menimpa yang lebih lama.
     """
     data = _file_list()
     out, seen = [], set()
     for e in data:
         fn = e["filename"]
-        if "/" in fn:            # rilis bertanggal -> lewati (versi lama)
-            continue
-        low = fn.lower()
+        base = fn.rsplit("/", 1)[-1].lower()
         if kind == "cg":
-            ok = low.startswith(("hscene", "cg0", "memorycardspine"))
+            ok = base.startswith(("hscene", "cg0", "memorycardspine"))
         else:
-            ok = ("spine" in low and not low.startswith(("hscene", "memorycardspine")))
+            ok = ("spine" in base and not base.startswith(("hscene", "memorycardspine")))
         if ok and fn not in seen:
             seen.add(fn)
             out.append(e)
+    out.sort(key=lambda e: ("/" in e["filename"], e["filename"]))
     return out
 
 
