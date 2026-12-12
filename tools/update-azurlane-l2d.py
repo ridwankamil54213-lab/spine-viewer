@@ -252,9 +252,9 @@ def extract_bundle(bundle: str, name: str, out_root: str) -> int:
 
     UnityPy.config.FALLBACK_UNITY_VERSION = "2022.3.62f3"
     data = open(bundle, "rb").read()
-    if b"MOC3" not in data:
-        return 0
     off = data.rfind(b"UnityFS")
+    if off < 0:
+        off = 0
     try:
         env = UnityPy.load(io.BytesIO(data[off:]))
         objs = list(env.objects)
