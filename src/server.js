@@ -935,6 +935,12 @@ const GAME_ROOTS = [
 		label: "Cherry Tale",
 		pmaDefault: false,
 	},
+	{
+		match: "koihimetaisen",
+		key: "koihimetaisen",
+		label: "Koihime Taisen X",
+		pmaDefault: false,
+	},
 	// Star Lust (Erolabs / pinkcore).
 	//
 	// Katalog Addressables-nya berbentuk JSON (bukan biner seperti Megaha:Re),
@@ -4946,6 +4952,11 @@ const UPDATERS = {
 	},
 	cherrytale: {
 		script: path.join(ROOT, "tools", "cherrytale", "update.py"),
+		py: "/srv/venv-spine/bin/python",
+		rescan: true,
+	},
+	koihimetaisen: {
+		script: path.join(ROOT, "tools", "koihimetaisen", "update.py"),
 		py: "/srv/venv-spine/bin/python",
 		rescan: true,
 	},

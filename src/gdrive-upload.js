@@ -135,6 +135,7 @@ const STATIC_ROOTS = {
 	ragnador: { assets: ["ragnador"] },
 	tenkafuma: { assets: ["tenkafuma"] },
 	cherrytale: { assets: ["cherrytale"] },
+	koihimetaisen: { assets: ["koihimetaisen"] },
 	"mad-drama": { assets: ["mad-drama"] },
 	muvluv: { assets: ["muvluv"] },
 	epic7: {
