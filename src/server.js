@@ -1215,6 +1215,13 @@ const GAME_ROOTS = [
 		label: "堕夜魔偶 — Spine",
 		pmaDefault: false,
 	},
+	{
+		match: "ragnador",
+		key: "ragnador",
+		label: "Ragnador — Spine",
+		spineRuntime: "4.2",
+		pmaDefault: true,
+	},
 	// Craving Quest / Lusty Odyssey (ERO LABS). Pak share dari Live2DHub
 	// (topik 4791, "【绅士冒险】spine文件分享"): per karakter satu folder
 	// berisi CG H beranimasi. Isinya campur — 44 folder memakai skeleton
@@ -4924,6 +4931,16 @@ const UPDATERS = {
 	},
 	soultide: {
 		script: path.join(ROOT, "tools", "soultide", "update.py"),
+		py: "/srv/venv-spine/bin/python",
+		rescan: true,
+	},
+	ragnador: {
+		script: path.join(ROOT, "tools", "ragnador", "update.py"),
+		py: "/srv/venv-spine/bin/python",
+		rescan: true,
+	},
+	tenkafuma: {
+		script: path.join(ROOT, "tools", "tenkafuma", "update.py"),
 		py: "/srv/venv-spine/bin/python",
 		rescan: true,
 	},

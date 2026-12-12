@@ -132,6 +132,8 @@ const STATIC_ROOTS = {
 	"dotabyss-l2d": { assets: ["dotabyss-l2d"] },
 	siprj: { assets: ["siprj", "siprj-l2d"] },
 	soultide: { assets: ["soultide", "soultide-l2d"] },
+	ragnador: { assets: ["ragnador"] },
+	tenkafuma: { assets: ["tenkafuma"] },
 	"mad-drama": { assets: ["mad-drama"] },
 	muvluv: { assets: ["muvluv"] },
 	epic7: {
