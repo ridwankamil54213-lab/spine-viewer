@@ -942,6 +942,11 @@ const GAME_ROOTS = [
 		pmaDefault: false,
 	},
 	{
+		match: "agentx-video",
+		key: "agentx-video",
+		label: "Agent X — Video",
+	},
+	{
 		match: "agentx",
 		key: "agentx",
 		label: "Agent X",
@@ -2319,6 +2324,8 @@ function scanVideos(models) {
 	// Berkasnya .webm VP9 sampai 4K; metadata judul/units dibaca dari
 	// _lobby_anims.json yang disalin ke folder oleh skrip yang sama.
 	scanVideoFolder(models, "epic7-wallpaper", "Epic Seven — Wallpaper");
+	// Agent X charvideo cut-in / HCG MP4 (tools/agentx/update.py).
+	scanVideoFolder(models, "agentx-video", "Agent X — Video");
 }
 
 /**
@@ -6120,6 +6127,15 @@ app.use(
 app.use(
 	"/epic7-wallpaper",
 	express.static(path.join(ASSETS, "epic7-wallpaper"), {
+		fallthrough: false,
+		maxAge: "7d",
+		immutable: true,
+	})
+);
+// Agent X charvideo MP4 (tools/agentx/update.py).
+app.use(
+	"/agentx-video",
+	express.static(path.join(ASSETS, "agentx-video"), {
 		fallthrough: false,
 		maxAge: "7d",
 		immutable: true,

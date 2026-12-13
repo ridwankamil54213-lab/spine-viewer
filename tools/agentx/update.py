@@ -27,6 +27,7 @@ import UnityPy
 
 ROOT = Path(__file__).resolve().parents[2]
 OUT = ROOT / "assets" / "agentx"
+OUT_VIDEO = ROOT / "assets" / "agentx-video"
 STATE_FILE = ROOT / "data" / "agentx-state.json"
 
 CDN_BASE = "https://ax.ckqyqy.com/axasset/Android"
@@ -56,7 +57,7 @@ def fetch_manifest() -> tuple[int, dict[str, dict]]:
         j = json.loads(bytes(b ^ (i % 63) for i, b in enumerate(raw)))
     ver = int(j.get("version", 0))
     ab = j.get("assetBundleMetadatas") or {}
-    bundles = {k: v for k, v in ab.items() if k.startswith("charspine/")}
+    bundles = {k: v for k, v in ab.items() if k.startswith(("charspine/", "charvideo/"))}
     return ver, bundles
 
 
@@ -83,7 +84,35 @@ def atlas_pages(atlas_text: str) -> list[str]:
     return pages
 
 
+def extract_video_bundle(bname: str) -> tuple[str, list[str], str]:
+    raw = http_get(f"{CDN_BASE}/{bname}", timeout=180)
+    env = UnityPy.load(raw)
+    OUT_VIDEO.mkdir(parents=True, exist_ok=True)
+    written: list[str] = []
+    for obj in env.objects:
+        if obj.type.name != "TextAsset":
+            continue
+        try:
+            nm, body = parse_text_asset(obj.get_raw_data())
+            if not nm or not body or len(body) < 16:
+                continue
+            # Hanya berkas MP4 valid (ftyp di offset 4), lewati .srt dll.
+            if body[4:8] != b"ftyp":
+                continue
+            stem = re.sub(r"\.(mp4|m4v)$", "", nm, flags=re.I)
+            stem = re.sub(r"[^A-Za-z0-9._-]+", "_", stem).strip("_")
+            if not stem:
+                continue
+            (OUT_VIDEO / f"{stem}.mp4").write_bytes(body)
+            written.append(stem)
+        except Exception:
+            pass
+    return bname, written, ""
+
+
 def extract_bundle(bname: str) -> tuple[str, list[str], str]:
+    if bname.startswith("charvideo/"):
+        return extract_video_bundle(bname)
     raw = http_get(f"{CDN_BASE}/{bname}", timeout=120)
     env = UnityPy.load(raw)
 
@@ -165,13 +194,16 @@ def save_state(state: dict) -> None:
 
 
 def models_on_disk() -> int:
-    if not OUT.is_dir():
-        return 0
-    return sum(
-        1
-        for d in OUT.iterdir()
-        if d.is_dir() and ((d / f"{d.name}.skel").is_file() or (d / f"{d.name}.json").is_file())
-    )
+    n = 0
+    if OUT.is_dir():
+        n += sum(
+            1
+            for d in OUT.iterdir()
+            if d.is_dir() and ((d / f"{d.name}.skel").is_file() or (d / f"{d.name}.json").is_file())
+        )
+    if OUT_VIDEO.is_dir():
+        n += sum(1 for f in OUT_VIDEO.iterdir() if f.is_file() and f.suffix.lower() == ".mp4")
+    return n
 
 
 def diff_bundles(bundles: dict[str, dict], state: dict) -> tuple[list[str], list[str], int]:
@@ -220,7 +252,9 @@ def main() -> int:
         return 0
 
     OUT.mkdir(parents=True, exist_ok=True)
-    before = {d.name for d in OUT.iterdir() if d.is_dir()} if OUT.is_dir() else set()
+    OUT_VIDEO.mkdir(parents=True, exist_ok=True)
+    before_sp = {d.name for d in OUT.iterdir() if d.is_dir()} if OUT.is_dir() else set()
+    before_vid = {f.stem for f in OUT_VIDEO.iterdir() if f.is_file() and f.suffix.lower() == ".mp4"} if OUT_VIDEO.is_dir() else set()
     todo = new + changed
     print(f"[agentx] v{ver} bundles={len(bundles)} baru={len(new)} ubah={len(changed)}", flush=True)
 
@@ -258,8 +292,9 @@ def main() -> int:
     state["updated_at"] = int(time.time())
     save_state(state)
 
-    after = {d.name for d in OUT.iterdir() if d.is_dir()} if OUT.is_dir() else set()
-    new_ids = [f"agentx/{m}" for m in sorted(after - before)]
+    after_sp = {d.name for d in OUT.iterdir() if d.is_dir()} if OUT.is_dir() else set()
+    after_vid = {f.stem for f in OUT_VIDEO.iterdir() if f.is_file() and f.suffix.lower() == ".mp4"} if OUT_VIDEO.is_dir() else set()
+    new_ids = [f"agentx/{m}" for m in sorted(after_sp - before_sp)] + [f"agentx-video/{m}" for m in sorted(after_vid - before_vid)]
     res = {
         "ok": len(errors) == 0,
         "mode": "apply",
