@@ -952,6 +952,17 @@ const GAME_ROOTS = [
 		label: "Agent X",
 		pmaDefault: false,
 	},
+	{
+		match: "legeclo-video",
+		key: "legeclo-video",
+		label: "Legend Clover X — Video",
+	},
+	{
+		match: "legeclo",
+		key: "legeclo",
+		label: "Legend Clover X",
+		pmaDefault: false,
+	},
 	// Star Lust (Erolabs / pinkcore).
 	//
 	// Katalog Addressables-nya berbentuk JSON (bukan biner seperti Megaha:Re),
@@ -2326,6 +2337,8 @@ function scanVideos(models) {
 	scanVideoFolder(models, "epic7-wallpaper", "Epic Seven — Wallpaper");
 	// Agent X charvideo cut-in / HCG MP4 (tools/agentx/update.py).
 	scanVideoFolder(models, "agentx-video", "Agent X — Video");
+	// Legend Clover X R18 H-scene MP4 (tools/legeclo/update.py).
+	scanVideoFolder(models, "legeclo-video", "Legend Clover X — Video");
 }
 
 /**
@@ -4978,6 +4991,11 @@ const UPDATERS = {
 		py: "/srv/venv-spine/bin/python",
 		rescan: true,
 	},
+	legeclo: {
+		script: path.join(ROOT, "tools", "legeclo", "update.py"),
+		py: "/srv/venv-spine/bin/python",
+		rescan: true,
+	},
 	// Chaos Zero Nightmare kini memakai aset game-side di assets/chaoszero/
 	// (lihat GAME_ROOTS). Pembaru pustaka komunitas czn-rigs + czn-cutins-cg
 	// sengaja dinonaktifkan supaya "Perbarui aset" tidak mengunduh ulang folder
@@ -6141,6 +6159,15 @@ app.use(
 		immutable: true,
 	})
 );
+// Legend Clover X R18 H-scene MP4 (tools/legeclo/update.py).
+app.use(
+	"/legeclo-video",
+	express.static(path.join(ASSETS, "legeclo-video"), {
+		fallthrough: false,
+		maxAge: "7d",
+		immutable: true,
+	})
+);
 // Ilustrasi kartu skill Chaos Zero Nightmare (WebP, ~30 KB per kartu).
 app.use(
 	"/czn-cards",
@@ -6150,6 +6177,106 @@ app.use(
 		immutable: true,
 	})
 );
+// --- System CPU & memory live monitor (/api/sysinfo) ---
+function readProcStat() {
+	try {
+		const lines = fs.readFileSync("/proc/stat", "utf8").split("\n");
+		const out = { total: null, cores: [] };
+		for (const ln of lines) {
+			if (!ln.startsWith("cpu")) break;
+			const parts = ln.trim().split(/\s+/);
+			const nums = parts.slice(1).map((x) => Number(x) || 0);
+			const idle = (nums[3] || 0) + (nums[4] || 0); // idle + iowait
+			const total = nums.reduce((a, b) => a + b, 0);
+			if (parts[0] === "cpu") out.total = { idle, total };
+			else out.cores.push({ idle, total });
+		}
+		return out;
+	} catch {
+		return null;
+	}
+}
+
+function readMemInfo() {
+	try {
+		const txt = fs.readFileSync("/proc/meminfo", "utf8");
+		const getKb = (k) => {
+			const m = txt.match(new RegExp(`^${k}:\\s+(\\d+)\\s+kB`, "m"));
+			return m ? Number(m[1]) : 0;
+		};
+		const totalKb = getKb("MemTotal");
+		const availKb = getKb("MemAvailable") || getKb("MemFree");
+		const usedKb = Math.max(0, totalKb - availKb);
+		return {
+			usedMb: Math.round(usedKb / 1024),
+			totalMb: Math.round(totalKb / 1024),
+			pct: totalKb > 0 ? Math.round((usedKb / totalKb) * 1000) / 10 : 0,
+		};
+	} catch {
+		const total = os.totalmem();
+		const used = Math.max(0, total - os.freemem());
+		return {
+			usedMb: Math.round(used / 1048576),
+			totalMb: Math.round(total / 1048576),
+			pct: total > 0 ? Math.round((used / total) * 1000) / 10 : 0,
+		};
+	}
+}
+
+let prevCpuStat = readProcStat();
+const sysSnapshot = {
+	cpu: 0,
+	cores: [],
+	history: [],
+	mem: readMemInfo(),
+	load: os.loadavg().map((n) => Math.round(n * 100) / 100),
+	uptimeSec: Math.floor(os.uptime()),
+	ts: Date.now(),
+};
+
+function sampleSysInfo() {
+	const cur = readProcStat();
+	if (cur && prevCpuStat && cur.total && prevCpuStat.total) {
+		const dt = cur.total.total - prevCpuStat.total.total;
+		const di = cur.total.idle - prevCpuStat.total.idle;
+		if (dt > 0) {
+			sysSnapshot.cpu = Math.max(0, Math.min(100, Math.round(((dt - di) / dt) * 1000) / 10));
+		}
+		sysSnapshot.cores = cur.cores.map((c, idx) => {
+			const p = prevCpuStat.cores[idx];
+			if (!p) return 0;
+			const cdt = c.total - p.total;
+			const cdi = c.idle - p.idle;
+			return cdt > 0 ? Math.max(0, Math.min(100, Math.round(((cdt - cdi) / cdt) * 1000) / 10)) : 0;
+		});
+		sysSnapshot.history.push(sysSnapshot.cpu);
+		if (sysSnapshot.history.length > 30) sysSnapshot.history.shift();
+	}
+	prevCpuStat = cur;
+	sysSnapshot.mem = readMemInfo();
+	sysSnapshot.load = os.loadavg().map((n) => Math.round(n * 100) / 100);
+	sysSnapshot.uptimeSec = Math.floor(os.uptime());
+	sysSnapshot.ts = Date.now();
+}
+
+const sysSampleTimer = setInterval(sampleSysInfo, 2000);
+if (sysSampleTimer.unref) sysSampleTimer.unref();
+
+app.get("/api/sysinfo", (_req, res) => {
+	res.set("Cache-Control", "no-store");
+	res.json({
+		ok: true,
+		cpu: sysSnapshot.cpu,
+		cores: sysSnapshot.cores,
+		cpuCount: sysSnapshot.cores.length || os.cpus().length,
+		history: sysSnapshot.history,
+		mem: sysSnapshot.mem,
+		load: sysSnapshot.load,
+		uptimeSec: sysSnapshot.uptimeSec,
+		ts: sysSnapshot.ts,
+	});
+});
+
 app.use(express.static(path.join(ROOT, "public")));
 
 app.use((req, res) => res.status(404).json({ error: "Endpoint tidak ditemukan." }));

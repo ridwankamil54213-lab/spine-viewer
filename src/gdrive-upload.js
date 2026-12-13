@@ -137,6 +137,7 @@ const STATIC_ROOTS = {
 	cherrytale: { assets: ["cherrytale"] },
 	koihimetaisen: { assets: ["koihimetaisen"] },
 	agentx: { assets: ["agentx", "agentx-video"] },
+	legeclo: { assets: ["legeclo", "legeclo-video"] },
 	"mad-drama": { assets: ["mad-drama"] },
 	muvluv: { assets: ["muvluv"] },
 	epic7: {

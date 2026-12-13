@@ -8701,6 +8701,8 @@ const UPDATABLE = {
 	koihimetaisen: "/api/update/koihimetaisen",
 	agentx: "/api/update/agentx",
 	"agentx-video": "/api/update/agentx",
+	legeclo: "/api/update/legeclo",
+	"legeclo-video": "/api/update/legeclo",
 	talesofangels: "/api/update/talesofangels",
 	hazereverb: "/api/update/hazereverb",
 	destinychild: "/api/update/destinychild",
@@ -9535,7 +9537,7 @@ async function applyUpdate() {
 			const added = res.new_ids || res.new_models || [];
 			if (added.length) {
 				// Prefix harus sama dengan id model di library (“<game>/<folder>”).
-				const NEW_PREFIX = { shoujoukaisen: "shoujoukaisen", "mitao-utopia": "mitao-utopia", crosscore: "crosscore", catshinobi: "catshinobi", bd2: "bd2", ivntight: "ivntight", arknights: "arknights", zonenova: "zonenova", sinphantom: "sinphantom", megahare: "megahare", guardiantales: "guardiantales", mbrace: "mbrace", mla: "mla", stellasora: "stellasora", "stellasora-l2d": "stellasora-l2d", lostsword: "lostsword", dragontravelers: "dragontravelers", nikke: "nikke", alliancesages: "alliancesages", mcs18: "mcs18", pokerfate: "pokerfate", eroera: "eroera", mercenary: "mercenary", projectqt: "projectqt", sexdriveisekai: "sexdriveisekai", starlust: "starlust", stellaraffinity: "stellaraffinity", goddessparadise: "goddessparadise", deposegirls: "deposegirls", echocalypse: "echocalypse", "dotabyss-l2d": "dotabyss-l2d", siprj: "siprj", "siprj-l2d": "siprj-l2d", soultide: "soultide", "soultide-l2d": "soultide-l2d", ragnador: "ragnador", tenkafuma: "tenkafuma", cherrytale: "cherrytale", koihimetaisen: "koihimetaisen", agentx: "agentx", "agentx-video": "agentx-video", talesofangels: "talesofangels", hazereverb: "hazereverb", destinychild: "destinychild" };
+				const NEW_PREFIX = { shoujoukaisen: "shoujoukaisen", "mitao-utopia": "mitao-utopia", crosscore: "crosscore", catshinobi: "catshinobi", bd2: "bd2", ivntight: "ivntight", arknights: "arknights", zonenova: "zonenova", sinphantom: "sinphantom", megahare: "megahare", guardiantales: "guardiantales", mbrace: "mbrace", mla: "mla", stellasora: "stellasora", "stellasora-l2d": "stellasora-l2d", lostsword: "lostsword", dragontravelers: "dragontravelers", nikke: "nikke", alliancesages: "alliancesages", mcs18: "mcs18", pokerfate: "pokerfate", eroera: "eroera", mercenary: "mercenary", projectqt: "projectqt", sexdriveisekai: "sexdriveisekai", starlust: "starlust", stellaraffinity: "stellaraffinity", goddessparadise: "goddessparadise", deposegirls: "deposegirls", echocalypse: "echocalypse", "dotabyss-l2d": "dotabyss-l2d", siprj: "siprj", "siprj-l2d": "siprj-l2d", soultide: "soultide", "soultide-l2d": "soultide-l2d", ragnador: "ragnador", tenkafuma: "tenkafuma", cherrytale: "cherrytale", koihimetaisen: "koihimetaisen", agentx: "agentx", "agentx-video": "agentx-video", legeclo: "legeclo", "legeclo-video": "legeclo-video", talesofangels: "talesofangels", hazereverb: "hazereverb", destinychild: "destinychild" };
 				const prefix = NEW_PREFIX[updaterGame] || "arkrecode";
 				// new_ids sudah lengkap ("bd2/Alec/..." atau "bd2-char/..."),
 				// jadi jangan ditambahi prefix lagi.
@@ -13112,10 +13114,121 @@ function initUnpackAtlas() {
 	rawBtn?.addEventListener("click", () => openModal(!rawMode));
 }
 
+function initSysMonitor() {
+	const btn = document.getElementById("sys-cpu-btn");
+	const dot = document.getElementById("sys-cpu-dot");
+	const text = document.getElementById("sys-cpu-text");
+	const pop = document.getElementById("sys-cpu-pop");
+	if (!btn || !pop) return;
+
+	const elUp = document.getElementById("sys-pop-uptime");
+	const elCpu = document.getElementById("sys-pop-cpu");
+	const elCpuBar = document.getElementById("sys-pop-cpu-bar");
+	const elSpark = document.getElementById("sys-pop-spark-line");
+	const elCores = document.getElementById("sys-pop-cores");
+	const elRam = document.getElementById("sys-pop-ram");
+	const elRamBar = document.getElementById("sys-pop-ram-bar");
+	const elLoad = document.getElementById("sys-pop-load");
+
+	const levelClass = (pct) => (pct >= 80 ? "is-hot" : pct >= 50 ? "is-warn" : "");
+	const levelColor = (pct) => (pct >= 80 ? "#ff5c6c" : pct >= 50 ? "#ffb02e" : "#3dd68c");
+	const fmtUptime = (sec) => {
+		const d = Math.floor(sec / 86400);
+		const h = Math.floor((sec % 86400) / 3600);
+		const m = Math.floor((sec % 3600) / 60);
+		return d > 0 ? `up ${d}d ${h}h` : h > 0 ? `up ${h}h ${m}m` : `up ${m}m`;
+	};
+
+	let lastData = null;
+	const render = (d) => {
+		if (!d || !d.ok) return;
+		lastData = d;
+		const cpu = Number(d.cpu || 0);
+		const cls = levelClass(cpu);
+		if (text) text.textContent = `CPU ${Math.round(cpu)}%`;
+		if (dot) dot.className = `sys-cpu-dot ${cls}`.trim();
+		const ramUsedG = ((d.mem?.usedMb || 0) / 1024).toFixed(1);
+		const ramTotG = ((d.mem?.totalMb || 0) / 1024).toFixed(1);
+		const loadStr = Array.isArray(d.load) ? d.load.map((n) => Number(n).toFixed(2)).join(" / ") : "--";
+		btn.title = `CPU ${cpu.toFixed(1)}% (${d.cpuCount || 0} core) · RAM ${ramUsedG}/${ramTotG} GB · Load ${loadStr}`;
+
+		if (pop.hidden) return;
+		if (elUp) elUp.textContent = fmtUptime(d.uptimeSec || 0);
+		if (elCpu) elCpu.textContent = `${cpu.toFixed(1)}%`;
+		if (elCpuBar) {
+			elCpuBar.style.width = `${Math.min(100, Math.max(0, cpu))}%`;
+			elCpuBar.className = `sys-bar-fill ${cls}`.trim();
+		}
+		if (elSpark && Array.isArray(d.history) && d.history.length >= 2) {
+			const n = d.history.length;
+			const pts = d.history.map((v, i) => {
+				const x = ((i / (n - 1)) * 176 + 2).toFixed(1);
+				const y = (30 - (Math.min(100, Math.max(0, v)) / 100) * 26).toFixed(1);
+				return `${x},${y}`;
+			});
+			elSpark.setAttribute("points", pts.join(" "));
+			elSpark.setAttribute("stroke", levelColor(cpu));
+		}
+		if (elCores && Array.isArray(d.cores)) {
+			elCores.innerHTML = d.cores.map((v, idx) => {
+				const c = levelClass(v);
+				return `<div class="sys-core-item">` +
+					`<div class="sys-core-label mono"><span>Core ${idx}</span><span>${Math.round(v)}%</span></div>` +
+					`<div class="sys-core-bar"><div class="sys-bar-fill ${c}" style="width:${Math.min(100, Math.max(0, v))}%"></div></div>` +
+					`</div>`;
+			}).join("");
+		}
+		if (elRam) elRam.textContent = `${ramUsedG} / ${ramTotG} GB (${Math.round(d.mem?.pct || 0)}%)`;
+		if (elRamBar) {
+			const rpct = Number(d.mem?.pct || 0);
+			elRamBar.style.width = `${Math.min(100, Math.max(0, rpct))}%`;
+			elRamBar.className = `sys-bar-fill ${levelClass(rpct)}`.trim();
+		}
+		if (elLoad) elLoad.textContent = `Load: ${loadStr}`;
+	};
+
+	const poll = async () => {
+		if (document.hidden) return;
+		try {
+			const r = await fetch("/api/sysinfo", { cache: "no-store" });
+			if (r.ok) render(await r.json());
+		} catch {
+			/* ignore transient network errors */
+		}
+	};
+
+	const setOpen = (open) => {
+		pop.hidden = !open;
+		btn.setAttribute("aria-expanded", open ? "true" : "false");
+		if (open) {
+			if (lastData) render(lastData);
+			poll();
+		}
+	};
+
+	btn.addEventListener("click", (e) => {
+		e.stopPropagation();
+		setOpen(pop.hidden);
+	});
+	document.addEventListener("click", (e) => {
+		if (!pop.hidden && !pop.contains(e.target) && e.target !== btn) setOpen(false);
+	});
+	document.addEventListener("keydown", (e) => {
+		if (e.key === "Escape" && !pop.hidden) setOpen(false);
+	});
+	document.addEventListener("visibilitychange", () => {
+		if (!document.hidden) poll();
+	});
+
+	poll();
+	setInterval(poll, 2000);
+}
+
 initFps();
 initParts();
 initPermalink();
 initUnpackAtlas();
+initSysMonitor();
 
 // Restore the saved backdrop, if any. setStageBg() would also persist it, so
 // only call it when we actually have a stored value.

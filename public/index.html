@@ -25,6 +25,39 @@
 		<p class="brand-sub">Penampil skeleton 2D</p>
 	</div>
 	<nav class="brand-meta">
+		<div class="sys-cpu-wrap">
+			<button id="sys-cpu-btn" class="sys-cpu-pill mono" type="button"
+				aria-expanded="false" aria-controls="sys-cpu-pop"
+				title="Penggunaan CPU & RAM server — klik untuk detail">
+				<span class="sys-cpu-dot" id="sys-cpu-dot" aria-hidden="true"></span>
+				<span id="sys-cpu-text">CPU --%</span>
+			</button>
+			<div id="sys-cpu-pop" class="sys-cpu-pop" hidden role="region" aria-label="Status CPU server">
+				<div class="sys-pop-head">
+					<span>Server Monitor</span>
+					<span class="mono sys-pop-uptime" id="sys-pop-uptime">--</span>
+				</div>
+				<div class="sys-metric">
+					<div class="sys-metric-row">
+						<span>CPU Total</span>
+						<span class="mono" id="sys-pop-cpu">0%</span>
+					</div>
+					<div class="sys-bar"><div class="sys-bar-fill" id="sys-pop-cpu-bar"></div></div>
+					<svg class="sys-spark" id="sys-pop-spark" viewBox="0 0 180 32" preserveAspectRatio="none" aria-hidden="true">
+						<polyline id="sys-pop-spark-line" fill="none" stroke-width="1.6" points="" />
+					</svg>
+				</div>
+				<div class="sys-cores" id="sys-pop-cores"></div>
+				<div class="sys-metric">
+					<div class="sys-metric-row">
+						<span>RAM</span>
+						<span class="mono" id="sys-pop-ram">--</span>
+					</div>
+					<div class="sys-bar"><div class="sys-bar-fill" id="sys-pop-ram-bar"></div></div>
+				</div>
+				<div class="sys-pop-foot mono" id="sys-pop-load">Load: --</div>
+			</div>
+		</div>
 		<span class="mono" id="title-model">—</span>
 		<!-- Tautan permalink: menghasilkan URL yang mengembalikan persis
 		     tampilan ini (model, animasi, skin, waktu, zoom, panel). -->
