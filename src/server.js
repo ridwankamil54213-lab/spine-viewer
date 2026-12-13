@@ -941,6 +941,12 @@ const GAME_ROOTS = [
 		label: "Koihime Taisen X",
 		pmaDefault: false,
 	},
+	{
+		match: "agentx",
+		key: "agentx",
+		label: "Agent X",
+		pmaDefault: false,
+	},
 	// Star Lust (Erolabs / pinkcore).
 	//
 	// Katalog Addressables-nya berbentuk JSON (bukan biner seperti Megaha:Re),
@@ -4957,6 +4963,11 @@ const UPDATERS = {
 	},
 	koihimetaisen: {
 		script: path.join(ROOT, "tools", "koihimetaisen", "update.py"),
+		py: "/srv/venv-spine/bin/python",
+		rescan: true,
+	},
+	agentx: {
+		script: path.join(ROOT, "tools", "agentx", "update.py"),
 		py: "/srv/venv-spine/bin/python",
 		rescan: true,
 	},
