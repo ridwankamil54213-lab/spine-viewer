@@ -963,6 +963,12 @@ const GAME_ROOTS = [
 		label: "Legend Clover X",
 		pmaDefault: false,
 	},
+	{
+		match: "lastorigin",
+		key: "lastorigin",
+		label: "Last Origin R+",
+		pmaDefault: false,
+	},
 	// Star Lust (Erolabs / pinkcore).
 	//
 	// Katalog Addressables-nya berbentuk JSON (bukan biner seperti Megaha:Re),
@@ -4993,6 +4999,11 @@ const UPDATERS = {
 	},
 	legeclo: {
 		script: path.join(ROOT, "tools", "legeclo", "update.py"),
+		py: "/srv/venv-spine/bin/python",
+		rescan: true,
+	},
+	lastorigin: {
+		script: path.join(ROOT, "tools", "lastorigin", "update.py"),
 		py: "/srv/venv-spine/bin/python",
 		rescan: true,
 	},
