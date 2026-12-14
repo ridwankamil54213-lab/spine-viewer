@@ -8705,6 +8705,8 @@ const UPDATABLE = {
 	"legeclo-video": "/api/update/legeclo",
 	lastorigin: "/api/update/lastorigin",
 	orisries: "/api/update/orisries",
+	majsoul: "/api/update/majsoul",
+	everlusting: "/api/update/everlusting",
 	talesofangels: "/api/update/talesofangels",
 	hazereverb: "/api/update/hazereverb",
 	destinychild: "/api/update/destinychild",
@@ -9539,7 +9541,7 @@ async function applyUpdate() {
 			const added = res.new_ids || res.new_models || [];
 			if (added.length) {
 				// Prefix harus sama dengan id model di library (“<game>/<folder>”).
-				const NEW_PREFIX = { shoujoukaisen: "shoujoukaisen", "mitao-utopia": "mitao-utopia", crosscore: "crosscore", catshinobi: "catshinobi", bd2: "bd2", ivntight: "ivntight", arknights: "arknights", zonenova: "zonenova", sinphantom: "sinphantom", megahare: "megahare", guardiantales: "guardiantales", mbrace: "mbrace", mla: "mla", stellasora: "stellasora", "stellasora-l2d": "stellasora-l2d", lostsword: "lostsword", dragontravelers: "dragontravelers", nikke: "nikke", alliancesages: "alliancesages", mcs18: "mcs18", pokerfate: "pokerfate", eroera: "eroera", mercenary: "mercenary", projectqt: "projectqt", sexdriveisekai: "sexdriveisekai", starlust: "starlust", stellaraffinity: "stellaraffinity", goddessparadise: "goddessparadise", deposegirls: "deposegirls", echocalypse: "echocalypse", "dotabyss-l2d": "dotabyss-l2d", siprj: "siprj", "siprj-l2d": "siprj-l2d", soultide: "soultide", "soultide-l2d": "soultide-l2d", ragnador: "ragnador", tenkafuma: "tenkafuma", cherrytale: "cherrytale", koihimetaisen: "koihimetaisen", agentx: "agentx", "agentx-video": "agentx-video", legeclo: "legeclo", "legeclo-video": "legeclo-video", lastorigin: "lastorigin", orisries: "orisries", talesofangels: "talesofangels", hazereverb: "hazereverb", destinychild: "destinychild" };
+				const NEW_PREFIX = { shoujoukaisen: "shoujoukaisen", "mitao-utopia": "mitao-utopia", crosscore: "crosscore", catshinobi: "catshinobi", bd2: "bd2", ivntight: "ivntight", arknights: "arknights", zonenova: "zonenova", sinphantom: "sinphantom", megahare: "megahare", guardiantales: "guardiantales", mbrace: "mbrace", mla: "mla", stellasora: "stellasora", "stellasora-l2d": "stellasora-l2d", lostsword: "lostsword", dragontravelers: "dragontravelers", nikke: "nikke", alliancesages: "alliancesages", mcs18: "mcs18", pokerfate: "pokerfate", eroera: "eroera", mercenary: "mercenary", projectqt: "projectqt", sexdriveisekai: "sexdriveisekai", starlust: "starlust", stellaraffinity: "stellaraffinity", goddessparadise: "goddessparadise", deposegirls: "deposegirls", echocalypse: "echocalypse", "dotabyss-l2d": "dotabyss-l2d", siprj: "siprj", "siprj-l2d": "siprj-l2d", soultide: "soultide", "soultide-l2d": "soultide-l2d", ragnador: "ragnador", tenkafuma: "tenkafuma", cherrytale: "cherrytale", koihimetaisen: "koihimetaisen", agentx: "agentx", "agentx-video": "agentx-video", legeclo: "legeclo", "legeclo-video": "legeclo-video", lastorigin: "lastorigin", orisries: "orisries", majsoul: "majsoul", everlusting: "everlusting", talesofangels: "talesofangels", hazereverb: "hazereverb", destinychild: "destinychild" };
 				const prefix = NEW_PREFIX[updaterGame] || "arkrecode";
 				// new_ids sudah lengkap ("bd2/Alec/..." atau "bd2-char/..."),
 				// jadi jangan ditambahi prefix lagi.
@@ -13130,7 +13132,12 @@ function initSysMonitor() {
 	const elCores = document.getElementById("sys-pop-cores");
 	const elRam = document.getElementById("sys-pop-ram");
 	const elRamBar = document.getElementById("sys-pop-ram-bar");
+	const elDisk = document.getElementById("sys-pop-disk");
+	const elDiskBar = document.getElementById("sys-pop-disk-bar");
+	const elProcs = document.getElementById("sys-pop-procs");
 	const elLoad = document.getElementById("sys-pop-load");
+	const escHtml = (s) =>
+		String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 
 	const levelClass = (pct) => (pct >= 80 ? "is-hot" : pct >= 50 ? "is-warn" : "");
 	const levelColor = (pct) => (pct >= 80 ? "#ff5c6c" : pct >= 50 ? "#ffb02e" : "#3dd68c");
@@ -13151,8 +13158,9 @@ function initSysMonitor() {
 		if (dot) dot.className = `sys-cpu-dot ${cls}`.trim();
 		const ramUsedG = ((d.mem?.usedMb || 0) / 1024).toFixed(1);
 		const ramTotG = ((d.mem?.totalMb || 0) / 1024).toFixed(1);
+		const diskFreeG = d.disk ? Number(d.disk.freeGb || 0).toFixed(0) : "--";
 		const loadStr = Array.isArray(d.load) ? d.load.map((n) => Number(n).toFixed(2)).join(" / ") : "--";
-		btn.title = `CPU ${cpu.toFixed(1)}% (${d.cpuCount || 0} core) · RAM ${ramUsedG}/${ramTotG} GB · Load ${loadStr}`;
+		btn.title = `CPU ${cpu.toFixed(1)}% (${d.cpuCount || 0} core) · RAM ${ramUsedG}/${ramTotG} GB · Disk free ${diskFreeG} GB · Load ${loadStr}`;
 
 		if (pop.hidden) return;
 		if (elUp) elUp.textContent = fmtUptime(d.uptimeSec || 0);
@@ -13185,6 +13193,27 @@ function initSysMonitor() {
 			const rpct = Number(d.mem?.pct || 0);
 			elRamBar.style.width = `${Math.min(100, Math.max(0, rpct))}%`;
 			elRamBar.className = `sys-bar-fill ${levelClass(rpct)}`.trim();
+		}
+		if (elDisk) {
+			elDisk.textContent = d.disk
+				? `${Number(d.disk.usedGb || 0).toFixed(0)} / ${Number(d.disk.totalGb || 0).toFixed(0)} GB (${Math.round(d.disk.pct || 0)}%)`
+				: "--";
+		}
+		if (elDiskBar) {
+			const dpct = Number(d.disk?.pct || 0);
+			elDiskBar.style.width = `${Math.min(100, Math.max(0, dpct))}%`;
+			elDiskBar.className = `sys-bar-fill ${levelClass(dpct)}`.trim();
+		}
+		if (elProcs) {
+			const procs = Array.isArray(d.topProcs) ? d.topProcs : [];
+			elProcs.innerHTML = procs.length
+				? procs
+						.map((p) => {
+							const memStr = p.memMb >= 1024 ? `${(p.memMb / 1024).toFixed(1)}G` : `${Math.round(p.memMb || 0)}M`;
+							return `<div class="sys-proc-row" title="PID ${Number(p.pid) || 0} · ${escHtml(p.name || "")}"><span class="sys-proc-name mono">${escHtml(p.name || "?")}</span><span class="sys-proc-val mono">${Number(p.cpu || 0).toFixed(1)}% · ${memStr}</span></div>`;
+						})
+						.join("")
+				: `<div class="sys-proc-empty">Menunggu sampel...</div>`;
 		}
 		if (elLoad) elLoad.textContent = `Load: ${loadStr}`;
 	};

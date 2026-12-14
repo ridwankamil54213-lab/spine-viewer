@@ -51,7 +51,7 @@ DATA_RAW = "https://raw.githubusercontent.com/morphthemoth/Stella-Sora-Live2d/ma
 CDN_MANIFEST = "https://nova-static.stellasora.global/meta/win.html"
 DATA_COMMIT_API = "https://api.github.com/repos/AutumnVN/StellaSoraData/commits?per_page=1"
 UA = "spine-viewer-stellasora-updater/1.0"
-WORKERS = 16
+WORKERS = 8
 PAGE_RE = re.compile(r"\.(png|webp|jpe?g)$", re.I)
 BAD = re.compile(r"[^A-Za-z0-9_.\-]+")
 DATA_FILES = ("models.json", "events.json", "avg.json", "characterid.json")
@@ -211,7 +211,7 @@ def l2d_jobs(models, charid_keys=()):
 
 def fetch_asset(url_rel):
     return http_get(R2 + "/" + urllib.parse.quote(url_rel, safe="/"),
-                    tries=2, timeout=120)
+                    tries=4, timeout=120)
 
 
 def remote_size(rel):
@@ -234,11 +234,14 @@ def prefetch(rels, workers=WORKERS):
     supaya ekstraksi tetap lanjut untuk model yang lengkap."""
     todo = sorted(set(rels))
     done = fail = skip = 0
+    failed_rels = []
 
     def one(rel):
         p = asset_cache_path(rel)
-        if os.path.exists(p) and os.path.getsize(p) == remote_size(rel):
-            return "skip"  # ukuran cocok dengan R2 live
+        if os.path.exists(p) and os.path.getsize(p) > 0:
+            rs = remote_size(rel)
+            if rs < 0 or os.path.getsize(p) == rs:
+                return "skip"  # ukuran cocok atau HEAD gagal sementara
         try:
             raw = fetch_asset(rel)
         except Exception:  # noqa: BLE001
@@ -249,15 +252,27 @@ def prefetch(rels, workers=WORKERS):
         return "ok"
 
     with cf.ThreadPoolExecutor(max_workers=workers) as ex:
-        for i, state in enumerate(ex.map(one, todo), 1):
+        for i, (rel, state) in enumerate(zip(todo, ex.map(one, todo)), 1):
             if state == "ok":
                 done += 1
             elif state == "skip":
                 skip += 1
             else:
                 fail += 1
+                failed_rels.append(rel)
             if i % 500 == 0:
                 _log(f"  prefetch {i}/{len(todo)} ok={done} skip={skip} gagal={fail}")
+    if failed_rels:
+        _log(f"  retry {len(failed_rels)} berkas gagal (workers=2)...")
+        time.sleep(2)
+        with cf.ThreadPoolExecutor(max_workers=2) as ex:
+            for state in ex.map(one, failed_rels):
+                if state == "ok":
+                    done += 1
+                    fail -= 1
+                elif state == "skip":
+                    skip += 1
+                    fail -= 1
     _log(f"prefetch: {len(todo)} berkas, ok={done} skip={skip} gagal={fail}")
     return done, skip, fail
 
@@ -337,7 +352,7 @@ def main():
             body = (item.get("poses") or [{}])[0].get("body")
             if body and item.get("id"):
                 round1.add("avg/" + item["id"] + "/" + body)
-        prefetch(round1)
+        _, _, fail1 = prefetch(round1)
         round2 = set()
         for j in l2d:
             try:
@@ -346,9 +361,10 @@ def main():
                 continue
             for rel, _ in l2d_refs(m3):
                 round2.add(j["base"] + "/" + rel)
-        prefetch(round2)
+        _, _, fail2 = prefetch(round2)
         # Semua sudah di cache; sisa proses murni lokal & deterministik.
-        a.offline = True
+        if fail1 == 0 and fail2 == 0:
+            a.offline = True
 
     names = {"stellasora": {}, "stellasora-l2d": {}}
     families = {"stellasora": {}, "stellasora-l2d": {}}
@@ -358,9 +374,10 @@ def main():
     # ---- Spine: event/<ref>/spine/* ---------------------------------------
     for job in spine:
         dest = os.path.join(SPINE_OUT, job["folder"])
-        if os.path.isdir(dest):
-            shutil.rmtree(dest)
-        os.makedirs(dest, exist_ok=True)
+        stage = dest + ".stage"
+        if os.path.isdir(stage):
+            shutil.rmtree(stage)
+        os.makedirs(stage, exist_ok=True)
         got = 0
         atlas_name = None
         for rel, fname in job["files"]:
@@ -387,12 +404,15 @@ def main():
                             ln = ln.replace(s, os.path.basename(s))
                     out.append(ln)
                 raw = (nl.join(out) + nl).encode("utf-8")
-            with open(os.path.join(dest, os.path.basename(fname)), "wb") as f:
+            with open(os.path.join(stage, os.path.basename(fname)), "wb") as f:
                 f.write(raw)
             got += 1
         if got < 3 or not atlas_name:
-            shutil.rmtree(dest, ignore_errors=True)
+            shutil.rmtree(stage, ignore_errors=True)
             continue
+        if os.path.isdir(dest):
+            shutil.rmtree(dest)
+        os.replace(stage, dest)
         mid = f"stellasora/{job['folder']}"
         new_ids.append(mid)
         names["stellasora"][job["folder"]] = {
@@ -407,14 +427,15 @@ def main():
     # ---- Live2D: chars/<skin>/<variant>/ ----------------------------------
     for job in l2d:
         dest = os.path.join(L2D_OUT, job["folder"])
-        if os.path.isdir(dest):
-            shutil.rmtree(dest)
-        os.makedirs(dest, exist_ok=True)
+        stage = dest + ".stage"
+        if os.path.isdir(stage):
+            shutil.rmtree(stage)
+        os.makedirs(stage, exist_ok=True)
         try:
             m3 = json.loads(cached_asset(job["model3"]))
         except Exception as e:  # noqa: BLE001
             _log(f"  GAGAL model3 {job['model3']}: {str(e)[:60]}")
-            shutil.rmtree(dest, ignore_errors=True)
+            shutil.rmtree(stage, ignore_errors=True)
             continue
         refs = l2d_refs(m3)
         okc = 0
@@ -424,14 +445,17 @@ def main():
                 raw = cached_asset(full)
             except Exception:  # noqa: BLE001
                 continue
-            target = os.path.join(dest, destrel)
+            target = os.path.join(stage, destrel)
             os.makedirs(os.path.dirname(target), exist_ok=True)
             with open(target, "wb") as f:
                 f.write(raw)
             okc += 1
-        if not any(f.lower().endswith(".moc3") for f in os.listdir(dest)):
-            shutil.rmtree(dest, ignore_errors=True)
+        if not any(f.lower().endswith(".moc3") for f in os.listdir(stage)):
+            shutil.rmtree(stage, ignore_errors=True)
             continue
+        if os.path.isdir(dest):
+            shutil.rmtree(dest)
+        os.replace(stage, dest)
         mid = f"stellasora-l2d/{job['folder']}"
         new_ids.append(mid)
         names["stellasora-l2d"][job["folder"]] = {

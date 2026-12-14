@@ -5012,6 +5012,16 @@ const UPDATERS = {
 		py: "/srv/venv-spine/bin/python",
 		rescan: true,
 	},
+	majsoul: {
+		script: path.join(ROOT, "tools", "update-majsoul.py"),
+		py: "python3",
+		rescan: true,
+	},
+	everlusting: {
+		script: path.join(ROOT, "tools", "everlusting", "update.py"),
+		py: "/srv/venv-spine/bin/python",
+		rescan: true,
+	},
 	// Chaos Zero Nightmare kini memakai aset game-side di assets/chaoszero/
 	// (lihat GAME_ROOTS). Pembaru pustaka komunitas czn-rigs + czn-cutins-cg
 	// sengaja dinonaktifkan supaya "Perbarui aset" tidak mengunduh ulang folder
@@ -6239,12 +6249,69 @@ function readMemInfo() {
 	}
 }
 
+function readDiskInfo() {
+	try {
+		const st = fs.statfsSync("/");
+		const bsize = Number(st.bsize || 4096);
+		const totalBytes = Number(st.blocks || 0) * bsize;
+		const freeBytes = Number(st.bfree || 0) * bsize;
+		const availBytes = Number(st.bavail ?? st.bfree ?? 0) * bsize;
+		const usedBytes = Math.max(0, totalBytes - freeBytes);
+		const pctBase = usedBytes + availBytes;
+		return {
+			totalGb: Math.round((totalBytes / 1073741824) * 10) / 10,
+			usedGb: Math.round((usedBytes / 1073741824) * 10) / 10,
+			freeGb: Math.round((availBytes / 1073741824) * 10) / 10,
+			pct: pctBase > 0 ? Math.round((usedBytes / pctBase) * 1000) / 10 : 0,
+		};
+	} catch {
+		return null;
+	}
+}
+
+function readProcSamples() {
+	const map = new Map();
+	let entries;
+	try {
+		entries = fs.readdirSync("/proc");
+	} catch {
+		return map;
+	}
+	for (const entry of entries) {
+		if (!/^\d+$/.test(entry)) continue;
+		const pid = Number(entry);
+		try {
+			const s = fs.readFileSync(`/proc/${entry}/stat`, "utf8");
+			const openParen = s.indexOf("(");
+			const closeParen = s.lastIndexOf(")");
+			if (openParen < 0 || closeParen <= openParen) continue;
+			const name = s.slice(openParen + 1, closeParen);
+			const rest = s.slice(closeParen + 2).split(" ");
+			if (rest.length <= 21) continue;
+			const cpuTime = (Number(rest[11]) || 0) + (Number(rest[12]) || 0);
+			const rssPages = Number(rest[21]) || 0;
+			map.set(pid, {
+				pid,
+				name,
+				cpuTime,
+				memMb: Math.round(((rssPages * 4096) / 1048576) * 10) / 10,
+			});
+		} catch {
+			// Process may exit mid-scan
+		}
+	}
+	return map;
+}
+
 let prevCpuStat = readProcStat();
+let prevProcMap = readProcSamples();
 const sysSnapshot = {
 	cpu: 0,
 	cores: [],
 	history: [],
 	mem: readMemInfo(),
+	disk: readDiskInfo(),
+	topProcs: [],
 	load: os.loadavg().map((n) => Math.round(n * 100) / 100),
 	uptimeSec: Math.floor(os.uptime()),
 	ts: Date.now(),
@@ -6252,8 +6319,10 @@ const sysSnapshot = {
 
 function sampleSysInfo() {
 	const cur = readProcStat();
+	const curProcMap = readProcSamples();
+	let dt = 0;
 	if (cur && prevCpuStat && cur.total && prevCpuStat.total) {
-		const dt = cur.total.total - prevCpuStat.total.total;
+		dt = cur.total.total - prevCpuStat.total.total;
 		const di = cur.total.idle - prevCpuStat.total.idle;
 		if (dt > 0) {
 			sysSnapshot.cpu = Math.max(0, Math.min(100, Math.round(((dt - di) / dt) * 1000) / 10));
@@ -6268,8 +6337,21 @@ function sampleSysInfo() {
 		sysSnapshot.history.push(sysSnapshot.cpu);
 		if (sysSnapshot.history.length > 30) sysSnapshot.history.shift();
 	}
+	const procs = [];
+	if (dt > 0) {
+		for (const [pid, p] of curProcMap) {
+			const prev = prevProcMap.get(pid);
+			const pdt = prev && p.cpuTime >= prev.cpuTime ? p.cpuTime - prev.cpuTime : 0;
+			const cpu = Math.max(0, Math.min(100, Math.round((pdt / dt) * 1000) / 10));
+			procs.push({ pid, name: p.name, cpu, memMb: p.memMb });
+		}
+		procs.sort((a, b) => b.cpu - a.cpu || b.memMb - a.memMb);
+		sysSnapshot.topProcs = procs.slice(0, 5);
+	}
 	prevCpuStat = cur;
+	prevProcMap = curProcMap;
 	sysSnapshot.mem = readMemInfo();
+	sysSnapshot.disk = readDiskInfo();
 	sysSnapshot.load = os.loadavg().map((n) => Math.round(n * 100) / 100);
 	sysSnapshot.uptimeSec = Math.floor(os.uptime());
 	sysSnapshot.ts = Date.now();
@@ -6287,6 +6369,8 @@ app.get("/api/sysinfo", (_req, res) => {
 		cpuCount: sysSnapshot.cores.length || os.cpus().length,
 		history: sysSnapshot.history,
 		mem: sysSnapshot.mem,
+		disk: sysSnapshot.disk,
+		topProcs: sysSnapshot.topProcs,
 		load: sysSnapshot.load,
 		uptimeSec: sysSnapshot.uptimeSec,
 		ts: sysSnapshot.ts,

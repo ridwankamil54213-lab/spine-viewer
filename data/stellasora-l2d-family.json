@@ -80,7 +80,7 @@
     },
     {
      "id": "stellasora-l2d/10803_l",
-     "label": "Fate's Final Draw"
+     "label": "Revealing the Cards of Fate"
     }
    ],
    "name": "Kasimira",
@@ -367,6 +367,28 @@
    ],
    "name": "Canace",
    "root": "stellasora-l2d/12001_l"
+  },
+  {
+   "members": [
+    {
+     "id": "stellasora-l2d/12101_l",
+     "label": "Default"
+    },
+    {
+     "id": "stellasora-l2d/12101_lf",
+     "label": "Memory Snapshot"
+    },
+    {
+     "id": "stellasora-l2d/12101_lt",
+     "label": "Talent"
+    },
+    {
+     "id": "stellasora-l2d/12102_l",
+     "label": "Awakened"
+    }
+   ],
+   "name": "Kaede",
+   "root": "stellasora-l2d/12101_l"
   },
   {
    "members": [

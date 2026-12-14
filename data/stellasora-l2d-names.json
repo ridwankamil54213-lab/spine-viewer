@@ -103,9 +103,9 @@
  },
  "10803_l": {
   "character": "Kasimira",
-  "name": "Kasimira — Fate's Final Draw",
+  "name": "Kasimira — Revealing the Cards of Fate",
   "source": "StellaSora Live2D R2",
-  "variant": "Fate's Final Draw"
+  "variant": "Revealing the Cards of Fate"
  },
  "109_l": {
   "character": "Aobelle",
@@ -436,6 +436,30 @@
   "name": "Canace — The Formula for Victory",
   "source": "StellaSora Live2D R2",
   "variant": "The Formula for Victory"
+ },
+ "12101_l": {
+  "character": "Kaede",
+  "name": "Kaede — Default",
+  "source": "StellaSora Live2D R2",
+  "variant": "Default"
+ },
+ "12101_lf": {
+  "character": "Kaede",
+  "name": "Kaede — Memory Snapshot",
+  "source": "StellaSora Live2D R2",
+  "variant": "Memory Snapshot"
+ },
+ "12101_lt": {
+  "character": "Kaede",
+  "name": "Kaede — Talent",
+  "source": "StellaSora Live2D R2",
+  "variant": "Talent"
+ },
+ "12102_l": {
+  "character": "Kaede",
+  "name": "Kaede — Awakened",
+  "source": "StellaSora Live2D R2",
+  "variant": "Awakened"
  },
  "12301_l": {
   "character": "Ann",
@@ -1376,6 +1400,12 @@
  "4068_l": {
   "character": "Beneath Billowing Sails l2d",
   "name": "Beneath Billowing Sails l2d — Disc",
+  "source": "StellaSora Live2D R2",
+  "variant": "Disc"
+ },
+ "4070_l": {
+  "character": "Labor of Love l2d",
+  "name": "Labor of Love l2d — Disc",
   "source": "StellaSora Live2D R2",
   "variant": "Disc"
  },

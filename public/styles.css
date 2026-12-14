@@ -3511,7 +3511,7 @@ input:focus-visible {
 	position: absolute;
 	top: calc(100% + 8px);
 	right: 0;
-	width: 248px;
+	width: 292px;
 	padding: 12px 14px;
 	border-radius: 12px;
 	border: 1px solid rgba(255, 255, 255, 0.12);
@@ -3593,6 +3593,50 @@ input:focus-visible {
 	background: rgba(255, 255, 255, 0.08);
 	overflow: hidden;
 }
+.sys-procs-wrap {
+	margin-top: 8px;
+	margin-bottom: 8px;
+}
+
+.sys-procs {
+	display: flex;
+	flex-direction: column;
+	gap: 4px;
+	margin-top: 5px;
+}
+
+.sys-proc-row {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 8px;
+	font-size: 11px;
+	line-height: 1.3;
+	padding: 2px 6px;
+	border-radius: 4px;
+	background: rgba(255, 255, 255, 0.03);
+}
+
+.sys-proc-name {
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+	color: var(--fg);
+	max-width: 155px;
+}
+
+.sys-proc-val {
+	color: var(--fg-mute);
+	flex-shrink: 0;
+	font-size: 10.5px;
+}
+
+.sys-proc-empty {
+	font-size: 10.5px;
+	color: var(--fg-mute);
+	opacity: 0.7;
+}
+
 .sys-pop-foot {
 	padding-top: 6px;
 	border-top: 1px solid rgba(255, 255, 255, 0.07);

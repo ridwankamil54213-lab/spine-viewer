@@ -208,6 +208,8 @@ def main() -> int:
 
     if not args.apply:
         log(json.dumps({
+            "ok": True,
+            "changed": len(todo) > 0,
             "total": len(layers),
             "have": len(existing),
             "new": len(todo),
@@ -233,7 +235,9 @@ def main() -> int:
                 log(f"  {i}/{len(todo)} | ok {ok} | gagal {len(failed)}")
 
     log(json.dumps({
-        "ok": ok,
+        "ok": (len(failed) == 0 or ok > 0),
+        "added": ok,
+        "ok_count": ok,
         "gagal": len(failed),
         "sampel_gagal": failed[:5],
     }, indent=1, ensure_ascii=False))

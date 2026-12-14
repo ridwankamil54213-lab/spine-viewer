@@ -140,6 +140,8 @@ const STATIC_ROOTS = {
 	legeclo: { assets: ["legeclo", "legeclo-video"] },
 	lastorigin: { assets: ["lastorigin"] },
 	orisries: { assets: ["orisries"] },
+	majsoul: { assets: ["majsoul"] },
+	everlusting: { assets: ["everlusting"] },
 	"mad-drama": { assets: ["mad-drama"] },
 	muvluv: { assets: ["muvluv"] },
 	epic7: {
