@@ -1276,6 +1276,7 @@ const GAME_ROOTS = [
 	// converts them to Spine 3.8 JSON (--atlas keeps the 3.6 mesh UVs).
 	{ match: "apexgirls", key: "apexgirls", label: "Apex Girls (热战少女)", spineRuntime: "3.8" },
 	{ match: "sexdriveisekai", key: "sexdriveisekai", label: "Sex Drive Isekai", spineRuntime: "3.8", pmaDefault: false },
+	{ match: "ai-generated", key: "ai-generated", label: "AI Generated", spineRuntime: "4.2", pmaDefault: false },
 	// Bundled sample models. They live directly under assets/ and are not from
 	// any game — grouping them keeps "Lainnya" from meaning "demo".
 	{ match: "spineboy", key: "demo", label: "Demo" },
