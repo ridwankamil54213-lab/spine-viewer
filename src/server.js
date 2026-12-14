@@ -942,6 +942,12 @@ const GAME_ROOTS = [
 		pmaDefault: false,
 	},
 	{
+		match: "kamihime",
+		key: "kamihime",
+		label: "Kamihime PROJECT R",
+		pmaDefault: false,
+	},
+	{
 		match: "agentx-video",
 		key: "agentx-video",
 		label: "Agent X — Video",
@@ -5020,6 +5026,11 @@ const UPDATERS = {
 	},
 	everlusting: {
 		script: path.join(ROOT, "tools", "everlusting", "update.py"),
+		py: "/srv/venv-spine/bin/python",
+		rescan: true,
+	},
+	kamihime: {
+		script: path.join(ROOT, "tools", "kamihime", "update.py"),
 		py: "/srv/venv-spine/bin/python",
 		rescan: true,
 	},
