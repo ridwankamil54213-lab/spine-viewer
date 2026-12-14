@@ -36,10 +36,11 @@ from pathlib import Path
 
 VIEW = Path(__file__).resolve().parents[2]
 OUT = Path(os.environ.get("NIKKE_THUMBS_OUT", str(VIEW / "public" / "thumbs" / "nikke")))
-CATALOG = ("https://raw.githubusercontent.com/Talors1225/arthub-viewer-web/main/"
-           "nikki/nikki_chars.json")
-POSTER = ("https://raw.githubusercontent.com/Talors1225/arthub-viewer-web/main/"
-          "posters/nikki/")
+GH_RAW = "https://raw.githubusercontent.com/Talors1225/arthub-viewer-web/main"
+CATALOG = f"{GH_RAW}/nikki/nikki_chars.json"
+POSTER = f"{GH_RAW}/posters/nikki/"
+THUMBS_INDEX = f"{GH_RAW}/thumbs/index.json"
+COS_CONFIG = f"{GH_RAW}/arthub-cos-config.js"
 UA = "spine-viewer-nikke-updater/1.0"
 MAX_SIDE = 300
 
@@ -110,23 +111,82 @@ def convert(data: bytes, dest: Path) -> bool:
         tmp.unlink(missing_ok=True)
 
 
-def grab(ch: dict, variants: dict) -> tuple[str, str, str]:
+def load_overrides() -> dict[str, str]:
+    try:
+        raw = fetch(COS_CONFIG, timeout=60).decode("utf-8", "replace")
+        m = re.search(r"window\.ARTHUB_COS_CONFIG\s*=\s*(\{.*\})\s*;?\s*$", raw, re.S)
+        if not m:
+            return {}
+        cfg = json.loads(m.group(1))
+        return cfg.get("assetOverrides") or {}
+    except Exception:  # noqa: BLE001
+        return {}
+
+
+def resolve_override(overrides: dict[str, str], path: str) -> str | None:
+    for frm, to in overrides.items():
+        if path == frm:
+            return to
+        if frm.endswith("/") and path.startswith(frm):
+            return to + urllib.parse.quote(path[len(frm):], safe="/")
+    return None
+
+
+def load_thumb_index() -> dict[str, str]:
+    try:
+        data = json.loads(fetch(THUMBS_INDEX, timeout=90).decode("utf-8", "replace"))
+        items = data.get("items") if isinstance(data, dict) else {}
+        return items if isinstance(items, dict) else {}
+    except Exception:  # noqa: BLE001
+        return {}
+
+
+def thumb_index_url(rel: str, overrides: dict[str, str]) -> str:
+    clean = rel.split("?", 1)[0].strip()
+    if clean.startswith("../"):
+        return f"{GH_RAW}/" + urllib.parse.quote(clean[3:], safe="/")
+    tp = "/thumbs/" + clean.lstrip("/")
+    return resolve_override(overrides, tp) or (f"{GH_RAW}" + urllib.parse.quote(tp, safe="/"))
+
+
+def grab(ch: dict, variants: dict, thumb_index: dict, overrides: dict) -> tuple[str, str, str]:
     cid = ch["id"]
     variant = str((ch.get("cutscenes") or [{}])[0].get("variant", "0"))
-    names = [f"{cid}--{variant}.webp"]
-    root = root_slug(cid)
-    if root and root != cid:
-        names.append(f"{root}--{variants.get(root, 'Catalog')}.webp")
     dest = OUT / f"{cid}.webp"
     if dest.is_file() and dest.stat().st_size > 512:
         return cid, "skip", ""
+
+    candidates = []
+    seen = set()
+
+    def add_url(u: str | None) -> None:
+        if u and u not in seen:
+            seen.add(u)
+            candidates.append(u)
+
+    add_url(thumb_index_url(thumb_index[f"nikki:{cid}:{variant}"], overrides)
+            if f"nikki:{cid}:{variant}" in thumb_index else None)
+    root = root_slug(cid)
+    if root and root != cid:
+        rkey = f"nikki:{root}:{variants.get(root, 'Catalog')}"
+        if rkey in thumb_index:
+            add_url(thumb_index_url(thumb_index[rkey], overrides))
+
+    names = [f"{cid}--{variant}.webp"]
+    if root and root != cid:
+        names.append(f"{root}--{variants.get(root, 'Catalog')}.webp")
     for name in names:
+        add_url(POSTER + urllib.parse.quote(name))
+
+    last_err = None
+    for url in candidates:
         try:
-            data = fetch(POSTER + urllib.parse.quote(name))
+            data = fetch(url)
         except FileNotFoundError:
             continue
         except Exception as e:  # noqa: BLE001
-            return cid, "fail", str(e)[:100]
+            last_err = str(e)[:100]
+            continue
         if data.startswith(b"RIFF"):
             if convert(data, dest):
                 return cid, "ok", ""
@@ -138,7 +198,7 @@ def grab(ch: dict, variants: dict) -> tuple[str, str, str]:
                 return cid, "asli", ""
             except Exception as e:  # noqa: BLE001
                 return cid, "fail", str(e)[:100]
-    return cid, "fail", "poster tidak ada"
+    return cid, "fail", last_err or "poster tidak ada"
 
 
 def main() -> None:
@@ -155,10 +215,13 @@ def main() -> None:
         chars = chars[: a.limit]
     OUT.mkdir(parents=True, exist_ok=True)
 
+    thumb_index = load_thumb_index()
+    overrides = load_overrides()
+
     counts, errors = {}, []
     with concurrent.futures.ThreadPoolExecutor(max_workers=a.workers) as pool:
         for i, (cid, status, err) in enumerate(
-                pool.map(lambda c: grab(c, variants), chars), 1):
+                pool.map(lambda c: grab(c, variants, thumb_index, overrides), chars), 1):
             counts[status] = counts.get(status, 0) + 1
             if status == "fail":
                 errors.append(f"{cid}: {err}")

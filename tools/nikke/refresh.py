@@ -55,6 +55,9 @@ NKAS = "https://nkas.pages.dev/nk_data/nikkegg/characters.json"
 # "c013_00" -> "Marian" menutup NPC/enemy yang tidak ada di 206 entri utama.
 NKAS_L2D = "https://nkas-l2d.pages.dev/characters.json"
 ASSET_ROOT = "https://pub-bdd986c6ec274f53b01df62ac49e02e2.r2.dev"
+GH_RAW = "https://raw.githubusercontent.com/Talors1225/arthub-viewer-web/main"
+COS_CONFIG = f"{GH_RAW}/arthub-cos-config.js"
+FAV_CATALOG = f"{GH_RAW}/nikki/favorite-wallpapers/catalog.json"
 UA = "spine-viewer-nikke-updater/1.0"
 PAGE_EXT = (".png", ".webp", ".jpg", ".jpeg")
 
@@ -118,6 +121,37 @@ def load_json(url: str):
     return json.loads(fetch(url, timeout=120).decode("utf-8", "replace"))
 
 
+def load_overrides() -> dict[str, str]:
+    try:
+        raw = fetch(COS_CONFIG, timeout=60).decode("utf-8", "replace")
+        m = re.search(r"window\.ARTHUB_COS_CONFIG\s*=\s*(\{.*\})\s*;?\s*$", raw, re.S)
+        if not m:
+            return {}
+        cfg = json.loads(m.group(1))
+        return cfg.get("assetOverrides") or {}
+    except Exception:  # noqa: BLE001
+        return {}
+
+
+def resolve_override(overrides: dict[str, str], path: str) -> str | None:
+    for frm, to in overrides.items():
+        if path == frm:
+            return to
+        if frm.endswith("/") and path.startswith(frm):
+            return to + urllib.parse.quote(path[len(frm):], safe="/")
+    return None
+
+
+def load_favorite_wallpapers() -> tuple[str, dict[str, dict]]:
+    try:
+        cat = load_json(FAV_CATALOG)
+        prefix = str(cat.get("assetPrefix") or "").strip("/")
+        items = {it["id"]: it for it in (cat.get("items") or []) if it.get("id")}
+        return prefix, items
+    except Exception:  # noqa: BLE001
+        return "", {}
+
+
 def atlas_pages(atlas: bytes) -> list[str]:
     """Nama halaman = baris ber-ekstensi gambar sebelum baris `size:`.
 
@@ -137,30 +171,51 @@ def grab(ch: dict, workers_state: dict) -> tuple[str, str, str]:
     """(id, status, err). status = ok | skip | fail."""
     cid = ch["id"]
     cut = (ch.get("cutscenes") or [{}])[0]
-    folder = (cut.get("dir") or "").rstrip("/").split("/")[-1]
-    skel_name = cut.get("skel") or f"{folder}.skel"
-    atlas_name = cut.get("atlas") or f"{folder}.atlas"
-    base = f"{ASSET_ROOT}/nikki/spine_carved/{urllib.parse.quote(folder)}"
+    overrides = workers_state.get("overrides") or {}
+    fav_prefix = workers_state.get("fav_prefix") or ""
+    fav_map = workers_state.get("fav_map") or {}
     dest = OUT / cid
     # Entri `bursts/` tidak punya folder spine_carved; aslinya ada di objek
-    # hash yang dirujuk nativeBurst. Pakai itu kalau tersedia.
+    # hash yang dirujuk nativeBurst. FavoriteItemScene memakai favorite-wallpapers.
     native = cut.get("nativeBurst") or ch.get("nativeBurst")
+    wid = cut.get("wallpaperId")
     if native and (native.get("skeleton") or native.get("atlas")):
         skel_url = ASSET_ROOT + "/" + str(native["skeleton"]).lstrip("/")
         atlas_url = ASSET_ROOT + "/" + str(native["atlas"]).lstrip("/")
         page_urls = {k: ASSET_ROOT + "/" + str(v).lstrip("/")
                      for k, v in (native.get("pages") or {}).items()}
+        def page_url(p: str) -> str:
+            return page_urls.get(p) or f"{ASSET_ROOT}/{urllib.parse.quote(p)}"
+    elif wid and wid in fav_map:
+        scene = fav_map[wid]
+        layer = (scene.get("layers") or [{}])[0]
+        resource_root = f"{ASSET_ROOT}/{fav_prefix}/{urllib.parse.quote(wid)}"
+        skel_url = f"{resource_root}/" + "/".join(
+            urllib.parse.quote(seg) for seg in str(layer.get("skel") or "").lstrip("/").split("/"))
+        atlas_url = f"{resource_root}/" + "/".join(
+            urllib.parse.quote(seg) for seg in str(layer.get("atlas") or "").lstrip("/").split("/"))
+        def page_url(p: str) -> str:
+            return f"{resource_root}/textures/{urllib.parse.quote(p)}"
     else:
-        skel_url = f"{base}/{urllib.parse.quote(skel_name)}"
-        atlas_url = f"{base}/{urllib.parse.quote(atlas_name)}"
-        page_urls = None
+        raw_dir = (cut.get("dir") or "").strip("/")
+        folder = raw_dir.split("/")[-1]
+        skel_name = cut.get("skel") or f"{folder}.skel"
+        atlas_name = cut.get("atlas") or f"{folder}.atlas"
+        ov_base = (
+            (resolve_override(overrides, f"/nikki/{raw_dir}/") if raw_dir else None)
+            or resolve_override(overrides, f"/nikki/spine_carved/{folder}/")
+        )
+        base = ov_base.rstrip("/") if ov_base else f"{ASSET_ROOT}/nikki/spine_carved/{urllib.parse.quote(folder)}"
+        skel_url = (resolve_override(overrides, f"/nikki/{raw_dir}/{skel_name}") if raw_dir else None) or f"{base}/{urllib.parse.quote(skel_name)}"
+        atlas_url = (resolve_override(overrides, f"/nikki/{raw_dir}/{atlas_name}") if raw_dir else None) or f"{base}/{urllib.parse.quote(atlas_name)}"
+        def page_url(p: str) -> str:
+            return (resolve_override(overrides, f"/nikki/{raw_dir}/{p}") if raw_dir else None) or f"{base}/{urllib.parse.quote(p)}"
 
     # Lewati hanya kalau md5 SEMUA berkas lokal == ETag R2 live (R2 ETag = md5).
     if (dest / f"{cid}.skel").is_file() and (dest / f"{cid}.atlas").is_file():
         pages = atlas_pages((dest / f"{cid}.atlas").read_bytes())
         files = [(dest / f"{cid}.skel", skel_url), (dest / f"{cid}.atlas", atlas_url)] + [
-            (dest / p, (page_urls or {}).get(p) or f"{base}/{urllib.parse.quote(p)}")
-            for p in pages]
+            (dest / p, page_url(p)) for p in pages]
         if all(same_as_remote(f, u) for f, u in files):
             return cid, "skip", ""
 
@@ -172,8 +227,7 @@ def grab(ch: dict, workers_state: dict) -> tuple[str, str, str]:
             return cid, "fail", "atlas tanpa halaman gambar"
         blobs = {}
         for p in pages:
-            u = page_urls.get(p) if page_urls else None
-            blobs[p] = fetch(u if u else f"{base}/{urllib.parse.quote(p)}")
+            blobs[p] = fetch(page_url(p))
         dest.mkdir(parents=True, exist_ok=True)
         (dest / f"{cid}.skel").write_bytes(skel)
         (dest / f"{cid}.atlas").write_bytes(atlas)
@@ -229,14 +283,16 @@ def build_names(chars: list, profiles: dict, by_code: dict, by_slug: dict,
     for ch in chars:
         cid = ch["id"]
         code = str(ch.get("characterCode") or "").strip()
-        nk_code = by_code.get("c" + code.lstrip("c").zfill(3)) if code else None
+        m_code = re.match(r"^c?(\d{3})(?:_|$)", code)
+        norm_code = f"c{m_code.group(1)}" if m_code else ("c" + code.lstrip("c").zfill(3))
+        nk_code = by_code.get(norm_code) if code else None
         # Slug matching cuma untuk entri yang memang bertanda karakter.
         # Kalau dipakai bebas, "EVE" nyangkut di "EventScene_*", "Ade" di
         # "madeinrush_*", dan "Mica" di "chemical".
         nk_slug = slug_name(cid, by_slug) if str(ch.get("characterName") or "").strip() else None
         m = re.search(r"(c\d{3})_(?:aim_|cover_)?(\d{2})", cid)
         full = by_full.get(f"{m[1]}_{m[2]}") if m else None
-        prof = profiles.get(code.lstrip("c")) if code else None
+        prof = profiles.get(norm_code.lstrip("c")) if code else None
         prof_name = (prof or {}).get("characterNameEn") or ch.get("characterNameEn")
         raw_display = (ch.get("displayName") or ch.get("name") or cid).strip()
         # Bagian sebelum " · " biasanya ASCII ("Chapter4 Glass Back2").
@@ -313,14 +369,19 @@ def main() -> None:
                           "sources": dict(src)}, indent=1, ensure_ascii=False))
         return
 
+    overrides = load_overrides()
+    fav_prefix, fav_map = load_favorite_wallpapers()
+    workers_state = {"overrides": overrides, "fav_prefix": fav_prefix, "fav_map": fav_map}
+
     OUT.mkdir(parents=True, exist_ok=True)
-    counts, errors = {}, []
+    counts, errors, failed_ids = {}, [], []
     with concurrent.futures.ThreadPoolExecutor(max_workers=a.workers) as pool:
         for i, (cid, status, err) in enumerate(
-                pool.map(lambda c: grab(c, {}), chars), 1):
+                pool.map(lambda c: grab(c, workers_state), chars), 1):
             counts[status] = counts.get(status, 0) + 1
             if status == "fail":
                 errors.append(f"{cid}: {err}")
+                failed_ids.append(cid)
             if i % 200 == 0 or i == len(chars):
                 print(f"  {i}/{len(chars)}", file=sys.stderr, flush=True)
 
@@ -334,6 +395,7 @@ def main() -> None:
         "models": counts,
         "names": len(names),
         "errors": errors[:15],
+        "failed_ids": sorted(failed_ids),
         "note": "mode uji — _names.json tidak ditulis" if a.limit else "ok",
     }
     print(json.dumps(res, indent=1, ensure_ascii=False))

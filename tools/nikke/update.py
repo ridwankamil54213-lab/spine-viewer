@@ -44,8 +44,10 @@ ASSETS = VIEW / "assets" / "nikke"
 THUMBS = VIEW / "public" / "thumbs" / "nikke"
 
 # Model datang dari ArtHub; NAMA dan daftar karakter kanonik datang dari NKAS.
-CATALOG = ("https://raw.githubusercontent.com/Talors1225/arthub-viewer-web/main/"
-           "nikki/nikki_chars.json")
+GH_RAW = "https://raw.githubusercontent.com/Talors1225/arthub-viewer-web/main"
+CATALOG = f"{GH_RAW}/nikki/nikki_chars.json"
+COS_CONFIG = f"{GH_RAW}/arthub-cos-config.js"
+FAV_CATALOG = f"{GH_RAW}/nikki/favorite-wallpapers/catalog.json"
 NKAS = "https://nkas.pages.dev/nk_data/nikkegg/characters.json"
 NKAS_L2D = "https://nkas-l2d.pages.dev/characters.json"
 UA = "spine-viewer-nikke-updater/1.0"
@@ -68,12 +70,27 @@ def source_state() -> dict:
         return p.stdout
 
     arthub = get(CATALOG, True)
+    cos_raw = get(COS_CONFIG)
+    fav_cat = get(FAV_CATALOG)
     nkas = get(NKAS)
     nkas_l2d = get(NKAS_L2D)
     try:
         chars = json.loads(arthub)["characters"]
     except Exception as e:  # noqa: BLE001
         raise RuntimeError(f"katalog nikki tidak valid: {e}") from e
+    nikki_ov_bytes = b""
+    if cos_raw:
+        m = re.search(
+            r"window\.ARTHUB_COS_CONFIG\s*=\s*(\{.*\})\s*;?\s*$",
+            cos_raw.decode("utf-8", "replace"), re.S)
+        if m:
+            try:
+                ov = (json.loads(m.group(1)).get("assetOverrides") or {})
+                nikki_ov = {k: v for k, v in ov.items() if "nikki" in k.lower()}
+                nikki_ov_bytes = json.dumps(nikki_ov, sort_keys=True).encode("utf-8")
+            except Exception:  # noqa: BLE001
+                nikki_ov_bytes = b""
+    arthub_blob = arthub + b"\0" + fav_cat + b"\0" + nikki_ov_bytes
     try:
         rows = json.loads(nkas) if nkas else []
     except Exception:  # noqa: BLE001
@@ -92,10 +109,11 @@ def source_state() -> dict:
         for ch in chars if str(ch.get("characterCode") or "").strip()
     }
     return {
-        "sig": sha(arthub + b"\0" + nkas + b"\0" + nkas_l2d),
-        "arthubSig": sha(arthub),
+        "sig": sha(arthub_blob + b"\0" + nkas + b"\0" + nkas_l2d),
+        "arthubSig": sha(arthub_blob),
         "nkasSig": sha(nkas + b"\0" + nkas_l2d),
         "expected": len(chars),
+        "charIds": [ch["id"] for ch in chars if ch.get("id")],
         "nkas": {
             "characters": len(rows),
             "codes": codes,
@@ -146,7 +164,7 @@ def load_state() -> dict | None:
         return None
 
 
-def save_state(src: dict) -> None:
+def save_state(src: dict, unfetchable: list[str] | None = None) -> None:
     STATE.parent.mkdir(parents=True, exist_ok=True)
     STATE.write_text(json.dumps({
         "sig": src["sig"],
@@ -155,6 +173,7 @@ def save_state(src: dict) -> None:
         "nkasCodes": src["nkas"]["codes"],
         "nkasCharacters": src["nkas"]["characters"],
         "nkasNames": nkas_name_count(),
+        "unfetchable": sorted(set(unfetchable or [])),
         "disk": disk_state(),
         "at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
     }, indent=1, ensure_ascii=False), encoding="utf-8")
@@ -210,11 +229,23 @@ def main() -> int:
             if len(baru) > 5:
                 ringkas += f" (+{len(baru) - 5} lagi)"
             alasan.append(f"NKAS: {len(baru)} karakter baru ({ringkas})")
-        missing = max(0, expected - disk["folders"])
+        missing = sum(
+            1 for cid in src["charIds"]
+            if not (ASSETS / cid).is_dir() and cid not in (
+                set((state or {}).get("unfetchable") or [])
+                if (state is not None and state.get("arthubSig") == src["arthubSig"])
+                else set()
+            )
+        )
+        known_unfetchable = (
+            set((state or {}).get("unfetchable") or [])
+            if (state is not None and state.get("arthubSig") == src["arthubSig"])
+            else set()
+        )
         if missing:
             alasan.append(f"{missing} model belum terunduh")
 
-        print(json.dumps({
+        payload = {
             "ok": True,
             "mode": "check",
             "changed": bool(alasan),
@@ -233,7 +264,10 @@ def main() -> int:
                 "namaTerpakai": used,
             },
             "seconds": round(time.time() - t0, 2),
-        }, indent=1, ensure_ascii=False))
+        }
+        if known_unfetchable:
+            payload["unfetchable"] = len(known_unfetchable)
+        print(json.dumps(payload, indent=1, ensure_ascii=False))
         return 0
 
     # --- apply: nama dari NKAS dulu, baru model + thumbnail dari ArtHub ---
@@ -259,7 +293,8 @@ def main() -> int:
     ndetail = parse(pn.stdout)
     detail = parse(p.stdout)
     tdetail = parse(pt.stdout)
-    save_state(source_state())
+    failed_ids = detail.get("failed_ids") or []
+    save_state(source_state(), failed_ids)
     models = detail.get("models") or {}
     tcounts = tdetail.get("thumbs") or {}
     errors = ((detail.get("errors") or []) + (tdetail.get("errors") or []))[:10]
