@@ -948,6 +948,13 @@ const GAME_ROOTS = [
 		pmaDefault: false,
 	},
 	{
+		match: "mergemaidcafe",
+		key: "mergemaidcafe",
+		label: "Merge Maid Cafe",
+		spineRuntime: "4.2",
+		pmaDefault: true,
+	},
+	{
 		match: "agentx-video",
 		key: "agentx-video",
 		label: "Agent X — Video",
@@ -5031,6 +5038,11 @@ const UPDATERS = {
 	},
 	kamihime: {
 		script: path.join(ROOT, "tools", "kamihime", "update.py"),
+		py: "/srv/venv-spine/bin/python",
+		rescan: true,
+	},
+	mergemaidcafe: {
+		script: path.join(ROOT, "tools", "mergemaidcafe", "update.py"),
 		py: "/srv/venv-spine/bin/python",
 		rescan: true,
 	},

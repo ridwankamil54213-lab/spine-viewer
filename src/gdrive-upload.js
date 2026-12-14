@@ -143,6 +143,7 @@ const STATIC_ROOTS = {
 	majsoul: { assets: ["majsoul"] },
 	everlusting: { assets: ["everlusting"] },
 	kamihime: { assets: ["kamihime"], thumbs: ["kamihime"] },
+	mergemaidcafe: { assets: ["mergemaidcafe"] },
 	"mad-drama": { assets: ["mad-drama"] },
 	muvluv: { assets: ["muvluv"] },
 	epic7: {
