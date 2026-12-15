@@ -3946,11 +3946,15 @@ function thumbManifest() {
 					const raw = JSON.parse(fs.readFileSync(file, "utf8"));
 					for (const [k, v] of Object.entries(raw)) {
 						// Older manifests (Nikke) store a bare filename; newer ones
-						// may already be game-prefixed. Normalise to "<game>/<file>"
-						// so /thumbs/ can serve either without duplication.
-						const rel = typeof v === "string" && v.startsWith(game + "/")
-							? v
-							: `${game}/${v}`;
+						// may already be game-prefixed. Strip any accidental
+						// "/thumbs/" prefix and normalise to "<game>/<file>" so
+						// /thumbs/ can serve either without duplication.
+						if (typeof v !== "string") continue;
+						const clean = v.replace(/^\/?thumbs\//, "").replace(/^\/+/, "");
+						if (!clean) continue;
+						const rel = clean.startsWith(game + "/")
+							? clean
+							: `${game}/${clean}`;
 						perGame[k] = rel;
 					}
 					thumbCache[game] = { map: perGame, mtime: st.mtimeMs };

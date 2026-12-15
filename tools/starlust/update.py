@@ -685,7 +685,7 @@ def build_thumbnails(bundles, base_url, icon_bundles):
 
     def ensure_webp(key, sprite):
         if key in saved_keys:
-            return f"/thumbs/starlust/{key}.webp"
+            return f"{key}.webp"
         out_path = os.path.join(THUMBS_DIR, f"{key}.webp")
         try:
             img = sprite.image.convert("RGBA")
@@ -695,7 +695,7 @@ def build_thumbnails(bundles, base_url, icon_bundles):
             img.save(buf, format="WEBP", quality=84, method=4)
             atomic_write_bytes(out_path, buf.getvalue())
             saved_keys.add(key)
-            return f"/thumbs/starlust/{key}.webp"
+            return f"{key}.webp"
         except Exception:
             return None
 
