@@ -955,6 +955,23 @@ const GAME_ROOTS = [
 		pmaDefault: true,
 	},
 	{
+		match: "taimaninrpgx-r18",
+		key: "taimaninrpgx-r18",
+		label: "Taimanin RPGX — R18 H-Scene",
+		pmaDefault: "upload",
+	},
+	{
+		match: "taimaninrpgx-l2d",
+		key: "taimaninrpgx-l2d",
+		label: "Taimanin RPGX — Live2D",
+	},
+	{
+		match: "taimaninrpgx",
+		key: "taimaninrpgx",
+		label: "Taimanin RPGX",
+		pmaDefault: true,
+	},
+	{
 		match: "agentx-video",
 		key: "agentx-video",
 		label: "Agent X — Video",
@@ -5043,6 +5060,11 @@ const UPDATERS = {
 	},
 	mergemaidcafe: {
 		script: path.join(ROOT, "tools", "mergemaidcafe", "update.py"),
+		py: "/srv/venv-spine/bin/python",
+		rescan: true,
+	},
+	taimaninrpgx: {
+		script: path.join(ROOT, "tools", "taimaninrpgx", "update.py"),
 		py: "/srv/venv-spine/bin/python",
 		rescan: true,
 	},
