@@ -145,6 +145,10 @@ const STATIC_ROOTS = {
 	kamihime: { assets: ["kamihime"], thumbs: ["kamihime"] },
 	mergemaidcafe: { assets: ["mergemaidcafe"] },
 	taimaninrpgx: { assets: ["taimaninrpgx", "taimaninrpgx-r18", "taimaninrpgx-l2d"] },
+	twinklestarknights: {
+		assets: ["twinklestarknights", "twinklestarknights-r18"],
+		thumbs: ["twinklestarknights", "twinklestarknights-r18"],
+	},
 	"mad-drama": { assets: ["mad-drama"] },
 	muvluv: { assets: ["muvluv"] },
 	epic7: {

@@ -972,6 +972,18 @@ const GAME_ROOTS = [
 		pmaDefault: true,
 	},
 	{
+		match: "twinklestarknights-r18",
+		key: "twinklestarknights-r18",
+		label: "Twinkle Star Knights X — R18 H-Scene",
+		pmaDefault: false,
+	},
+	{
+		match: "twinklestarknights",
+		key: "twinklestarknights",
+		label: "Twinkle Star Knights X",
+		pmaDefault: false,
+	},
+	{
 		match: "agentx-video",
 		key: "agentx-video",
 		label: "Agent X — Video",
@@ -5069,6 +5081,11 @@ const UPDATERS = {
 	},
 	taimaninrpgx: {
 		script: path.join(ROOT, "tools", "taimaninrpgx", "update.py"),
+		py: "/srv/venv-spine/bin/python",
+		rescan: true,
+	},
+	twinklestarknights: {
+		script: path.join(ROOT, "tools", "twinklestarknights", "update.py"),
 		py: "/srv/venv-spine/bin/python",
 		rescan: true,
 	},
