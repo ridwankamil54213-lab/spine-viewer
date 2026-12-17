@@ -1,0 +1,1279 @@
+{
+  "families": [
+    {
+      "members": [
+        {
+          "id": "apexgirls/charlotte",
+          "label": "Base"
+        },
+        {
+          "id": "apexgirls/charlotte_ca",
+          "label": "Care"
+        },
+        {
+          "id": "apexgirls/hero_pf02_001",
+          "label": "Lazy Morning"
+        },
+        {
+          "id": "apexgirls/hero_pf03_001",
+          "label": "More Than Tipsy"
+        },
+        {
+          "id": "apexgirls/hero_pf01_001",
+          "label": "Spring Rhythm"
+        }
+      ],
+      "root": "apexgirls/charlotte"
+    },
+    {
+      "members": [
+        {
+          "id": "apexgirls/hero_002",
+          "label": "Base"
+        },
+        {
+          "id": "apexgirls/hero_002_ca",
+          "label": "Care"
+        }
+      ],
+      "root": "apexgirls/hero_002"
+    },
+    {
+      "members": [
+        {
+          "id": "apexgirls/hero_003",
+          "label": "Base"
+        },
+        {
+          "id": "apexgirls/hero_003_ca",
+          "label": "Care"
+        }
+      ],
+      "root": "apexgirls/hero_003"
+    },
+    {
+      "members": [
+        {
+          "id": "apexgirls/hero_006",
+          "label": "Base"
+        },
+        {
+          "id": "apexgirls/hero_006_ca",
+          "label": "Care"
+        }
+      ],
+      "root": "apexgirls/hero_006"
+    },
+    {
+      "members": [
+        {
+          "id": "apexgirls/hero_008",
+          "label": "Base"
+        },
+        {
+          "id": "apexgirls/hero_008_ca",
+          "label": "Care"
+        },
+        {
+          "id": "apexgirls/hero_pf01_008",
+          "label": "Surfing Delight"
+        }
+      ],
+      "root": "apexgirls/hero_008"
+    },
+    {
+      "members": [
+        {
+          "id": "apexgirls/hero_009",
+          "label": "Base"
+        },
+        {
+          "id": "apexgirls/hero_009_ca",
+          "label": "Care"
+        }
+      ],
+      "root": "apexgirls/hero_009"
+    },
+    {
+      "members": [
+        {
+          "id": "apexgirls/ailin",
+          "label": "Base"
+        },
+        {
+          "id": "apexgirls/hero_pf01_011",
+          "label": "Honey Rabbit"
+        }
+      ],
+      "root": "apexgirls/ailin"
+    },
+    {
+      "members": [
+        {
+          "id": "apexgirls/hero_012",
+          "label": "Base"
+        },
+        {
+          "id": "apexgirls/hero_012_ca",
+          "label": "Care"
+        }
+      ],
+      "root": "apexgirls/hero_012"
+    },
+    {
+      "members": [
+        {
+          "id": "apexgirls/hero_017",
+          "label": "Base"
+        },
+        {
+          "id": "apexgirls/hero_017_ca",
+          "label": "Care"
+        }
+      ],
+      "root": "apexgirls/hero_017"
+    },
+    {
+      "members": [
+        {
+          "id": "apexgirls/hero_021",
+          "label": "Base"
+        },
+        {
+          "id": "apexgirls/hero_021_ca",
+          "label": "Care"
+        }
+      ],
+      "root": "apexgirls/hero_021"
+    },
+    {
+      "members": [
+        {
+          "id": "apexgirls/hero_022",
+          "label": "Base"
+        },
+        {
+          "id": "apexgirls/hero_022_ca",
+          "label": "Care"
+        }
+      ],
+      "root": "apexgirls/hero_022"
+    },
+    {
+      "members": [
+        {
+          "id": "apexgirls/hero_023",
+          "label": "Base"
+        },
+        {
+          "id": "apexgirls/hero_023_ca",
+          "label": "Care"
+        }
+      ],
+      "root": "apexgirls/hero_023"
+    },
+    {
+      "members": [
+        {
+          "id": "apexgirls/hero_024",
+          "label": "Base"
+        },
+        {
+          "id": "apexgirls/hero_024_ca",
+          "label": "Care"
+        }
+      ],
+      "root": "apexgirls/hero_024"
+    },
+    {
+      "members": [
+        {
+          "id": "apexgirls/hero_025",
+          "label": "Base"
+        },
+        {
+          "id": "apexgirls/hero_025_ca",
+          "label": "Care"
+        }
+      ],
+      "root": "apexgirls/hero_025"
+    },
+    {
+      "members": [
+        {
+          "id": "apexgirls/hero_026",
+          "label": "Base"
+        },
+        {
+          "id": "apexgirls/hero_026_ca",
+          "label": "Care"
+        },
+        {
+          "id": "apexgirls/hero_pf01_026",
+          "label": "Tipsy Summer Dream"
+        },
+        {
+          "id": "apexgirls/hero_pf02_026",
+          "label": "Chocolate Serenade"
+        },
+        {
+          "id": "apexgirls/hero_pf03_026",
+          "label": "Launch Pad No. 0"
+        },
+        {
+          "id": "apexgirls/hero_pf04_026",
+          "label": "Summer Ripples"
+        },
+        {
+          "id": "apexgirls/hero_pf01_026_ca",
+          "label": "Tipsy Summer Dream (Care)"
+        }
+      ],
+      "root": "apexgirls/hero_026"
+    },
+    {
+      "members": [
+        {
+          "id": "apexgirls/hero_028",
+          "label": "Base"
+        },
+        {
+          "id": "apexgirls/hero_028_ca",
+          "label": "Care"
+        }
+      ],
+      "root": "apexgirls/hero_028"
+    },
+    {
+      "members": [
+        {
+          "id": "apexgirls/hero_032",
+          "label": "Base"
+        },
+        {
+          "id": "apexgirls/hero_032_ca",
+          "label": "Care"
+        },
+        {
+          "id": "apexgirls/hero_pf01_032",
+          "label": "Snowmelt in Sunshine"
+        },
+        {
+          "id": "apexgirls/hero_pf02_032",
+          "label": "Amusing Lapse"
+        },
+        {
+          "id": "apexgirls/hero_pf03_032",
+          "label": "This Maid Means Business"
+        },
+        {
+          "id": "apexgirls/hero_pf04_032",
+          "label": "Blizzard Bedazzlement"
+        },
+        {
+          "id": "apexgirls/hero_pf05_032",
+          "label": "White Invitation"
+        }
+      ],
+      "root": "apexgirls/hero_032"
+    },
+    {
+      "members": [
+        {
+          "id": "apexgirls/hero_036",
+          "label": "Base"
+        },
+        {
+          "id": "apexgirls/hero_036_ca",
+          "label": "Care"
+        },
+        {
+          "id": "apexgirls/hero_pf01_036",
+          "label": "Summer Breeze"
+        },
+        {
+          "id": "apexgirls/hero_pf01_036_ca",
+          "label": "Summer Breeze (Care)"
+        }
+      ],
+      "root": "apexgirls/hero_036"
+    },
+    {
+      "members": [
+        {
+          "id": "apexgirls/hero_038",
+          "label": "Base"
+        },
+        {
+          "id": "apexgirls/hero_038_ca",
+          "label": "Care"
+        }
+      ],
+      "root": "apexgirls/hero_038"
+    },
+    {
+      "members": [
+        {
+          "id": "apexgirls/hero_039",
+          "label": "Base"
+        },
+        {
+          "id": "apexgirls/hero_pf01_039_ca",
+          "label": "Summer Rest (Care)"
+        },
+        {
+          "id": "apexgirls/hero_bg01_039_ca",
+          "label": "CA"
+        }
+      ],
+      "root": "apexgirls/hero_039"
+    },
+    {
+      "members": [
+        {
+          "id": "apexgirls/hero_040",
+          "label": "Base"
+        },
+        {
+          "id": "apexgirls/hero_040_ca",
+          "label": "Care"
+        }
+      ],
+      "root": "apexgirls/hero_040"
+    },
+    {
+      "members": [
+        {
+          "id": "apexgirls/hero_042",
+          "label": "Base"
+        },
+        {
+          "id": "apexgirls/hero_042_ca",
+          "label": "Care"
+        }
+      ],
+      "root": "apexgirls/hero_042"
+    },
+    {
+      "members": [
+        {
+          "id": "apexgirls/hero_050",
+          "label": "Base"
+        },
+        {
+          "id": "apexgirls/hero_050_ca",
+          "label": "Care"
+        }
+      ],
+      "root": "apexgirls/hero_050"
+    },
+    {
+      "members": [
+        {
+          "id": "apexgirls/hero_051",
+          "label": "Base"
+        },
+        {
+          "id": "apexgirls/hero_051_ca",
+          "label": "Care"
+        },
+        {
+          "id": "apexgirls/hero_pf02_051",
+          "label": "Vibrant Festivities"
+        },
+        {
+          "id": "apexgirls/hero_pf03_051",
+          "label": "Peaceful Afternoon"
+        },
+        {
+          "id": "apexgirls/hero_pf04_051",
+          "label": "Elegant Spider Lily"
+        },
+        {
+          "id": "apexgirls/hero_pf05_051",
+          "label": "Christmas Gift"
+        },
+        {
+          "id": "apexgirls/hero_pf06_051",
+          "label": "Cozy Warmth"
+        },
+        {
+          "id": "apexgirls/hero_pf07_051",
+          "label": "Nightblade Blossom"
+        },
+        {
+          "id": "apexgirls/hero_pf01_051",
+          "label": "Holy Night Sacrifice"
+        },
+        {
+          "id": "apexgirls/hero_pf02_051_ca",
+          "label": "Vibrant Festivities (Care)"
+        }
+      ],
+      "root": "apexgirls/hero_051"
+    },
+    {
+      "members": [
+        {
+          "id": "apexgirls/hero_049",
+          "label": "Base"
+        },
+        {
+          "id": "apexgirls/hero_049_ca",
+          "label": "Care"
+        }
+      ],
+      "root": "apexgirls/hero_049"
+    },
+    {
+      "members": [
+        {
+          "id": "apexgirls/hero_027",
+          "label": "Base"
+        },
+        {
+          "id": "apexgirls/hero_027_ca",
+          "label": "Care"
+        }
+      ],
+      "root": "apexgirls/hero_027"
+    },
+    {
+      "members": [
+        {
+          "id": "apexgirls/hero_053",
+          "label": "Base"
+        },
+        {
+          "id": "apexgirls/hero_053_ca",
+          "label": "Care"
+        }
+      ],
+      "root": "apexgirls/hero_053"
+    },
+    {
+      "members": [
+        {
+          "id": "apexgirls/hero_054",
+          "label": "Base"
+        },
+        {
+          "id": "apexgirls/hero_054_ca",
+          "label": "Care"
+        },
+        {
+          "id": "apexgirls/hero_pf01_054",
+          "label": "Crimson Windflowers"
+        },
+        {
+          "id": "apexgirls/hero_pf02_054",
+          "label": "White Bliss"
+        },
+        {
+          "id": "apexgirls/hero_pf03_054",
+          "label": "New Year Drink"
+        },
+        {
+          "id": "apexgirls/hero_pf04_054",
+          "label": "Celestial Praise"
+        },
+        {
+          "id": "apexgirls/hero_pf01_054_m",
+          "label": "M"
+        }
+      ],
+      "root": "apexgirls/hero_054"
+    },
+    {
+      "members": [
+        {
+          "id": "apexgirls/hero_052",
+          "label": "Base"
+        },
+        {
+          "id": "apexgirls/hero_052_ca",
+          "label": "Care"
+        },
+        {
+          "id": "apexgirls/hero_pf01_052",
+          "label": "Gentle Night"
+        },
+        {
+          "id": "apexgirls/hero_pf02_052",
+          "label": "White Miracle"
+        },
+        {
+          "id": "apexgirls/hero_pf03_052",
+          "label": "Radiant Mist"
+        },
+        {
+          "id": "apexgirls/hero_pf04_052",
+          "label": "Sleepless Night Games"
+        },
+        {
+          "id": "apexgirls/hero_pf05_052",
+          "label": "Blazing Cinder"
+        },
+        {
+          "id": "apexgirls/hero_pf06_052",
+          "label": "Ocean Breeze Whisper"
+        }
+      ],
+      "root": "apexgirls/hero_052"
+    },
+    {
+      "members": [
+        {
+          "id": "apexgirls/hero_055",
+          "label": "Base"
+        },
+        {
+          "id": "apexgirls/hero_055_ca",
+          "label": "Care"
+        }
+      ],
+      "root": "apexgirls/hero_055"
+    },
+    {
+      "members": [
+        {
+          "id": "apexgirls/hero_047",
+          "label": "Base"
+        },
+        {
+          "id": "apexgirls/hero_pf01_047",
+          "label": "Cool Breeze Dream"
+        },
+        {
+          "id": "apexgirls/hero_pf02_047",
+          "label": "Beach Picnic"
+        },
+        {
+          "id": "apexgirls/hero_pf03_047",
+          "label": "Final Hymn"
+        },
+        {
+          "id": "apexgirls/hero_pf04_047",
+          "label": "Model Student"
+        }
+      ],
+      "root": "apexgirls/hero_047"
+    },
+    {
+      "members": [
+        {
+          "id": "apexgirls/hero_046",
+          "label": "Base"
+        },
+        {
+          "id": "apexgirls/hero_046_ca",
+          "label": "Care"
+        },
+        {
+          "id": "apexgirls/hero_pf01_046",
+          "label": "Meow Assault"
+        },
+        {
+          "id": "apexgirls/hero_pf02_046",
+          "label": "Cabin of Kittens"
+        }
+      ],
+      "root": "apexgirls/hero_046"
+    },
+    {
+      "members": [
+        {
+          "id": "apexgirls/hero_059",
+          "label": "Base"
+        },
+        {
+          "id": "apexgirls/hero_059_ca",
+          "label": "Care"
+        }
+      ],
+      "root": "apexgirls/hero_059"
+    },
+    {
+      "members": [
+        {
+          "id": "apexgirls/hero_007",
+          "label": "Base"
+        },
+        {
+          "id": "apexgirls/hero_007_ca",
+          "label": "Care"
+        }
+      ],
+      "root": "apexgirls/hero_007"
+    },
+    {
+      "members": [
+        {
+          "id": "apexgirls/hero_060",
+          "label": "Base"
+        },
+        {
+          "id": "apexgirls/hero_060_ca",
+          "label": "Care"
+        },
+        {
+          "id": "apexgirls/hero_pf01_060",
+          "label": "Midsummer Date"
+        },
+        {
+          "id": "apexgirls/hero_pf02_060",
+          "label": "Gorgeous Chapter"
+        },
+        {
+          "id": "apexgirls/hero_pf03_060",
+          "label": "Winter Plum Ode"
+        }
+      ],
+      "root": "apexgirls/hero_060"
+    },
+    {
+      "members": [
+        {
+          "id": "apexgirls/hero_061",
+          "label": "Base"
+        },
+        {
+          "id": "apexgirls/hero_061_ca",
+          "label": "Care"
+        },
+        {
+          "id": "apexgirls/hero_pf01_061",
+          "label": "Pure White Vow"
+        },
+        {
+          "id": "apexgirls/hero_pf02_061",
+          "label": "Candied Nightfall"
+        },
+        {
+          "id": "apexgirls/hero_pf03_061",
+          "label": "First Memory"
+        },
+        {
+          "id": "apexgirls/hero_pf04_061",
+          "label": "Rose Quartz Clinic"
+        }
+      ],
+      "root": "apexgirls/hero_061"
+    },
+    {
+      "members": [
+        {
+          "id": "apexgirls/hero_062",
+          "label": "Base"
+        },
+        {
+          "id": "apexgirls/hero_062_ca",
+          "label": "Care"
+        },
+        {
+          "id": "apexgirls/hero_pf01_062",
+          "label": "Luna Blessing"
+        },
+        {
+          "id": "apexgirls/hero_pf02_062",
+          "label": "Cherry Blossoms"
+        },
+        {
+          "id": "apexgirls/hero_pf03_062",
+          "label": "Blazing Fireworks"
+        },
+        {
+          "id": "apexgirls/hero_pf04_062",
+          "label": "Crown of Speed"
+        },
+        {
+          "id": "apexgirls/hero_pf05_062",
+          "label": "Scorching Summer"
+        },
+        {
+          "id": "apexgirls/hero_pf06_062",
+          "label": "Prismatic Promise"
+        }
+      ],
+      "root": "apexgirls/hero_062"
+    },
+    {
+      "members": [
+        {
+          "id": "apexgirls/hero_004",
+          "label": "Base"
+        },
+        {
+          "id": "apexgirls/hero_004_ca",
+          "label": "Care"
+        },
+        {
+          "id": "apexgirls/hero_pf02_004",
+          "label": "Night of Revelry"
+        },
+        {
+          "id": "apexgirls/hero_pf03_004",
+          "label": "Fright Night"
+        },
+        {
+          "id": "apexgirls/hero_pf04_004",
+          "label": "Long Wall Vanguard"
+        },
+        {
+          "id": "apexgirls/hero_pf05_004",
+          "label": "Snowfall Springs"
+        }
+      ],
+      "root": "apexgirls/hero_004"
+    },
+    {
+      "members": [
+        {
+          "id": "apexgirls/hero_030",
+          "label": "Base"
+        },
+        {
+          "id": "apexgirls/hero_030_ca",
+          "label": "Care"
+        },
+        {
+          "id": "apexgirls/hero_pf01_030",
+          "label": "Moonlit Night"
+        },
+        {
+          "id": "apexgirls/hero_pf02_030",
+          "label": "Pink Allure"
+        },
+        {
+          "id": "apexgirls/hero_pf03_030",
+          "label": "Celestial Fists"
+        }
+      ],
+      "root": "apexgirls/hero_030"
+    },
+    {
+      "members": [
+        {
+          "id": "apexgirls/hero_034",
+          "label": "Base"
+        },
+        {
+          "id": "apexgirls/hero_034_ca",
+          "label": "Care"
+        },
+        {
+          "id": "apexgirls/hero_pf01_034",
+          "label": "Lakeside Luxury"
+        },
+        {
+          "id": "apexgirls/hero_pf02_034",
+          "label": "Victory Rush"
+        },
+        {
+          "id": "apexgirls/hero_pf03_034",
+          "label": "Desert Twilight"
+        },
+        {
+          "id": "apexgirls/hero_pf04_034",
+          "label": "Fireworks Evening"
+        },
+        {
+          "id": "apexgirls/hero_pf05_034",
+          "label": "Mysterious Gift"
+        }
+      ],
+      "root": "apexgirls/hero_034"
+    },
+    {
+      "members": [
+        {
+          "id": "apexgirls/hero_048",
+          "label": "Base"
+        },
+        {
+          "id": "apexgirls/hero_048_ca",
+          "label": "Care"
+        },
+        {
+          "id": "apexgirls/hero_pf01_048",
+          "label": "Goddess of Fortune"
+        },
+        {
+          "id": "apexgirls/hero_pf02_048",
+          "label": "Interlude Break"
+        },
+        {
+          "id": "apexgirls/hero_pf03_048",
+          "label": "Wings of Eternity"
+        },
+        {
+          "id": "apexgirls/hero_pf04_048",
+          "label": "Midnight Reverie"
+        },
+        {
+          "id": "apexgirls/hero_pf05_048",
+          "label": "Sweet Slumber"
+        },
+        {
+          "id": "apexgirls/hero_pf06_048",
+          "label": "New Year's Respite"
+        }
+      ],
+      "root": "apexgirls/hero_048"
+    },
+    {
+      "members": [
+        {
+          "id": "apexgirls/hero_063",
+          "label": "Base"
+        },
+        {
+          "id": "apexgirls/hero_063_ca",
+          "label": "Care"
+        },
+        {
+          "id": "apexgirls/hero_pf01_063",
+          "label": "Wondrous Time"
+        },
+        {
+          "id": "apexgirls/hero_pf02_063",
+          "label": "Crimson Maple Gift"
+        },
+        {
+          "id": "apexgirls/hero_pf03_063",
+          "label": "Autumn Springs"
+        },
+        {
+          "id": "apexgirls/hero_pf04_063",
+          "label": "Classroom Breeze"
+        },
+        {
+          "id": "apexgirls/hero_pf05_063",
+          "label": "Yummy Picnic"
+        },
+        {
+          "id": "apexgirls/hero_pf06_063",
+          "label": "Circuit Maze"
+        }
+      ],
+      "root": "apexgirls/hero_063"
+    },
+    {
+      "members": [
+        {
+          "id": "apexgirls/hero_064",
+          "label": "Base"
+        },
+        {
+          "id": "apexgirls/hero_pf01_064",
+          "label": "Anthem of Clarity"
+        },
+        {
+          "id": "apexgirls/hero_pf02_064",
+          "label": "Sweet Treat"
+        },
+        {
+          "id": "apexgirls/hero_pf03_064",
+          "label": "Crystalweave Dream"
+        },
+        {
+          "id": "apexgirls/hero_pf04_064",
+          "label": "Steamy Onsen Night"
+        }
+      ],
+      "root": "apexgirls/hero_064"
+    },
+    {
+      "members": [
+        {
+          "id": "apexgirls/hero_065",
+          "label": "Base"
+        },
+        {
+          "id": "apexgirls/hero_065_ca",
+          "label": "Care"
+        },
+        {
+          "id": "apexgirls/hero_pf01_065",
+          "label": "Medical Treatment Time"
+        },
+        {
+          "id": "apexgirls/hero_pf02_065",
+          "label": "Halloween Phantom"
+        },
+        {
+          "id": "apexgirls/hero_pf03_065",
+          "label": "Serene Summer"
+        },
+        {
+          "id": "apexgirls/hero_pf04_065",
+          "label": "Oracle Envoy"
+        },
+        {
+          "id": "apexgirls/hero_pf05_065",
+          "label": "Treasure Thrills"
+        }
+      ],
+      "root": "apexgirls/hero_065"
+    },
+    {
+      "members": [
+        {
+          "id": "apexgirls/hero_066",
+          "label": "Base"
+        },
+        {
+          "id": "apexgirls/hero_066_ca",
+          "label": "Care"
+        },
+        {
+          "id": "apexgirls/hero_pf01_066",
+          "label": "Winter Night Offering"
+        },
+        {
+          "id": "apexgirls/hero_pf02_066",
+          "label": "Wonderful Moments"
+        },
+        {
+          "id": "apexgirls/hero_pf03_066",
+          "label": "Forest Tracker"
+        }
+      ],
+      "root": "apexgirls/hero_066"
+    },
+    {
+      "members": [
+        {
+          "id": "apexgirls/hero_067",
+          "label": "Base"
+        },
+        {
+          "id": "apexgirls/hero_pf01_067",
+          "label": "Celestial Brilliance"
+        },
+        {
+          "id": "apexgirls/hero_pf02_067",
+          "label": "Pink Daze"
+        },
+        {
+          "id": "apexgirls/hero_pf03_067",
+          "label": "Celestial Light"
+        }
+      ],
+      "root": "apexgirls/hero_067"
+    },
+    {
+      "members": [
+        {
+          "id": "apexgirls/hero_068",
+          "label": "Base"
+        },
+        {
+          "id": "apexgirls/hero_pf01_068",
+          "label": "Late Spring Sunset"
+        },
+        {
+          "id": "apexgirls/hero_pf02_068",
+          "label": "Enigmatic Room"
+        },
+        {
+          "id": "apexgirls/hero_pf03_068",
+          "label": "Ribbon & Whispers"
+        },
+        {
+          "id": "apexgirls/hero_pf04_068",
+          "label": "Starlit Night Reading"
+        }
+      ],
+      "root": "apexgirls/hero_068"
+    },
+    {
+      "members": [
+        {
+          "id": "apexgirls/hero_086",
+          "label": "Base"
+        },
+        {
+          "id": "apexgirls/hero_pf01_086",
+          "label": "Harvest Moon"
+        },
+        {
+          "id": "apexgirls/hero_pf02_086",
+          "label": "Christmas Hymn"
+        },
+        {
+          "id": "apexgirls/hero_pf03_086",
+          "label": "Woven Starlight"
+        },
+        {
+          "id": "apexgirls/hero_086_01",
+          "label": "01"
+        },
+        {
+          "id": "apexgirls/hero_086_02",
+          "label": "02"
+        },
+        {
+          "id": "apexgirls/hero_086_03",
+          "label": "03"
+        },
+        {
+          "id": "apexgirls/hero_pf01_086_b",
+          "label": "B"
+        },
+        {
+          "id": "apexgirls/hero_pf01_086_f",
+          "label": "F"
+        }
+      ],
+      "root": "apexgirls/hero_086"
+    },
+    {
+      "members": [
+        {
+          "id": "apexgirls/hero_097",
+          "label": "Base"
+        },
+        {
+          "id": "apexgirls/hero_pf01_097",
+          "label": "冬空"
+        }
+      ],
+      "root": "apexgirls/hero_097"
+    },
+    {
+      "members": [
+        {
+          "id": "apexgirls/hero_098",
+          "label": "Base"
+        },
+        {
+          "id": "apexgirls/hero_pf01_098",
+          "label": "Falling Cherry Blossoms"
+        }
+      ],
+      "root": "apexgirls/hero_098"
+    },
+    {
+      "members": [
+        {
+          "id": "apexgirls/hero_119",
+          "label": "Base"
+        },
+        {
+          "id": "apexgirls/hero_069",
+          "label": "Care"
+        }
+      ],
+      "root": "apexgirls/hero_119"
+    },
+    {
+      "members": [
+        {
+          "id": "apexgirls/hero_103",
+          "label": "Base"
+        },
+        {
+          "id": "apexgirls/hero_073",
+          "label": "Care"
+        }
+      ],
+      "root": "apexgirls/hero_103"
+    },
+    {
+      "members": [
+        {
+          "id": "apexgirls/hero_107",
+          "label": "Base"
+        },
+        {
+          "id": "apexgirls/hero_071",
+          "label": "Care"
+        }
+      ],
+      "root": "apexgirls/hero_107"
+    },
+    {
+      "members": [
+        {
+          "id": "apexgirls/hero_105",
+          "label": "Base"
+        },
+        {
+          "id": "apexgirls/hero_078",
+          "label": "Care"
+        }
+      ],
+      "root": "apexgirls/hero_105"
+    },
+    {
+      "members": [
+        {
+          "id": "apexgirls/hero_100",
+          "label": "Base"
+        },
+        {
+          "id": "apexgirls/hero_079",
+          "label": "Care"
+        }
+      ],
+      "root": "apexgirls/hero_100"
+    },
+    {
+      "members": [
+        {
+          "id": "apexgirls/hero_101",
+          "label": "Base"
+        },
+        {
+          "id": "apexgirls/hero_081",
+          "label": "Care"
+        }
+      ],
+      "root": "apexgirls/hero_101"
+    },
+    {
+      "members": [
+        {
+          "id": "apexgirls/hero_106",
+          "label": "Base"
+        },
+        {
+          "id": "apexgirls/hero_082",
+          "label": "Care"
+        }
+      ],
+      "root": "apexgirls/hero_106"
+    },
+    {
+      "members": [
+        {
+          "id": "apexgirls/hero_102",
+          "label": "Base"
+        },
+        {
+          "id": "apexgirls/hero_070",
+          "label": "Care"
+        }
+      ],
+      "root": "apexgirls/hero_102"
+    },
+    {
+      "members": [
+        {
+          "id": "apexgirls/hero_113",
+          "label": "Base"
+        },
+        {
+          "id": "apexgirls/hero_083",
+          "label": "Care"
+        }
+      ],
+      "root": "apexgirls/hero_113"
+    },
+    {
+      "members": [
+        {
+          "id": "apexgirls/hero_118",
+          "label": "Base"
+        },
+        {
+          "id": "apexgirls/hero_084",
+          "label": "Care"
+        }
+      ],
+      "root": "apexgirls/hero_118"
+    },
+    {
+      "members": [
+        {
+          "id": "apexgirls/hero_142",
+          "label": "Base"
+        },
+        {
+          "id": "apexgirls/hero_073",
+          "label": "Care"
+        }
+      ],
+      "root": "apexgirls/hero_142"
+    },
+    {
+      "members": [
+        {
+          "id": "apexgirls/hero_129",
+          "label": "Base"
+        },
+        {
+          "id": "apexgirls/hero_071",
+          "label": "Care"
+        }
+      ],
+      "root": "apexgirls/hero_129"
+    },
+    {
+      "members": [
+        {
+          "id": "apexgirls/hero_134",
+          "label": "Base"
+        },
+        {
+          "id": "apexgirls/hero_078",
+          "label": "Care"
+        }
+      ],
+      "root": "apexgirls/hero_134"
+    },
+    {
+      "members": [
+        {
+          "id": "apexgirls/hero_130",
+          "label": "Base"
+        },
+        {
+          "id": "apexgirls/hero_081",
+          "label": "Care"
+        }
+      ],
+      "root": "apexgirls/hero_130"
+    },
+    {
+      "members": [
+        {
+          "id": "apexgirls/hero_126",
+          "label": "Base"
+        },
+        {
+          "id": "apexgirls/hero_070",
+          "label": "Care"
+        }
+      ],
+      "root": "apexgirls/hero_126"
+    },
+    {
+      "members": [
+        {
+          "id": "apexgirls/hero_138",
+          "label": "Base"
+        },
+        {
+          "id": "apexgirls/hero_083",
+          "label": "Care"
+        }
+      ],
+      "root": "apexgirls/hero_138"
+    },
+    {
+      "members": [
+        {
+          "id": "apexgirls/hero_137",
+          "label": "Base"
+        },
+        {
+          "id": "apexgirls/hero_084",
+          "label": "Care"
+        }
+      ],
+      "root": "apexgirls/hero_137"
+    }
+  ]
+}

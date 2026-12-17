@@ -4456,6 +4456,7 @@ function attachCharacters(models) {
 		{ game: "gfl-live2d", names: "gfl-live2d-names.json", family: "gfl-live2d-family.json" },
 		{ game: "destinychild", names: "destinychild-names.json", family: "destinychild-family.json" },
 		{ game: "morningmist", names: "morningmist-names.json", family: "morningmist-family.json" },
+		{ game: "apexgirls", names: "apexgirls-names.json", family: "apexgirls-family.json" },
 		// Cat Shinobi punya loader nama sendiri (kuncinya id lengkap, bukan
 		// leaf folder), jadi di sini cuma family/varian yang dilekatkan.
 		{ game: "catshinobi", names: null, family: "catshinobi-family.json" },
@@ -5098,6 +5099,11 @@ const UPDATERS = {
 	},
 	swordmaster: {
 		script: path.join(ROOT, "tools", "swordmaster", "update.py"),
+		py: "/srv/venv-spine/bin/python",
+		rescan: true,
+	},
+	apexgirls: {
+		script: path.join(ROOT, "tools", "apexgirls", "update.py"),
 		py: "/srv/venv-spine/bin/python",
 		rescan: true,
 	},

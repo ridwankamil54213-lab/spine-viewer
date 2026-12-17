@@ -30,9 +30,25 @@ UV mesh di atlas, bukan di skeleton. Konverter kadang keluar kode 3 (*written wi
 losses*) untuk IK yang berada tepat di origin — pose 3.8 hanya memutar parent;
 script menganggap itu masih sukses.
 
-Hasil: `assets/apexgirls/<id>/<id>.{json,atlas,png}` — 205 model.
+Hasil: `assets/apexgirls/<id>/<id>.{json,atlas,png}` — 205 model dasar.
 
-## Yang belum ada
+## Live HotUpdate Auto-Updater (`update.py`)
 
-Tabel `assets/Static/*.json` dienkripsi, jadi nama karakter belum dipetakan;
-sidebar memakai id (`hero_099`). Rig efek/UI/battle tidak diekstrak.
+Pembaru daring di `tools/apexgirls/update.py` mengambil patch resmi langsung
+dari API & COS CDN Neorigin (`jp-web.neorigin.com/hotupdate/version` +
+`cosnewfmjp.mujoy.sg/res/android/zips/<ver>.zip`) memakai **HTTP Range** dengan
+header `User-Agent: UnityPlayer/2022.3.62f2` — hanya mengunduh Central
+Directory dan berkas `spine/hero/*`, tabel terenkripsi, dan potret yang
+berubah saja, lalu mendekripsi `Static/hero.json`, `Static/hero_skin.json`,
+dan `Lang/English/lang.json` (prefix `\xbf\xbb\xef` + DES-ECB kunci `zenggege`)
+untuk menghasilkan:
+
+- `data/apexgirls-names.json` (nama resmi EN + label kostum),
+- `data/apexgirls-family.json` (pengelompokan varian karakter),
+- `public/thumbs/apexgirls/` (`_manifest.json` dari potret `heronewcard` / `head`).
+
+```bash
+/srv/venv-spine/bin/python tools/apexgirls/update.py --self-check
+/srv/venv-spine/bin/python tools/apexgirls/update.py --check
+/srv/venv-spine/bin/python tools/apexgirls/update.py --apply --workers 12
+```

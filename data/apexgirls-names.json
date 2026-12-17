@@ -1,0 +1,1917 @@
+{
+  "ailin": {
+    "character": "Irene Lee",
+    "kind": "hero",
+    "name": "Irene Lee",
+    "source": "apexgirls"
+  },
+  "charlotte": {
+    "character": "Charlotte Moen",
+    "kind": "hero",
+    "name": "Charlotte Moen",
+    "source": "apexgirls"
+  },
+  "charlotte_ca": {
+    "character": "Charlotte Moen",
+    "kind": "care",
+    "name": "Charlotte Moen (Care)",
+    "skin": "Care",
+    "source": "apexgirls"
+  },
+  "hero_002": {
+    "character": "Dido Lias",
+    "kind": "hero",
+    "name": "Dido Lias",
+    "source": "apexgirls"
+  },
+  "hero_002_ca": {
+    "character": "Dido Lias",
+    "kind": "care",
+    "name": "Dido Lias (Care)",
+    "skin": "Care",
+    "source": "apexgirls"
+  },
+  "hero_003": {
+    "character": "Susan Olga",
+    "kind": "hero",
+    "name": "Susan Olga",
+    "source": "apexgirls"
+  },
+  "hero_003_ca": {
+    "character": "Susan Olga",
+    "kind": "care",
+    "name": "Susan Olga (Care)",
+    "skin": "Care",
+    "source": "apexgirls"
+  },
+  "hero_004": {
+    "character": "Murane",
+    "kind": "hero",
+    "name": "Murane",
+    "source": "apexgirls"
+  },
+  "hero_004_ca": {
+    "character": "Murane",
+    "kind": "care",
+    "name": "Murane (Care)",
+    "skin": "Care",
+    "source": "apexgirls"
+  },
+  "hero_005": {
+    "character": "Magdalena Paulus",
+    "kind": "hero",
+    "name": "Magdalena Paulus",
+    "source": "apexgirls"
+  },
+  "hero_006": {
+    "character": "Selena Von Bock.",
+    "kind": "hero",
+    "name": "Selena Von Bock.",
+    "source": "apexgirls"
+  },
+  "hero_006_ca": {
+    "character": "Selena Von Bock.",
+    "kind": "care",
+    "name": "Selena Von Bock. (Care)",
+    "skin": "Care",
+    "source": "apexgirls"
+  },
+  "hero_007": {
+    "character": "Laya Bradley",
+    "kind": "hero",
+    "name": "Laya Bradley",
+    "source": "apexgirls"
+  },
+  "hero_007_ca": {
+    "character": "Laya Bradley",
+    "kind": "care",
+    "name": "Laya Bradley (Care)",
+    "skin": "Care",
+    "source": "apexgirls"
+  },
+  "hero_008": {
+    "character": "Natalia Litviak",
+    "kind": "hero",
+    "name": "Natalia Litviak",
+    "source": "apexgirls"
+  },
+  "hero_008_ca": {
+    "character": "Natalia Litviak",
+    "kind": "care",
+    "name": "Natalia Litviak (Care)",
+    "skin": "Care",
+    "source": "apexgirls"
+  },
+  "hero_009": {
+    "character": "Mia Von Eberbach.",
+    "kind": "hero",
+    "name": "Mia Von Eberbach.",
+    "source": "apexgirls"
+  },
+  "hero_009_ca": {
+    "character": "Mia Von Eberbach.",
+    "kind": "care",
+    "name": "Mia Von Eberbach. (Care)",
+    "skin": "Care",
+    "source": "apexgirls"
+  },
+  "hero_010": {
+    "character": "Sofia Roswell.",
+    "kind": "hero",
+    "name": "Sofia Roswell.",
+    "source": "apexgirls"
+  },
+  "hero_012": {
+    "character": "Nina Sergeyevna",
+    "kind": "hero",
+    "name": "Nina Sergeyevna",
+    "source": "apexgirls"
+  },
+  "hero_012_ca": {
+    "character": "Nina Sergeyevna",
+    "kind": "care",
+    "name": "Nina Sergeyevna (Care)",
+    "skin": "Care",
+    "source": "apexgirls"
+  },
+  "hero_013": {
+    "character": "Clara Franklin",
+    "kind": "hero",
+    "name": "Clara Franklin",
+    "source": "apexgirls"
+  },
+  "hero_014": {
+    "character": "Emerald",
+    "kind": "hero",
+    "name": "Emerald",
+    "source": "apexgirls"
+  },
+  "hero_015": {
+    "character": "Crystal",
+    "kind": "hero",
+    "name": "Crystal",
+    "source": "apexgirls"
+  },
+  "hero_016": {
+    "character": "Amber",
+    "kind": "hero",
+    "name": "Amber",
+    "source": "apexgirls"
+  },
+  "hero_017": {
+    "character": "Coral",
+    "kind": "hero",
+    "name": "Coral",
+    "source": "apexgirls"
+  },
+  "hero_017_ca": {
+    "character": "Coral",
+    "kind": "care",
+    "name": "Coral (Care)",
+    "skin": "Care",
+    "source": "apexgirls"
+  },
+  "hero_018": {
+    "character": "Ruby",
+    "kind": "hero",
+    "name": "Ruby",
+    "source": "apexgirls"
+  },
+  "hero_019": {
+    "character": "Sapphire",
+    "kind": "hero",
+    "name": "Sapphire",
+    "source": "apexgirls"
+  },
+  "hero_020": {
+    "character": "Kate Halsey",
+    "kind": "hero",
+    "name": "Kate Halsey",
+    "source": "apexgirls"
+  },
+  "hero_021": {
+    "character": "Katie Stinson",
+    "kind": "hero",
+    "name": "Katie Stinson",
+    "source": "apexgirls"
+  },
+  "hero_021_ca": {
+    "character": "Katie Stinson",
+    "kind": "care",
+    "name": "Katie Stinson (Care)",
+    "skin": "Care",
+    "source": "apexgirls"
+  },
+  "hero_022": {
+    "character": "Simone Larson",
+    "kind": "hero",
+    "name": "Simone Larson",
+    "source": "apexgirls"
+  },
+  "hero_022_ca": {
+    "character": "Simone Larson",
+    "kind": "care",
+    "name": "Simone Larson (Care)",
+    "skin": "Care",
+    "source": "apexgirls"
+  },
+  "hero_023": {
+    "character": "Irena Barton",
+    "kind": "hero",
+    "name": "Irena Barton",
+    "source": "apexgirls"
+  },
+  "hero_023_ca": {
+    "character": "Irena Barton",
+    "kind": "care",
+    "name": "Irena Barton (Care)",
+    "skin": "Care",
+    "source": "apexgirls"
+  },
+  "hero_024": {
+    "character": "Rita Levan",
+    "kind": "hero",
+    "name": "Rita Levan",
+    "source": "apexgirls"
+  },
+  "hero_024_ca": {
+    "character": "Rita Levan",
+    "kind": "care",
+    "name": "Rita Levan (Care)",
+    "skin": "Care",
+    "source": "apexgirls"
+  },
+  "hero_025": {
+    "character": "Muir Altini",
+    "kind": "hero",
+    "name": "Muir Altini",
+    "source": "apexgirls"
+  },
+  "hero_025_ca": {
+    "character": "Muir Altini",
+    "kind": "care",
+    "name": "Muir Altini (Care)",
+    "skin": "Care",
+    "source": "apexgirls"
+  },
+  "hero_026": {
+    "character": "Herkina Svilihnaja",
+    "kind": "hero",
+    "name": "Herkina Svilihnaja",
+    "source": "apexgirls"
+  },
+  "hero_026_ca": {
+    "character": "Herkina Svilihnaja",
+    "kind": "care",
+    "name": "Herkina Svilihnaja (Care)",
+    "skin": "Care",
+    "source": "apexgirls"
+  },
+  "hero_027": {
+    "character": "Sharon Harrowman",
+    "kind": "hero",
+    "name": "Sharon Harrowman",
+    "source": "apexgirls"
+  },
+  "hero_027_ca": {
+    "character": "Sharon Harrowman",
+    "kind": "care",
+    "name": "Sharon Harrowman (Care)",
+    "skin": "Care",
+    "source": "apexgirls"
+  },
+  "hero_028": {
+    "character": "Carol Oscar",
+    "kind": "hero",
+    "name": "Carol Oscar",
+    "source": "apexgirls"
+  },
+  "hero_028_ca": {
+    "character": "Carol Oscar",
+    "kind": "care",
+    "name": "Carol Oscar (Care)",
+    "skin": "Care",
+    "source": "apexgirls"
+  },
+  "hero_029": {
+    "character": "Anatasia Vali",
+    "kind": "hero",
+    "name": "Anatasia Vali",
+    "source": "apexgirls"
+  },
+  "hero_030": {
+    "character": "Lira Winster",
+    "kind": "hero",
+    "name": "Lira Winster",
+    "source": "apexgirls"
+  },
+  "hero_030_ca": {
+    "character": "Lira Winster",
+    "kind": "care",
+    "name": "Lira Winster (Care)",
+    "skin": "Care",
+    "source": "apexgirls"
+  },
+  "hero_031": {
+    "character": "Jessica Alexander",
+    "kind": "hero",
+    "name": "Jessica Alexander",
+    "source": "apexgirls"
+  },
+  "hero_032": {
+    "character": "Sefa Robert",
+    "kind": "hero",
+    "name": "Sefa Robert",
+    "source": "apexgirls"
+  },
+  "hero_032_ca": {
+    "character": "Sefa Robert",
+    "kind": "care",
+    "name": "Sefa Robert (Care)",
+    "skin": "Care",
+    "source": "apexgirls"
+  },
+  "hero_033": {
+    "character": "Somis Carlotia",
+    "kind": "hero",
+    "name": "Somis Carlotia",
+    "source": "apexgirls"
+  },
+  "hero_034": {
+    "character": "Pricia Yuni",
+    "kind": "hero",
+    "name": "Pricia Yuni",
+    "source": "apexgirls"
+  },
+  "hero_034_ca": {
+    "character": "Pricia Yuni",
+    "kind": "care",
+    "name": "Pricia Yuni (Care)",
+    "skin": "Care",
+    "source": "apexgirls"
+  },
+  "hero_035": {
+    "character": "Alpha",
+    "kind": "hero",
+    "name": "Alpha",
+    "source": "apexgirls"
+  },
+  "hero_036": {
+    "character": "Lilyer Angrita",
+    "kind": "hero",
+    "name": "Lilyer Angrita",
+    "source": "apexgirls"
+  },
+  "hero_036_ca": {
+    "character": "Lilyer Angrita",
+    "kind": "care",
+    "name": "Lilyer Angrita (Care)",
+    "skin": "Care",
+    "source": "apexgirls"
+  },
+  "hero_037": {
+    "character": "Lecori Hedwig",
+    "kind": "hero",
+    "name": "Lecori Hedwig",
+    "source": "apexgirls"
+  },
+  "hero_038": {
+    "character": "Brady Wester",
+    "kind": "hero",
+    "name": "Brady Wester",
+    "source": "apexgirls"
+  },
+  "hero_038_ca": {
+    "character": "Brady Wester",
+    "kind": "care",
+    "name": "Brady Wester (Care)",
+    "skin": "Care",
+    "source": "apexgirls"
+  },
+  "hero_039": {
+    "character": "Karaff Anrihova",
+    "kind": "hero",
+    "name": "Karaff Anrihova",
+    "source": "apexgirls"
+  },
+  "hero_040": {
+    "character": "Heather Kribrand",
+    "kind": "hero",
+    "name": "Heather Kribrand",
+    "source": "apexgirls"
+  },
+  "hero_040_ca": {
+    "character": "Heather Kribrand",
+    "kind": "care",
+    "name": "Heather Kribrand (Care)",
+    "skin": "Care",
+    "source": "apexgirls"
+  },
+  "hero_041": {
+    "character": "Cordelia Toth",
+    "kind": "hero",
+    "name": "Cordelia Toth",
+    "source": "apexgirls"
+  },
+  "hero_042": {
+    "character": "Ariel Angrita",
+    "kind": "hero",
+    "name": "Ariel Angrita",
+    "source": "apexgirls"
+  },
+  "hero_042_ca": {
+    "character": "Ariel Angrita",
+    "kind": "care",
+    "name": "Ariel Angrita (Care)",
+    "skin": "Care",
+    "source": "apexgirls"
+  },
+  "hero_043": {
+    "character": "Cristina Lemon",
+    "kind": "hero",
+    "name": "Cristina Lemon",
+    "source": "apexgirls"
+  },
+  "hero_044": {
+    "character": "Elaine Merosis",
+    "kind": "hero",
+    "name": "Elaine Merosis",
+    "source": "apexgirls"
+  },
+  "hero_045": {
+    "character": "Naland Pitestov",
+    "kind": "hero",
+    "name": "Naland Pitestov",
+    "source": "apexgirls"
+  },
+  "hero_046": {
+    "character": "Selis Carte",
+    "kind": "hero",
+    "name": "Selis Carte",
+    "source": "apexgirls"
+  },
+  "hero_046_ca": {
+    "character": "Selis Carte",
+    "kind": "care",
+    "name": "Selis Carte (Care)",
+    "skin": "Care",
+    "source": "apexgirls"
+  },
+  "hero_047": {
+    "character": "Loree Dick",
+    "kind": "hero",
+    "name": "Loree Dick",
+    "source": "apexgirls"
+  },
+  "hero_048": {
+    "character": "Athena",
+    "kind": "hero",
+    "name": "Athena",
+    "source": "apexgirls"
+  },
+  "hero_048_ca": {
+    "character": "Athena",
+    "kind": "care",
+    "name": "Athena (Care)",
+    "skin": "Care",
+    "source": "apexgirls"
+  },
+  "hero_049": {
+    "character": "Harek Ian",
+    "kind": "hero",
+    "name": "Harek Ian",
+    "source": "apexgirls"
+  },
+  "hero_049_ca": {
+    "character": "Harek Ian",
+    "kind": "care",
+    "name": "Harek Ian (Care)",
+    "skin": "Care",
+    "source": "apexgirls"
+  },
+  "hero_050": {
+    "character": "Aurora Esty",
+    "kind": "hero",
+    "name": "Aurora Esty",
+    "source": "apexgirls"
+  },
+  "hero_050_ca": {
+    "character": "Aurora Esty",
+    "kind": "care",
+    "name": "Aurora Esty (Care)",
+    "skin": "Care",
+    "source": "apexgirls"
+  },
+  "hero_051": {
+    "character": "Tsubaki",
+    "kind": "hero",
+    "name": "Tsubaki",
+    "source": "apexgirls"
+  },
+  "hero_051_ca": {
+    "character": "Tsubaki",
+    "kind": "care",
+    "name": "Tsubaki (Care)",
+    "skin": "Care",
+    "source": "apexgirls"
+  },
+  "hero_052": {
+    "character": "Vinessa Agurora",
+    "kind": "hero",
+    "name": "Vinessa Agurora",
+    "source": "apexgirls"
+  },
+  "hero_052_ca": {
+    "character": "Vinessa Agurora",
+    "kind": "care",
+    "name": "Vinessa Agurora (Care)",
+    "skin": "Care",
+    "source": "apexgirls"
+  },
+  "hero_053": {
+    "character": "Angel",
+    "kind": "hero",
+    "name": "Angel",
+    "source": "apexgirls"
+  },
+  "hero_053_ca": {
+    "character": "Angel",
+    "kind": "care",
+    "name": "Angel (Care)",
+    "skin": "Care",
+    "source": "apexgirls"
+  },
+  "hero_054": {
+    "character": "Solissa Gloria",
+    "kind": "hero",
+    "name": "Solissa Gloria",
+    "source": "apexgirls"
+  },
+  "hero_054_ca": {
+    "character": "Solissa Gloria",
+    "kind": "care",
+    "name": "Solissa Gloria (Care)",
+    "skin": "Care",
+    "source": "apexgirls"
+  },
+  "hero_055": {
+    "character": "Edie Pillavette",
+    "kind": "hero",
+    "name": "Edie Pillavette",
+    "source": "apexgirls"
+  },
+  "hero_055_ca": {
+    "character": "Edie Pillavette",
+    "kind": "care",
+    "name": "Edie Pillavette (Care)",
+    "skin": "Care",
+    "source": "apexgirls"
+  },
+  "hero_056": {
+    "character": "Miticia Nahat",
+    "kind": "hero",
+    "name": "Miticia Nahat",
+    "source": "apexgirls"
+  },
+  "hero_057": {
+    "character": "Yelena Nirrefiya",
+    "kind": "hero",
+    "name": "Yelena Nirrefiya",
+    "source": "apexgirls"
+  },
+  "hero_058": {
+    "character": "Miranda Gossett",
+    "kind": "hero",
+    "name": "Miranda Gossett",
+    "source": "apexgirls"
+  },
+  "hero_059": {
+    "character": "Ilya Muromez",
+    "kind": "hero",
+    "name": "Ilya Muromez",
+    "source": "apexgirls"
+  },
+  "hero_059_ca": {
+    "character": "Ilya Muromez",
+    "kind": "care",
+    "name": "Ilya Muromez (Care)",
+    "skin": "Care",
+    "source": "apexgirls"
+  },
+  "hero_060": {
+    "character": "Purgatory Charlotte",
+    "kind": "hero",
+    "name": "Purgatory Charlotte",
+    "source": "apexgirls"
+  },
+  "hero_060_ca": {
+    "character": "Purgatory Charlotte",
+    "kind": "care",
+    "name": "Purgatory Charlotte (Care)",
+    "skin": "Care",
+    "source": "apexgirls"
+  },
+  "hero_061": {
+    "character": "Evelyn Rhein",
+    "kind": "hero",
+    "name": "Evelyn Rhein",
+    "source": "apexgirls"
+  },
+  "hero_061_ca": {
+    "character": "Evelyn Rhein",
+    "kind": "care",
+    "name": "Evelyn Rhein (Care)",
+    "skin": "Care",
+    "source": "apexgirls"
+  },
+  "hero_062": {
+    "character": "Tina Belle",
+    "kind": "hero",
+    "name": "Tina Belle",
+    "source": "apexgirls"
+  },
+  "hero_062_ca": {
+    "character": "Tina Belle",
+    "kind": "care",
+    "name": "Tina Belle (Care)",
+    "skin": "Care",
+    "source": "apexgirls"
+  },
+  "hero_063": {
+    "character": "Alice",
+    "kind": "hero",
+    "name": "Alice",
+    "source": "apexgirls"
+  },
+  "hero_063_ca": {
+    "character": "Alice",
+    "kind": "care",
+    "name": "Alice (Care)",
+    "skin": "Care",
+    "source": "apexgirls"
+  },
+  "hero_064": {
+    "character": "Veronica",
+    "kind": "hero",
+    "name": "Veronica",
+    "source": "apexgirls"
+  },
+  "hero_065": {
+    "character": "Miria",
+    "kind": "hero",
+    "name": "Miria",
+    "source": "apexgirls"
+  },
+  "hero_065_ca": {
+    "character": "Miria",
+    "kind": "care",
+    "name": "Miria (Care)",
+    "skin": "Care",
+    "source": "apexgirls"
+  },
+  "hero_066": {
+    "character": "Renne Braus",
+    "kind": "hero",
+    "name": "Renne Braus",
+    "source": "apexgirls"
+  },
+  "hero_066_ca": {
+    "character": "Renne Braus",
+    "kind": "care",
+    "name": "Renne Braus (Care)",
+    "skin": "Care",
+    "source": "apexgirls"
+  },
+  "hero_067": {
+    "character": "Charmilles",
+    "kind": "hero",
+    "name": "Charmilles",
+    "source": "apexgirls"
+  },
+  "hero_068": {
+    "character": "Askar",
+    "kind": "hero",
+    "name": "Askar",
+    "source": "apexgirls"
+  },
+  "hero_069": {
+    "character": "Roxanne",
+    "kind": "hero",
+    "name": "Roxanne",
+    "source": "apexgirls"
+  },
+  "hero_070": {
+    "character": "Katia",
+    "kind": "hero",
+    "name": "Katia",
+    "source": "apexgirls"
+  },
+  "hero_071": {
+    "character": "Ikaris",
+    "kind": "hero",
+    "name": "Ikaris",
+    "source": "apexgirls"
+  },
+  "hero_072": {
+    "character": "Sidhurst",
+    "kind": "hero",
+    "name": "Sidhurst",
+    "source": "apexgirls"
+  },
+  "hero_073": {
+    "character": "Agatha",
+    "kind": "hero",
+    "name": "Agatha",
+    "source": "apexgirls"
+  },
+  "hero_074": {
+    "character": "Hitomi",
+    "kind": "hero",
+    "name": "Hitomi",
+    "source": "apexgirls"
+  },
+  "hero_075": {
+    "character": "Tutir",
+    "kind": "hero",
+    "name": "Tutir",
+    "source": "apexgirls"
+  },
+  "hero_076": {
+    "character": "Flora",
+    "kind": "hero",
+    "name": "Flora",
+    "source": "apexgirls"
+  },
+  "hero_077": {
+    "character": "Pan",
+    "kind": "hero",
+    "name": "Pan",
+    "source": "apexgirls"
+  },
+  "hero_078": {
+    "character": "Luvia",
+    "kind": "hero",
+    "name": "Luvia",
+    "source": "apexgirls"
+  },
+  "hero_079": {
+    "character": "Wills",
+    "kind": "hero",
+    "name": "Wills",
+    "source": "apexgirls"
+  },
+  "hero_080": {
+    "character": "Elisa",
+    "kind": "hero",
+    "name": "Elisa",
+    "source": "apexgirls"
+  },
+  "hero_081": {
+    "character": "Victoria",
+    "kind": "hero",
+    "name": "Victoria",
+    "source": "apexgirls"
+  },
+  "hero_082": {
+    "character": "Gloro",
+    "kind": "hero",
+    "name": "Gloro",
+    "source": "apexgirls"
+  },
+  "hero_083": {
+    "character": "Della",
+    "kind": "hero",
+    "name": "Della",
+    "source": "apexgirls"
+  },
+  "hero_084": {
+    "character": "Lynn",
+    "kind": "hero",
+    "name": "Lynn",
+    "source": "apexgirls"
+  },
+  "hero_086": {
+    "character": "Misha",
+    "kind": "hero",
+    "name": "Misha",
+    "source": "apexgirls"
+  },
+  "hero_086_01": {
+    "character": "Misha",
+    "kind": "variant",
+    "name": "Misha — 01",
+    "skin": "01",
+    "source": "apexgirls"
+  },
+  "hero_086_02": {
+    "character": "Misha",
+    "kind": "variant",
+    "name": "Misha — 02",
+    "skin": "02",
+    "source": "apexgirls"
+  },
+  "hero_086_03": {
+    "character": "Misha",
+    "kind": "variant",
+    "name": "Misha — 03",
+    "skin": "03",
+    "source": "apexgirls"
+  },
+  "hero_087": {
+    "character": "Enya",
+    "kind": "hero",
+    "name": "Enya",
+    "source": "apexgirls"
+  },
+  "hero_088": {
+    "character": "Islid",
+    "kind": "hero",
+    "name": "Islid",
+    "source": "apexgirls"
+  },
+  "hero_089": {
+    "character": "Maeve",
+    "kind": "hero",
+    "name": "Maeve",
+    "source": "apexgirls"
+  },
+  "hero_090": {
+    "character": "Noel",
+    "kind": "hero",
+    "name": "Noel",
+    "source": "apexgirls"
+  },
+  "hero_091": {
+    "character": "Blickitt",
+    "kind": "hero",
+    "name": "Blickitt",
+    "source": "apexgirls"
+  },
+  "hero_092": {
+    "character": "Monica",
+    "kind": "hero",
+    "name": "Monica",
+    "source": "apexgirls"
+  },
+  "hero_093": {
+    "character": "Li Xue",
+    "kind": "hero",
+    "name": "Li Xue",
+    "source": "apexgirls"
+  },
+  "hero_094": {
+    "character": "Nono",
+    "kind": "hero",
+    "name": "Nono",
+    "source": "apexgirls"
+  },
+  "hero_095": {
+    "character": "Stay tuned",
+    "kind": "hero",
+    "name": "Stay tuned",
+    "source": "apexgirls"
+  },
+  "hero_096": {
+    "character": "Stay tuned",
+    "kind": "hero",
+    "name": "Stay tuned",
+    "source": "apexgirls"
+  },
+  "hero_097": {
+    "character": "Stay tuned",
+    "kind": "hero",
+    "name": "Stay tuned",
+    "source": "apexgirls"
+  },
+  "hero_098": {
+    "character": "Carleen",
+    "kind": "hero",
+    "name": "Carleen",
+    "source": "apexgirls"
+  },
+  "hero_099": {
+    "character": "Nocturnal Flora",
+    "kind": "hero",
+    "name": "Nocturnal Flora",
+    "source": "apexgirls"
+  },
+  "hero_100": {
+    "character": "Shadowflow Wills",
+    "kind": "hero",
+    "name": "Shadowflow Wills",
+    "source": "apexgirls"
+  },
+  "hero_101": {
+    "character": "Scorchmark Victoria",
+    "kind": "hero",
+    "name": "Scorchmark Victoria",
+    "source": "apexgirls"
+  },
+  "hero_102": {
+    "character": "Blazedge Katia",
+    "kind": "hero",
+    "name": "Blazedge Katia",
+    "source": "apexgirls"
+  },
+  "hero_103": {
+    "character": "Fateshade Agatha",
+    "kind": "hero",
+    "name": "Fateshade Agatha",
+    "source": "apexgirls"
+  },
+  "hero_104": {
+    "character": "Intellex Enya",
+    "kind": "hero",
+    "name": "Intellex Enya",
+    "source": "apexgirls"
+  },
+  "hero_105": {
+    "character": "Echotide Luvia",
+    "kind": "hero",
+    "name": "Echotide Luvia",
+    "source": "apexgirls"
+  },
+  "hero_106": {
+    "character": "Lumenherald Gloro",
+    "kind": "hero",
+    "name": "Lumenherald Gloro",
+    "source": "apexgirls"
+  },
+  "hero_107": {
+    "character": "Abyssal Ikaris",
+    "kind": "hero",
+    "name": "Abyssal Ikaris",
+    "source": "apexgirls"
+  },
+  "hero_108": {
+    "character": "Forgerith Blickitt",
+    "kind": "hero",
+    "name": "Forgerith Blickitt",
+    "source": "apexgirls"
+  },
+  "hero_109": {
+    "character": "Frostfall Li Xue",
+    "kind": "hero",
+    "name": "Frostfall Li Xue",
+    "source": "apexgirls"
+  },
+  "hero_110": {
+    "character": "Lunacrown Sania",
+    "kind": "hero",
+    "name": "Lunacrown Sania",
+    "source": "apexgirls"
+  },
+  "hero_111": {
+    "character": "Chronomere Islid",
+    "kind": "hero",
+    "name": "Chronomere Islid",
+    "source": "apexgirls"
+  },
+  "hero_112": {
+    "character": "Revenanteer Elisa",
+    "kind": "hero",
+    "name": "Revenanteer Elisa",
+    "source": "apexgirls"
+  },
+  "hero_113": {
+    "character": "Merveil Della",
+    "kind": "hero",
+    "name": "Merveil Della",
+    "source": "apexgirls"
+  },
+  "hero_114": {
+    "character": "Silentflame Noel",
+    "kind": "hero",
+    "name": "Silentflame Noel",
+    "source": "apexgirls"
+  },
+  "hero_115": {
+    "character": "Nightmare Monica",
+    "kind": "hero",
+    "name": "Nightmare Monica",
+    "source": "apexgirls"
+  },
+  "hero_116": {
+    "character": "Entrordin Nono",
+    "kind": "hero",
+    "name": "Entrordin Nono",
+    "source": "apexgirls"
+  },
+  "hero_117": {
+    "character": "Vigilor Maeve",
+    "kind": "hero",
+    "name": "Vigilor Maeve",
+    "source": "apexgirls"
+  },
+  "hero_118": {
+    "character": "Whiz Lynn",
+    "kind": "hero",
+    "name": "Whiz Lynn",
+    "source": "apexgirls"
+  },
+  "hero_119": {
+    "character": "Crescentveil Roxanne",
+    "kind": "hero",
+    "name": "Crescentveil Roxanne",
+    "source": "apexgirls"
+  },
+  "hero_120": {
+    "character": "Tidewarden Ralune",
+    "kind": "hero",
+    "name": "Tidewarden Ralune",
+    "source": "apexgirls"
+  },
+  "hero_121": {
+    "character": "Scalesin Elvira",
+    "kind": "hero",
+    "name": "Scalesin Elvira",
+    "source": "apexgirls"
+  },
+  "hero_122": {
+    "character": "Dreamwrought Qi",
+    "kind": "hero",
+    "name": "Dreamwrought Qi",
+    "source": "apexgirls"
+  },
+  "hero_123": {
+    "character": "Charmlock Marilyn",
+    "kind": "hero",
+    "name": "Charmlock Marilyn",
+    "source": "apexgirls"
+  },
+  "hero_124": {
+    "character": "Victorbanner Rebecca",
+    "kind": "hero",
+    "name": "Victorbanner Rebecca",
+    "source": "apexgirls"
+  },
+  "hero_125": {
+    "character": "Dark-reaper Flora",
+    "kind": "hero",
+    "name": "Dark-reaper Flora",
+    "source": "apexgirls"
+  },
+  "hero_126": {
+    "character": "Holy-lance Katia",
+    "kind": "hero",
+    "name": "Holy-lance Katia",
+    "source": "apexgirls"
+  },
+  "hero_127": {
+    "character": "Wind-blade Qi",
+    "kind": "hero",
+    "name": "Wind-blade Qi",
+    "source": "apexgirls"
+  },
+  "hero_128": {
+    "character": "Dark-reaper Olynthia",
+    "kind": "hero",
+    "name": "Dark-reaper Olynthia",
+    "source": "apexgirls"
+  },
+  "hero_129": {
+    "character": "Thunder-spike Ikaris",
+    "kind": "hero",
+    "name": "Thunder-spike Ikaris",
+    "source": "apexgirls"
+  },
+  "hero_130": {
+    "character": "Aether-guard Victoria",
+    "kind": "hero",
+    "name": "Aether-guard Victoria",
+    "source": "apexgirls"
+  },
+  "hero_131": {
+    "character": "Dark-reaper Li Xue",
+    "kind": "hero",
+    "name": "Dark-reaper Li Xue",
+    "source": "apexgirls"
+  },
+  "hero_132": {
+    "character": "Thunder-axis Felix",
+    "kind": "hero",
+    "name": "Thunder-axis Felix",
+    "source": "apexgirls"
+  },
+  "hero_133": {
+    "character": "Holy-lance Islid",
+    "kind": "hero",
+    "name": "Holy-lance Islid",
+    "source": "apexgirls"
+  },
+  "hero_134": {
+    "character": "Aether-healer Luvia",
+    "kind": "hero",
+    "name": "Aether-healer Luvia",
+    "source": "apexgirls"
+  },
+  "hero_135": {
+    "character": "Thunder-spike Elisa",
+    "kind": "hero",
+    "name": "Thunder-spike Elisa",
+    "source": "apexgirls"
+  },
+  "hero_136": {
+    "character": "Thunder-spike Crimson Sakura",
+    "kind": "hero",
+    "name": "Thunder-spike Crimson Sakura",
+    "source": "apexgirls"
+  },
+  "hero_137": {
+    "character": "Holy-lance Lynn",
+    "kind": "hero",
+    "name": "Holy-lance Lynn",
+    "source": "apexgirls"
+  },
+  "hero_138": {
+    "character": "Aether-guard Della",
+    "kind": "hero",
+    "name": "Aether-guard Della",
+    "source": "apexgirls"
+  },
+  "hero_139": {
+    "character": "Holy-lance Elvira",
+    "kind": "hero",
+    "name": "Holy-lance Elvira",
+    "source": "apexgirls"
+  },
+  "hero_140": {
+    "character": "Thunder-axis Aurore",
+    "kind": "hero",
+    "name": "Thunder-axis Aurore",
+    "source": "apexgirls"
+  },
+  "hero_141": {
+    "character": "Holy-lance Blickitt",
+    "kind": "hero",
+    "name": "Holy-lance Blickitt",
+    "source": "apexgirls"
+  },
+  "hero_142": {
+    "character": "Thunder-spike Agatha",
+    "kind": "hero",
+    "name": "Thunder-spike Agatha",
+    "source": "apexgirls"
+  },
+  "hero_143": {
+    "character": "Dark-reaper Sania",
+    "kind": "hero",
+    "name": "Dark-reaper Sania",
+    "source": "apexgirls"
+  },
+  "hero_144": {
+    "character": "Holy-axis Helia",
+    "kind": "hero",
+    "name": "Holy-axis Helia",
+    "source": "apexgirls"
+  },
+  "hero_bg01_039_ca": {
+    "character": "Karaff Anrihova",
+    "kind": "variant",
+    "name": "Karaff Anrihova — CA",
+    "skin": "CA",
+    "source": "apexgirls"
+  },
+  "hero_pf01_001": {
+    "character": "Charlotte Moen",
+    "kind": "skin",
+    "name": "Charlotte Moen — Spring Rhythm",
+    "skin": "Spring Rhythm",
+    "source": "apexgirls"
+  },
+  "hero_pf01_008": {
+    "character": "Natalia Litviak",
+    "kind": "skin",
+    "name": "Natalia Litviak — Surfing Delight",
+    "skin": "Surfing Delight",
+    "source": "apexgirls"
+  },
+  "hero_pf01_011": {
+    "character": "Irene Lee",
+    "kind": "skin",
+    "name": "Irene Lee — Honey Rabbit",
+    "skin": "Honey Rabbit",
+    "source": "apexgirls"
+  },
+  "hero_pf01_026": {
+    "character": "Herkina Svilihnaja",
+    "kind": "skin",
+    "name": "Herkina Svilihnaja — Tipsy Summer Dream",
+    "skin": "Tipsy Summer Dream",
+    "source": "apexgirls"
+  },
+  "hero_pf01_026_ca": {
+    "character": "Herkina Svilihnaja",
+    "kind": "care",
+    "name": "Herkina Svilihnaja — Tipsy Summer Dream (Care)",
+    "skin": "Tipsy Summer Dream (Care)",
+    "source": "apexgirls"
+  },
+  "hero_pf01_030": {
+    "character": "Lira Winster",
+    "kind": "skin",
+    "name": "Lira Winster — Moonlit Night",
+    "skin": "Moonlit Night",
+    "source": "apexgirls"
+  },
+  "hero_pf01_032": {
+    "character": "Sefa Robert",
+    "kind": "skin",
+    "name": "Sefa Robert — Snowmelt in Sunshine",
+    "skin": "Snowmelt in Sunshine",
+    "source": "apexgirls"
+  },
+  "hero_pf01_034": {
+    "character": "Pricia Yuni",
+    "kind": "skin",
+    "name": "Pricia Yuni — Lakeside Luxury",
+    "skin": "Lakeside Luxury",
+    "source": "apexgirls"
+  },
+  "hero_pf01_036": {
+    "character": "Lilyer Angrita",
+    "kind": "skin",
+    "name": "Lilyer Angrita — Summer Breeze",
+    "skin": "Summer Breeze",
+    "source": "apexgirls"
+  },
+  "hero_pf01_036_ca": {
+    "character": "Lilyer Angrita",
+    "kind": "care",
+    "name": "Lilyer Angrita — Summer Breeze (Care)",
+    "skin": "Summer Breeze (Care)",
+    "source": "apexgirls"
+  },
+  "hero_pf01_039_ca": {
+    "character": "Karaff Anrihova",
+    "kind": "care",
+    "name": "Karaff Anrihova — Summer Rest (Care)",
+    "skin": "Summer Rest (Care)",
+    "source": "apexgirls"
+  },
+  "hero_pf01_046": {
+    "character": "Selis Carte",
+    "kind": "skin",
+    "name": "Selis Carte — Meow Assault",
+    "skin": "Meow Assault",
+    "source": "apexgirls"
+  },
+  "hero_pf01_047": {
+    "character": "Loree Dick",
+    "kind": "skin",
+    "name": "Loree Dick — Cool Breeze Dream",
+    "skin": "Cool Breeze Dream",
+    "source": "apexgirls"
+  },
+  "hero_pf01_048": {
+    "character": "Athena",
+    "kind": "skin",
+    "name": "Athena — Goddess of Fortune",
+    "skin": "Goddess of Fortune",
+    "source": "apexgirls"
+  },
+  "hero_pf01_051": {
+    "character": "Tsubaki",
+    "kind": "skin",
+    "name": "Tsubaki — Holy Night Sacrifice",
+    "skin": "Holy Night Sacrifice",
+    "source": "apexgirls"
+  },
+  "hero_pf01_052": {
+    "character": "Vinessa Agurora",
+    "kind": "skin",
+    "name": "Vinessa Agurora — Gentle Night",
+    "skin": "Gentle Night",
+    "source": "apexgirls"
+  },
+  "hero_pf01_054": {
+    "character": "Solissa Gloria",
+    "kind": "skin",
+    "name": "Solissa Gloria — Crimson Windflowers",
+    "skin": "Crimson Windflowers",
+    "source": "apexgirls"
+  },
+  "hero_pf01_054_m": {
+    "character": "Solissa Gloria",
+    "kind": "variant",
+    "name": "Solissa Gloria — M",
+    "skin": "M",
+    "source": "apexgirls"
+  },
+  "hero_pf01_060": {
+    "character": "Purgatory Charlotte",
+    "kind": "skin",
+    "name": "Purgatory Charlotte — Midsummer Date",
+    "skin": "Midsummer Date",
+    "source": "apexgirls"
+  },
+  "hero_pf01_061": {
+    "character": "Evelyn Rhein",
+    "kind": "skin",
+    "name": "Evelyn Rhein — Pure White Vow",
+    "skin": "Pure White Vow",
+    "source": "apexgirls"
+  },
+  "hero_pf01_062": {
+    "character": "Tina Belle",
+    "kind": "skin",
+    "name": "Tina Belle — Luna Blessing",
+    "skin": "Luna Blessing",
+    "source": "apexgirls"
+  },
+  "hero_pf01_063": {
+    "character": "Alice",
+    "kind": "skin",
+    "name": "Alice — Wondrous Time",
+    "skin": "Wondrous Time",
+    "source": "apexgirls"
+  },
+  "hero_pf01_064": {
+    "character": "Veronica",
+    "kind": "skin",
+    "name": "Veronica — Anthem of Clarity",
+    "skin": "Anthem of Clarity",
+    "source": "apexgirls"
+  },
+  "hero_pf01_065": {
+    "character": "Miria",
+    "kind": "skin",
+    "name": "Miria — Medical Treatment Time",
+    "skin": "Medical Treatment Time",
+    "source": "apexgirls"
+  },
+  "hero_pf01_066": {
+    "character": "Renne Braus",
+    "kind": "skin",
+    "name": "Renne Braus — Winter Night Offering",
+    "skin": "Winter Night Offering",
+    "source": "apexgirls"
+  },
+  "hero_pf01_067": {
+    "character": "Charmilles",
+    "kind": "skin",
+    "name": "Charmilles — Celestial Brilliance",
+    "skin": "Celestial Brilliance",
+    "source": "apexgirls"
+  },
+  "hero_pf01_068": {
+    "character": "Askar",
+    "kind": "skin",
+    "name": "Askar — Late Spring Sunset",
+    "skin": "Late Spring Sunset",
+    "source": "apexgirls"
+  },
+  "hero_pf01_086": {
+    "character": "Misha",
+    "kind": "skin",
+    "name": "Misha — Harvest Moon",
+    "skin": "Harvest Moon",
+    "source": "apexgirls"
+  },
+  "hero_pf01_086_b": {
+    "character": "Misha",
+    "kind": "variant",
+    "name": "Misha — B",
+    "skin": "B",
+    "source": "apexgirls"
+  },
+  "hero_pf01_086_f": {
+    "character": "Misha",
+    "kind": "variant",
+    "name": "Misha — F",
+    "skin": "F",
+    "source": "apexgirls"
+  },
+  "hero_pf01_097": {
+    "character": "Stay tuned",
+    "kind": "skin",
+    "name": "Stay tuned — 冬空",
+    "skin": "冬空",
+    "source": "apexgirls"
+  },
+  "hero_pf01_098": {
+    "character": "Carleen",
+    "kind": "skin",
+    "name": "Carleen — Falling Cherry Blossoms",
+    "skin": "Falling Cherry Blossoms",
+    "source": "apexgirls"
+  },
+  "hero_pf02_001": {
+    "character": "Charlotte Moen",
+    "kind": "skin",
+    "name": "Charlotte Moen — Lazy Morning",
+    "skin": "Lazy Morning",
+    "source": "apexgirls"
+  },
+  "hero_pf02_004": {
+    "character": "Murane",
+    "kind": "skin",
+    "name": "Murane — Night of Revelry",
+    "skin": "Night of Revelry",
+    "source": "apexgirls"
+  },
+  "hero_pf02_026": {
+    "character": "Herkina Svilihnaja",
+    "kind": "skin",
+    "name": "Herkina Svilihnaja — Chocolate Serenade",
+    "skin": "Chocolate Serenade",
+    "source": "apexgirls"
+  },
+  "hero_pf02_030": {
+    "character": "Lira Winster",
+    "kind": "skin",
+    "name": "Lira Winster — Pink Allure",
+    "skin": "Pink Allure",
+    "source": "apexgirls"
+  },
+  "hero_pf02_032": {
+    "character": "Sefa Robert",
+    "kind": "skin",
+    "name": "Sefa Robert — Amusing Lapse",
+    "skin": "Amusing Lapse",
+    "source": "apexgirls"
+  },
+  "hero_pf02_034": {
+    "character": "Pricia Yuni",
+    "kind": "skin",
+    "name": "Pricia Yuni — Victory Rush",
+    "skin": "Victory Rush",
+    "source": "apexgirls"
+  },
+  "hero_pf02_046": {
+    "character": "Selis Carte",
+    "kind": "skin",
+    "name": "Selis Carte — Cabin of Kittens",
+    "skin": "Cabin of Kittens",
+    "source": "apexgirls"
+  },
+  "hero_pf02_047": {
+    "character": "Loree Dick",
+    "kind": "skin",
+    "name": "Loree Dick — Beach Picnic",
+    "skin": "Beach Picnic",
+    "source": "apexgirls"
+  },
+  "hero_pf02_048": {
+    "character": "Athena",
+    "kind": "skin",
+    "name": "Athena — Interlude Break",
+    "skin": "Interlude Break",
+    "source": "apexgirls"
+  },
+  "hero_pf02_051": {
+    "character": "Tsubaki",
+    "kind": "skin",
+    "name": "Tsubaki — Vibrant Festivities",
+    "skin": "Vibrant Festivities",
+    "source": "apexgirls"
+  },
+  "hero_pf02_051_ca": {
+    "character": "Tsubaki",
+    "kind": "care",
+    "name": "Tsubaki — Vibrant Festivities (Care)",
+    "skin": "Vibrant Festivities (Care)",
+    "source": "apexgirls"
+  },
+  "hero_pf02_052": {
+    "character": "Vinessa Agurora",
+    "kind": "skin",
+    "name": "Vinessa Agurora — White Miracle",
+    "skin": "White Miracle",
+    "source": "apexgirls"
+  },
+  "hero_pf02_054": {
+    "character": "Solissa Gloria",
+    "kind": "skin",
+    "name": "Solissa Gloria — White Bliss",
+    "skin": "White Bliss",
+    "source": "apexgirls"
+  },
+  "hero_pf02_060": {
+    "character": "Purgatory Charlotte",
+    "kind": "skin",
+    "name": "Purgatory Charlotte — Gorgeous Chapter",
+    "skin": "Gorgeous Chapter",
+    "source": "apexgirls"
+  },
+  "hero_pf02_061": {
+    "character": "Evelyn Rhein",
+    "kind": "skin",
+    "name": "Evelyn Rhein — Candied Nightfall",
+    "skin": "Candied Nightfall",
+    "source": "apexgirls"
+  },
+  "hero_pf02_062": {
+    "character": "Tina Belle",
+    "kind": "skin",
+    "name": "Tina Belle — Cherry Blossoms",
+    "skin": "Cherry Blossoms",
+    "source": "apexgirls"
+  },
+  "hero_pf02_063": {
+    "character": "Alice",
+    "kind": "skin",
+    "name": "Alice — Crimson Maple Gift",
+    "skin": "Crimson Maple Gift",
+    "source": "apexgirls"
+  },
+  "hero_pf02_064": {
+    "character": "Veronica",
+    "kind": "skin",
+    "name": "Veronica — Sweet Treat",
+    "skin": "Sweet Treat",
+    "source": "apexgirls"
+  },
+  "hero_pf02_065": {
+    "character": "Miria",
+    "kind": "skin",
+    "name": "Miria — Halloween Phantom",
+    "skin": "Halloween Phantom",
+    "source": "apexgirls"
+  },
+  "hero_pf02_066": {
+    "character": "Renne Braus",
+    "kind": "skin",
+    "name": "Renne Braus — Wonderful Moments",
+    "skin": "Wonderful Moments",
+    "source": "apexgirls"
+  },
+  "hero_pf02_067": {
+    "character": "Charmilles",
+    "kind": "skin",
+    "name": "Charmilles — Pink Daze",
+    "skin": "Pink Daze",
+    "source": "apexgirls"
+  },
+  "hero_pf02_068": {
+    "character": "Askar",
+    "kind": "skin",
+    "name": "Askar — Enigmatic Room",
+    "skin": "Enigmatic Room",
+    "source": "apexgirls"
+  },
+  "hero_pf02_086": {
+    "character": "Misha",
+    "kind": "skin",
+    "name": "Misha — Christmas Hymn",
+    "skin": "Christmas Hymn",
+    "source": "apexgirls"
+  },
+  "hero_pf03_001": {
+    "character": "Charlotte Moen",
+    "kind": "skin",
+    "name": "Charlotte Moen — More Than Tipsy",
+    "skin": "More Than Tipsy",
+    "source": "apexgirls"
+  },
+  "hero_pf03_004": {
+    "character": "Murane",
+    "kind": "skin",
+    "name": "Murane — Fright Night",
+    "skin": "Fright Night",
+    "source": "apexgirls"
+  },
+  "hero_pf03_026": {
+    "character": "Herkina Svilihnaja",
+    "kind": "skin",
+    "name": "Herkina Svilihnaja — Launch Pad No. 0",
+    "skin": "Launch Pad No. 0",
+    "source": "apexgirls"
+  },
+  "hero_pf03_030": {
+    "character": "Lira Winster",
+    "kind": "skin",
+    "name": "Lira Winster — Celestial Fists",
+    "skin": "Celestial Fists",
+    "source": "apexgirls"
+  },
+  "hero_pf03_032": {
+    "character": "Sefa Robert",
+    "kind": "skin",
+    "name": "Sefa Robert — This Maid Means Business",
+    "skin": "This Maid Means Business",
+    "source": "apexgirls"
+  },
+  "hero_pf03_034": {
+    "character": "Pricia Yuni",
+    "kind": "skin",
+    "name": "Pricia Yuni — Desert Twilight",
+    "skin": "Desert Twilight",
+    "source": "apexgirls"
+  },
+  "hero_pf03_047": {
+    "character": "Loree Dick",
+    "kind": "skin",
+    "name": "Loree Dick — Final Hymn",
+    "skin": "Final Hymn",
+    "source": "apexgirls"
+  },
+  "hero_pf03_048": {
+    "character": "Athena",
+    "kind": "skin",
+    "name": "Athena — Wings of Eternity",
+    "skin": "Wings of Eternity",
+    "source": "apexgirls"
+  },
+  "hero_pf03_051": {
+    "character": "Tsubaki",
+    "kind": "skin",
+    "name": "Tsubaki — Peaceful Afternoon",
+    "skin": "Peaceful Afternoon",
+    "source": "apexgirls"
+  },
+  "hero_pf03_052": {
+    "character": "Vinessa Agurora",
+    "kind": "skin",
+    "name": "Vinessa Agurora — Radiant Mist",
+    "skin": "Radiant Mist",
+    "source": "apexgirls"
+  },
+  "hero_pf03_054": {
+    "character": "Solissa Gloria",
+    "kind": "skin",
+    "name": "Solissa Gloria — New Year Drink",
+    "skin": "New Year Drink",
+    "source": "apexgirls"
+  },
+  "hero_pf03_060": {
+    "character": "Purgatory Charlotte",
+    "kind": "skin",
+    "name": "Purgatory Charlotte — Winter Plum Ode",
+    "skin": "Winter Plum Ode",
+    "source": "apexgirls"
+  },
+  "hero_pf03_061": {
+    "character": "Evelyn Rhein",
+    "kind": "skin",
+    "name": "Evelyn Rhein — First Memory",
+    "skin": "First Memory",
+    "source": "apexgirls"
+  },
+  "hero_pf03_062": {
+    "character": "Tina Belle",
+    "kind": "skin",
+    "name": "Tina Belle — Blazing Fireworks",
+    "skin": "Blazing Fireworks",
+    "source": "apexgirls"
+  },
+  "hero_pf03_063": {
+    "character": "Alice",
+    "kind": "skin",
+    "name": "Alice — Autumn Springs",
+    "skin": "Autumn Springs",
+    "source": "apexgirls"
+  },
+  "hero_pf03_064": {
+    "character": "Veronica",
+    "kind": "skin",
+    "name": "Veronica — Crystalweave Dream",
+    "skin": "Crystalweave Dream",
+    "source": "apexgirls"
+  },
+  "hero_pf03_065": {
+    "character": "Miria",
+    "kind": "skin",
+    "name": "Miria — Serene Summer",
+    "skin": "Serene Summer",
+    "source": "apexgirls"
+  },
+  "hero_pf03_066": {
+    "character": "Renne Braus",
+    "kind": "skin",
+    "name": "Renne Braus — Forest Tracker",
+    "skin": "Forest Tracker",
+    "source": "apexgirls"
+  },
+  "hero_pf03_067": {
+    "character": "Charmilles",
+    "kind": "skin",
+    "name": "Charmilles — Celestial Light",
+    "skin": "Celestial Light",
+    "source": "apexgirls"
+  },
+  "hero_pf03_068": {
+    "character": "Askar",
+    "kind": "skin",
+    "name": "Askar — Ribbon & Whispers",
+    "skin": "Ribbon & Whispers",
+    "source": "apexgirls"
+  },
+  "hero_pf03_086": {
+    "character": "Misha",
+    "kind": "skin",
+    "name": "Misha — Woven Starlight",
+    "skin": "Woven Starlight",
+    "source": "apexgirls"
+  },
+  "hero_pf04_004": {
+    "character": "Murane",
+    "kind": "skin",
+    "name": "Murane — Long Wall Vanguard",
+    "skin": "Long Wall Vanguard",
+    "source": "apexgirls"
+  },
+  "hero_pf04_026": {
+    "character": "Herkina Svilihnaja",
+    "kind": "skin",
+    "name": "Herkina Svilihnaja — Summer Ripples",
+    "skin": "Summer Ripples",
+    "source": "apexgirls"
+  },
+  "hero_pf04_032": {
+    "character": "Sefa Robert",
+    "kind": "skin",
+    "name": "Sefa Robert — Blizzard Bedazzlement",
+    "skin": "Blizzard Bedazzlement",
+    "source": "apexgirls"
+  },
+  "hero_pf04_034": {
+    "character": "Pricia Yuni",
+    "kind": "skin",
+    "name": "Pricia Yuni — Fireworks Evening",
+    "skin": "Fireworks Evening",
+    "source": "apexgirls"
+  },
+  "hero_pf04_047": {
+    "character": "Loree Dick",
+    "kind": "skin",
+    "name": "Loree Dick — Model Student",
+    "skin": "Model Student",
+    "source": "apexgirls"
+  },
+  "hero_pf04_048": {
+    "character": "Athena",
+    "kind": "skin",
+    "name": "Athena — Midnight Reverie",
+    "skin": "Midnight Reverie",
+    "source": "apexgirls"
+  },
+  "hero_pf04_051": {
+    "character": "Tsubaki",
+    "kind": "skin",
+    "name": "Tsubaki — Elegant Spider Lily",
+    "skin": "Elegant Spider Lily",
+    "source": "apexgirls"
+  },
+  "hero_pf04_052": {
+    "character": "Vinessa Agurora",
+    "kind": "skin",
+    "name": "Vinessa Agurora — Sleepless Night Games",
+    "skin": "Sleepless Night Games",
+    "source": "apexgirls"
+  },
+  "hero_pf04_054": {
+    "character": "Solissa Gloria",
+    "kind": "skin",
+    "name": "Solissa Gloria — Celestial Praise",
+    "skin": "Celestial Praise",
+    "source": "apexgirls"
+  },
+  "hero_pf04_061": {
+    "character": "Evelyn Rhein",
+    "kind": "skin",
+    "name": "Evelyn Rhein — Rose Quartz Clinic",
+    "skin": "Rose Quartz Clinic",
+    "source": "apexgirls"
+  },
+  "hero_pf04_062": {
+    "character": "Tina Belle",
+    "kind": "skin",
+    "name": "Tina Belle — Crown of Speed",
+    "skin": "Crown of Speed",
+    "source": "apexgirls"
+  },
+  "hero_pf04_063": {
+    "character": "Alice",
+    "kind": "skin",
+    "name": "Alice — Classroom Breeze",
+    "skin": "Classroom Breeze",
+    "source": "apexgirls"
+  },
+  "hero_pf04_064": {
+    "character": "Veronica",
+    "kind": "skin",
+    "name": "Veronica — Steamy Onsen Night",
+    "skin": "Steamy Onsen Night",
+    "source": "apexgirls"
+  },
+  "hero_pf04_065": {
+    "character": "Miria",
+    "kind": "skin",
+    "name": "Miria — Oracle Envoy",
+    "skin": "Oracle Envoy",
+    "source": "apexgirls"
+  },
+  "hero_pf04_068": {
+    "character": "Askar",
+    "kind": "skin",
+    "name": "Askar — Starlit Night Reading",
+    "skin": "Starlit Night Reading",
+    "source": "apexgirls"
+  },
+  "hero_pf05_004": {
+    "character": "Murane",
+    "kind": "skin",
+    "name": "Murane — Snowfall Springs",
+    "skin": "Snowfall Springs",
+    "source": "apexgirls"
+  },
+  "hero_pf05_032": {
+    "character": "Sefa Robert",
+    "kind": "skin",
+    "name": "Sefa Robert — White Invitation",
+    "skin": "White Invitation",
+    "source": "apexgirls"
+  },
+  "hero_pf05_034": {
+    "character": "Pricia Yuni",
+    "kind": "skin",
+    "name": "Pricia Yuni — Mysterious Gift",
+    "skin": "Mysterious Gift",
+    "source": "apexgirls"
+  },
+  "hero_pf05_048": {
+    "character": "Athena",
+    "kind": "skin",
+    "name": "Athena — Sweet Slumber",
+    "skin": "Sweet Slumber",
+    "source": "apexgirls"
+  },
+  "hero_pf05_051": {
+    "character": "Tsubaki",
+    "kind": "skin",
+    "name": "Tsubaki — Christmas Gift",
+    "skin": "Christmas Gift",
+    "source": "apexgirls"
+  },
+  "hero_pf05_052": {
+    "character": "Vinessa Agurora",
+    "kind": "skin",
+    "name": "Vinessa Agurora — Blazing Cinder",
+    "skin": "Blazing Cinder",
+    "source": "apexgirls"
+  },
+  "hero_pf05_062": {
+    "character": "Tina Belle",
+    "kind": "skin",
+    "name": "Tina Belle — Scorching Summer",
+    "skin": "Scorching Summer",
+    "source": "apexgirls"
+  },
+  "hero_pf05_063": {
+    "character": "Alice",
+    "kind": "skin",
+    "name": "Alice — Yummy Picnic",
+    "skin": "Yummy Picnic",
+    "source": "apexgirls"
+  },
+  "hero_pf05_065": {
+    "character": "Miria",
+    "kind": "skin",
+    "name": "Miria — Treasure Thrills",
+    "skin": "Treasure Thrills",
+    "source": "apexgirls"
+  },
+  "hero_pf06_048": {
+    "character": "Athena",
+    "kind": "skin",
+    "name": "Athena — New Year's Respite",
+    "skin": "New Year's Respite",
+    "source": "apexgirls"
+  },
+  "hero_pf06_051": {
+    "character": "Tsubaki",
+    "kind": "skin",
+    "name": "Tsubaki — Cozy Warmth",
+    "skin": "Cozy Warmth",
+    "source": "apexgirls"
+  },
+  "hero_pf06_052": {
+    "character": "Vinessa Agurora",
+    "kind": "skin",
+    "name": "Vinessa Agurora — Ocean Breeze Whisper",
+    "skin": "Ocean Breeze Whisper",
+    "source": "apexgirls"
+  },
+  "hero_pf06_062": {
+    "character": "Tina Belle",
+    "kind": "skin",
+    "name": "Tina Belle — Prismatic Promise",
+    "skin": "Prismatic Promise",
+    "source": "apexgirls"
+  },
+  "hero_pf06_063": {
+    "character": "Alice",
+    "kind": "skin",
+    "name": "Alice — Circuit Maze",
+    "skin": "Circuit Maze",
+    "source": "apexgirls"
+  },
+  "hero_pf07_051": {
+    "character": "Tsubaki",
+    "kind": "skin",
+    "name": "Tsubaki — Nightblade Blossom",
+    "skin": "Nightblade Blossom",
+    "source": "apexgirls"
+  }
+}
