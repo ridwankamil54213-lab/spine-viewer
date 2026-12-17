@@ -1324,6 +1324,18 @@ const GAME_ROOTS = [
 	// 3.6.52 binary, which the viewer cannot read — tools/apexgirls/
 	// converts them to Spine 3.8 JSON (--atlas keeps the 3.6 mesh UVs).
 	{ match: "apexgirls", key: "apexgirls", label: "Apex Girls (热战少女)", spineRuntime: "3.8" },
+	// Girls Pact: Connect (com.dragon.gp.solaplay, Solaplay / Ourpalm).
+	// Dua root dari satu pembaru live CDN (tools/girlspact/update.py):
+	// Live2D Cubism 4 (girlspact-l2d/) dan Spine 3.8.99 PMA (girlspact/).
+	// Urutan penting: "-l2d" harus sebelum "girlspact".
+	{ match: "girlspact-l2d", key: "girlspact-l2d", label: "Girls Pact: Connect — Live2D" },
+	{
+		match: "girlspact",
+		key: "girlspact",
+		label: "Girls Pact: Connect — Spine",
+		spineRuntime: "3.8",
+		pmaDefault: true,
+	},
 	{ match: "sexdriveisekai", key: "sexdriveisekai", label: "Sex Drive Isekai", spineRuntime: "3.8", pmaDefault: false },
 	{ match: "ai-generated", key: "ai-generated", label: "AI Generated", spineRuntime: "4.2", pmaDefault: false },
 	// Bundled sample models. They live directly under assets/ and are not from
@@ -4458,6 +4470,8 @@ function attachCharacters(models) {
 		{ game: "morningmist", names: "morningmist-names.json", family: "morningmist-family.json" },
 		{ game: "apexgirls", names: "apexgirls-names.json", family: "apexgirls-family.json" },
 		{ game: "xingjie", names: "xingjie-names.json", family: "xingjie-family.json" },
+		{ game: "girlspact", names: "girlspact-names.json", family: "girlspact-family.json" },
+		{ game: "girlspact-l2d", names: "girlspact-l2d-names.json", family: "girlspact-l2d-family.json" },
 		// Cat Shinobi punya loader nama sendiri (kuncinya id lengkap, bukan
 		// leaf folder), jadi di sini cuma family/varian yang dilekatkan.
 		{ game: "catshinobi", names: null, family: "catshinobi-family.json" },
@@ -5113,6 +5127,11 @@ const UPDATERS = {
 		py: "/srv/venv-spine/bin/python",
 		rescan: true,
 	},
+	girlspact: {
+		script: path.join(ROOT, "tools", "girlspact", "update.py"),
+		py: "/srv/venv-spine/bin/python",
+		rescan: true,
+	},
 	// Chaos Zero Nightmare kini memakai aset game-side di assets/chaoszero/
 	// (lihat GAME_ROOTS). Pembaru pustaka komunitas czn-rigs + czn-cutins-cg
 	// sengaja dinonaktifkan supaya "Perbarui aset" tidak mengunduh ulang folder
@@ -5184,7 +5203,7 @@ const UPDATERS = {
 // alias ini membuat tautan langsung / alat eksternal yang memakai kunci game
 // tidak lagi 404. Sengaja TIDAK dimasukkan ke UPDATERS supaya health dashboard
 // tidak menjalankan skrip yang sama dua kali.
-const UPDATER_ALIASES = { "stellasora-l2d": "stellasora" };
+const UPDATER_ALIASES = { "stellasora-l2d": "stellasora", "girlspact-l2d": "girlspact" };
 const updaterKey = (g) => UPDATER_ALIASES[g] || g;
 
 let updateJob = null; // { game, running, result, log, startedAt }

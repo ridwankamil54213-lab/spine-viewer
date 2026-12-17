@@ -1,0 +1,888 @@
+{
+  "A_SSR_fendini": {
+    "name": "Dante",
+    "character": "Dante",
+    "kind": "hero",
+    "source": "girlspact"
+  },
+  "A_SSR_luoji": {
+    "name": "Loki",
+    "character": "Loki",
+    "kind": "hero",
+    "source": "girlspact"
+  },
+  "A_SSR_maliluosi": {
+    "name": "Marie Rose",
+    "character": "Marie Rose",
+    "kind": "hero",
+    "source": "girlspact"
+  },
+  "A_SSR_maliluosi03_bg": {
+    "name": "Marie Rose (BG)",
+    "character": "Marie Rose",
+    "skin": "BG",
+    "kind": "variant",
+    "source": "girlspact"
+  },
+  "A_SSR_suixiang": {
+    "name": "Honoka",
+    "character": "Honoka",
+    "kind": "hero",
+    "source": "girlspact"
+  },
+  "A_SSR_yidazhengzong_trans": {
+    "name": "Date Masamune (Trans)",
+    "character": "Date Masamune",
+    "skin": "Trans",
+    "kind": "variant",
+    "source": "girlspact"
+  },
+  "A_UR_dandingyuansuti": {
+    "name": "\"Knight\"",
+    "character": "\"Knight\"",
+    "kind": "hero",
+    "source": "girlspact"
+  },
+  "A_UR_luojiyuansuti": {
+    "name": "\"Demon\"",
+    "character": "\"Demon\"",
+    "kind": "hero",
+    "source": "girlspact"
+  },
+  "D_R_ju": {
+    "name": "Chen Gong",
+    "character": "Chen Gong",
+    "kind": "hero",
+    "source": "girlspact"
+  },
+  "D_R_zhuli": {
+    "name": "L'Hopital",
+    "character": "L'Hopital",
+    "kind": "hero",
+    "source": "girlspact"
+  },
+  "D_SR_bifei": {
+    "name": "Paris",
+    "character": "Paris",
+    "kind": "hero",
+    "source": "girlspact"
+  },
+  "D_SR_fuluoli": {
+    "name": "La Hire",
+    "character": "La Hire",
+    "kind": "hero",
+    "source": "girlspact"
+  },
+  "D_SR_xierweiya": {
+    "name": "Jia Xu",
+    "character": "Jia Xu",
+    "kind": "hero",
+    "source": "girlspact"
+  },
+  "D_SSR_beimihu": {
+    "name": "Himiko",
+    "character": "Himiko",
+    "kind": "hero",
+    "source": "girlspact"
+  },
+  "D_SSR_cuisitina": {
+    "name": "Ares",
+    "character": "Ares",
+    "kind": "hero",
+    "source": "girlspact"
+  },
+  "D_SSR_hailunna": {
+    "name": "Taishi Ci",
+    "character": "Taishi Ci",
+    "kind": "hero",
+    "source": "girlspact"
+  },
+  "D_SSR_hanniba": {
+    "name": "Hannibal",
+    "character": "Hannibal",
+    "kind": "hero",
+    "source": "girlspact"
+  },
+  "D_SSR_lilisi": {
+    "name": "Raphael",
+    "character": "Raphael",
+    "kind": "hero",
+    "source": "girlspact"
+  },
+  "D_SSR_mengdeer": {
+    "name": "Mendel",
+    "character": "Mendel",
+    "kind": "hero",
+    "source": "girlspact"
+  },
+  "D_SSR_milaya": {
+    "name": "Tamamo-no-Mae",
+    "character": "Tamamo-no-Mae",
+    "kind": "hero",
+    "source": "girlspact"
+  },
+  "D_SSR_natali": {
+    "name": "Xu Chu",
+    "character": "Xu Chu",
+    "kind": "hero",
+    "source": "girlspact"
+  },
+  "D_SSR_nike": {
+    "name": "Tokugawa Ieyasu",
+    "character": "Tokugawa Ieyasu",
+    "kind": "hero",
+    "source": "girlspact"
+  },
+  "D_SSR_safeilian": {
+    "name": "Hugo",
+    "character": "Hugo",
+    "kind": "hero",
+    "source": "girlspact"
+  },
+  "D_SSR_selandisi": {
+    "name": "Zhao Yun",
+    "character": "Zhao Yun",
+    "kind": "hero",
+    "source": "girlspact"
+  },
+  "D_UR_haigelisi": {
+    "name": "Hercules",
+    "character": "Hercules",
+    "kind": "hero",
+    "source": "girlspact"
+  },
+  "D_UR_haigelisi_pet": {
+    "name": "Hercules (Pet)",
+    "character": "Hercules",
+    "skin": "Pet",
+    "kind": "variant",
+    "source": "girlspact"
+  },
+  "D_UR_keliaopatela_pet": {
+    "name": "Cleopatra (Pet)",
+    "character": "Cleopatra",
+    "skin": "Pet",
+    "kind": "variant",
+    "source": "girlspact"
+  },
+  "D_UR_mobiwusi_awaken_effect": {
+    "name": "Mobius (Awaken Effect)",
+    "character": "Mobius",
+    "skin": "Awaken Effect",
+    "kind": "variant",
+    "source": "girlspact"
+  },
+  "D_UR_mobiwusi_pet": {
+    "name": "Mobius (Pet)",
+    "character": "Mobius",
+    "skin": "Pet",
+    "kind": "variant",
+    "source": "girlspact"
+  },
+  "F_R_jiabuliaila": {
+    "name": "Labienus",
+    "character": "Labienus",
+    "kind": "hero",
+    "source": "girlspact"
+  },
+  "F_R_luokena": {
+    "name": "Ptolemy",
+    "character": "Ptolemy",
+    "kind": "hero",
+    "source": "girlspact"
+  },
+  "F_SR_delaka": {
+    "name": "Sarutobi Sasuke",
+    "character": "Sarutobi Sasuke",
+    "kind": "hero",
+    "source": "girlspact"
+  },
+  "F_SR_telian": {
+    "name": "Andersen",
+    "character": "Andersen",
+    "kind": "hero",
+    "source": "girlspact"
+  },
+  "F_SR_zhudi": {
+    "name": "Chosokabe Motochika",
+    "character": "Chosokabe Motochika",
+    "kind": "hero",
+    "source": "girlspact"
+  },
+  "F_SSR_aoliweiya": {
+    "name": "Octavius",
+    "character": "Octavius",
+    "kind": "hero",
+    "source": "girlspact"
+  },
+  "F_SSR_chaobinaizouzi": {
+    "name": "Benkei",
+    "character": "Benkei",
+    "kind": "hero",
+    "source": "girlspact"
+  },
+  "F_SSR_liliya": {
+    "name": "DaVinci",
+    "character": "DaVinci",
+    "kind": "hero",
+    "source": "girlspact"
+  },
+  "F_SSR_lindi": {
+    "name": "Huang Zhong",
+    "character": "Huang Zhong",
+    "kind": "hero",
+    "source": "girlspact"
+  },
+  "F_SSR_luobinhan": {
+    "name": "Robin Hood",
+    "character": "Robin Hood",
+    "kind": "hero",
+    "source": "girlspact"
+  },
+  "F_SSR_nijita": {
+    "name": "Hua Tuo",
+    "character": "Hua Tuo",
+    "kind": "hero",
+    "source": "girlspact"
+  },
+  "F_SSR_tangjihede": {
+    "name": "Don Quixote",
+    "character": "Don Quixote",
+    "kind": "hero",
+    "source": "girlspact"
+  },
+  "F_SSR_xinxiya": {
+    "name": "Mozart",
+    "character": "Mozart",
+    "kind": "hero",
+    "source": "girlspact"
+  },
+  "F_SSR_youna": {
+    "name": "Shakespeare",
+    "character": "Shakespeare",
+    "kind": "hero",
+    "source": "girlspact"
+  },
+  "F_SSR_zhuzhongbanbingwei": {
+    "name": "Takenaka Shigeharu",
+    "character": "Takenaka Shigeharu",
+    "kind": "hero",
+    "source": "girlspact"
+  },
+  "F_UR_beiduofen": {
+    "name": "Beethoven",
+    "character": "Beethoven",
+    "kind": "hero",
+    "source": "girlspact"
+  },
+  "F_UR_enako": {
+    "name": "Enako",
+    "character": "Enako",
+    "kind": "hero",
+    "source": "girlspact"
+  },
+  "F_UR_enako_pet": {
+    "name": "Enako (Pet)",
+    "character": "Enako",
+    "skin": "Pet",
+    "kind": "variant",
+    "source": "girlspact"
+  },
+  "G_SSR_haixiao": {
+    "name": "Misaki",
+    "character": "Misaki",
+    "kind": "hero",
+    "source": "girlspact"
+  },
+  "G_SSR_nuola": {
+    "name": "Da Qiao & Xiao Qiao",
+    "character": "Da Qiao & Xiao Qiao",
+    "kind": "hero",
+    "source": "girlspact"
+  },
+  "G_SSR_nuoli": {
+    "name": "Da Qiao & Xiao Qiao (Extra)",
+    "character": "Da Qiao & Xiao Qiao",
+    "skin": "Extra",
+    "kind": "variant",
+    "source": "girlspact"
+  },
+  "G_SSR_ruijileifu": {
+    "name": "Reginleif",
+    "character": "Reginleif",
+    "kind": "hero",
+    "source": "girlspact"
+  },
+  "G_SSR_suoer": {
+    "name": "Thor",
+    "character": "Thor",
+    "kind": "hero",
+    "source": "girlspact"
+  },
+  "G_SSR_tierweian": {
+    "name": "Richard I",
+    "character": "Richard I",
+    "kind": "hero",
+    "source": "girlspact"
+  },
+  "G_SSR_xia": {
+    "name": "Kasumi",
+    "character": "Kasumi",
+    "kind": "hero",
+    "source": "girlspact"
+  },
+  "G_UR_lichayuansuti": {
+    "name": "\"Pope\"",
+    "character": "\"Pope\"",
+    "kind": "hero",
+    "source": "girlspact"
+  },
+  "G_UR_suoer_pet": {
+    "name": "Thor (Pet)",
+    "character": "Thor",
+    "skin": "Pet",
+    "kind": "variant",
+    "source": "girlspact"
+  },
+  "G_UR_suoer_skin": {
+    "name": "Thor (Skin)",
+    "character": "Thor",
+    "skin": "Skin",
+    "kind": "variant",
+    "source": "girlspact"
+  },
+  "G_UR_suoeryuansuti": {
+    "name": "\"Emperor\"",
+    "character": "\"Emperor\"",
+    "kind": "hero",
+    "source": "girlspact"
+  },
+  "G_UR_yase": {
+    "name": "Arthur",
+    "character": "Arthur",
+    "kind": "hero",
+    "source": "girlspact"
+  },
+  "H_R_leibeika": {
+    "name": "Alcibiades",
+    "character": "Alcibiades",
+    "kind": "hero",
+    "source": "girlspact"
+  },
+  "H_R_miya": {
+    "name": "Agrippa",
+    "character": "Agrippa",
+    "kind": "hero",
+    "source": "girlspact"
+  },
+  "H_SR_dalimu": {
+    "name": "Fuma Kotaro",
+    "character": "Fuma Kotaro",
+    "kind": "hero",
+    "source": "girlspact"
+  },
+  "H_SR_funiya": {
+    "name": "Yu Ji",
+    "character": "Yu Ji",
+    "kind": "hero",
+    "source": "girlspact"
+  },
+  "H_SR_meiweisi": {
+    "name": "Sun Shangxiang",
+    "character": "Sun Shangxiang",
+    "kind": "hero",
+    "source": "girlspact"
+  },
+  "H_SSR_ailina": {
+    "name": "Lancelot",
+    "character": "Lancelot",
+    "kind": "hero",
+    "source": "girlspact"
+  },
+  "H_SSR_asitela": {
+    "name": "Michelangelo",
+    "character": "Michelangelo",
+    "kind": "hero",
+    "source": "girlspact"
+  },
+  "H_SSR_benduozhongsheng": {
+    "name": "Honda Tadakatsu",
+    "character": "Honda Tadakatsu",
+    "kind": "hero",
+    "source": "girlspact"
+  },
+  "H_SSR_fala": {
+    "name": "Watt",
+    "character": "Watt",
+    "kind": "hero",
+    "source": "girlspact"
+  },
+  "H_SSR_gebaini": {
+    "name": "Copernicus",
+    "character": "Copernicus",
+    "kind": "hero",
+    "source": "girlspact"
+  },
+  "H_SSR_gedong": {
+    "name": "Oda Nobunaga",
+    "character": "Oda Nobunaga",
+    "kind": "hero",
+    "source": "girlspact"
+  },
+  "H_SSR_haluona": {
+    "name": "Izumo no Okuni",
+    "character": "Izumo no Okuni",
+    "kind": "hero",
+    "source": "girlspact"
+  },
+  "H_SSR_jingke": {
+    "name": "Jing Ke",
+    "character": "Jing Ke",
+    "kind": "hero",
+    "source": "girlspact"
+  },
+  "H_SSR_kelaoliya": {
+    "name": "Napoleon",
+    "character": "Napoleon",
+    "kind": "hero",
+    "source": "girlspact"
+  },
+  "H_SSR_lisijia": {
+    "name": "Merlin",
+    "character": "Merlin",
+    "kind": "hero",
+    "source": "girlspact"
+  },
+  "H_SSR_yubanlingnai": {
+    "name": "Minamoto no Yoshitsune",
+    "character": "Minamoto no Yoshitsune",
+    "kind": "hero",
+    "source": "girlspact"
+  },
+  "H_UR_benduozhongsheng_pet": {
+    "name": "Honda Tadakatsu (Pet)",
+    "character": "Honda Tadakatsu",
+    "skin": "Pet",
+    "kind": "variant",
+    "source": "girlspact"
+  },
+  "H_UR_kamen": {
+    "name": "Carmen",
+    "character": "Carmen",
+    "kind": "hero",
+    "source": "girlspact"
+  },
+  "H_UR_kamen_pet": {
+    "name": "Carmen (Pet)",
+    "character": "Carmen",
+    "skin": "Pet",
+    "kind": "variant",
+    "source": "girlspact"
+  },
+  "H_UR_panduola": {
+    "name": "Pandora",
+    "character": "Pandora",
+    "kind": "hero",
+    "source": "girlspact"
+  },
+  "L2D_G_SSR_xia03_bg": {
+    "name": "Kasumi (Bg)",
+    "character": "Kasumi",
+    "skin": "Bg",
+    "kind": "variant",
+    "source": "girlspact"
+  },
+  "S_R_kashandela": {
+    "name": "Hypnos",
+    "character": "Hypnos",
+    "kind": "hero",
+    "source": "girlspact"
+  },
+  "S_R_nuona": {
+    "name": "Chosokabe Morichika",
+    "character": "Chosokabe Morichika",
+    "kind": "hero",
+    "source": "girlspact"
+  },
+  "S_SR_aiselin": {
+    "name": "Teresa",
+    "character": "Teresa",
+    "kind": "hero",
+    "source": "girlspact"
+  },
+  "S_SR_luxi": {
+    "name": "Descartes",
+    "character": "Descartes",
+    "kind": "hero",
+    "source": "girlspact"
+  },
+  "S_SR_maiqi": {
+    "name": "Marco Polo",
+    "character": "Marco Polo",
+    "kind": "hero",
+    "source": "girlspact"
+  },
+  "S_SSR_bulujin": {
+    "name": "Morgana",
+    "character": "Morgana",
+    "kind": "hero",
+    "source": "girlspact"
+  },
+  "S_SSR_daerwen": {
+    "name": "Darwin",
+    "character": "Darwin",
+    "kind": "hero",
+    "source": "girlspact"
+  },
+  "S_SSR_fuluola": {
+    "name": "Artemis",
+    "character": "Artemis",
+    "kind": "hero",
+    "source": "girlspact"
+  },
+  "S_SSR_kelisitina": {
+    "name": "Romulus",
+    "character": "Romulus",
+    "kind": "hero",
+    "source": "girlspact"
+  },
+  "S_SSR_miluo": {
+    "name": "Akechi Mitsuhide",
+    "character": "Akechi Mitsuhide",
+    "kind": "hero",
+    "source": "girlspact"
+  },
+  "S_SSR_mimowei": {
+    "name": "Columbus",
+    "character": "Columbus",
+    "kind": "hero",
+    "source": "girlspact"
+  },
+  "S_SSR_ningning": {
+    "name": "Nene",
+    "character": "Nene",
+    "kind": "hero",
+    "source": "girlspact"
+  },
+  "S_SSR_wangyueqiandainv": {
+    "name": "Mochizuki Chiyome",
+    "character": "Mochizuki Chiyome",
+    "kind": "hero",
+    "source": "girlspact"
+  },
+  "S_SSR_wangyueqiandainv2": {
+    "name": "Mochizuki Chiyome (S)",
+    "character": "Mochizuki Chiyome",
+    "skin": "S",
+    "kind": "variant",
+    "source": "girlspact"
+  },
+  "S_SSR_wenleisa": {
+    "name": "Remus",
+    "character": "Remus",
+    "kind": "hero",
+    "source": "girlspact"
+  },
+  "S_SSR_xueli": {
+    "name": "Helen",
+    "character": "Helen",
+    "kind": "hero",
+    "source": "girlspact"
+  },
+  "S_SSR_yekajielinna": {
+    "name": "Catherine the Great",
+    "character": "Catherine the Great",
+    "kind": "hero",
+    "source": "girlspact"
+  },
+  "S_SSR_yeshenliuhua": {
+    "name": "Yagyu Jubei Mitsuyoshi",
+    "character": "Yagyu Jubei Mitsuyoshi",
+    "kind": "hero",
+    "source": "girlspact"
+  },
+  "S_SSR_zhenji": {
+    "name": "Zhen Ji",
+    "character": "Zhen Ji",
+    "kind": "hero",
+    "source": "girlspact"
+  },
+  "S_UR_daji": {
+    "name": "Daji",
+    "character": "Daji",
+    "kind": "hero",
+    "source": "girlspact"
+  },
+  "S_UR_daji_pet": {
+    "name": "Daji (Pet)",
+    "character": "Daji",
+    "skin": "Pet",
+    "kind": "variant",
+    "source": "girlspact"
+  },
+  "S_UR_danyuchangxiu": {
+    "name": "Niwa Nagahide",
+    "character": "Niwa Nagahide",
+    "kind": "hero",
+    "source": "girlspact"
+  },
+  "S_UR_danyuchangxiu_pet": {
+    "name": "Niwa Nagahide (Pet)",
+    "character": "Niwa Nagahide",
+    "skin": "Pet",
+    "kind": "variant",
+    "source": "girlspact"
+  },
+  "S_UR_wangyueqiandainv2_skin": {
+    "name": "Mochizuki Chiyome (S Skin)",
+    "character": "Mochizuki Chiyome",
+    "skin": "S Skin",
+    "kind": "variant",
+    "source": "girlspact"
+  },
+  "S_UR_wangyueqiandainv_pet": {
+    "name": "Mochizuki Chiyome (S Pet)",
+    "character": "Mochizuki Chiyome",
+    "skin": "S Pet",
+    "kind": "variant",
+    "source": "girlspact"
+  },
+  "S_UR_yekajielinna_pet": {
+    "name": "Catherine the Great (S Pet)",
+    "character": "Catherine the Great",
+    "skin": "S Pet",
+    "kind": "variant",
+    "source": "girlspact"
+  },
+  "S_UR_zhenji_pet": {
+    "name": "Zhen Ji (S Pet)",
+    "character": "Zhen Ji",
+    "skin": "S Pet",
+    "kind": "variant",
+    "source": "girlspact"
+  },
+  "beiduofen02_bg": {
+    "name": "Beethoven (Bg)",
+    "character": "Beethoven",
+    "skin": "Bg",
+    "kind": "variant",
+    "source": "girlspact"
+  },
+  "beiduofen02_bg_01": {
+    "name": "Beethoven (Bg)",
+    "character": "Beethoven",
+    "skin": "Bg",
+    "kind": "variant",
+    "source": "girlspact"
+  },
+  "beimihu_bg": {
+    "name": "Himiko (Bg)",
+    "character": "Himiko",
+    "skin": "Bg",
+    "kind": "variant",
+    "source": "girlspact"
+  },
+  "benduozhongsheng04_bj_qian": {
+    "name": "Honda Tadakatsu (Bj Qian)",
+    "character": "Honda Tadakatsu",
+    "skin": "Bj Qian",
+    "kind": "variant",
+    "source": "girlspact"
+  },
+  "benduozhongsheng_bg": {
+    "name": "Honda Tadakatsu (Bg)",
+    "character": "Honda Tadakatsu",
+    "skin": "Bg",
+    "kind": "variant",
+    "source": "girlspact"
+  },
+  "benduozhongsheng_bg_01": {
+    "name": "Honda Tadakatsu (Bg)",
+    "character": "Honda Tadakatsu",
+    "skin": "Bg",
+    "kind": "variant",
+    "source": "girlspact"
+  },
+  "bg_daji02": {
+    "name": "Daji (Bg)",
+    "character": "Daji",
+    "skin": "Bg",
+    "kind": "variant",
+    "source": "girlspact"
+  },
+  "danyuchangxiu02_left": {
+    "name": "Niwa Nagahide (Left)",
+    "character": "Niwa Nagahide",
+    "skin": "Left",
+    "kind": "variant",
+    "source": "girlspact"
+  },
+  "danyuchangxiu02_right": {
+    "name": "Niwa Nagahide (Right)",
+    "character": "Niwa Nagahide",
+    "skin": "Right",
+    "kind": "variant",
+    "source": "girlspact"
+  },
+  "enako01_bg": {
+    "name": "Enako (Bg)",
+    "character": "Enako",
+    "skin": "Bg",
+    "kind": "variant",
+    "source": "girlspact"
+  },
+  "enako02_left": {
+    "name": "Enako (Left)",
+    "character": "Enako",
+    "skin": "Left",
+    "kind": "variant",
+    "source": "girlspact"
+  },
+  "gebaini04_bj": {
+    "name": "Copernicus (Bj)",
+    "character": "Copernicus",
+    "skin": "Bj",
+    "kind": "variant",
+    "source": "girlspact"
+  },
+  "haigelisi01_bg": {
+    "name": "Hercules (Bg)",
+    "character": "Hercules",
+    "skin": "Bg",
+    "kind": "variant",
+    "source": "girlspact"
+  },
+  "hanniba_bj": {
+    "name": "Hannibal (Bj)",
+    "character": "Hannibal",
+    "skin": "Bj",
+    "kind": "variant",
+    "source": "girlspact"
+  },
+  "jingke04_bj": {
+    "name": "Jing Ke (Bj)",
+    "character": "Jing Ke",
+    "skin": "Bj",
+    "kind": "variant",
+    "source": "girlspact"
+  },
+  "luobinhan04_bg": {
+    "name": "Robin Hood (Bg)",
+    "character": "Robin Hood",
+    "skin": "Bg",
+    "kind": "variant",
+    "source": "girlspact"
+  },
+  "mengdeer_bg_down": {
+    "name": "Mendel (Bg Down)",
+    "character": "Mendel",
+    "skin": "Bg Down",
+    "kind": "variant",
+    "source": "girlspact"
+  },
+  "mengdeer_bg_up": {
+    "name": "Mendel (Bg Up)",
+    "character": "Mendel",
+    "skin": "Bg Up",
+    "kind": "variant",
+    "source": "girlspact"
+  },
+  "panduola01_bg": {
+    "name": "Pandora (Bg)",
+    "character": "Pandora",
+    "skin": "Bg",
+    "kind": "variant",
+    "source": "girlspact"
+  },
+  "panduola01_bg_01": {
+    "name": "Pandora (Bg)",
+    "character": "Pandora",
+    "skin": "Bg",
+    "kind": "variant",
+    "source": "girlspact"
+  },
+  "panduola02_bg": {
+    "name": "Pandora (Bg)",
+    "character": "Pandora",
+    "skin": "Bg",
+    "kind": "variant",
+    "source": "girlspact"
+  },
+  "ruijileifu_bj_hou": {
+    "name": "Reginleif (Bj Hou)",
+    "character": "Reginleif",
+    "skin": "Bj Hou",
+    "kind": "variant",
+    "source": "girlspact"
+  },
+  "ruijileifu_bj_qian": {
+    "name": "Reginleif (Bj Qian)",
+    "character": "Reginleif",
+    "skin": "Bj Qian",
+    "kind": "variant",
+    "source": "girlspact"
+  },
+  "wangyueqiandainv04_bj": {
+    "name": "Mochizuki Chiyome (Bj)",
+    "character": "Mochizuki Chiyome",
+    "skin": "Bj",
+    "kind": "variant",
+    "source": "girlspact"
+  },
+  "yase_bj_hou": {
+    "name": "Arthur (Bj Hou)",
+    "character": "Arthur",
+    "skin": "Bj Hou",
+    "kind": "variant",
+    "source": "girlspact"
+  },
+  "yase_bj_qian": {
+    "name": "Arthur (Bj Qian)",
+    "character": "Arthur",
+    "skin": "Bj Qian",
+    "kind": "variant",
+    "source": "girlspact"
+  },
+  "zhenji_bg": {
+    "name": "Zhen Ji (Bg)",
+    "character": "Zhen Ji",
+    "skin": "Bg",
+    "kind": "variant",
+    "source": "girlspact"
+  },
+  "zhenji_bg_bj": {
+    "name": "Zhen Ji (Bg Bj)",
+    "character": "Zhen Ji",
+    "skin": "Bg Bj",
+    "kind": "variant",
+    "source": "girlspact"
+  },
+  "zhenji_bg_qj": {
+    "name": "Zhen Ji (Bg Qj)",
+    "character": "Zhen Ji",
+    "skin": "Bg Qj",
+    "kind": "variant",
+    "source": "girlspact"
+  },
+  "zhuzhongbanbingwei04_bj": {
+    "name": "Takenaka Shigeharu (Bj)",
+    "character": "Takenaka Shigeharu",
+    "skin": "Bj",
+    "kind": "variant",
+    "source": "girlspact"
+  },
+  "zhuzhongbanbingwei_bg": {
+    "name": "Takenaka Shigeharu (Bg)",
+    "character": "Takenaka Shigeharu",
+    "skin": "Bg",
+    "kind": "variant",
+    "source": "girlspact"
+  },
+  "zhuzhongbanbingwei_bg_men": {
+    "name": "Takenaka Shigeharu (Bg Men)",
+    "character": "Takenaka Shigeharu",
+    "skin": "Bg Men",
+    "kind": "variant",
+    "source": "girlspact"
+  }
+}

@@ -161,6 +161,10 @@ const STATIC_ROOTS = {
 		assets: ["xingjie"],
 		thumbs: ["xingjie"],
 	},
+	girlspact: {
+		assets: ["girlspact", "girlspact-l2d"],
+		thumbs: ["girlspact", "girlspact-l2d"],
+	},
 	"mad-drama": { assets: ["mad-drama"] },
 	muvluv: { assets: ["muvluv"] },
 	epic7: {

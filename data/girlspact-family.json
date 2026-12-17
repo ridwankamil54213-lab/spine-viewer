@@ -1,0 +1,425 @@
+{
+  "families": [
+    {
+      "root": "girlspact/D_SSR_beimihu",
+      "members": [
+        {
+          "id": "girlspact/D_SSR_beimihu",
+          "label": "Base"
+        },
+        {
+          "id": "girlspact/beimihu_bg",
+          "label": "Bg"
+        }
+      ]
+    },
+    {
+      "root": "girlspact/D_SSR_hanniba",
+      "members": [
+        {
+          "id": "girlspact/D_SSR_hanniba",
+          "label": "Base"
+        },
+        {
+          "id": "girlspact/hanniba_bj",
+          "label": "Bj"
+        }
+      ]
+    },
+    {
+      "root": "girlspact/D_SSR_mengdeer",
+      "members": [
+        {
+          "id": "girlspact/D_SSR_mengdeer",
+          "label": "Base"
+        },
+        {
+          "id": "girlspact/mengdeer_bg_down",
+          "label": "Bg Down"
+        },
+        {
+          "id": "girlspact/mengdeer_bg_up",
+          "label": "Bg Up"
+        }
+      ]
+    },
+    {
+      "root": "girlspact/S_SSR_zhenji",
+      "members": [
+        {
+          "id": "girlspact/S_SSR_zhenji",
+          "label": "Base"
+        },
+        {
+          "id": "girlspact/S_UR_zhenji_pet",
+          "label": "S Pet"
+        },
+        {
+          "id": "girlspact/zhenji_bg",
+          "label": "Bg"
+        },
+        {
+          "id": "girlspact/zhenji_bg_bj",
+          "label": "Bg Bj"
+        },
+        {
+          "id": "girlspact/zhenji_bg_qj",
+          "label": "Bg Qj"
+        }
+      ]
+    },
+    {
+      "root": "girlspact/S_SSR_wangyueqiandainv",
+      "members": [
+        {
+          "id": "girlspact/S_SSR_wangyueqiandainv",
+          "label": "Base"
+        },
+        {
+          "id": "girlspact/S_SSR_wangyueqiandainv2",
+          "label": "S"
+        },
+        {
+          "id": "girlspact/S_UR_wangyueqiandainv2_skin",
+          "label": "S Skin"
+        },
+        {
+          "id": "girlspact/S_UR_wangyueqiandainv_pet",
+          "label": "S Pet"
+        },
+        {
+          "id": "girlspact/wangyueqiandainv04_bj",
+          "label": "Bj"
+        }
+      ]
+    },
+    {
+      "root": "girlspact/S_SSR_yekajielinna",
+      "members": [
+        {
+          "id": "girlspact/S_SSR_yekajielinna",
+          "label": "Base"
+        },
+        {
+          "id": "girlspact/S_UR_yekajielinna_pet",
+          "label": "S Pet"
+        }
+      ]
+    },
+    {
+      "root": "girlspact/H_SSR_benduozhongsheng",
+      "members": [
+        {
+          "id": "girlspact/H_SSR_benduozhongsheng",
+          "label": "Base"
+        },
+        {
+          "id": "girlspact/H_UR_benduozhongsheng_pet",
+          "label": "Pet"
+        },
+        {
+          "id": "girlspact/benduozhongsheng04_bj_qian",
+          "label": "Bj Qian"
+        },
+        {
+          "id": "girlspact/benduozhongsheng_bg",
+          "label": "Bg"
+        },
+        {
+          "id": "girlspact/benduozhongsheng_bg_01",
+          "label": "Bg"
+        }
+      ]
+    },
+    {
+      "root": "girlspact/H_SSR_gebaini",
+      "members": [
+        {
+          "id": "girlspact/H_SSR_gebaini",
+          "label": "Base"
+        },
+        {
+          "id": "girlspact/gebaini04_bj",
+          "label": "Bj"
+        }
+      ]
+    },
+    {
+      "root": "girlspact/H_SSR_jingke",
+      "members": [
+        {
+          "id": "girlspact/H_SSR_jingke",
+          "label": "Base"
+        },
+        {
+          "id": "girlspact/jingke04_bj",
+          "label": "Bj"
+        }
+      ]
+    },
+    {
+      "root": "girlspact/F_SSR_luobinhan",
+      "members": [
+        {
+          "id": "girlspact/F_SSR_luobinhan",
+          "label": "Base"
+        },
+        {
+          "id": "girlspact/luobinhan04_bg",
+          "label": "Bg"
+        }
+      ]
+    },
+    {
+      "root": "girlspact/F_SSR_zhuzhongbanbingwei",
+      "members": [
+        {
+          "id": "girlspact/F_SSR_zhuzhongbanbingwei",
+          "label": "Base"
+        },
+        {
+          "id": "girlspact/zhuzhongbanbingwei04_bj",
+          "label": "Bj"
+        },
+        {
+          "id": "girlspact/zhuzhongbanbingwei_bg",
+          "label": "Bg"
+        },
+        {
+          "id": "girlspact/zhuzhongbanbingwei_bg_men",
+          "label": "Bg Men"
+        }
+      ]
+    },
+    {
+      "root": "girlspact/G_SSR_nuola",
+      "members": [
+        {
+          "id": "girlspact/G_SSR_nuola",
+          "label": "Base"
+        },
+        {
+          "id": "girlspact/G_SSR_nuoli",
+          "label": "Extra"
+        }
+      ]
+    },
+    {
+      "root": "girlspact/G_SSR_suoer",
+      "members": [
+        {
+          "id": "girlspact/G_SSR_suoer",
+          "label": "Base"
+        },
+        {
+          "id": "girlspact/G_UR_suoer_pet",
+          "label": "Pet"
+        },
+        {
+          "id": "girlspact/G_UR_suoer_skin",
+          "label": "Skin"
+        }
+      ]
+    },
+    {
+      "root": "girlspact/G_SSR_ruijileifu",
+      "members": [
+        {
+          "id": "girlspact/G_SSR_ruijileifu",
+          "label": "Base"
+        },
+        {
+          "id": "girlspact/ruijileifu_bj_hou",
+          "label": "Bj Hou"
+        },
+        {
+          "id": "girlspact/ruijileifu_bj_qian",
+          "label": "Bj Qian"
+        }
+      ]
+    },
+    {
+      "root": "girlspact/G_SSR_xia",
+      "members": [
+        {
+          "id": "girlspact/G_SSR_xia",
+          "label": "Base"
+        },
+        {
+          "id": "girlspact/L2D_G_SSR_xia03_bg",
+          "label": "Bg"
+        }
+      ]
+    },
+    {
+      "root": "girlspact/A_SSR_maliluosi",
+      "members": [
+        {
+          "id": "girlspact/A_SSR_maliluosi",
+          "label": "Base"
+        },
+        {
+          "id": "girlspact/A_SSR_maliluosi03_bg",
+          "label": "BG"
+        }
+      ]
+    },
+    {
+      "root": "girlspact/D_UR_haigelisi",
+      "members": [
+        {
+          "id": "girlspact/D_UR_haigelisi",
+          "label": "Base"
+        },
+        {
+          "id": "girlspact/D_UR_haigelisi_pet",
+          "label": "Pet"
+        },
+        {
+          "id": "girlspact/haigelisi01_bg",
+          "label": "Bg"
+        }
+      ]
+    },
+    {
+      "root": "girlspact/D_UR_mobiwusi_awaken_effect",
+      "members": [
+        {
+          "id": "girlspact/D_UR_mobiwusi_awaken_effect",
+          "label": "Awaken Effect"
+        },
+        {
+          "id": "girlspact/D_UR_mobiwusi_pet",
+          "label": "Pet"
+        }
+      ]
+    },
+    {
+      "root": "girlspact/S_UR_daji",
+      "members": [
+        {
+          "id": "girlspact/S_UR_daji",
+          "label": "Base"
+        },
+        {
+          "id": "girlspact/S_UR_daji_pet",
+          "label": "Pet"
+        },
+        {
+          "id": "girlspact/bg_daji02",
+          "label": "Bg"
+        }
+      ]
+    },
+    {
+      "root": "girlspact/S_UR_danyuchangxiu",
+      "members": [
+        {
+          "id": "girlspact/S_UR_danyuchangxiu",
+          "label": "Base"
+        },
+        {
+          "id": "girlspact/S_UR_danyuchangxiu_pet",
+          "label": "Pet"
+        },
+        {
+          "id": "girlspact/danyuchangxiu02_left",
+          "label": "Left"
+        },
+        {
+          "id": "girlspact/danyuchangxiu02_right",
+          "label": "Right"
+        }
+      ]
+    },
+    {
+      "root": "girlspact/H_UR_kamen",
+      "members": [
+        {
+          "id": "girlspact/H_UR_kamen",
+          "label": "Base"
+        },
+        {
+          "id": "girlspact/H_UR_kamen_pet",
+          "label": "Pet"
+        }
+      ]
+    },
+    {
+      "root": "girlspact/H_UR_panduola",
+      "members": [
+        {
+          "id": "girlspact/H_UR_panduola",
+          "label": "Base"
+        },
+        {
+          "id": "girlspact/panduola01_bg",
+          "label": "Bg"
+        },
+        {
+          "id": "girlspact/panduola01_bg_01",
+          "label": "Bg"
+        },
+        {
+          "id": "girlspact/panduola02_bg",
+          "label": "Bg"
+        }
+      ]
+    },
+    {
+      "root": "girlspact/F_UR_enako",
+      "members": [
+        {
+          "id": "girlspact/F_UR_enako",
+          "label": "Base"
+        },
+        {
+          "id": "girlspact/F_UR_enako_pet",
+          "label": "Pet"
+        },
+        {
+          "id": "girlspact/enako01_bg",
+          "label": "Bg"
+        },
+        {
+          "id": "girlspact/enako02_left",
+          "label": "Left"
+        }
+      ]
+    },
+    {
+      "root": "girlspact/F_UR_beiduofen",
+      "members": [
+        {
+          "id": "girlspact/F_UR_beiduofen",
+          "label": "Base"
+        },
+        {
+          "id": "girlspact/beiduofen02_bg",
+          "label": "Bg"
+        },
+        {
+          "id": "girlspact/beiduofen02_bg_01",
+          "label": "Bg"
+        }
+      ]
+    },
+    {
+      "root": "girlspact/G_UR_yase",
+      "members": [
+        {
+          "id": "girlspact/G_UR_yase",
+          "label": "Base"
+        },
+        {
+          "id": "girlspact/yase_bj_hou",
+          "label": "Bj Hou"
+        },
+        {
+          "id": "girlspact/yase_bj_qian",
+          "label": "Bj Qian"
+        }
+      ]
+    }
+  ]
+}

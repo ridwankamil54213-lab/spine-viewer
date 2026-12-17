@@ -1,0 +1,1827 @@
+{
+  "L2D_A_SSR_fendini01": {
+    "name": "Dante",
+    "character": "Dante",
+    "kind": "l2d",
+    "source": "girlspact"
+  },
+  "L2D_A_SSR_fendini02": {
+    "name": "Dante — Image 2",
+    "character": "Dante",
+    "skin": "Image 2",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_A_SSR_fendini03": {
+    "name": "Dante — Image 3",
+    "character": "Dante",
+    "skin": "Image 3",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_A_SSR_luoji01": {
+    "name": "Loki",
+    "character": "Loki",
+    "kind": "l2d",
+    "source": "girlspact"
+  },
+  "L2D_A_SSR_luoji02": {
+    "name": "Loki — Image 2",
+    "character": "Loki",
+    "skin": "Image 2",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_A_SSR_luoji03": {
+    "name": "Loki — Image 3",
+    "character": "Loki",
+    "skin": "Image 3",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_A_SSR_luoji06": {
+    "name": "Loki — Swimsuit Maiden under Clear Skies",
+    "character": "Loki",
+    "skin": "Swimsuit Maiden under Clear Skies",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_A_SSR_maliluosi01": {
+    "name": "Marie Rose",
+    "character": "Marie Rose",
+    "kind": "l2d",
+    "source": "girlspact"
+  },
+  "L2D_A_SSR_maliluosi02": {
+    "name": "Marie Rose — Image 2",
+    "character": "Marie Rose",
+    "skin": "Image 2",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_A_SSR_maliluosi03": {
+    "name": "Marie Rose — Image 3",
+    "character": "Marie Rose",
+    "skin": "Image 3",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_A_SSR_sugeladi02": {
+    "name": "Socrates Image 2",
+    "character": "Socrates Image 2",
+    "kind": "l2d",
+    "source": "girlspact"
+  },
+  "L2D_A_SSR_suixiang01": {
+    "name": "Honoka",
+    "character": "Honoka",
+    "kind": "l2d",
+    "source": "girlspact"
+  },
+  "L2D_A_SSR_suixiang02": {
+    "name": "Honoka — Image 2",
+    "character": "Honoka",
+    "skin": "Image 2",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_A_SSR_suixiang03": {
+    "name": "Honoka — Image 3",
+    "character": "Honoka",
+    "skin": "Image 3",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_A_SSR_wanisha01": {
+    "name": "Sima Yi",
+    "character": "Sima Yi",
+    "kind": "l2d",
+    "source": "girlspact"
+  },
+  "L2D_A_SSR_wanisha02": {
+    "name": "Sima Yi — Image 2",
+    "character": "Sima Yi",
+    "skin": "Image 2",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_A_SSR_wanisha03": {
+    "name": "Sima Yi — Image 3",
+    "character": "Sima Yi",
+    "skin": "Image 3",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_A_SSR_yidazhengzong01": {
+    "name": "Date Masamune",
+    "character": "Date Masamune",
+    "kind": "l2d",
+    "source": "girlspact"
+  },
+  "L2D_A_SSR_yidazhengzong02": {
+    "name": "Date Masamune — Image 2",
+    "character": "Date Masamune",
+    "skin": "Image 2",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_A_SSR_yidazhengzong03": {
+    "name": "L2D_A_SSR_yidazhengzong03 — Variant",
+    "character": "L2D_A_SSR_yidazhengzong03",
+    "skin": "Variant",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_Christmas_dafenqi": {
+    "name": "Clumsy Santa",
+    "character": "Clumsy Santa",
+    "kind": "l2d",
+    "source": "girlspact"
+  },
+  "L2D_Christmas_lisijia": {
+    "name": "Merlin — Undisguised Infiltrator",
+    "character": "Merlin",
+    "skin": "Undisguised Infiltrator",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_Christmas_xueli": {
+    "name": "Helen — Vigorous Santa",
+    "character": "Helen",
+    "skin": "Vigorous Santa",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_D_R_ju01": {
+    "name": "Chen Gong",
+    "character": "Chen Gong",
+    "kind": "l2d",
+    "source": "girlspact"
+  },
+  "L2D_D_R_zhuli01": {
+    "name": "L'Hopital",
+    "character": "L'Hopital",
+    "kind": "l2d",
+    "source": "girlspact"
+  },
+  "L2D_D_SR_bifei01": {
+    "name": "Paris",
+    "character": "Paris",
+    "kind": "l2d",
+    "source": "girlspact"
+  },
+  "L2D_D_SR_fuluoli01": {
+    "name": "La Hire",
+    "character": "La Hire",
+    "kind": "l2d",
+    "source": "girlspact"
+  },
+  "L2D_D_SR_xierweiya01": {
+    "name": "Jia Xu",
+    "character": "Jia Xu",
+    "kind": "l2d",
+    "source": "girlspact"
+  },
+  "L2D_D_SSR_akaliusi01": {
+    "name": "Maiden's Glare",
+    "character": "Maiden's Glare",
+    "kind": "l2d",
+    "source": "girlspact"
+  },
+  "L2D_D_SSR_beimihu01": {
+    "name": "Himiko",
+    "character": "Himiko",
+    "kind": "l2d",
+    "source": "girlspact"
+  },
+  "L2D_D_SSR_beimihu02": {
+    "name": "Himiko — Image2",
+    "character": "Himiko",
+    "skin": "Image2",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_D_SSR_beimihu03": {
+    "name": "Himiko — Image3",
+    "character": "Himiko",
+    "skin": "Image3",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_D_SSR_beimihu05": {
+    "name": "Himiko — Little Bear's Private Gift",
+    "character": "Himiko",
+    "skin": "Little Bear's Private Gift",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_D_SSR_cuisitina01": {
+    "name": "Ares",
+    "character": "Ares",
+    "kind": "l2d",
+    "source": "girlspact"
+  },
+  "L2D_D_SSR_cuisitina02": {
+    "name": "Ares — Image2",
+    "character": "Ares",
+    "skin": "Image2",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_D_SSR_cuisitina03": {
+    "name": "Ares — Image3",
+    "character": "Ares",
+    "skin": "Image3",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_D_SSR_hailunna01": {
+    "name": "Taishi Ci",
+    "character": "Taishi Ci",
+    "kind": "l2d",
+    "source": "girlspact"
+  },
+  "L2D_D_SSR_hailunna02": {
+    "name": "Taishi Ci — Image2",
+    "character": "Taishi Ci",
+    "skin": "Image2",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_D_SSR_hailunna03": {
+    "name": "Taishi Ci — Image3",
+    "character": "Taishi Ci",
+    "skin": "Image3",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_D_SSR_hanniba01": {
+    "name": "Hannibal",
+    "character": "Hannibal",
+    "kind": "l2d",
+    "source": "girlspact"
+  },
+  "L2D_D_SSR_hanniba02": {
+    "name": "Hannibal — Image2",
+    "character": "Hannibal",
+    "skin": "Image2",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_D_SSR_hanniba03": {
+    "name": "Hannibal — Image3",
+    "character": "Hannibal",
+    "skin": "Image3",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_D_SSR_keliaopatela01": {
+    "name": "First Visit",
+    "character": "First Visit",
+    "kind": "l2d",
+    "source": "girlspact"
+  },
+  "L2D_D_SSR_lilisi01": {
+    "name": "Raphael",
+    "character": "Raphael",
+    "kind": "l2d",
+    "source": "girlspact"
+  },
+  "L2D_D_SSR_lilisi02": {
+    "name": "Raphael — Image2",
+    "character": "Raphael",
+    "skin": "Image2",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_D_SSR_lilisi03": {
+    "name": "Raphael — Image3",
+    "character": "Raphael",
+    "skin": "Image3",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_D_SSR_mengdeer01": {
+    "name": "Mendel",
+    "character": "Mendel",
+    "kind": "l2d",
+    "source": "girlspact"
+  },
+  "L2D_D_SSR_mengdeer02": {
+    "name": "Mendel — Image 2",
+    "character": "Mendel",
+    "skin": "Image 2",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_D_SSR_mengdeer03": {
+    "name": "Mendel — Image 3",
+    "character": "Mendel",
+    "skin": "Image 3",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_D_SSR_mengdeer04": {
+    "name": "Mendel — Unguarded Undersea Adventure",
+    "character": "Mendel",
+    "skin": "Unguarded Undersea Adventure",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_D_SSR_milaya01": {
+    "name": "Tamamo-no-Mae",
+    "character": "Tamamo-no-Mae",
+    "kind": "l2d",
+    "source": "girlspact"
+  },
+  "L2D_D_SSR_milaya02": {
+    "name": "Tamamo-no-Mae — Image2",
+    "character": "Tamamo-no-Mae",
+    "skin": "Image2",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_D_SSR_milaya03": {
+    "name": "Tamamo-no-Mae — Image3",
+    "character": "Tamamo-no-Mae",
+    "skin": "Image3",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_D_SSR_mobiwusi01": {
+    "name": "Fashionably Late",
+    "character": "Fashionably Late",
+    "kind": "l2d",
+    "source": "girlspact"
+  },
+  "L2D_D_SSR_moqiuli01": {
+    "name": "The Ever-Present Grocer",
+    "character": "The Ever-Present Grocer",
+    "kind": "l2d",
+    "source": "girlspact"
+  },
+  "L2D_D_SSR_natali01": {
+    "name": "Xu Chu",
+    "character": "Xu Chu",
+    "kind": "l2d",
+    "source": "girlspact"
+  },
+  "L2D_D_SSR_natali02": {
+    "name": "Xu Chu — Image2",
+    "character": "Xu Chu",
+    "skin": "Image2",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_D_SSR_natali03": {
+    "name": "Xu Chu — Image3",
+    "character": "Xu Chu",
+    "skin": "Image3",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_D_SSR_nike01": {
+    "name": "Tokugawa Ieyasu",
+    "character": "Tokugawa Ieyasu",
+    "kind": "l2d",
+    "source": "girlspact"
+  },
+  "L2D_D_SSR_nike02": {
+    "name": "Tokugawa Ieyasu — Image2",
+    "character": "Tokugawa Ieyasu",
+    "skin": "Image2",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_D_SSR_nike03": {
+    "name": "Tokugawa Ieyasu — Image3",
+    "character": "Tokugawa Ieyasu",
+    "skin": "Image3",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_D_SSR_safeilian01": {
+    "name": "Hugo",
+    "character": "Hugo",
+    "kind": "l2d",
+    "source": "girlspact"
+  },
+  "L2D_D_SSR_safeilian02": {
+    "name": "Hugo — Image2",
+    "character": "Hugo",
+    "skin": "Image2",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_D_SSR_safeilian03": {
+    "name": "Hugo — Image3",
+    "character": "Hugo",
+    "skin": "Image3",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_D_SSR_selandisi01": {
+    "name": "Zhao Yun",
+    "character": "Zhao Yun",
+    "kind": "l2d",
+    "source": "girlspact"
+  },
+  "L2D_D_SSR_selandisi02": {
+    "name": "Zhao Yun — Image2",
+    "character": "Zhao Yun",
+    "skin": "Image2",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_D_SSR_selandisi03": {
+    "name": "Zhao Yun — Image3",
+    "character": "Zhao Yun",
+    "skin": "Image3",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_D_UR_akaliusi01": {
+    "name": "Achilles (Initial)",
+    "character": "Achilles (Initial)",
+    "kind": "l2d",
+    "source": "girlspact"
+  },
+  "L2D_D_UR_haigelisi01": {
+    "name": "Hercules",
+    "character": "Hercules",
+    "kind": "l2d",
+    "source": "girlspact"
+  },
+  "L2D_D_UR_haigelisi02": {
+    "name": "Hercules — Image 2",
+    "character": "Hercules",
+    "skin": "Image 2",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_D_UR_keliaopatela01": {
+    "name": "Cleopatra — Initial",
+    "character": "Cleopatra",
+    "skin": "Initial",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_D_UR_keliaopatela02": {
+    "name": "Cleopatra — Image 2",
+    "character": "Cleopatra",
+    "skin": "Image 2",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_D_UR_mobiwusi01": {
+    "name": "Mobius",
+    "character": "Mobius",
+    "kind": "l2d",
+    "source": "girlspact"
+  },
+  "L2D_D_UR_mobiwusi02": {
+    "name": "Mobius — Image 2",
+    "character": "Mobius",
+    "skin": "Image 2",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_D_UR_nilu02": {
+    "name": "Nero Image2",
+    "character": "Nero Image2",
+    "kind": "l2d",
+    "source": "girlspact"
+  },
+  "L2D_D_UR_nilu03": {
+    "name": "Proposal on Stage",
+    "character": "Proposal on Stage",
+    "kind": "l2d",
+    "source": "girlspact"
+  },
+  "L2D_Eveninggown_wudawei": {
+    "name": "Blue Rose",
+    "character": "Blue Rose",
+    "kind": "l2d",
+    "source": "girlspact"
+  },
+  "L2D_F_R_jiabuliaila01": {
+    "name": "Labienus",
+    "character": "Labienus",
+    "kind": "l2d",
+    "source": "girlspact"
+  },
+  "L2D_F_R_luokena01": {
+    "name": "Ptolemy",
+    "character": "Ptolemy",
+    "kind": "l2d",
+    "source": "girlspact"
+  },
+  "L2D_F_SR_delaka01": {
+    "name": "Sarutobi Sasuke",
+    "character": "Sarutobi Sasuke",
+    "kind": "l2d",
+    "source": "girlspact"
+  },
+  "L2D_F_SR_telian01": {
+    "name": "Andersen",
+    "character": "Andersen",
+    "kind": "l2d",
+    "source": "girlspact"
+  },
+  "L2D_F_SR_zhudi01": {
+    "name": "Chosokabe Motochika",
+    "character": "Chosokabe Motochika",
+    "kind": "l2d",
+    "source": "girlspact"
+  },
+  "L2D_F_SSR_aoliweiya01": {
+    "name": "Octavius",
+    "character": "Octavius",
+    "kind": "l2d",
+    "source": "girlspact"
+  },
+  "L2D_F_SSR_aoliweiya02": {
+    "name": "Octavius — Image 2",
+    "character": "Octavius",
+    "skin": "Image 2",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_F_SSR_aoliweiya03": {
+    "name": "Octavius — Image 3",
+    "character": "Octavius",
+    "skin": "Image 3",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_F_SSR_chaobinaizouzi01": {
+    "name": "Benkei",
+    "character": "Benkei",
+    "kind": "l2d",
+    "source": "girlspact"
+  },
+  "L2D_F_SSR_chaobinaizouzi02": {
+    "name": "Benkei — Image2",
+    "character": "Benkei",
+    "skin": "Image2",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_F_SSR_chaobinaizouzi03": {
+    "name": "Benkei — Image3",
+    "character": "Benkei",
+    "skin": "Image3",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_F_SSR_kaisa01": {
+    "name": "Duke of Blood and Iron\\t",
+    "character": "Duke of Blood and Iron\\t",
+    "kind": "l2d",
+    "source": "girlspact"
+  },
+  "L2D_F_SSR_liliya01": {
+    "name": "DaVinci",
+    "character": "DaVinci",
+    "kind": "l2d",
+    "source": "girlspact"
+  },
+  "L2D_F_SSR_liliya02": {
+    "name": "DaVinci — Image2",
+    "character": "DaVinci",
+    "skin": "Image2",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_F_SSR_liliya03": {
+    "name": "DaVinci — Image3",
+    "character": "DaVinci",
+    "skin": "Image3",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_F_SSR_lindi01": {
+    "name": "Huang Zhong",
+    "character": "Huang Zhong",
+    "kind": "l2d",
+    "source": "girlspact"
+  },
+  "L2D_F_SSR_lindi02": {
+    "name": "Huang Zhong — Image2",
+    "character": "Huang Zhong",
+    "skin": "Image2",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_F_SSR_lindi03": {
+    "name": "Huang Zhong — Image3",
+    "character": "Huang Zhong",
+    "skin": "Image3",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_F_SSR_luobinhan01": {
+    "name": "Robin Hood",
+    "character": "Robin Hood",
+    "kind": "l2d",
+    "source": "girlspact"
+  },
+  "L2D_F_SSR_luobinhan02": {
+    "name": "Robin Hood — Image 2",
+    "character": "Robin Hood",
+    "skin": "Image 2",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_F_SSR_luobinhan03": {
+    "name": "Robin Hood — Image 3",
+    "character": "Robin Hood",
+    "skin": "Image 3",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_F_SSR_luobinhan04": {
+    "name": "Robin Hood — Brief Nap",
+    "character": "Robin Hood",
+    "skin": "Brief Nap",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_F_SSR_nijita01": {
+    "name": "Hua Tuo",
+    "character": "Hua Tuo",
+    "kind": "l2d",
+    "source": "girlspact"
+  },
+  "L2D_F_SSR_nijita02": {
+    "name": "Hua Tuo — Image2",
+    "character": "Hua Tuo",
+    "skin": "Image2",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_F_SSR_nijita03": {
+    "name": "Hua Tuo — Image3",
+    "character": "Hua Tuo",
+    "skin": "Image3",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_F_SSR_tangjihede01": {
+    "name": "Don Quixote",
+    "character": "Don Quixote",
+    "kind": "l2d",
+    "source": "girlspact"
+  },
+  "L2D_F_SSR_tangjihede02": {
+    "name": "Don Quixote — Image 2",
+    "character": "Don Quixote",
+    "skin": "Image 2",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_F_SSR_tangjihede03": {
+    "name": "Don Quixote — Image 3",
+    "character": "Don Quixote",
+    "skin": "Image 3",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_F_SSR_xinxiya01": {
+    "name": "Mozart",
+    "character": "Mozart",
+    "kind": "l2d",
+    "source": "girlspact"
+  },
+  "L2D_F_SSR_xinxiya02": {
+    "name": "Mozart — Image2",
+    "character": "Mozart",
+    "skin": "Image2",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_F_SSR_xinxiya03": {
+    "name": "Mozart — Image3",
+    "character": "Mozart",
+    "skin": "Image3",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_F_SSR_yeshenquan01": {
+    "name": "Miyamoto Musashi",
+    "character": "Miyamoto Musashi",
+    "kind": "l2d",
+    "source": "girlspact"
+  },
+  "L2D_F_SSR_yeshenquan02": {
+    "name": "Miyamoto Musashi — Image2",
+    "character": "Miyamoto Musashi",
+    "skin": "Image2",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_F_SSR_yeshenquan03": {
+    "name": "L2D_F_SSR_yeshenquan03 — Variant",
+    "character": "L2D_F_SSR_yeshenquan03",
+    "skin": "Variant",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_F_SSR_youna01": {
+    "name": "Shakespeare",
+    "character": "Shakespeare",
+    "kind": "l2d",
+    "source": "girlspact"
+  },
+  "L2D_F_SSR_youna02": {
+    "name": "Shakespeare — Image2",
+    "character": "Shakespeare",
+    "skin": "Image2",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_F_SSR_youna03": {
+    "name": "Shakespeare — Image3",
+    "character": "Shakespeare",
+    "skin": "Image3",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_F_SSR_zhuzhongbanbingwei01": {
+    "name": "Takenaka Shigeharu",
+    "character": "Takenaka Shigeharu",
+    "kind": "l2d",
+    "source": "girlspact"
+  },
+  "L2D_F_SSR_zhuzhongbanbingwei02": {
+    "name": "Takenaka Shigeharu — Image 2",
+    "character": "Takenaka Shigeharu",
+    "skin": "Image 2",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_F_SSR_zhuzhongbanbingwei03": {
+    "name": "Takenaka Shigeharu — Image 3",
+    "character": "Takenaka Shigeharu",
+    "skin": "Image 3",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_F_SSR_zhuzhongbanbingwei04": {
+    "name": "Takenaka Shigeharu — Hanbei's Greeting\\t",
+    "character": "Takenaka Shigeharu",
+    "skin": "Hanbei's Greeting\\t",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_F_UR_beiduofen01": {
+    "name": "Beethoven",
+    "character": "Beethoven",
+    "kind": "l2d",
+    "source": "girlspact"
+  },
+  "L2D_F_UR_beiduofen02": {
+    "name": "Beethoven — Image 2",
+    "character": "Beethoven",
+    "skin": "Image 2",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_F_UR_enako01": {
+    "name": "Enako",
+    "character": "Enako",
+    "kind": "l2d",
+    "source": "girlspact"
+  },
+  "L2D_F_UR_enako02": {
+    "name": "Enako — Image 2",
+    "character": "Enako",
+    "skin": "Image 2",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_F_UR_modeleide02": {
+    "name": "Mordred Image2",
+    "character": "Mordred Image2",
+    "kind": "l2d",
+    "source": "girlspact"
+  },
+  "L2D_Fireworks_dechuanjiakang": {
+    "name": "Goldfish Scooping Challenge",
+    "character": "Goldfish Scooping Challenge",
+    "kind": "l2d",
+    "source": "girlspact"
+  },
+  "L2D_Fireworks_huangzhong": {
+    "name": "Fireworks & Heartfelt Memories",
+    "character": "Fireworks & Heartfelt Memories",
+    "kind": "l2d",
+    "source": "girlspact"
+  },
+  "L2D_G_MR_ruijileifu01": {
+    "name": "Reginleif — Girl Blooming with Golden Magic",
+    "character": "Reginleif",
+    "skin": "Girl Blooming with Golden Magic",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_G_SSR_daqiaoxiaoqiao04": {
+    "name": "Da Qiao & Xiao Qiao — Curious Twins",
+    "character": "Da Qiao & Xiao Qiao",
+    "skin": "Curious Twins",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_G_SSR_haixiao01": {
+    "name": "Misaki",
+    "character": "Misaki",
+    "kind": "l2d",
+    "source": "girlspact"
+  },
+  "L2D_G_SSR_haixiao02": {
+    "name": "Misaki — Image 2",
+    "character": "Misaki",
+    "skin": "Image 2",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_G_SSR_haixiao03": {
+    "name": "Misaki — Image 3",
+    "character": "Misaki",
+    "skin": "Image 3",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_G_SSR_nuolanuoli01": {
+    "name": "Da Qiao & Xiao Qiao",
+    "character": "Da Qiao & Xiao Qiao",
+    "kind": "l2d",
+    "source": "girlspact"
+  },
+  "L2D_G_SSR_nuolanuoli02": {
+    "name": "Da Qiao & Xiao Qiao — Image 2",
+    "character": "Da Qiao & Xiao Qiao",
+    "skin": "Image 2",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_G_SSR_nuolanuoli03": {
+    "name": "Da Qiao & Xiao Qiao — Image 3",
+    "character": "Da Qiao & Xiao Qiao",
+    "skin": "Image 3",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_G_SSR_ruijileifu01": {
+    "name": "Reginleif",
+    "character": "Reginleif",
+    "kind": "l2d",
+    "source": "girlspact"
+  },
+  "L2D_G_SSR_ruijileifu02": {
+    "name": "Reginleif — Image 2",
+    "character": "Reginleif",
+    "skin": "Image 2",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_G_SSR_ruijileifu03": {
+    "name": "Reginleif — Image 3",
+    "character": "Reginleif",
+    "skin": "Image 3",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_G_SSR_suoer01": {
+    "name": "Thor",
+    "character": "Thor",
+    "kind": "l2d",
+    "source": "girlspact"
+  },
+  "L2D_G_SSR_suoer02": {
+    "name": "Thor — Image 2",
+    "character": "Thor",
+    "skin": "Image 2",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_G_SSR_suoer03": {
+    "name": "Thor — Image 3",
+    "character": "Thor",
+    "skin": "Image 3",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_G_SSR_tierweian01": {
+    "name": "Richard I",
+    "character": "Richard I",
+    "kind": "l2d",
+    "source": "girlspact"
+  },
+  "L2D_G_SSR_tierweian02": {
+    "name": "Richard I — Image 2",
+    "character": "Richard I",
+    "skin": "Image 2",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_G_SSR_tierweian03": {
+    "name": "Richard I — Image 3",
+    "character": "Richard I",
+    "skin": "Image 3",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_G_SSR_tierweian05": {
+    "name": "Richard I — Sunbath on the Shallows",
+    "character": "Richard I",
+    "skin": "Sunbath on the Shallows",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_G_SSR_xia01": {
+    "name": "Kasumi",
+    "character": "Kasumi",
+    "kind": "l2d",
+    "source": "girlspact"
+  },
+  "L2D_G_SSR_xia02": {
+    "name": "Kasumi — Image 2",
+    "character": "Kasumi",
+    "skin": "Image 2",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_G_SSR_xia03": {
+    "name": "Kasumi — Image 3",
+    "character": "Kasumi",
+    "skin": "Image 3",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_G_UR_yase01": {
+    "name": "Arthur",
+    "character": "Arthur",
+    "kind": "l2d",
+    "source": "girlspact"
+  },
+  "L2D_G_UR_yase02": {
+    "name": "Arthur — Image 2",
+    "character": "Arthur",
+    "skin": "Image 2",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_H_R_leibeika01": {
+    "name": "Alcibiades",
+    "character": "Alcibiades",
+    "kind": "l2d",
+    "source": "girlspact"
+  },
+  "L2D_H_R_miya01": {
+    "name": "Agrippa",
+    "character": "Agrippa",
+    "kind": "l2d",
+    "source": "girlspact"
+  },
+  "L2D_H_SR_dalimu01": {
+    "name": "Fuma Kotaro",
+    "character": "Fuma Kotaro",
+    "kind": "l2d",
+    "source": "girlspact"
+  },
+  "L2D_H_SR_funiya01": {
+    "name": "Yu Ji",
+    "character": "Yu Ji",
+    "kind": "l2d",
+    "source": "girlspact"
+  },
+  "L2D_H_SR_meiweisi01": {
+    "name": "Sun Shangxiang",
+    "character": "Sun Shangxiang",
+    "kind": "l2d",
+    "source": "girlspact"
+  },
+  "L2D_H_SSR_ailina01": {
+    "name": "Lancelot",
+    "character": "Lancelot",
+    "kind": "l2d",
+    "source": "girlspact"
+  },
+  "L2D_H_SSR_ailina02": {
+    "name": "Lancelot — Image2",
+    "character": "Lancelot",
+    "skin": "Image2",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_H_SSR_ailina03": {
+    "name": "Lancelot — Image3",
+    "character": "Lancelot",
+    "skin": "Image3",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_H_SSR_asitela01": {
+    "name": "Michelangelo",
+    "character": "Michelangelo",
+    "kind": "l2d",
+    "source": "girlspact"
+  },
+  "L2D_H_SSR_asitela02": {
+    "name": "Michelangelo — Image2",
+    "character": "Michelangelo",
+    "skin": "Image2",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_H_SSR_asitela03": {
+    "name": "Michelangelo — Image3",
+    "character": "Michelangelo",
+    "skin": "Image3",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_H_SSR_benduozhongsheng01": {
+    "name": "Honda Tadakatsu",
+    "character": "Honda Tadakatsu",
+    "kind": "l2d",
+    "source": "girlspact"
+  },
+  "L2D_H_SSR_benduozhongsheng02": {
+    "name": "Honda Tadakatsu — Image2",
+    "character": "Honda Tadakatsu",
+    "skin": "Image2",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_H_SSR_benduozhongsheng03": {
+    "name": "Honda Tadakatsu — Image3",
+    "character": "Honda Tadakatsu",
+    "skin": "Image3",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_H_SSR_benduozhongsheng04": {
+    "name": "Honda Tadakatsu — Pure Bride",
+    "character": "Honda Tadakatsu",
+    "skin": "Pure Bride",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_H_SSR_fala01": {
+    "name": "Watt",
+    "character": "Watt",
+    "kind": "l2d",
+    "source": "girlspact"
+  },
+  "L2D_H_SSR_fala02": {
+    "name": "Watt — Image2",
+    "character": "Watt",
+    "skin": "Image2",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_H_SSR_fala03": {
+    "name": "Watt — Image3",
+    "character": "Watt",
+    "skin": "Image3",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_H_SSR_gebaini01": {
+    "name": "Copernicus",
+    "character": "Copernicus",
+    "kind": "l2d",
+    "source": "girlspact"
+  },
+  "L2D_H_SSR_gebaini02": {
+    "name": "Copernicus — Image2",
+    "character": "Copernicus",
+    "skin": "Image2",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_H_SSR_gebaini03": {
+    "name": "Copernicus — Image3",
+    "character": "Copernicus",
+    "skin": "Image3",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_H_SSR_gebaini04": {
+    "name": "Copernicus — Leisure Time During Training",
+    "character": "Copernicus",
+    "skin": "Leisure Time During Training",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_H_SSR_gedong01": {
+    "name": "Oda Nobunaga",
+    "character": "Oda Nobunaga",
+    "kind": "l2d",
+    "source": "girlspact"
+  },
+  "L2D_H_SSR_gedong02": {
+    "name": "Oda Nobunaga — Image2",
+    "character": "Oda Nobunaga",
+    "skin": "Image2",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_H_SSR_gedong03": {
+    "name": "Oda Nobunaga — Image3",
+    "character": "Oda Nobunaga",
+    "skin": "Image3",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_H_SSR_haluona01": {
+    "name": "Izumo no Okuni",
+    "character": "Izumo no Okuni",
+    "kind": "l2d",
+    "source": "girlspact"
+  },
+  "L2D_H_SSR_haluona02": {
+    "name": "Izumo no Okuni — Image2",
+    "character": "Izumo no Okuni",
+    "skin": "Image2",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_H_SSR_haluona03": {
+    "name": "Izumo no Okuni — Image3",
+    "character": "Izumo no Okuni",
+    "skin": "Image3",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_H_SSR_jingke01": {
+    "name": "Jing Ke",
+    "character": "Jing Ke",
+    "kind": "l2d",
+    "source": "girlspact"
+  },
+  "L2D_H_SSR_jingke02": {
+    "name": "Jing Ke — Image2",
+    "character": "Jing Ke",
+    "skin": "Image2",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_H_SSR_jingke03": {
+    "name": "Jing Ke — Image3",
+    "character": "Jing Ke",
+    "skin": "Image3",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_H_SSR_jingke04": {
+    "name": "Jing Ke — Heart-Pounding Date",
+    "character": "Jing Ke",
+    "skin": "Heart-Pounding Date",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_H_SSR_kelaoliya01": {
+    "name": "Napoleon",
+    "character": "Napoleon",
+    "kind": "l2d",
+    "source": "girlspact"
+  },
+  "L2D_H_SSR_kelaoliya02": {
+    "name": "Napoleon — Image2",
+    "character": "Napoleon",
+    "skin": "Image2",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_H_SSR_kelaoliya03": {
+    "name": "Napoleon — Image3",
+    "character": "Napoleon",
+    "skin": "Image3",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_H_SSR_lisijia01": {
+    "name": "Merlin",
+    "character": "Merlin",
+    "kind": "l2d",
+    "source": "girlspact"
+  },
+  "L2D_H_SSR_lisijia02": {
+    "name": "Merlin — Image2",
+    "character": "Merlin",
+    "skin": "Image2",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_H_SSR_lisijia03": {
+    "name": "Merlin — Image3",
+    "character": "Merlin",
+    "skin": "Image3",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_H_SSR_yubanlingnai01": {
+    "name": "Minamoto no Yoshitsune",
+    "character": "Minamoto no Yoshitsune",
+    "kind": "l2d",
+    "source": "girlspact"
+  },
+  "L2D_H_SSR_yubanlingnai02": {
+    "name": "Minamoto no Yoshitsune — Image2",
+    "character": "Minamoto no Yoshitsune",
+    "skin": "Image2",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_H_SSR_yubanlingnai03": {
+    "name": "Minamoto no Yoshitsune — Image3",
+    "character": "Minamoto no Yoshitsune",
+    "skin": "Image3",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_H_UR_ashi02": {
+    "name": "Oichi Image2",
+    "character": "Oichi Image2",
+    "kind": "l2d",
+    "source": "girlspact"
+  },
+  "L2D_H_UR_kamen01": {
+    "name": "Carmen",
+    "character": "Carmen",
+    "kind": "l2d",
+    "source": "girlspact"
+  },
+  "L2D_H_UR_kamen02": {
+    "name": "Carmen — Image 2",
+    "character": "Carmen",
+    "skin": "Image 2",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_H_UR_panduola01": {
+    "name": "Pandora",
+    "character": "Pandora",
+    "kind": "l2d",
+    "source": "girlspact"
+  },
+  "L2D_H_UR_panduola02": {
+    "name": "Pandora — Image 2",
+    "character": "Pandora",
+    "skin": "Image 2",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_NewYear_chuyunaguo": {
+    "name": "Cozy Winter Break",
+    "character": "Cozy Winter Break",
+    "kind": "l2d",
+    "source": "girlspact"
+  },
+  "L2D_NewYear_gedong": {
+    "name": "Oda Nobunaga — Drunken Beauty",
+    "character": "Oda Nobunaga",
+    "skin": "Drunken Beauty",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_NewYear_selandisi": {
+    "name": "Zhao Yun — New Year's Hometown Help",
+    "character": "Zhao Yun",
+    "skin": "New Year's Hometown Help",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_Nightgown_licha": {
+    "name": "Reward from the King's Daughter",
+    "character": "Reward from the King's Daughter",
+    "kind": "l2d",
+    "source": "girlspact"
+  },
+  "L2D_S_R_kashandela01": {
+    "name": "Hypnos",
+    "character": "Hypnos",
+    "kind": "l2d",
+    "source": "girlspact"
+  },
+  "L2D_S_R_nuona01": {
+    "name": "Chosokabe Morichika",
+    "character": "Chosokabe Morichika",
+    "kind": "l2d",
+    "source": "girlspact"
+  },
+  "L2D_S_SR_aiselin01": {
+    "name": "Teresa",
+    "character": "Teresa",
+    "kind": "l2d",
+    "source": "girlspact"
+  },
+  "L2D_S_SR_luxi01": {
+    "name": "Descartes",
+    "character": "Descartes",
+    "kind": "l2d",
+    "source": "girlspact"
+  },
+  "L2D_S_SR_maiqi01": {
+    "name": "Marco Polo",
+    "character": "Marco Polo",
+    "kind": "l2d",
+    "source": "girlspact"
+  },
+  "L2D_S_SSR_bulujin01": {
+    "name": "Morgana",
+    "character": "Morgana",
+    "kind": "l2d",
+    "source": "girlspact"
+  },
+  "L2D_S_SSR_bulujin02": {
+    "name": "Morgana — Image2",
+    "character": "Morgana",
+    "skin": "Image2",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_S_SSR_bulujin03": {
+    "name": "Morgana — Image3",
+    "character": "Morgana",
+    "skin": "Image3",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_S_SSR_daerwen01": {
+    "name": "Darwin",
+    "character": "Darwin",
+    "kind": "l2d",
+    "source": "girlspact"
+  },
+  "L2D_S_SSR_daerwen02": {
+    "name": "Darwin — Image2",
+    "character": "Darwin",
+    "skin": "Image2",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_S_SSR_daerwen03": {
+    "name": "Darwin — Image3",
+    "character": "Darwin",
+    "skin": "Image3",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_S_SSR_fuluola01": {
+    "name": "Artemis",
+    "character": "Artemis",
+    "kind": "l2d",
+    "source": "girlspact"
+  },
+  "L2D_S_SSR_fuluola02": {
+    "name": "Artemis — Image2",
+    "character": "Artemis",
+    "skin": "Image2",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_S_SSR_fuluola03": {
+    "name": "Artemis — Image3",
+    "character": "Artemis",
+    "skin": "Image3",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_S_SSR_kelisitina01": {
+    "name": "Romulus",
+    "character": "Romulus",
+    "kind": "l2d",
+    "source": "girlspact"
+  },
+  "L2D_S_SSR_kelisitina02": {
+    "name": "Romulus — Image2",
+    "character": "Romulus",
+    "skin": "Image2",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_S_SSR_kelisitina03": {
+    "name": "Romulus — Image3",
+    "character": "Romulus",
+    "skin": "Image3",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_S_SSR_meidiya01": {
+    "name": "Beauty Clerk",
+    "character": "Beauty Clerk",
+    "kind": "l2d",
+    "source": "girlspact"
+  },
+  "L2D_S_SSR_miluo01": {
+    "name": "Akechi Mitsuhide",
+    "character": "Akechi Mitsuhide",
+    "kind": "l2d",
+    "source": "girlspact"
+  },
+  "L2D_S_SSR_miluo02": {
+    "name": "Akechi Mitsuhide — Image2",
+    "character": "Akechi Mitsuhide",
+    "skin": "Image2",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_S_SSR_miluo03": {
+    "name": "Akechi Mitsuhide — Image3",
+    "character": "Akechi Mitsuhide",
+    "skin": "Image3",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_S_SSR_mimowei01": {
+    "name": "Columbus",
+    "character": "Columbus",
+    "kind": "l2d",
+    "source": "girlspact"
+  },
+  "L2D_S_SSR_mimowei02": {
+    "name": "Columbus — Image2",
+    "character": "Columbus",
+    "skin": "Image2",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_S_SSR_mimowei03": {
+    "name": "Columbus — Image3",
+    "character": "Columbus",
+    "skin": "Image3",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_S_SSR_ningning01": {
+    "name": "Nene",
+    "character": "Nene",
+    "kind": "l2d",
+    "source": "girlspact"
+  },
+  "L2D_S_SSR_ningning02": {
+    "name": "Nene — Image2",
+    "character": "Nene",
+    "skin": "Image2",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_S_SSR_ningning03": {
+    "name": "Nene — Image3",
+    "character": "Nene",
+    "skin": "Image3",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_S_SSR_wangyueqiandainv01": {
+    "name": "Mochizuki Chiyome",
+    "character": "Mochizuki Chiyome",
+    "kind": "l2d",
+    "source": "girlspact"
+  },
+  "L2D_S_SSR_wangyueqiandainv02": {
+    "name": "Mochizuki Chiyome — Image2",
+    "character": "Mochizuki Chiyome",
+    "skin": "Image2",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_S_SSR_wangyueqiandainv03": {
+    "name": "Mochizuki Chiyome — Image3",
+    "character": "Mochizuki Chiyome",
+    "skin": "Image3",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_S_SSR_wangyueqiandainv04": {
+    "name": "Mochizuki Chiyome — All-Out Cheerleader Girl",
+    "character": "Mochizuki Chiyome",
+    "skin": "All-Out Cheerleader Girl",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_S_SSR_wenleisa01": {
+    "name": "Remus",
+    "character": "Remus",
+    "kind": "l2d",
+    "source": "girlspact"
+  },
+  "L2D_S_SSR_wenleisa02": {
+    "name": "Remus — Image2",
+    "character": "Remus",
+    "skin": "Image2",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_S_SSR_wenleisa03": {
+    "name": "Remus — Image3",
+    "character": "Remus",
+    "skin": "Image3",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_S_SSR_xueli01": {
+    "name": "Helen",
+    "character": "Helen",
+    "kind": "l2d",
+    "source": "girlspact"
+  },
+  "L2D_S_SSR_xueli02": {
+    "name": "Helen — Image2",
+    "character": "Helen",
+    "skin": "Image2",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_S_SSR_xueli03": {
+    "name": "Helen — Image3",
+    "character": "Helen",
+    "skin": "Image3",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_S_SSR_yekajielinna01": {
+    "name": "Catherine the Great",
+    "character": "Catherine the Great",
+    "kind": "l2d",
+    "source": "girlspact"
+  },
+  "L2D_S_SSR_yekajielinna02": {
+    "name": "Catherine the Great — Image 2",
+    "character": "Catherine the Great",
+    "skin": "Image 2",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_S_SSR_yekajielinna03": {
+    "name": "Catherine the Great — Image 3",
+    "character": "Catherine the Great",
+    "skin": "Image 3",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_S_SSR_yeshenliuhua01": {
+    "name": "Yagyu Jubei Mitsuyoshi",
+    "character": "Yagyu Jubei Mitsuyoshi",
+    "kind": "l2d",
+    "source": "girlspact"
+  },
+  "L2D_S_SSR_yeshenliuhua02": {
+    "name": "Yagyu Jubei Mitsuyoshi — Image2",
+    "character": "Yagyu Jubei Mitsuyoshi",
+    "skin": "Image2",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_S_SSR_yeshenliuhua03": {
+    "name": "Yagyu Jubei Mitsuyoshi — Image3",
+    "character": "Yagyu Jubei Mitsuyoshi",
+    "skin": "Image3",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_S_SSR_zhenji01": {
+    "name": "Zhen Ji",
+    "character": "Zhen Ji",
+    "kind": "l2d",
+    "source": "girlspact"
+  },
+  "L2D_S_SSR_zhenji02": {
+    "name": "Zhen Ji — Image2",
+    "character": "Zhen Ji",
+    "skin": "Image2",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_S_SSR_zhenji03": {
+    "name": "Zhen Ji — Image3",
+    "character": "Zhen Ji",
+    "skin": "Image3",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_S_SSR_zhenji04": {
+    "name": "Zhen Ji — Private Bathing Invitation",
+    "character": "Zhen Ji",
+    "skin": "Private Bathing Invitation",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_S_UR_bolatu02": {
+    "name": "Plato Image 2",
+    "character": "Plato Image 2",
+    "kind": "l2d",
+    "source": "girlspact"
+  },
+  "L2D_S_UR_daji01": {
+    "name": "Daji",
+    "character": "Daji",
+    "kind": "l2d",
+    "source": "girlspact"
+  },
+  "L2D_S_UR_daji02": {
+    "name": "Daji — Image 2",
+    "character": "Daji",
+    "skin": "Image 2",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_S_UR_danyuchangxiu01": {
+    "name": "Niwa Nagahide",
+    "character": "Niwa Nagahide",
+    "kind": "l2d",
+    "source": "girlspact"
+  },
+  "L2D_S_UR_danyuchangxiu02": {
+    "name": "Niwa Nagahide — Image 2",
+    "character": "Niwa Nagahide",
+    "skin": "Image 2",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_Sakura_hailun": {
+    "name": "In the Moment",
+    "character": "In the Moment",
+    "kind": "l2d",
+    "source": "girlspact"
+  },
+  "L2D_Sakura_miluo": {
+    "name": "Akechi Mitsuhide — Onsen Beauty",
+    "character": "Akechi Mitsuhide",
+    "skin": "Onsen Beauty",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_Sakura_miluo_hua1": {
+    "name": "Akechi Mitsuhide — Sakura Hua1",
+    "character": "Akechi Mitsuhide",
+    "skin": "Sakura Hua1",
+    "kind": "l2d_variant",
+    "source": "girlspact"
+  },
+  "L2D_Sakura_miluo_hua2": {
+    "name": "Akechi Mitsuhide — Sakura Hua2",
+    "character": "Akechi Mitsuhide",
+    "skin": "Sakura Hua2",
+    "kind": "l2d_variant",
+    "source": "girlspact"
+  },
+  "L2D_Sakura_miluo_hua3": {
+    "name": "Akechi Mitsuhide — Sakura Hua3",
+    "character": "Akechi Mitsuhide",
+    "skin": "Sakura Hua3",
+    "kind": "l2d_variant",
+    "source": "girlspact"
+  },
+  "L2D_Sakura_miluo_tong": {
+    "name": "Akechi Mitsuhide — Sakura Tong",
+    "character": "Akechi Mitsuhide",
+    "skin": "Sakura Tong",
+    "kind": "l2d_variant",
+    "source": "girlspact"
+  },
+  "L2D_Sakura_nijita": {
+    "name": "Hua Tuo — Sakura Girl",
+    "character": "Hua Tuo",
+    "skin": "Sakura Girl",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_Sakura_nijita_tree": {
+    "name": "Hua Tuo — Sakura Tree",
+    "character": "Hua Tuo",
+    "skin": "Sakura Tree",
+    "kind": "l2d_variant",
+    "source": "girlspact"
+  },
+  "L2D_Swimsuit_milaya": {
+    "name": "Tamamo-no-Mae — Summer Intimacy",
+    "character": "Tamamo-no-Mae",
+    "skin": "Summer Intimacy",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_Swimsuit_milaya_tree1": {
+    "name": "Tamamo-no-Mae — Swimsuit Tree1",
+    "character": "Tamamo-no-Mae",
+    "skin": "Swimsuit Tree1",
+    "kind": "l2d_variant",
+    "source": "girlspact"
+  },
+  "L2D_Swimsuit_milaya_tree2": {
+    "name": "Tamamo-no-Mae — Swimsuit Tree2",
+    "character": "Tamamo-no-Mae",
+    "skin": "Swimsuit Tree2",
+    "kind": "l2d_variant",
+    "source": "girlspact"
+  },
+  "L2D_Swimsuit_yeshenliuhua": {
+    "name": "Yagyu Jubei Mitsuyoshi — Prepare By the Sea!",
+    "character": "Yagyu Jubei Mitsuyoshi",
+    "skin": "Prepare By the Sea!",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_Swimsuit_yeshenliuhua_tree": {
+    "name": "Yagyu Jubei Mitsuyoshi — Swimsuit Tree",
+    "character": "Yagyu Jubei Mitsuyoshi",
+    "skin": "Swimsuit Tree",
+    "kind": "l2d_variant",
+    "source": "girlspact"
+  },
+  "L2D_Valentine_ailina": {
+    "name": "Lancelot — Sweet Trouble",
+    "character": "Lancelot",
+    "skin": "Sweet Trouble",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_Valentine_mimowei": {
+    "name": "Columbus — First Date",
+    "character": "Columbus",
+    "skin": "First Date",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_Valentine_wangyueqiandainv": {
+    "name": "First Chocolate Made",
+    "character": "First Chocolate Made",
+    "kind": "l2d",
+    "source": "girlspact"
+  },
+  "L2D_Wedding_aoliweiya": {
+    "name": "Octavius — Beautiful Bride",
+    "character": "Octavius",
+    "skin": "Beautiful Bride",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_awaken_benduozhongsheng": {
+    "name": "Secret of Milking",
+    "character": "Secret of Milking",
+    "kind": "l2d",
+    "source": "girlspact"
+  },
+  "L2D_awaken_danding": {
+    "name": "Dante — Tempting Mysterious Contract",
+    "character": "Dante",
+    "skin": "Tempting Mysterious Contract",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_awaken_hanniba": {
+    "name": "Hannibal — Isekai · Private Tutoring",
+    "character": "Hannibal",
+    "skin": "Isekai · Private Tutoring",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_awaken_simayi": {
+    "name": "Sima Yi — Secret Vacation",
+    "character": "Sima Yi",
+    "skin": "Secret Vacation",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_awaken_suoer": {
+    "name": "Thor — Celebration Party for Two",
+    "character": "Thor",
+    "skin": "Celebration Party for Two",
+    "kind": "l2d_skin",
+    "source": "girlspact"
+  },
+  "L2D_awaken_yekajielinna": {
+    "name": "Huntress and Prey",
+    "character": "Huntress and Prey",
+    "kind": "l2d",
+    "source": "girlspact"
+  },
+  "L2D_awaken_zhenji": {
+    "name": "Show for One Person",
+    "character": "Show for One Person",
+    "kind": "l2d",
+    "source": "girlspact"
+  },
+  "L2D_awaken_zhuzhongbanbingwei": {
+    "name": "Leisure Reading Time",
+    "character": "Leisure Reading Time",
+    "kind": "l2d",
+    "source": "girlspact"
+  },
+  "shiyue": {
+    "name": "Ring Box Clip",
+    "character": "Ring Box Clip",
+    "kind": "l2d",
+    "source": "girlspact"
+  },
+  "uixiaolong": {
+    "name": "Main interface little dragon",
+    "character": "Main interface little dragon",
+    "kind": "l2d",
+    "source": "girlspact"
+  }
+}

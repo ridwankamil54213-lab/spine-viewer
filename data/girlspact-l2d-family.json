@@ -1,0 +1,1256 @@
+{
+  "families": [
+    {
+      "root": "girlspact-l2d/L2D_D_SSR_selandisi01",
+      "members": [
+        {
+          "id": "girlspact-l2d/L2D_D_SSR_selandisi01",
+          "label": "Initial"
+        },
+        {
+          "id": "girlspact-l2d/L2D_D_SSR_selandisi02",
+          "label": "Image2"
+        },
+        {
+          "id": "girlspact-l2d/L2D_D_SSR_selandisi03",
+          "label": "Image3"
+        },
+        {
+          "id": "girlspact-l2d/L2D_NewYear_selandisi",
+          "label": "New Year's Hometown Help"
+        }
+      ]
+    },
+    {
+      "root": "girlspact-l2d/L2D_D_SSR_safeilian01",
+      "members": [
+        {
+          "id": "girlspact-l2d/L2D_D_SSR_safeilian01",
+          "label": "Initial"
+        },
+        {
+          "id": "girlspact-l2d/L2D_D_SSR_safeilian02",
+          "label": "Image2"
+        },
+        {
+          "id": "girlspact-l2d/L2D_D_SSR_safeilian03",
+          "label": "Image3"
+        }
+      ]
+    },
+    {
+      "root": "girlspact-l2d/L2D_D_SSR_nike01",
+      "members": [
+        {
+          "id": "girlspact-l2d/L2D_D_SSR_nike01",
+          "label": "Initial"
+        },
+        {
+          "id": "girlspact-l2d/L2D_D_SSR_nike02",
+          "label": "Image2"
+        },
+        {
+          "id": "girlspact-l2d/L2D_D_SSR_nike03",
+          "label": "Image3"
+        }
+      ]
+    },
+    {
+      "root": "girlspact-l2d/L2D_D_SSR_natali01",
+      "members": [
+        {
+          "id": "girlspact-l2d/L2D_D_SSR_natali01",
+          "label": "Initial"
+        },
+        {
+          "id": "girlspact-l2d/L2D_D_SSR_natali02",
+          "label": "Image2"
+        },
+        {
+          "id": "girlspact-l2d/L2D_D_SSR_natali03",
+          "label": "Image3"
+        }
+      ]
+    },
+    {
+      "root": "girlspact-l2d/L2D_D_SSR_milaya01",
+      "members": [
+        {
+          "id": "girlspact-l2d/L2D_D_SSR_milaya01",
+          "label": "Initial"
+        },
+        {
+          "id": "girlspact-l2d/L2D_D_SSR_milaya02",
+          "label": "Image2"
+        },
+        {
+          "id": "girlspact-l2d/L2D_D_SSR_milaya03",
+          "label": "Image3"
+        },
+        {
+          "id": "girlspact-l2d/L2D_Swimsuit_milaya",
+          "label": "Summer Intimacy"
+        },
+        {
+          "id": "girlspact-l2d/L2D_Swimsuit_milaya_tree1",
+          "label": "Swimsuit Tree1"
+        },
+        {
+          "id": "girlspact-l2d/L2D_Swimsuit_milaya_tree2",
+          "label": "Swimsuit Tree2"
+        }
+      ]
+    },
+    {
+      "root": "girlspact-l2d/L2D_D_SSR_lilisi01",
+      "members": [
+        {
+          "id": "girlspact-l2d/L2D_D_SSR_lilisi01",
+          "label": "Initial"
+        },
+        {
+          "id": "girlspact-l2d/L2D_D_SSR_lilisi02",
+          "label": "Image2"
+        },
+        {
+          "id": "girlspact-l2d/L2D_D_SSR_lilisi03",
+          "label": "Image3"
+        }
+      ]
+    },
+    {
+      "root": "girlspact-l2d/L2D_D_SSR_hailunna01",
+      "members": [
+        {
+          "id": "girlspact-l2d/L2D_D_SSR_hailunna01",
+          "label": "Initial"
+        },
+        {
+          "id": "girlspact-l2d/L2D_D_SSR_hailunna02",
+          "label": "Image2"
+        },
+        {
+          "id": "girlspact-l2d/L2D_D_SSR_hailunna03",
+          "label": "Image3"
+        }
+      ]
+    },
+    {
+      "root": "girlspact-l2d/L2D_D_SSR_cuisitina01",
+      "members": [
+        {
+          "id": "girlspact-l2d/L2D_D_SSR_cuisitina01",
+          "label": "Initial"
+        },
+        {
+          "id": "girlspact-l2d/L2D_D_SSR_cuisitina02",
+          "label": "Image2"
+        },
+        {
+          "id": "girlspact-l2d/L2D_D_SSR_cuisitina03",
+          "label": "Image3"
+        }
+      ]
+    },
+    {
+      "root": "girlspact-l2d/L2D_D_SSR_beimihu01",
+      "members": [
+        {
+          "id": "girlspact-l2d/L2D_D_SSR_beimihu01",
+          "label": "Initial"
+        },
+        {
+          "id": "girlspact-l2d/L2D_D_SSR_beimihu02",
+          "label": "Image2"
+        },
+        {
+          "id": "girlspact-l2d/L2D_D_SSR_beimihu03",
+          "label": "Image3"
+        },
+        {
+          "id": "girlspact-l2d/L2D_D_SSR_beimihu05",
+          "label": "Little Bear's Private Gift"
+        }
+      ]
+    },
+    {
+      "root": "girlspact-l2d/L2D_D_SSR_hanniba01",
+      "members": [
+        {
+          "id": "girlspact-l2d/L2D_D_SSR_hanniba01",
+          "label": "Initial"
+        },
+        {
+          "id": "girlspact-l2d/L2D_D_SSR_hanniba02",
+          "label": "Image2"
+        },
+        {
+          "id": "girlspact-l2d/L2D_D_SSR_hanniba03",
+          "label": "Image3"
+        },
+        {
+          "id": "girlspact-l2d/L2D_awaken_hanniba",
+          "label": "Isekai · Private Tutoring"
+        }
+      ]
+    },
+    {
+      "root": "girlspact-l2d/L2D_D_SSR_mengdeer01",
+      "members": [
+        {
+          "id": "girlspact-l2d/L2D_D_SSR_mengdeer01",
+          "label": "Initial"
+        },
+        {
+          "id": "girlspact-l2d/L2D_D_SSR_mengdeer02",
+          "label": "Image 2"
+        },
+        {
+          "id": "girlspact-l2d/L2D_D_SSR_mengdeer03",
+          "label": "Image 3"
+        },
+        {
+          "id": "girlspact-l2d/L2D_D_SSR_mengdeer04",
+          "label": "Unguarded Undersea Adventure"
+        }
+      ]
+    },
+    {
+      "root": "girlspact-l2d/L2D_S_SSR_yeshenliuhua01",
+      "members": [
+        {
+          "id": "girlspact-l2d/L2D_S_SSR_yeshenliuhua01",
+          "label": "Initial"
+        },
+        {
+          "id": "girlspact-l2d/L2D_S_SSR_yeshenliuhua02",
+          "label": "Image2"
+        },
+        {
+          "id": "girlspact-l2d/L2D_S_SSR_yeshenliuhua03",
+          "label": "Image3"
+        },
+        {
+          "id": "girlspact-l2d/L2D_Swimsuit_yeshenliuhua",
+          "label": "Prepare By the Sea!"
+        },
+        {
+          "id": "girlspact-l2d/L2D_Swimsuit_yeshenliuhua_tree",
+          "label": "Swimsuit Tree"
+        }
+      ]
+    },
+    {
+      "root": "girlspact-l2d/L2D_S_SSR_xueli01",
+      "members": [
+        {
+          "id": "girlspact-l2d/L2D_S_SSR_xueli01",
+          "label": "Initial"
+        },
+        {
+          "id": "girlspact-l2d/L2D_S_SSR_xueli02",
+          "label": "Image2"
+        },
+        {
+          "id": "girlspact-l2d/L2D_S_SSR_xueli03",
+          "label": "Image3"
+        },
+        {
+          "id": "girlspact-l2d/L2D_Christmas_xueli",
+          "label": "Vigorous Santa"
+        }
+      ]
+    },
+    {
+      "root": "girlspact-l2d/L2D_S_SSR_wenleisa01",
+      "members": [
+        {
+          "id": "girlspact-l2d/L2D_S_SSR_wenleisa01",
+          "label": "Initial"
+        },
+        {
+          "id": "girlspact-l2d/L2D_S_SSR_wenleisa02",
+          "label": "Image2"
+        },
+        {
+          "id": "girlspact-l2d/L2D_S_SSR_wenleisa03",
+          "label": "Image3"
+        }
+      ]
+    },
+    {
+      "root": "girlspact-l2d/L2D_S_SSR_mimowei01",
+      "members": [
+        {
+          "id": "girlspact-l2d/L2D_S_SSR_mimowei01",
+          "label": "Initial"
+        },
+        {
+          "id": "girlspact-l2d/L2D_S_SSR_mimowei02",
+          "label": "Image2"
+        },
+        {
+          "id": "girlspact-l2d/L2D_S_SSR_mimowei03",
+          "label": "Image3"
+        },
+        {
+          "id": "girlspact-l2d/L2D_Valentine_mimowei",
+          "label": "First Date"
+        }
+      ]
+    },
+    {
+      "root": "girlspact-l2d/L2D_S_SSR_miluo01",
+      "members": [
+        {
+          "id": "girlspact-l2d/L2D_S_SSR_miluo01",
+          "label": "Initial"
+        },
+        {
+          "id": "girlspact-l2d/L2D_S_SSR_miluo02",
+          "label": "Image2"
+        },
+        {
+          "id": "girlspact-l2d/L2D_S_SSR_miluo03",
+          "label": "Image3"
+        },
+        {
+          "id": "girlspact-l2d/L2D_Sakura_miluo",
+          "label": "Onsen Beauty"
+        },
+        {
+          "id": "girlspact-l2d/L2D_Sakura_miluo_hua1",
+          "label": "Sakura Hua1"
+        },
+        {
+          "id": "girlspact-l2d/L2D_Sakura_miluo_hua2",
+          "label": "Sakura Hua2"
+        },
+        {
+          "id": "girlspact-l2d/L2D_Sakura_miluo_hua3",
+          "label": "Sakura Hua3"
+        },
+        {
+          "id": "girlspact-l2d/L2D_Sakura_miluo_tong",
+          "label": "Sakura Tong"
+        }
+      ]
+    },
+    {
+      "root": "girlspact-l2d/L2D_S_SSR_kelisitina01",
+      "members": [
+        {
+          "id": "girlspact-l2d/L2D_S_SSR_kelisitina01",
+          "label": "Initial"
+        },
+        {
+          "id": "girlspact-l2d/L2D_S_SSR_kelisitina02",
+          "label": "Image2"
+        },
+        {
+          "id": "girlspact-l2d/L2D_S_SSR_kelisitina03",
+          "label": "Image3"
+        }
+      ]
+    },
+    {
+      "root": "girlspact-l2d/L2D_S_SSR_fuluola01",
+      "members": [
+        {
+          "id": "girlspact-l2d/L2D_S_SSR_fuluola01",
+          "label": "Initial"
+        },
+        {
+          "id": "girlspact-l2d/L2D_S_SSR_fuluola02",
+          "label": "Image2"
+        },
+        {
+          "id": "girlspact-l2d/L2D_S_SSR_fuluola03",
+          "label": "Image3"
+        }
+      ]
+    },
+    {
+      "root": "girlspact-l2d/L2D_S_SSR_bulujin01",
+      "members": [
+        {
+          "id": "girlspact-l2d/L2D_S_SSR_bulujin01",
+          "label": "Initial"
+        },
+        {
+          "id": "girlspact-l2d/L2D_S_SSR_bulujin02",
+          "label": "Image2"
+        },
+        {
+          "id": "girlspact-l2d/L2D_S_SSR_bulujin03",
+          "label": "Image3"
+        }
+      ]
+    },
+    {
+      "root": "girlspact-l2d/L2D_S_SSR_zhenji01",
+      "members": [
+        {
+          "id": "girlspact-l2d/L2D_S_SSR_zhenji01",
+          "label": "Initial"
+        },
+        {
+          "id": "girlspact-l2d/L2D_S_SSR_zhenji02",
+          "label": "Image2"
+        },
+        {
+          "id": "girlspact-l2d/L2D_S_SSR_zhenji03",
+          "label": "Image3"
+        },
+        {
+          "id": "girlspact-l2d/L2D_S_SSR_zhenji04",
+          "label": "Private Bathing Invitation"
+        }
+      ]
+    },
+    {
+      "root": "girlspact-l2d/L2D_S_SSR_daerwen01",
+      "members": [
+        {
+          "id": "girlspact-l2d/L2D_S_SSR_daerwen01",
+          "label": "Initial"
+        },
+        {
+          "id": "girlspact-l2d/L2D_S_SSR_daerwen02",
+          "label": "Image2"
+        },
+        {
+          "id": "girlspact-l2d/L2D_S_SSR_daerwen03",
+          "label": "Image3"
+        }
+      ]
+    },
+    {
+      "root": "girlspact-l2d/L2D_S_SSR_wangyueqiandainv01",
+      "members": [
+        {
+          "id": "girlspact-l2d/L2D_S_SSR_wangyueqiandainv01",
+          "label": "Initial"
+        },
+        {
+          "id": "girlspact-l2d/L2D_S_SSR_wangyueqiandainv02",
+          "label": "Image2"
+        },
+        {
+          "id": "girlspact-l2d/L2D_S_SSR_wangyueqiandainv03",
+          "label": "Image3"
+        },
+        {
+          "id": "girlspact-l2d/L2D_S_SSR_wangyueqiandainv04",
+          "label": "All-Out Cheerleader Girl"
+        }
+      ]
+    },
+    {
+      "root": "girlspact-l2d/L2D_S_SSR_ningning01",
+      "members": [
+        {
+          "id": "girlspact-l2d/L2D_S_SSR_ningning01",
+          "label": "Initial"
+        },
+        {
+          "id": "girlspact-l2d/L2D_S_SSR_ningning02",
+          "label": "Image2"
+        },
+        {
+          "id": "girlspact-l2d/L2D_S_SSR_ningning03",
+          "label": "Image3"
+        }
+      ]
+    },
+    {
+      "root": "girlspact-l2d/L2D_S_SSR_yekajielinna01",
+      "members": [
+        {
+          "id": "girlspact-l2d/L2D_S_SSR_yekajielinna01",
+          "label": "Initial"
+        },
+        {
+          "id": "girlspact-l2d/L2D_S_SSR_yekajielinna02",
+          "label": "Image 2"
+        },
+        {
+          "id": "girlspact-l2d/L2D_S_SSR_yekajielinna03",
+          "label": "Image 3"
+        }
+      ]
+    },
+    {
+      "root": "girlspact-l2d/L2D_H_SSR_yubanlingnai01",
+      "members": [
+        {
+          "id": "girlspact-l2d/L2D_H_SSR_yubanlingnai01",
+          "label": "Initial"
+        },
+        {
+          "id": "girlspact-l2d/L2D_H_SSR_yubanlingnai02",
+          "label": "Image2"
+        },
+        {
+          "id": "girlspact-l2d/L2D_H_SSR_yubanlingnai03",
+          "label": "Image3"
+        }
+      ]
+    },
+    {
+      "root": "girlspact-l2d/L2D_H_SSR_lisijia01",
+      "members": [
+        {
+          "id": "girlspact-l2d/L2D_H_SSR_lisijia01",
+          "label": "Initial"
+        },
+        {
+          "id": "girlspact-l2d/L2D_H_SSR_lisijia02",
+          "label": "Image2"
+        },
+        {
+          "id": "girlspact-l2d/L2D_H_SSR_lisijia03",
+          "label": "Image3"
+        },
+        {
+          "id": "girlspact-l2d/L2D_Christmas_lisijia",
+          "label": "Undisguised Infiltrator"
+        }
+      ]
+    },
+    {
+      "root": "girlspact-l2d/L2D_H_SSR_kelaoliya01",
+      "members": [
+        {
+          "id": "girlspact-l2d/L2D_H_SSR_kelaoliya01",
+          "label": "Initial"
+        },
+        {
+          "id": "girlspact-l2d/L2D_H_SSR_kelaoliya02",
+          "label": "Image2"
+        },
+        {
+          "id": "girlspact-l2d/L2D_H_SSR_kelaoliya03",
+          "label": "Image3"
+        }
+      ]
+    },
+    {
+      "root": "girlspact-l2d/L2D_H_SSR_haluona01",
+      "members": [
+        {
+          "id": "girlspact-l2d/L2D_H_SSR_haluona01",
+          "label": "Initial"
+        },
+        {
+          "id": "girlspact-l2d/L2D_H_SSR_haluona02",
+          "label": "Image2"
+        },
+        {
+          "id": "girlspact-l2d/L2D_H_SSR_haluona03",
+          "label": "Image3"
+        }
+      ]
+    },
+    {
+      "root": "girlspact-l2d/L2D_H_SSR_gedong01",
+      "members": [
+        {
+          "id": "girlspact-l2d/L2D_H_SSR_gedong01",
+          "label": "Initial"
+        },
+        {
+          "id": "girlspact-l2d/L2D_H_SSR_gedong02",
+          "label": "Image2"
+        },
+        {
+          "id": "girlspact-l2d/L2D_H_SSR_gedong03",
+          "label": "Image3"
+        },
+        {
+          "id": "girlspact-l2d/L2D_NewYear_gedong",
+          "label": "Drunken Beauty"
+        }
+      ]
+    },
+    {
+      "root": "girlspact-l2d/L2D_H_SSR_fala01",
+      "members": [
+        {
+          "id": "girlspact-l2d/L2D_H_SSR_fala01",
+          "label": "Initial"
+        },
+        {
+          "id": "girlspact-l2d/L2D_H_SSR_fala02",
+          "label": "Image2"
+        },
+        {
+          "id": "girlspact-l2d/L2D_H_SSR_fala03",
+          "label": "Image3"
+        }
+      ]
+    },
+    {
+      "root": "girlspact-l2d/L2D_H_SSR_asitela01",
+      "members": [
+        {
+          "id": "girlspact-l2d/L2D_H_SSR_asitela01",
+          "label": "Initial"
+        },
+        {
+          "id": "girlspact-l2d/L2D_H_SSR_asitela02",
+          "label": "Image2"
+        },
+        {
+          "id": "girlspact-l2d/L2D_H_SSR_asitela03",
+          "label": "Image3"
+        }
+      ]
+    },
+    {
+      "root": "girlspact-l2d/L2D_H_SSR_ailina01",
+      "members": [
+        {
+          "id": "girlspact-l2d/L2D_H_SSR_ailina01",
+          "label": "Initial"
+        },
+        {
+          "id": "girlspact-l2d/L2D_H_SSR_ailina02",
+          "label": "Image2"
+        },
+        {
+          "id": "girlspact-l2d/L2D_H_SSR_ailina03",
+          "label": "Image3"
+        },
+        {
+          "id": "girlspact-l2d/L2D_Valentine_ailina",
+          "label": "Sweet Trouble"
+        }
+      ]
+    },
+    {
+      "root": "girlspact-l2d/L2D_H_SSR_benduozhongsheng01",
+      "members": [
+        {
+          "id": "girlspact-l2d/L2D_H_SSR_benduozhongsheng01",
+          "label": "Initial"
+        },
+        {
+          "id": "girlspact-l2d/L2D_H_SSR_benduozhongsheng02",
+          "label": "Image2"
+        },
+        {
+          "id": "girlspact-l2d/L2D_H_SSR_benduozhongsheng03",
+          "label": "Image3"
+        },
+        {
+          "id": "girlspact-l2d/L2D_H_SSR_benduozhongsheng04",
+          "label": "Pure Bride"
+        }
+      ]
+    },
+    {
+      "root": "girlspact-l2d/L2D_H_SSR_gebaini01",
+      "members": [
+        {
+          "id": "girlspact-l2d/L2D_H_SSR_gebaini01",
+          "label": "Initial"
+        },
+        {
+          "id": "girlspact-l2d/L2D_H_SSR_gebaini02",
+          "label": "Image2"
+        },
+        {
+          "id": "girlspact-l2d/L2D_H_SSR_gebaini03",
+          "label": "Image3"
+        },
+        {
+          "id": "girlspact-l2d/L2D_H_SSR_gebaini04",
+          "label": "Leisure Time During Training"
+        }
+      ]
+    },
+    {
+      "root": "girlspact-l2d/L2D_H_SSR_jingke01",
+      "members": [
+        {
+          "id": "girlspact-l2d/L2D_H_SSR_jingke01",
+          "label": "Initial"
+        },
+        {
+          "id": "girlspact-l2d/L2D_H_SSR_jingke02",
+          "label": "Image2"
+        },
+        {
+          "id": "girlspact-l2d/L2D_H_SSR_jingke03",
+          "label": "Image3"
+        },
+        {
+          "id": "girlspact-l2d/L2D_H_SSR_jingke04",
+          "label": "Heart-Pounding Date"
+        }
+      ]
+    },
+    {
+      "root": "girlspact-l2d/L2D_F_SSR_youna01",
+      "members": [
+        {
+          "id": "girlspact-l2d/L2D_F_SSR_youna01",
+          "label": "Initial"
+        },
+        {
+          "id": "girlspact-l2d/L2D_F_SSR_youna02",
+          "label": "Image2"
+        },
+        {
+          "id": "girlspact-l2d/L2D_F_SSR_youna03",
+          "label": "Image3"
+        }
+      ]
+    },
+    {
+      "root": "girlspact-l2d/L2D_F_SSR_yeshenquan01",
+      "members": [
+        {
+          "id": "girlspact-l2d/L2D_F_SSR_yeshenquan01",
+          "label": "Initial"
+        },
+        {
+          "id": "girlspact-l2d/L2D_F_SSR_yeshenquan02",
+          "label": "Image2"
+        }
+      ]
+    },
+    {
+      "root": "girlspact-l2d/L2D_F_SSR_xinxiya01",
+      "members": [
+        {
+          "id": "girlspact-l2d/L2D_F_SSR_xinxiya01",
+          "label": "Initial"
+        },
+        {
+          "id": "girlspact-l2d/L2D_F_SSR_xinxiya02",
+          "label": "Image2"
+        },
+        {
+          "id": "girlspact-l2d/L2D_F_SSR_xinxiya03",
+          "label": "Image3"
+        }
+      ]
+    },
+    {
+      "root": "girlspact-l2d/L2D_F_SSR_nijita01",
+      "members": [
+        {
+          "id": "girlspact-l2d/L2D_F_SSR_nijita01",
+          "label": "Initial"
+        },
+        {
+          "id": "girlspact-l2d/L2D_F_SSR_nijita02",
+          "label": "Image2"
+        },
+        {
+          "id": "girlspact-l2d/L2D_F_SSR_nijita03",
+          "label": "Image3"
+        },
+        {
+          "id": "girlspact-l2d/L2D_Sakura_nijita",
+          "label": "Sakura Girl"
+        },
+        {
+          "id": "girlspact-l2d/L2D_Sakura_nijita_tree",
+          "label": "Sakura Tree"
+        }
+      ]
+    },
+    {
+      "root": "girlspact-l2d/L2D_F_SSR_lindi01",
+      "members": [
+        {
+          "id": "girlspact-l2d/L2D_F_SSR_lindi01",
+          "label": "Initial"
+        },
+        {
+          "id": "girlspact-l2d/L2D_F_SSR_lindi02",
+          "label": "Image2"
+        },
+        {
+          "id": "girlspact-l2d/L2D_F_SSR_lindi03",
+          "label": "Image3"
+        }
+      ]
+    },
+    {
+      "root": "girlspact-l2d/L2D_F_SSR_liliya01",
+      "members": [
+        {
+          "id": "girlspact-l2d/L2D_F_SSR_liliya01",
+          "label": "Initial"
+        },
+        {
+          "id": "girlspact-l2d/L2D_F_SSR_liliya02",
+          "label": "Image2"
+        },
+        {
+          "id": "girlspact-l2d/L2D_F_SSR_liliya03",
+          "label": "Image3"
+        }
+      ]
+    },
+    {
+      "root": "girlspact-l2d/L2D_F_SSR_chaobinaizouzi01",
+      "members": [
+        {
+          "id": "girlspact-l2d/L2D_F_SSR_chaobinaizouzi01",
+          "label": "Initial"
+        },
+        {
+          "id": "girlspact-l2d/L2D_F_SSR_chaobinaizouzi02",
+          "label": "Image2"
+        },
+        {
+          "id": "girlspact-l2d/L2D_F_SSR_chaobinaizouzi03",
+          "label": "Image3"
+        }
+      ]
+    },
+    {
+      "root": "girlspact-l2d/L2D_F_SSR_aoliweiya01",
+      "members": [
+        {
+          "id": "girlspact-l2d/L2D_F_SSR_aoliweiya01",
+          "label": "Initial"
+        },
+        {
+          "id": "girlspact-l2d/L2D_F_SSR_aoliweiya02",
+          "label": "Image 2"
+        },
+        {
+          "id": "girlspact-l2d/L2D_F_SSR_aoliweiya03",
+          "label": "Image 3"
+        },
+        {
+          "id": "girlspact-l2d/L2D_Wedding_aoliweiya",
+          "label": "Beautiful Bride"
+        }
+      ]
+    },
+    {
+      "root": "girlspact-l2d/L2D_F_SSR_luobinhan01",
+      "members": [
+        {
+          "id": "girlspact-l2d/L2D_F_SSR_luobinhan01",
+          "label": "Initial"
+        },
+        {
+          "id": "girlspact-l2d/L2D_F_SSR_luobinhan02",
+          "label": "Image 2"
+        },
+        {
+          "id": "girlspact-l2d/L2D_F_SSR_luobinhan03",
+          "label": "Image 3"
+        },
+        {
+          "id": "girlspact-l2d/L2D_F_SSR_luobinhan04",
+          "label": "Brief Nap"
+        }
+      ]
+    },
+    {
+      "root": "girlspact-l2d/L2D_F_SSR_zhuzhongbanbingwei01",
+      "members": [
+        {
+          "id": "girlspact-l2d/L2D_F_SSR_zhuzhongbanbingwei01",
+          "label": "Initial"
+        },
+        {
+          "id": "girlspact-l2d/L2D_F_SSR_zhuzhongbanbingwei02",
+          "label": "Image 2"
+        },
+        {
+          "id": "girlspact-l2d/L2D_F_SSR_zhuzhongbanbingwei03",
+          "label": "Image 3"
+        },
+        {
+          "id": "girlspact-l2d/L2D_F_SSR_zhuzhongbanbingwei04",
+          "label": "Hanbei's Greeting\\t"
+        }
+      ]
+    },
+    {
+      "root": "girlspact-l2d/L2D_F_SSR_tangjihede01",
+      "members": [
+        {
+          "id": "girlspact-l2d/L2D_F_SSR_tangjihede01",
+          "label": "Initial"
+        },
+        {
+          "id": "girlspact-l2d/L2D_F_SSR_tangjihede02",
+          "label": "Image 2"
+        },
+        {
+          "id": "girlspact-l2d/L2D_F_SSR_tangjihede03",
+          "label": "Image 3"
+        }
+      ]
+    },
+    {
+      "root": "girlspact-l2d/L2D_G_SSR_tierweian01",
+      "members": [
+        {
+          "id": "girlspact-l2d/L2D_G_SSR_tierweian01",
+          "label": "Initial"
+        },
+        {
+          "id": "girlspact-l2d/L2D_G_SSR_tierweian02",
+          "label": "Image 2"
+        },
+        {
+          "id": "girlspact-l2d/L2D_G_SSR_tierweian03",
+          "label": "Image 3"
+        },
+        {
+          "id": "girlspact-l2d/L2D_G_SSR_tierweian05",
+          "label": "Sunbath on the Shallows"
+        }
+      ]
+    },
+    {
+      "root": "girlspact-l2d/L2D_G_SSR_nuolanuoli01",
+      "members": [
+        {
+          "id": "girlspact-l2d/L2D_G_SSR_nuolanuoli01",
+          "label": "Initial"
+        },
+        {
+          "id": "girlspact-l2d/L2D_G_SSR_nuolanuoli02",
+          "label": "Image 2"
+        },
+        {
+          "id": "girlspact-l2d/L2D_G_SSR_nuolanuoli03",
+          "label": "Image 3"
+        },
+        {
+          "id": "girlspact-l2d/L2D_G_SSR_daqiaoxiaoqiao04",
+          "label": "Curious Twins"
+        }
+      ]
+    },
+    {
+      "root": "girlspact-l2d/L2D_G_SSR_suoer01",
+      "members": [
+        {
+          "id": "girlspact-l2d/L2D_G_SSR_suoer01",
+          "label": "Initial"
+        },
+        {
+          "id": "girlspact-l2d/L2D_G_SSR_suoer02",
+          "label": "Image 2"
+        },
+        {
+          "id": "girlspact-l2d/L2D_G_SSR_suoer03",
+          "label": "Image 3"
+        },
+        {
+          "id": "girlspact-l2d/L2D_awaken_suoer",
+          "label": "Celebration Party for Two"
+        }
+      ]
+    },
+    {
+      "root": "girlspact-l2d/L2D_G_SSR_ruijileifu01",
+      "members": [
+        {
+          "id": "girlspact-l2d/L2D_G_SSR_ruijileifu01",
+          "label": "Initial"
+        },
+        {
+          "id": "girlspact-l2d/L2D_G_SSR_ruijileifu02",
+          "label": "Image 2"
+        },
+        {
+          "id": "girlspact-l2d/L2D_G_SSR_ruijileifu03",
+          "label": "Image 3"
+        },
+        {
+          "id": "girlspact-l2d/L2D_G_MR_ruijileifu01",
+          "label": "Girl Blooming with Golden Magic"
+        }
+      ]
+    },
+    {
+      "root": "girlspact-l2d/L2D_G_SSR_xia01",
+      "members": [
+        {
+          "id": "girlspact-l2d/L2D_G_SSR_xia01",
+          "label": "Initial"
+        },
+        {
+          "id": "girlspact-l2d/L2D_G_SSR_xia02",
+          "label": "Image 2"
+        },
+        {
+          "id": "girlspact-l2d/L2D_G_SSR_xia03",
+          "label": "Image 3"
+        }
+      ]
+    },
+    {
+      "root": "girlspact-l2d/L2D_G_SSR_haixiao01",
+      "members": [
+        {
+          "id": "girlspact-l2d/L2D_G_SSR_haixiao01",
+          "label": "Initial"
+        },
+        {
+          "id": "girlspact-l2d/L2D_G_SSR_haixiao02",
+          "label": "Image 2"
+        },
+        {
+          "id": "girlspact-l2d/L2D_G_SSR_haixiao03",
+          "label": "Image 3"
+        }
+      ]
+    },
+    {
+      "root": "girlspact-l2d/L2D_A_SSR_wanisha01",
+      "members": [
+        {
+          "id": "girlspact-l2d/L2D_A_SSR_wanisha01",
+          "label": "Initial"
+        },
+        {
+          "id": "girlspact-l2d/L2D_A_SSR_wanisha02",
+          "label": "Image 2"
+        },
+        {
+          "id": "girlspact-l2d/L2D_A_SSR_wanisha03",
+          "label": "Image 3"
+        },
+        {
+          "id": "girlspact-l2d/L2D_awaken_simayi",
+          "label": "Secret Vacation"
+        }
+      ]
+    },
+    {
+      "root": "girlspact-l2d/L2D_A_SSR_fendini01",
+      "members": [
+        {
+          "id": "girlspact-l2d/L2D_A_SSR_fendini01",
+          "label": "Initial"
+        },
+        {
+          "id": "girlspact-l2d/L2D_A_SSR_fendini02",
+          "label": "Image 2"
+        },
+        {
+          "id": "girlspact-l2d/L2D_A_SSR_fendini03",
+          "label": "Image 3"
+        },
+        {
+          "id": "girlspact-l2d/L2D_awaken_danding",
+          "label": "Tempting Mysterious Contract"
+        }
+      ]
+    },
+    {
+      "root": "girlspact-l2d/L2D_A_SSR_luoji01",
+      "members": [
+        {
+          "id": "girlspact-l2d/L2D_A_SSR_luoji01",
+          "label": "Initial"
+        },
+        {
+          "id": "girlspact-l2d/L2D_A_SSR_luoji02",
+          "label": "Image 2"
+        },
+        {
+          "id": "girlspact-l2d/L2D_A_SSR_luoji03",
+          "label": "Image 3"
+        },
+        {
+          "id": "girlspact-l2d/L2D_A_SSR_luoji06",
+          "label": "Swimsuit Maiden under Clear Skies"
+        }
+      ]
+    },
+    {
+      "root": "girlspact-l2d/L2D_A_SSR_yidazhengzong01",
+      "members": [
+        {
+          "id": "girlspact-l2d/L2D_A_SSR_yidazhengzong01",
+          "label": "Initial"
+        },
+        {
+          "id": "girlspact-l2d/L2D_A_SSR_yidazhengzong02",
+          "label": "Image 2"
+        }
+      ]
+    },
+    {
+      "root": "girlspact-l2d/L2D_A_SSR_maliluosi01",
+      "members": [
+        {
+          "id": "girlspact-l2d/L2D_A_SSR_maliluosi01",
+          "label": "Initial"
+        },
+        {
+          "id": "girlspact-l2d/L2D_A_SSR_maliluosi02",
+          "label": "Image 2"
+        },
+        {
+          "id": "girlspact-l2d/L2D_A_SSR_maliluosi03",
+          "label": "Image 3"
+        }
+      ]
+    },
+    {
+      "root": "girlspact-l2d/L2D_A_SSR_suixiang01",
+      "members": [
+        {
+          "id": "girlspact-l2d/L2D_A_SSR_suixiang01",
+          "label": "Initial"
+        },
+        {
+          "id": "girlspact-l2d/L2D_A_SSR_suixiang02",
+          "label": "Image 2"
+        },
+        {
+          "id": "girlspact-l2d/L2D_A_SSR_suixiang03",
+          "label": "Image 3"
+        }
+      ]
+    },
+    {
+      "root": "girlspact-l2d/L2D_D_UR_keliaopatela01",
+      "members": [
+        {
+          "id": "girlspact-l2d/L2D_D_UR_keliaopatela01",
+          "label": "Initial"
+        },
+        {
+          "id": "girlspact-l2d/L2D_D_UR_keliaopatela02",
+          "label": "Image 2"
+        }
+      ]
+    },
+    {
+      "root": "girlspact-l2d/L2D_D_UR_haigelisi01",
+      "members": [
+        {
+          "id": "girlspact-l2d/L2D_D_UR_haigelisi01",
+          "label": "Initial"
+        },
+        {
+          "id": "girlspact-l2d/L2D_D_UR_haigelisi02",
+          "label": "Image 2"
+        }
+      ]
+    },
+    {
+      "root": "girlspact-l2d/L2D_D_UR_mobiwusi01",
+      "members": [
+        {
+          "id": "girlspact-l2d/L2D_D_UR_mobiwusi01",
+          "label": "Initial"
+        },
+        {
+          "id": "girlspact-l2d/L2D_D_UR_mobiwusi02",
+          "label": "Image 2"
+        }
+      ]
+    },
+    {
+      "root": "girlspact-l2d/L2D_S_UR_daji01",
+      "members": [
+        {
+          "id": "girlspact-l2d/L2D_S_UR_daji01",
+          "label": "Initial"
+        },
+        {
+          "id": "girlspact-l2d/L2D_S_UR_daji02",
+          "label": "Image 2"
+        }
+      ]
+    },
+    {
+      "root": "girlspact-l2d/L2D_S_UR_danyuchangxiu01",
+      "members": [
+        {
+          "id": "girlspact-l2d/L2D_S_UR_danyuchangxiu01",
+          "label": "Initial"
+        },
+        {
+          "id": "girlspact-l2d/L2D_S_UR_danyuchangxiu02",
+          "label": "Image 2"
+        }
+      ]
+    },
+    {
+      "root": "girlspact-l2d/L2D_H_UR_kamen01",
+      "members": [
+        {
+          "id": "girlspact-l2d/L2D_H_UR_kamen01",
+          "label": "Initial"
+        },
+        {
+          "id": "girlspact-l2d/L2D_H_UR_kamen02",
+          "label": "Image 2"
+        }
+      ]
+    },
+    {
+      "root": "girlspact-l2d/L2D_H_UR_panduola01",
+      "members": [
+        {
+          "id": "girlspact-l2d/L2D_H_UR_panduola01",
+          "label": "Initial"
+        },
+        {
+          "id": "girlspact-l2d/L2D_H_UR_panduola02",
+          "label": "Image 2"
+        }
+      ]
+    },
+    {
+      "root": "girlspact-l2d/L2D_F_UR_enako01",
+      "members": [
+        {
+          "id": "girlspact-l2d/L2D_F_UR_enako01",
+          "label": "Initial"
+        },
+        {
+          "id": "girlspact-l2d/L2D_F_UR_enako02",
+          "label": "Image 2"
+        }
+      ]
+    },
+    {
+      "root": "girlspact-l2d/L2D_F_UR_beiduofen01",
+      "members": [
+        {
+          "id": "girlspact-l2d/L2D_F_UR_beiduofen01",
+          "label": "Initial"
+        },
+        {
+          "id": "girlspact-l2d/L2D_F_UR_beiduofen02",
+          "label": "Image 2"
+        }
+      ]
+    },
+    {
+      "root": "girlspact-l2d/L2D_G_UR_yase01",
+      "members": [
+        {
+          "id": "girlspact-l2d/L2D_G_UR_yase01",
+          "label": "Initial"
+        },
+        {
+          "id": "girlspact-l2d/L2D_G_UR_yase02",
+          "label": "Image 2"
+        }
+      ]
+    }
+  ]
+}
