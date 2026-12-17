@@ -1,0 +1,1622 @@
+{
+  "r18_interaction_1050201_action": {
+    "name": "彩蛾 — 暖阳惑影 (R18)",
+    "character": "彩蛾",
+    "skin": "暖阳惑影 (R18)",
+    "kind": "r18",
+    "source": "xingjie"
+  },
+  "r18_interaction_1050501_action": {
+    "name": "凌波丽 — 密室幽情 (R18)",
+    "character": "凌波丽",
+    "skin": "密室幽情 (R18)",
+    "kind": "r18",
+    "source": "xingjie"
+  },
+  "r18_interaction_1050601_action": {
+    "name": "诺埃莉 — 圣夜蜜欲 (R18)",
+    "character": "诺埃莉",
+    "skin": "圣夜蜜欲 (R18)",
+    "kind": "r18",
+    "source": "xingjie"
+  },
+  "r18_interaction_1050801_action": {
+    "name": "莫阿娜 — 夏日心动 (R18)",
+    "character": "莫阿娜",
+    "skin": "夏日心动 (R18)",
+    "kind": "r18",
+    "source": "xingjie"
+  },
+  "r18_interaction_1050901_action": {
+    "name": "阿尔萨斯 — 血色王座 (R18)",
+    "character": "阿尔萨斯",
+    "skin": "血色王座 (R18)",
+    "kind": "r18",
+    "source": "xingjie"
+  },
+  "r18_interaction_1051001_action": {
+    "name": "霜茗 — 绯梦相邀 (R18)",
+    "character": "霜茗",
+    "skin": "绯梦相邀 (R18)",
+    "kind": "r18",
+    "source": "xingjie"
+  },
+  "r18_interaction_2040201_action": {
+    "name": "拉比 — 绯樱轻语 (R18)",
+    "character": "拉比",
+    "skin": "绯樱轻语 (R18)",
+    "kind": "r18",
+    "source": "xingjie"
+  },
+  "r18_interaction_2050201_action": {
+    "name": "莉雅丝 — 潮汐私域 (R18)",
+    "character": "莉雅丝",
+    "skin": "潮汐私域 (R18)",
+    "kind": "r18",
+    "source": "xingjie"
+  },
+  "r18_interaction_2050401_action": {
+    "name": "冽然 — 静室樱语 (R18)",
+    "character": "冽然",
+    "skin": "静室樱语 (R18)",
+    "kind": "r18",
+    "source": "xingjie"
+  },
+  "r18_interaction_2050601_action": {
+    "name": "夏提雅 — 魅夜引诱 (R18)",
+    "character": "夏提雅",
+    "skin": "魅夜引诱 (R18)",
+    "kind": "r18",
+    "source": "xingjie"
+  },
+  "r18_interaction_2050901_action": {
+    "name": "爱丽丝 — 性色仙境 (R18)",
+    "character": "爱丽丝",
+    "skin": "性色仙境 (R18)",
+    "kind": "r18",
+    "source": "xingjie"
+  },
+  "r18_interaction_3050101_action": {
+    "name": "露娜 — 圣殿监禁 (R18)",
+    "character": "露娜",
+    "skin": "圣殿监禁 (R18)",
+    "kind": "r18",
+    "source": "xingjie"
+  },
+  "r18_interaction_3050501_action": {
+    "name": "戈尔工 — 魅影栖榻 (R18)",
+    "character": "戈尔工",
+    "skin": "魅影栖榻 (R18)",
+    "kind": "r18",
+    "source": "xingjie"
+  },
+  "r18_interaction_3050601_action": {
+    "name": "娜美 — 海梦栖息 (R18)",
+    "character": "娜美",
+    "skin": "海梦栖息 (R18)",
+    "kind": "r18",
+    "source": "xingjie"
+  },
+  "r18_interaction_3050801_action": {
+    "name": "Saber — 情盼君归 (R18)",
+    "character": "Saber",
+    "skin": "情盼君归 (R18)",
+    "kind": "r18",
+    "source": "xingjie"
+  },
+  "r18_interaction_4050201_action": {
+    "name": "姬岛朱乃 — 深渊束缚 (R18)",
+    "character": "姬岛朱乃",
+    "skin": "深渊束缚 (R18)",
+    "kind": "r18",
+    "source": "xingjie"
+  },
+  "r18_interaction_4050701_action": {
+    "name": "妮露 — 圣女失守 (R18)",
+    "character": "妮露",
+    "skin": "圣女失守 (R18)",
+    "kind": "r18",
+    "source": "xingjie"
+  },
+  "r18_interaction_4050901_action": {
+    "name": "珂芙雅 — 圣权沦陷 (R18)",
+    "character": "珂芙雅",
+    "skin": "圣权沦陷 (R18)",
+    "kind": "r18",
+    "source": "xingjie"
+  },
+  "r18_interaction_5050301_action": {
+    "name": "夜玥 — 豹娘秘训 (R18)",
+    "character": "夜玥",
+    "skin": "豹娘秘训 (R18)",
+    "kind": "r18",
+    "source": "xingjie"
+  },
+  "r18_interaction_5050501_action": {
+    "name": "赫蕾莎 — 夜宴迷情 (R18)",
+    "character": "赫蕾莎",
+    "skin": "夜宴迷情 (R18)",
+    "kind": "r18",
+    "source": "xingjie"
+  },
+  "r18_plotSpineNew_A100001_action": {
+    "name": "薇娜 — 开篇 (Plot CG)",
+    "character": "薇娜",
+    "skin": "开篇",
+    "kind": "plot_cg",
+    "source": "xingjie"
+  },
+  "r18_plotSpineNew_A110001_action": {
+    "name": "薇娜 — 步入深渊7 (Plot CG)",
+    "character": "薇娜",
+    "skin": "步入深渊7",
+    "kind": "plot_cg",
+    "source": "xingjie"
+  },
+  "r18_plotSpineNew_A120001_action": {
+    "name": "奥菲利亚 — 到来4 (Plot CG)",
+    "character": "奥菲利亚",
+    "skin": "到来4",
+    "kind": "plot_cg",
+    "source": "xingjie"
+  },
+  "r18_plotSpineNew_A130001_action": {
+    "name": "妮露 — 掉头4 (Plot CG)",
+    "character": "妮露",
+    "skin": "掉头4",
+    "kind": "plot_cg",
+    "source": "xingjie"
+  },
+  "r18_plotSpineNew_A140001_action": {
+    "name": "拉比 — 彷徨7 (Plot CG)",
+    "character": "拉比",
+    "skin": "彷徨7",
+    "kind": "plot_cg",
+    "source": "xingjie"
+  },
+  "r18_plotSpineNew_A150001_action": {
+    "name": "夜玥 — 离开6 (Plot CG)",
+    "character": "夜玥",
+    "skin": "离开6",
+    "kind": "plot_cg",
+    "source": "xingjie"
+  },
+  "r18_plotSpineNew_A160001_action": {
+    "name": "卡莉斯 — 飞向自由7 (Plot CG)",
+    "character": "卡莉斯",
+    "skin": "飞向自由7",
+    "kind": "plot_cg",
+    "source": "xingjie"
+  },
+  "r18_plotSpineNew_A170001_action": {
+    "name": "蕾 — 冲破乌云8 (Plot CG)",
+    "character": "蕾",
+    "skin": "冲破乌云8",
+    "kind": "plot_cg",
+    "source": "xingjie"
+  },
+  "r18_plotSpineNew_A180001_action": {
+    "name": "薰 — 越过群雁5 (Plot CG)",
+    "character": "薰",
+    "skin": "越过群雁5",
+    "kind": "plot_cg",
+    "source": "xingjie"
+  },
+  "r18_plotSpineNew_A190001_action": {
+    "name": "露娜 — 抵达云端5 (Plot CG)",
+    "character": "露娜",
+    "skin": "抵达云端5",
+    "kind": "plot_cg",
+    "source": "xingjie"
+  },
+  "r18_plotSpineNew_M10001_body": {
+    "name": "神系欲兽 (Body)",
+    "character": "神系欲兽",
+    "kind": "plot_npc",
+    "source": "xingjie"
+  },
+  "r18_plotSpineNew_M10001_show": {
+    "name": "神系欲兽",
+    "character": "神系欲兽",
+    "kind": "plot_npc",
+    "source": "xingjie"
+  },
+  "r18_plotSpineNew_M10002_body": {
+    "name": "火系欲兽 (Body)",
+    "character": "火系欲兽",
+    "kind": "plot_npc",
+    "source": "xingjie"
+  },
+  "r18_plotSpineNew_M10002_show": {
+    "name": "火系欲兽",
+    "character": "火系欲兽",
+    "kind": "plot_npc",
+    "source": "xingjie"
+  },
+  "r18_plotSpineNew_M10003_body": {
+    "name": "风系欲兽 (Body)",
+    "character": "风系欲兽",
+    "kind": "plot_npc",
+    "source": "xingjie"
+  },
+  "r18_plotSpineNew_M10003_show": {
+    "name": "风系欲兽",
+    "character": "风系欲兽",
+    "kind": "plot_npc",
+    "source": "xingjie"
+  },
+  "r18_plotSpineNew_M10004_body": {
+    "name": "水系欲兽 (Body)",
+    "character": "水系欲兽",
+    "kind": "plot_npc",
+    "source": "xingjie"
+  },
+  "r18_plotSpineNew_M10004_show": {
+    "name": "水系欲兽",
+    "character": "水系欲兽",
+    "kind": "plot_npc",
+    "source": "xingjie"
+  },
+  "r18_plotSpineNew_N10001_show": {
+    "name": "中年修女",
+    "character": "中年修女",
+    "kind": "plot_npc",
+    "source": "xingjie"
+  },
+  "r18_plotSpineNew_N10002_show": {
+    "name": "贵族胖男人",
+    "character": "贵族胖男人",
+    "kind": "plot_npc",
+    "source": "xingjie"
+  },
+  "r18_plotSpineNew_N10003_show": {
+    "name": "混混",
+    "character": "混混",
+    "kind": "plot_npc",
+    "source": "xingjie"
+  },
+  "r18_plotSpineNew_N10004_show": {
+    "name": "年轻修女",
+    "character": "年轻修女",
+    "kind": "plot_npc",
+    "source": "xingjie"
+  },
+  "r18_plotSpineNew_N10006_show": {
+    "name": "女性剪影",
+    "character": "女性剪影",
+    "kind": "plot_npc",
+    "source": "xingjie"
+  },
+  "r18_plotSpineNew_N10007_show": {
+    "name": "男性剪影",
+    "character": "男性剪影",
+    "kind": "plot_npc",
+    "source": "xingjie"
+  },
+  "r18_plotSpineNew_N10008_show": {
+    "name": "少女剪影",
+    "character": "少女剪影",
+    "kind": "plot_npc",
+    "source": "xingjie"
+  },
+  "r18_plotSpineNew_N10010_show": {
+    "name": "卫兵",
+    "character": "卫兵",
+    "kind": "plot_npc",
+    "source": "xingjie"
+  },
+  "r18_plotSpineNew_N10011_show": {
+    "name": "教会骑士",
+    "character": "教会骑士",
+    "kind": "plot_npc",
+    "source": "xingjie"
+  },
+  "r18_plotSpineNew_N10012_show": {
+    "name": "中年契约者",
+    "character": "中年契约者",
+    "kind": "plot_npc",
+    "source": "xingjie"
+  },
+  "r18_plotSpineNew_N10013_show": {
+    "name": "年轻契约者",
+    "character": "年轻契约者",
+    "kind": "plot_npc",
+    "source": "xingjie"
+  },
+  "r18_plotSpineNew_N10014_show": {
+    "name": "雇佣兵契约者",
+    "character": "雇佣兵契约者",
+    "kind": "plot_npc",
+    "source": "xingjie"
+  },
+  "r18_plotSpineNew_V001_action": {
+    "name": "薇娜 — 步入深渊7 (Plot CG)",
+    "character": "薇娜",
+    "skin": "步入深渊7",
+    "kind": "plot_cg",
+    "source": "xingjie"
+  },
+  "r18_plotSpineNew_V002_action": {
+    "name": "卡莉斯 — 飞向自由5 (Plot CG)",
+    "character": "卡莉斯",
+    "skin": "飞向自由5",
+    "kind": "plot_cg",
+    "source": "xingjie"
+  },
+  "roleSpine_H30005_body": {
+    "name": "奥菲利亚 (Body)",
+    "character": "奥菲利亚",
+    "skin": "Body",
+    "kind": "body",
+    "source": "xingjie"
+  },
+  "roleSpine_H30005_show": {
+    "name": "奥菲利亚",
+    "character": "奥菲利亚",
+    "kind": "hero",
+    "source": "xingjie"
+  },
+  "roleSpine_H30009_body": {
+    "name": "般若 (Body)",
+    "character": "般若",
+    "skin": "Body",
+    "kind": "body",
+    "source": "xingjie"
+  },
+  "roleSpine_H30009_show": {
+    "name": "般若",
+    "character": "般若",
+    "kind": "hero",
+    "source": "xingjie"
+  },
+  "roleSpine_H30010_body": {
+    "name": "露普斯蕾琪娜 (Body)",
+    "character": "露普斯蕾琪娜",
+    "skin": "Body",
+    "kind": "body",
+    "source": "xingjie"
+  },
+  "roleSpine_H30010_show": {
+    "name": "露普斯蕾琪娜",
+    "character": "露普斯蕾琪娜",
+    "kind": "hero",
+    "source": "xingjie"
+  },
+  "roleSpine_H30010_skill": {
+    "name": "露普斯蕾琪娜 (Skill)",
+    "character": "露普斯蕾琪娜",
+    "skin": "Skill",
+    "kind": "skill",
+    "source": "xingjie"
+  },
+  "roleSpine_H30011_body": {
+    "name": "卡莉斯 (Body)",
+    "character": "卡莉斯",
+    "skin": "Body",
+    "kind": "body",
+    "source": "xingjie"
+  },
+  "roleSpine_H30011_show": {
+    "name": "卡莉斯",
+    "character": "卡莉斯",
+    "kind": "hero",
+    "source": "xingjie"
+  },
+  "roleSpine_H30015_body": {
+    "name": "女神官 (Body)",
+    "character": "女神官",
+    "skin": "Body",
+    "kind": "body",
+    "source": "xingjie"
+  },
+  "roleSpine_H30015_show": {
+    "name": "女神官",
+    "character": "女神官",
+    "kind": "hero",
+    "source": "xingjie"
+  },
+  "roleSpine_H30015_skill": {
+    "name": "女神官 (Skill)",
+    "character": "女神官",
+    "skin": "Skill",
+    "kind": "skill",
+    "source": "xingjie"
+  },
+  "roleSpine_H30019_body": {
+    "name": "冽然 (Body)",
+    "character": "冽然",
+    "skin": "Body",
+    "kind": "body",
+    "source": "xingjie"
+  },
+  "roleSpine_H30019_show": {
+    "name": "冽然",
+    "character": "冽然",
+    "kind": "hero",
+    "source": "xingjie"
+  },
+  "roleSpine_H30019_skill": {
+    "name": "冽然 (Skill)",
+    "character": "冽然",
+    "skin": "Skill",
+    "kind": "skill",
+    "source": "xingjie"
+  },
+  "roleSpine_H30021_body": {
+    "name": "卡珊德拉 (Body)",
+    "character": "卡珊德拉",
+    "skin": "Body",
+    "kind": "body",
+    "source": "xingjie"
+  },
+  "roleSpine_H30021_show": {
+    "name": "卡珊德拉",
+    "character": "卡珊德拉",
+    "kind": "hero",
+    "source": "xingjie"
+  },
+  "roleSpine_H30025_body": {
+    "name": "风行射手 (Body)",
+    "character": "风行射手",
+    "skin": "Body",
+    "kind": "body",
+    "source": "xingjie"
+  },
+  "roleSpine_H30025_show": {
+    "name": "风行射手",
+    "character": "风行射手",
+    "kind": "hero",
+    "source": "xingjie"
+  },
+  "roleSpine_H30028_body": {
+    "name": "七代目 (Body)",
+    "character": "七代目",
+    "skin": "Body",
+    "kind": "body",
+    "source": "xingjie"
+  },
+  "roleSpine_H30028_show": {
+    "name": "七代目",
+    "character": "七代目",
+    "kind": "hero",
+    "source": "xingjie"
+  },
+  "roleSpine_H30029_body": {
+    "name": "薇娜 (Body)",
+    "character": "薇娜",
+    "skin": "Body",
+    "kind": "body",
+    "source": "xingjie"
+  },
+  "roleSpine_H30029_show": {
+    "name": "薇娜",
+    "character": "薇娜",
+    "kind": "hero",
+    "source": "xingjie"
+  },
+  "roleSpine_H30031_body": {
+    "name": "姬岛朱乃 (Body)",
+    "character": "姬岛朱乃",
+    "skin": "Body",
+    "kind": "body",
+    "source": "xingjie"
+  },
+  "roleSpine_H30031_show": {
+    "name": "姬岛朱乃",
+    "character": "姬岛朱乃",
+    "kind": "hero",
+    "source": "xingjie"
+  },
+  "roleSpine_H30031_skill": {
+    "name": "姬岛朱乃 (Skill)",
+    "character": "姬岛朱乃",
+    "skin": "Skill",
+    "kind": "skill",
+    "source": "xingjie"
+  },
+  "roleSpine_H30036_body": {
+    "name": "薰 (Body)",
+    "character": "薰",
+    "skin": "Body",
+    "kind": "body",
+    "source": "xingjie"
+  },
+  "roleSpine_H30036_show": {
+    "name": "薰",
+    "character": "薰",
+    "kind": "hero",
+    "source": "xingjie"
+  },
+  "roleSpine_H30042_body": {
+    "name": "蕾 (Body)",
+    "character": "蕾",
+    "skin": "Body",
+    "kind": "body",
+    "source": "xingjie"
+  },
+  "roleSpine_H30042_show": {
+    "name": "蕾",
+    "character": "蕾",
+    "kind": "hero",
+    "source": "xingjie"
+  },
+  "roleSpine_H30046_body": {
+    "name": "利维坦 (Body)",
+    "character": "利维坦",
+    "skin": "Body",
+    "kind": "body",
+    "source": "xingjie"
+  },
+  "roleSpine_H30046_show": {
+    "name": "利维坦",
+    "character": "利维坦",
+    "kind": "hero",
+    "source": "xingjie"
+  },
+  "roleSpine_H30046_skill": {
+    "name": "利维坦 (Skill)",
+    "character": "利维坦",
+    "skin": "Skill",
+    "kind": "skill",
+    "source": "xingjie"
+  },
+  "roleSpine_H30047_body": {
+    "name": "玛丽 (Body)",
+    "character": "玛丽",
+    "skin": "Body",
+    "kind": "body",
+    "source": "xingjie"
+  },
+  "roleSpine_H30047_show": {
+    "name": "玛丽",
+    "character": "玛丽",
+    "kind": "hero",
+    "source": "xingjie"
+  },
+  "roleSpine_H30048_body": {
+    "name": "春 (Body)",
+    "character": "春",
+    "skin": "Body",
+    "kind": "body",
+    "source": "xingjie"
+  },
+  "roleSpine_H30048_show": {
+    "name": "春",
+    "character": "春",
+    "kind": "hero",
+    "source": "xingjie"
+  },
+  "roleSpine_H30049_body": {
+    "name": "珂芙雅 (Body)",
+    "character": "珂芙雅",
+    "skin": "Body",
+    "kind": "body",
+    "source": "xingjie"
+  },
+  "roleSpine_H30049_show": {
+    "name": "珂芙雅",
+    "character": "珂芙雅",
+    "kind": "hero",
+    "source": "xingjie"
+  },
+  "roleSpine_H30049_skill": {
+    "name": "珂芙雅 (Skill)",
+    "character": "珂芙雅",
+    "skin": "Skill",
+    "kind": "skill",
+    "source": "xingjie"
+  },
+  "roleSpine_H30050_body": {
+    "name": "亚斯娜 (Body)",
+    "character": "亚斯娜",
+    "skin": "Body",
+    "kind": "body",
+    "source": "xingjie"
+  },
+  "roleSpine_H30050_show": {
+    "name": "亚斯娜",
+    "character": "亚斯娜",
+    "kind": "hero",
+    "source": "xingjie"
+  },
+  "roleSpine_H30051_body": {
+    "name": "赛欧娜 (Body)",
+    "character": "赛欧娜",
+    "skin": "Body",
+    "kind": "body",
+    "source": "xingjie"
+  },
+  "roleSpine_H30051_show": {
+    "name": "赛欧娜",
+    "character": "赛欧娜",
+    "kind": "hero",
+    "source": "xingjie"
+  },
+  "roleSpine_H30052_body": {
+    "name": "沙利叶 (Body)",
+    "character": "沙利叶",
+    "skin": "Body",
+    "kind": "body",
+    "source": "xingjie"
+  },
+  "roleSpine_H30052_show": {
+    "name": "沙利叶",
+    "character": "沙利叶",
+    "kind": "hero",
+    "source": "xingjie"
+  },
+  "roleSpine_H30053_body": {
+    "name": "阿尔萨斯 (Body)",
+    "character": "阿尔萨斯",
+    "skin": "Body",
+    "kind": "body",
+    "source": "xingjie"
+  },
+  "roleSpine_H30053_show": {
+    "name": "阿尔萨斯",
+    "character": "阿尔萨斯",
+    "kind": "hero",
+    "source": "xingjie"
+  },
+  "roleSpine_H30054_body": {
+    "name": "诺埃莉 (Body)",
+    "character": "诺埃莉",
+    "skin": "Body",
+    "kind": "body",
+    "source": "xingjie"
+  },
+  "roleSpine_H30054_show": {
+    "name": "诺埃莉",
+    "character": "诺埃莉",
+    "kind": "hero",
+    "source": "xingjie"
+  },
+  "roleSpine_H30054_skill": {
+    "name": "诺埃莉 (Skill)",
+    "character": "诺埃莉",
+    "skin": "Skill",
+    "kind": "skill",
+    "source": "xingjie"
+  },
+  "roleSpine_H30056_body": {
+    "name": "罗曼康提 (Body)",
+    "character": "罗曼康提",
+    "skin": "Body",
+    "kind": "body",
+    "source": "xingjie"
+  },
+  "roleSpine_H30056_show": {
+    "name": "罗曼康提",
+    "character": "罗曼康提",
+    "kind": "hero",
+    "source": "xingjie"
+  },
+  "roleSpine_H30056_skill": {
+    "name": "罗曼康提 (Skill)",
+    "character": "罗曼康提",
+    "skin": "Skill",
+    "kind": "skill",
+    "source": "xingjie"
+  },
+  "roleSpine_H30057_body": {
+    "name": "薇洛莎 (Body)",
+    "character": "薇洛莎",
+    "skin": "Body",
+    "kind": "body",
+    "source": "xingjie"
+  },
+  "roleSpine_H30057_show": {
+    "name": "薇洛莎",
+    "character": "薇洛莎",
+    "kind": "hero",
+    "source": "xingjie"
+  },
+  "roleSpine_H30057_skill": {
+    "name": "薇洛莎 (Skill)",
+    "character": "薇洛莎",
+    "skin": "Skill",
+    "kind": "skill",
+    "source": "xingjie"
+  },
+  "roleSpine_H30058_body": {
+    "name": "娜美 (Body)",
+    "character": "娜美",
+    "skin": "Body",
+    "kind": "body",
+    "source": "xingjie"
+  },
+  "roleSpine_H30058_show": {
+    "name": "娜美",
+    "character": "娜美",
+    "kind": "hero",
+    "source": "xingjie"
+  },
+  "roleSpine_H30058_skill": {
+    "name": "娜美 (Skill)",
+    "character": "娜美",
+    "skin": "Skill",
+    "kind": "skill",
+    "source": "xingjie"
+  },
+  "roleSpine_H30059_body": {
+    "name": "塞弥拉 (Body)",
+    "character": "塞弥拉",
+    "skin": "Body",
+    "kind": "body",
+    "source": "xingjie"
+  },
+  "roleSpine_H30059_show": {
+    "name": "塞弥拉",
+    "character": "塞弥拉",
+    "kind": "hero",
+    "source": "xingjie"
+  },
+  "roleSpine_H30060_body": {
+    "name": "夏提雅 (Body)",
+    "character": "夏提雅",
+    "skin": "Body",
+    "kind": "body",
+    "source": "xingjie"
+  },
+  "roleSpine_H30060_show": {
+    "name": "夏提雅",
+    "character": "夏提雅",
+    "kind": "hero",
+    "source": "xingjie"
+  },
+  "roleSpine_H30061_body": {
+    "name": "莉雅丝 (Body)",
+    "character": "莉雅丝",
+    "skin": "Body",
+    "kind": "body",
+    "source": "xingjie"
+  },
+  "roleSpine_H30061_show": {
+    "name": "莉雅丝",
+    "character": "莉雅丝",
+    "kind": "hero",
+    "source": "xingjie"
+  },
+  "roleSpine_H30061_skill": {
+    "name": "莉雅丝 (Skill)",
+    "character": "莉雅丝",
+    "skin": "Skill",
+    "kind": "skill",
+    "source": "xingjie"
+  },
+  "roleSpine_H30062_body": {
+    "name": "明日香 (Body)",
+    "character": "明日香",
+    "skin": "Body",
+    "kind": "body",
+    "source": "xingjie"
+  },
+  "roleSpine_H30062_show": {
+    "name": "明日香",
+    "character": "明日香",
+    "kind": "hero",
+    "source": "xingjie"
+  },
+  "roleSpine_H30062_skill": {
+    "name": "明日香 (Skill)",
+    "character": "明日香",
+    "skin": "Skill",
+    "kind": "skill",
+    "source": "xingjie"
+  },
+  "roleSpine_H30063_body": {
+    "name": "蕾姆 (Body)",
+    "character": "蕾姆",
+    "skin": "Body",
+    "kind": "body",
+    "source": "xingjie"
+  },
+  "roleSpine_H30063_show": {
+    "name": "蕾姆",
+    "character": "蕾姆",
+    "kind": "hero",
+    "source": "xingjie"
+  },
+  "roleSpine_H30064_body": {
+    "name": "露娜 (Body)",
+    "character": "露娜",
+    "skin": "Body",
+    "kind": "body",
+    "source": "xingjie"
+  },
+  "roleSpine_H30064_show": {
+    "name": "露娜",
+    "character": "露娜",
+    "kind": "hero",
+    "source": "xingjie"
+  },
+  "roleSpine_H30064_skill": {
+    "name": "露娜 (Skill)",
+    "character": "露娜",
+    "skin": "Skill",
+    "kind": "skill",
+    "source": "xingjie"
+  },
+  "roleSpine_H30065_body": {
+    "name": "凌波丽 (Body)",
+    "character": "凌波丽",
+    "skin": "Body",
+    "kind": "body",
+    "source": "xingjie"
+  },
+  "roleSpine_H30065_show": {
+    "name": "凌波丽",
+    "character": "凌波丽",
+    "kind": "hero",
+    "source": "xingjie"
+  },
+  "roleSpine_H30065_skill": {
+    "name": "凌波丽 (Skill)",
+    "character": "凌波丽",
+    "skin": "Skill",
+    "kind": "skill",
+    "source": "xingjie"
+  },
+  "roleSpine_H30066_body": {
+    "name": "赤链焰姬 (Body)",
+    "character": "赤链焰姬",
+    "skin": "Body",
+    "kind": "body",
+    "source": "xingjie"
+  },
+  "roleSpine_H30066_show": {
+    "name": "赤链焰姬",
+    "character": "赤链焰姬",
+    "kind": "hero",
+    "source": "xingjie"
+  },
+  "roleSpine_H30069_body": {
+    "name": "拉比 (Body)",
+    "character": "拉比",
+    "skin": "Body",
+    "kind": "body",
+    "source": "xingjie"
+  },
+  "roleSpine_H30069_show": {
+    "name": "拉比",
+    "character": "拉比",
+    "kind": "hero",
+    "source": "xingjie"
+  },
+  "roleSpine_H30071_body": {
+    "name": "月清瑶 (Body)",
+    "character": "月清瑶",
+    "skin": "Body",
+    "kind": "body",
+    "source": "xingjie"
+  },
+  "roleSpine_H30071_show": {
+    "name": "月清瑶",
+    "character": "月清瑶",
+    "kind": "hero",
+    "source": "xingjie"
+  },
+  "roleSpine_H30071_skill": {
+    "name": "月清瑶 (Skill)",
+    "character": "月清瑶",
+    "skin": "Skill",
+    "kind": "skill",
+    "source": "xingjie"
+  },
+  "roleSpine_H30072_body": {
+    "name": "彩蛾 (Body)",
+    "character": "彩蛾",
+    "skin": "Body",
+    "kind": "body",
+    "source": "xingjie"
+  },
+  "roleSpine_H30072_show": {
+    "name": "彩蛾",
+    "character": "彩蛾",
+    "kind": "hero",
+    "source": "xingjie"
+  },
+  "roleSpine_H30072_skill": {
+    "name": "彩蛾 (Skill)",
+    "character": "彩蛾",
+    "skin": "Skill",
+    "kind": "skill",
+    "source": "xingjie"
+  },
+  "roleSpine_H30073_body": {
+    "name": "狼牙 (Body)",
+    "character": "狼牙",
+    "skin": "Body",
+    "kind": "body",
+    "source": "xingjie"
+  },
+  "roleSpine_H30073_show": {
+    "name": "狼牙",
+    "character": "狼牙",
+    "kind": "hero",
+    "source": "xingjie"
+  },
+  "roleSpine_H30074_body": {
+    "name": "艾琳娜 (Body)",
+    "character": "艾琳娜",
+    "skin": "Body",
+    "kind": "body",
+    "source": "xingjie"
+  },
+  "roleSpine_H30074_show": {
+    "name": "艾琳娜",
+    "character": "艾琳娜",
+    "kind": "hero",
+    "source": "xingjie"
+  },
+  "roleSpine_H30074_skill": {
+    "name": "艾琳娜 (Skill)",
+    "character": "艾琳娜",
+    "skin": "Skill",
+    "kind": "skill",
+    "source": "xingjie"
+  },
+  "roleSpine_H30075_body": {
+    "name": "莉瑟娅 (Body)",
+    "character": "莉瑟娅",
+    "skin": "Body",
+    "kind": "body",
+    "source": "xingjie"
+  },
+  "roleSpine_H30075_show": {
+    "name": "莉瑟娅",
+    "character": "莉瑟娅",
+    "kind": "hero",
+    "source": "xingjie"
+  },
+  "roleSpine_H30076_body": {
+    "name": "曜铃儿 (Body)",
+    "character": "曜铃儿",
+    "skin": "Body",
+    "kind": "body",
+    "source": "xingjie"
+  },
+  "roleSpine_H30076_show": {
+    "name": "曜铃儿",
+    "character": "曜铃儿",
+    "kind": "hero",
+    "source": "xingjie"
+  },
+  "roleSpine_H30076_skill": {
+    "name": "曜铃儿 (Skill)",
+    "character": "曜铃儿",
+    "skin": "Skill",
+    "kind": "skill",
+    "source": "xingjie"
+  },
+  "roleSpine_H30077_body": {
+    "name": "御坂美琴 (Body)",
+    "character": "御坂美琴",
+    "skin": "Body",
+    "kind": "body",
+    "source": "xingjie"
+  },
+  "roleSpine_H30077_show": {
+    "name": "御坂美琴",
+    "character": "御坂美琴",
+    "kind": "hero",
+    "source": "xingjie"
+  },
+  "roleSpine_H30077_skill": {
+    "name": "御坂美琴 (Skill)",
+    "character": "御坂美琴",
+    "skin": "Skill",
+    "kind": "skill",
+    "source": "xingjie"
+  },
+  "roleSpine_H30078_body": {
+    "name": "洛蔓娜 (Body)",
+    "character": "洛蔓娜",
+    "skin": "Body",
+    "kind": "body",
+    "source": "xingjie"
+  },
+  "roleSpine_H30078_show": {
+    "name": "洛蔓娜",
+    "character": "洛蔓娜",
+    "kind": "hero",
+    "source": "xingjie"
+  },
+  "roleSpine_H30078_skill": {
+    "name": "洛蔓娜 (Skill)",
+    "character": "洛蔓娜",
+    "skin": "Skill",
+    "kind": "skill",
+    "source": "xingjie"
+  },
+  "roleSpine_H30079_body": {
+    "name": "瑟汐 (Body)",
+    "character": "瑟汐",
+    "skin": "Body",
+    "kind": "body",
+    "source": "xingjie"
+  },
+  "roleSpine_H30079_show": {
+    "name": "瑟汐",
+    "character": "瑟汐",
+    "kind": "hero",
+    "source": "xingjie"
+  },
+  "roleSpine_H30079_skill": {
+    "name": "瑟汐 (Skill)",
+    "character": "瑟汐",
+    "skin": "Skill",
+    "kind": "skill",
+    "source": "xingjie"
+  },
+  "roleSpine_H30080_body": {
+    "name": "艾莉西亚 (Body)",
+    "character": "艾莉西亚",
+    "skin": "Body",
+    "kind": "body",
+    "source": "xingjie"
+  },
+  "roleSpine_H30080_show": {
+    "name": "艾莉西亚",
+    "character": "艾莉西亚",
+    "kind": "hero",
+    "source": "xingjie"
+  },
+  "roleSpine_H30080_skill": {
+    "name": "艾莉西亚 (Skill)",
+    "character": "艾莉西亚",
+    "skin": "Skill",
+    "kind": "skill",
+    "source": "xingjie"
+  },
+  "roleSpine_H30081_body": {
+    "name": "青妩 (Body)",
+    "character": "青妩",
+    "skin": "Body",
+    "kind": "body",
+    "source": "xingjie"
+  },
+  "roleSpine_H30081_show": {
+    "name": "青妩",
+    "character": "青妩",
+    "kind": "hero",
+    "source": "xingjie"
+  },
+  "roleSpine_H30081_skill": {
+    "name": "青妩 (Skill)",
+    "character": "青妩",
+    "skin": "Skill",
+    "kind": "skill",
+    "source": "xingjie"
+  },
+  "roleSpine_H30082_body": {
+    "name": "黛儿 (Body)",
+    "character": "黛儿",
+    "skin": "Body",
+    "kind": "body",
+    "source": "xingjie"
+  },
+  "roleSpine_H30082_show": {
+    "name": "黛儿",
+    "character": "黛儿",
+    "kind": "hero",
+    "source": "xingjie"
+  },
+  "roleSpine_H30083_body": {
+    "name": "莫阿娜 (Body)",
+    "character": "莫阿娜",
+    "skin": "Body",
+    "kind": "body",
+    "source": "xingjie"
+  },
+  "roleSpine_H30083_show": {
+    "name": "莫阿娜",
+    "character": "莫阿娜",
+    "kind": "hero",
+    "source": "xingjie"
+  },
+  "roleSpine_H30083_skill": {
+    "name": "莫阿娜 (Skill)",
+    "character": "莫阿娜",
+    "skin": "Skill",
+    "kind": "skill",
+    "source": "xingjie"
+  },
+  "roleSpine_H30085_body": {
+    "name": "戈尔工 (Body)",
+    "character": "戈尔工",
+    "skin": "Body",
+    "kind": "body",
+    "source": "xingjie"
+  },
+  "roleSpine_H30085_show": {
+    "name": "戈尔工",
+    "character": "戈尔工",
+    "kind": "hero",
+    "source": "xingjie"
+  },
+  "roleSpine_H30089_body": {
+    "name": "伊芙 (Body)",
+    "character": "伊芙",
+    "skin": "Body",
+    "kind": "body",
+    "source": "xingjie"
+  },
+  "roleSpine_H30089_show": {
+    "name": "伊芙",
+    "character": "伊芙",
+    "kind": "hero",
+    "source": "xingjie"
+  },
+  "roleSpine_H30090_body": {
+    "name": "妮露 (Body)",
+    "character": "妮露",
+    "skin": "Body",
+    "kind": "body",
+    "source": "xingjie"
+  },
+  "roleSpine_H30090_show": {
+    "name": "妮露",
+    "character": "妮露",
+    "kind": "hero",
+    "source": "xingjie"
+  },
+  "roleSpine_H30090_skill": {
+    "name": "妮露 (Skill)",
+    "character": "妮露",
+    "skin": "Skill",
+    "kind": "skill",
+    "source": "xingjie"
+  },
+  "roleSpine_H30091_body": {
+    "name": "熠昭 (Body)",
+    "character": "熠昭",
+    "skin": "Body",
+    "kind": "body",
+    "source": "xingjie"
+  },
+  "roleSpine_H30091_show": {
+    "name": "熠昭",
+    "character": "熠昭",
+    "kind": "hero",
+    "source": "xingjie"
+  },
+  "roleSpine_H30091_skill": {
+    "name": "熠昭 (Skill)",
+    "character": "熠昭",
+    "skin": "Skill",
+    "kind": "skill",
+    "source": "xingjie"
+  },
+  "roleSpine_H30092_body": {
+    "name": "楪祈 (Body)",
+    "character": "楪祈",
+    "skin": "Body",
+    "kind": "body",
+    "source": "xingjie"
+  },
+  "roleSpine_H30092_show": {
+    "name": "楪祈",
+    "character": "楪祈",
+    "kind": "hero",
+    "source": "xingjie"
+  },
+  "roleSpine_H30092_skill": {
+    "name": "楪祈 (Skill)",
+    "character": "楪祈",
+    "skin": "Skill",
+    "kind": "skill",
+    "source": "xingjie"
+  },
+  "roleSpine_H30093_body": {
+    "name": "玛奇玛 (Body)",
+    "character": "玛奇玛",
+    "skin": "Body",
+    "kind": "body",
+    "source": "xingjie"
+  },
+  "roleSpine_H30093_show": {
+    "name": "玛奇玛",
+    "character": "玛奇玛",
+    "kind": "hero",
+    "source": "xingjie"
+  },
+  "roleSpine_H30093_skill": {
+    "name": "玛奇玛 (Skill)",
+    "character": "玛奇玛",
+    "skin": "Skill",
+    "kind": "skill",
+    "source": "xingjie"
+  },
+  "roleSpine_H30094_body": {
+    "name": "C.C. (Body)",
+    "character": "C.C.",
+    "skin": "Body",
+    "kind": "body",
+    "source": "xingjie"
+  },
+  "roleSpine_H30094_show": {
+    "name": "C.C.",
+    "character": "C.C.",
+    "kind": "hero",
+    "source": "xingjie"
+  },
+  "roleSpine_H30094_skill": {
+    "name": "C.C. (Skill)",
+    "character": "C.C.",
+    "skin": "Skill",
+    "kind": "skill",
+    "source": "xingjie"
+  },
+  "roleSpine_H30095_body": {
+    "name": "Saber (Body)",
+    "character": "Saber",
+    "skin": "Body",
+    "kind": "body",
+    "source": "xingjie"
+  },
+  "roleSpine_H30095_show": {
+    "name": "Saber",
+    "character": "Saber",
+    "kind": "hero",
+    "source": "xingjie"
+  },
+  "roleSpine_H30095_skill": {
+    "name": "Saber (Skill)",
+    "character": "Saber",
+    "skin": "Skill",
+    "kind": "skill",
+    "source": "xingjie"
+  },
+  "roleSpine_H30096_body": {
+    "name": "爱丽丝 (Body)",
+    "character": "爱丽丝",
+    "skin": "Body",
+    "kind": "body",
+    "source": "xingjie"
+  },
+  "roleSpine_H30096_show": {
+    "name": "爱丽丝",
+    "character": "爱丽丝",
+    "kind": "hero",
+    "source": "xingjie"
+  },
+  "roleSpine_H30096_skill": {
+    "name": "爱丽丝 (Skill)",
+    "character": "爱丽丝",
+    "skin": "Skill",
+    "kind": "skill",
+    "source": "xingjie"
+  },
+  "roleSpine_H30097_body": {
+    "name": "霜茗 (Body)",
+    "character": "霜茗",
+    "skin": "Body",
+    "kind": "body",
+    "source": "xingjie"
+  },
+  "roleSpine_H30097_show": {
+    "name": "霜茗",
+    "character": "霜茗",
+    "kind": "hero",
+    "source": "xingjie"
+  },
+  "roleSpine_H30097_skill": {
+    "name": "霜茗 (Skill)",
+    "character": "霜茗",
+    "skin": "Skill",
+    "kind": "skill",
+    "source": "xingjie"
+  },
+  "roleSpine_H30098_body": {
+    "name": "米娅尔 (Body)",
+    "character": "米娅尔",
+    "skin": "Body",
+    "kind": "body",
+    "source": "xingjie"
+  },
+  "roleSpine_H30098_show": {
+    "name": "米娅尔",
+    "character": "米娅尔",
+    "kind": "hero",
+    "source": "xingjie"
+  },
+  "roleSpine_H30098_skill": {
+    "name": "米娅尔 (Skill)",
+    "character": "米娅尔",
+    "skin": "Skill",
+    "kind": "skill",
+    "source": "xingjie"
+  },
+  "roleSpine_H30100_body": {
+    "name": "夜玥 (Body)",
+    "character": "夜玥",
+    "skin": "Body",
+    "kind": "body",
+    "source": "xingjie"
+  },
+  "roleSpine_H30100_show": {
+    "name": "夜玥",
+    "character": "夜玥",
+    "kind": "hero",
+    "source": "xingjie"
+  },
+  "roleSpine_H30100_skill": {
+    "name": "夜玥 (Skill)",
+    "character": "夜玥",
+    "skin": "Skill",
+    "kind": "skill",
+    "source": "xingjie"
+  },
+  "roleSpine_H31054_body": {
+    "name": "莱维娅斯 (Body)",
+    "character": "莱维娅斯",
+    "skin": "Body",
+    "kind": "body",
+    "source": "xingjie"
+  },
+  "roleSpine_H31054_show": {
+    "name": "莱维娅斯",
+    "character": "莱维娅斯",
+    "kind": "hero",
+    "source": "xingjie"
+  },
+  "roleSpine_H31054_skill": {
+    "name": "莱维娅斯 (Skill)",
+    "character": "莱维娅斯",
+    "skin": "Skill",
+    "kind": "skill",
+    "source": "xingjie"
+  },
+  "roleSpine_H31091_body": {
+    "name": "赫蕾莎 (Body)",
+    "character": "赫蕾莎",
+    "skin": "Body",
+    "kind": "body",
+    "source": "xingjie"
+  },
+  "roleSpine_H31091_show": {
+    "name": "赫蕾莎",
+    "character": "赫蕾莎",
+    "kind": "hero",
+    "source": "xingjie"
+  },
+  "roleSpine_H31091_skill": {
+    "name": "赫蕾莎 (Skill)",
+    "character": "赫蕾莎",
+    "skin": "Skill",
+    "kind": "skill",
+    "source": "xingjie"
+  },
+  "roleSpine_skin2_H30031_body": {
+    "name": "姬岛朱乃 — 绯欲初恋 (Body)",
+    "character": "姬岛朱乃",
+    "skin": "绯欲初恋",
+    "kind": "skin",
+    "source": "xingjie"
+  },
+  "roleSpine_skin2_H30031_show": {
+    "name": "姬岛朱乃 — 绯欲初恋 (Show)",
+    "character": "姬岛朱乃",
+    "skin": "绯欲初恋",
+    "kind": "skin",
+    "source": "xingjie"
+  },
+  "roleSpine_skin2_H30031_skill": {
+    "name": "姬岛朱乃 — 绯欲初恋 (Skill)",
+    "character": "姬岛朱乃",
+    "skin": "绯欲初恋",
+    "kind": "skin",
+    "source": "xingjie"
+  },
+  "roleSpine_skin2_H30054_body": {
+    "name": "诺埃莉 — 圣夜妖姬 (Body)",
+    "character": "诺埃莉",
+    "skin": "圣夜妖姬",
+    "kind": "skin",
+    "source": "xingjie"
+  },
+  "roleSpine_skin2_H30054_show": {
+    "name": "诺埃莉 — 圣夜妖姬 (Show)",
+    "character": "诺埃莉",
+    "skin": "圣夜妖姬",
+    "kind": "skin",
+    "source": "xingjie"
+  },
+  "roleSpine_skin2_H30054_skill": {
+    "name": "诺埃莉 — 圣夜妖姬 (Skill)",
+    "character": "诺埃莉",
+    "skin": "圣夜妖姬",
+    "kind": "skin",
+    "source": "xingjie"
+  },
+  "roleSpine_skin2_H30065_body": {
+    "name": "凌波丽 — 月潮魅姬 (Body)",
+    "character": "凌波丽",
+    "skin": "月潮魅姬",
+    "kind": "skin",
+    "source": "xingjie"
+  },
+  "roleSpine_skin2_H30065_show": {
+    "name": "凌波丽 — 月潮魅姬 (Show)",
+    "character": "凌波丽",
+    "skin": "月潮魅姬",
+    "kind": "skin",
+    "source": "xingjie"
+  },
+  "roleSpine_skin2_H30065_skill": {
+    "name": "凌波丽 — 月潮魅姬 (Skill)",
+    "character": "凌波丽",
+    "skin": "月潮魅姬",
+    "kind": "skin",
+    "source": "xingjie"
+  },
+  "roleSpine_skin2_H30072_body": {
+    "name": "彩蛾 — 幻梦药姬 (Body)",
+    "character": "彩蛾",
+    "skin": "幻梦药姬",
+    "kind": "skin",
+    "source": "xingjie"
+  },
+  "roleSpine_skin2_H30072_show": {
+    "name": "彩蛾 — 幻梦药姬 (Show)",
+    "character": "彩蛾",
+    "skin": "幻梦药姬",
+    "kind": "skin",
+    "source": "xingjie"
+  },
+  "roleSpine_skin2_H30072_skill": {
+    "name": "彩蛾 — 幻梦药姬 (Skill)",
+    "character": "彩蛾",
+    "skin": "幻梦药姬",
+    "kind": "skin",
+    "source": "xingjie"
+  },
+  "roleSpine_skin2_H30074_body": {
+    "name": "艾琳娜 — 罪欲玫瑰 (Body)",
+    "character": "艾琳娜",
+    "skin": "罪欲玫瑰",
+    "kind": "skin",
+    "source": "xingjie"
+  },
+  "roleSpine_skin2_H30074_show": {
+    "name": "艾琳娜 — 罪欲玫瑰 (Show)",
+    "character": "艾琳娜",
+    "skin": "罪欲玫瑰",
+    "kind": "skin",
+    "source": "xingjie"
+  },
+  "roleSpine_skin2_H30074_skill": {
+    "name": "艾琳娜 — 罪欲玫瑰 (Skill)",
+    "character": "艾琳娜",
+    "skin": "罪欲玫瑰",
+    "kind": "skin",
+    "source": "xingjie"
+  },
+  "roleSpine_skin2_H30080_body": {
+    "name": "艾莉西亚 — 冰雪绮梦 (Body)",
+    "character": "艾莉西亚",
+    "skin": "冰雪绮梦",
+    "kind": "skin",
+    "source": "xingjie"
+  },
+  "roleSpine_skin2_H30080_show": {
+    "name": "艾莉西亚 — 冰雪绮梦 (Show)",
+    "character": "艾莉西亚",
+    "skin": "冰雪绮梦",
+    "kind": "skin",
+    "source": "xingjie"
+  },
+  "roleSpine_skin2_H30080_skill": {
+    "name": "艾莉西亚 — 冰雪绮梦 (Skill)",
+    "character": "艾莉西亚",
+    "skin": "冰雪绮梦",
+    "kind": "skin",
+    "source": "xingjie"
+  },
+  "roleSpine_skin2_H30090_body": {
+    "name": "妮露 — 蜜羽诱心 (Body)",
+    "character": "妮露",
+    "skin": "蜜羽诱心",
+    "kind": "skin",
+    "source": "xingjie"
+  },
+  "roleSpine_skin2_H30090_show": {
+    "name": "妮露 — 蜜羽诱心 (Show)",
+    "character": "妮露",
+    "skin": "蜜羽诱心",
+    "kind": "skin",
+    "source": "xingjie"
+  },
+  "roleSpine_skin2_H30090_skill": {
+    "name": "妮露 — 蜜羽诱心 (Skill)",
+    "character": "妮露",
+    "skin": "蜜羽诱心",
+    "kind": "skin",
+    "source": "xingjie"
+  },
+  "roleSpine_skin2_H30094_body": {
+    "name": "C.C. — 圣诞颂歌 (Body)",
+    "character": "C.C.",
+    "skin": "圣诞颂歌",
+    "kind": "skin",
+    "source": "xingjie"
+  },
+  "roleSpine_skin2_H30094_show": {
+    "name": "C.C. — 圣诞颂歌 (Show)",
+    "character": "C.C.",
+    "skin": "圣诞颂歌",
+    "kind": "skin",
+    "source": "xingjie"
+  },
+  "roleSpine_skin2_H30094_skill": {
+    "name": "C.C. — 圣诞颂歌 (Skill)",
+    "character": "C.C.",
+    "skin": "圣诞颂歌",
+    "kind": "skin",
+    "source": "xingjie"
+  },
+  "roleSpine_skin2_H30095_body": {
+    "name": "Saber — 雪夜私语 (Body)",
+    "character": "Saber",
+    "skin": "雪夜私语",
+    "kind": "skin",
+    "source": "xingjie"
+  },
+  "roleSpine_skin2_H30095_show": {
+    "name": "Saber — 雪夜私语 (Show)",
+    "character": "Saber",
+    "skin": "雪夜私语",
+    "kind": "skin",
+    "source": "xingjie"
+  },
+  "roleSpine_skin2_H30095_skill": {
+    "name": "Saber — 雪夜私语 (Skill)",
+    "character": "Saber",
+    "skin": "雪夜私语",
+    "kind": "skin",
+    "source": "xingjie"
+  },
+  "roleSpine_skin2_H30097_body": {
+    "name": "霜茗 — 冰潮夏梦 (Body)",
+    "character": "霜茗",
+    "skin": "冰潮夏梦",
+    "kind": "skin",
+    "source": "xingjie"
+  },
+  "roleSpine_skin2_H30097_show": {
+    "name": "霜茗 — 冰潮夏梦 (Show)",
+    "character": "霜茗",
+    "skin": "冰潮夏梦",
+    "kind": "skin",
+    "source": "xingjie"
+  },
+  "roleSpine_skin2_H30097_skill": {
+    "name": "霜茗 — 冰潮夏梦 (Skill)",
+    "character": "霜茗",
+    "skin": "冰潮夏梦",
+    "kind": "skin",
+    "source": "xingjie"
+  },
+  "roleSpine_skin3_H30097_body": {
+    "name": "霜茗 — 绯欲魅约 (Body)",
+    "character": "霜茗",
+    "skin": "绯欲魅约",
+    "kind": "skin",
+    "source": "xingjie"
+  },
+  "roleSpine_skin3_H30097_show": {
+    "name": "霜茗 — 绯欲魅约 (Show)",
+    "character": "霜茗",
+    "skin": "绯欲魅约",
+    "kind": "skin",
+    "source": "xingjie"
+  },
+  "roleSpine_skin3_H30097_skill": {
+    "name": "霜茗 — 绯欲魅约 (Skill)",
+    "character": "霜茗",
+    "skin": "绯欲魅约",
+    "kind": "skin",
+    "source": "xingjie"
+  }
+}

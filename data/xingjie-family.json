@@ -1,0 +1,1205 @@
+{
+  "families": [
+    {
+      "root": "xingjie/roleSpine_H30029_show",
+      "members": [
+        {
+          "id": "xingjie/roleSpine_H30029_show",
+          "label": "Show"
+        },
+        {
+          "id": "xingjie/roleSpine_H30029_body",
+          "label": "Body"
+        }
+      ]
+    },
+    {
+      "root": "xingjie/roleSpine_H30009_show",
+      "members": [
+        {
+          "id": "xingjie/roleSpine_H30009_show",
+          "label": "Show"
+        },
+        {
+          "id": "xingjie/roleSpine_H30009_body",
+          "label": "Body"
+        }
+      ]
+    },
+    {
+      "root": "xingjie/roleSpine_H30005_show",
+      "members": [
+        {
+          "id": "xingjie/roleSpine_H30005_show",
+          "label": "Show"
+        },
+        {
+          "id": "xingjie/roleSpine_H30005_body",
+          "label": "Body"
+        }
+      ]
+    },
+    {
+      "root": "xingjie/roleSpine_H30015_show",
+      "members": [
+        {
+          "id": "xingjie/roleSpine_H30015_show",
+          "label": "Show"
+        },
+        {
+          "id": "xingjie/roleSpine_H30015_body",
+          "label": "Body"
+        },
+        {
+          "id": "xingjie/roleSpine_H30015_skill",
+          "label": "Skill"
+        }
+      ]
+    },
+    {
+      "root": "xingjie/roleSpine_H30072_show",
+      "members": [
+        {
+          "id": "xingjie/roleSpine_H30072_show",
+          "label": "Show"
+        },
+        {
+          "id": "xingjie/roleSpine_H30072_body",
+          "label": "Body"
+        },
+        {
+          "id": "xingjie/roleSpine_H30072_skill",
+          "label": "Skill"
+        },
+        {
+          "id": "xingjie/roleSpine_skin2_H30072_show",
+          "label": "幻梦药姬 (Show)"
+        },
+        {
+          "id": "xingjie/roleSpine_skin2_H30072_body",
+          "label": "幻梦药姬 (Body)"
+        },
+        {
+          "id": "xingjie/roleSpine_skin2_H30072_skill",
+          "label": "幻梦药姬 (Skill)"
+        },
+        {
+          "id": "xingjie/r18_interaction_1050201_action",
+          "label": "R18 · 暖阳惑影"
+        }
+      ]
+    },
+    {
+      "root": "xingjie/roleSpine_H30021_show",
+      "members": [
+        {
+          "id": "xingjie/roleSpine_H30021_show",
+          "label": "Show"
+        },
+        {
+          "id": "xingjie/roleSpine_H30021_body",
+          "label": "Body"
+        }
+      ]
+    },
+    {
+      "root": "xingjie/roleSpine_H30080_show",
+      "members": [
+        {
+          "id": "xingjie/roleSpine_H30080_show",
+          "label": "Show"
+        },
+        {
+          "id": "xingjie/roleSpine_H30080_body",
+          "label": "Body"
+        },
+        {
+          "id": "xingjie/roleSpine_H30080_skill",
+          "label": "Skill"
+        },
+        {
+          "id": "xingjie/roleSpine_skin2_H30080_show",
+          "label": "冰雪绮梦 (Show)"
+        },
+        {
+          "id": "xingjie/roleSpine_skin2_H30080_body",
+          "label": "冰雪绮梦 (Body)"
+        },
+        {
+          "id": "xingjie/roleSpine_skin2_H30080_skill",
+          "label": "冰雪绮梦 (Skill)"
+        }
+      ]
+    },
+    {
+      "root": "xingjie/roleSpine_H30065_show",
+      "members": [
+        {
+          "id": "xingjie/roleSpine_H30065_show",
+          "label": "Show"
+        },
+        {
+          "id": "xingjie/roleSpine_H30065_body",
+          "label": "Body"
+        },
+        {
+          "id": "xingjie/roleSpine_H30065_skill",
+          "label": "Skill"
+        },
+        {
+          "id": "xingjie/roleSpine_skin2_H30065_show",
+          "label": "月潮魅姬 (Show)"
+        },
+        {
+          "id": "xingjie/roleSpine_skin2_H30065_body",
+          "label": "月潮魅姬 (Body)"
+        },
+        {
+          "id": "xingjie/roleSpine_skin2_H30065_skill",
+          "label": "月潮魅姬 (Skill)"
+        },
+        {
+          "id": "xingjie/r18_interaction_1050501_action",
+          "label": "R18 · 密室幽情"
+        }
+      ]
+    },
+    {
+      "root": "xingjie/roleSpine_H30083_show",
+      "members": [
+        {
+          "id": "xingjie/roleSpine_H30083_show",
+          "label": "Show"
+        },
+        {
+          "id": "xingjie/roleSpine_H30083_body",
+          "label": "Body"
+        },
+        {
+          "id": "xingjie/roleSpine_H30083_skill",
+          "label": "Skill"
+        },
+        {
+          "id": "xingjie/r18_interaction_1050801_action",
+          "label": "R18 · 夏日心动"
+        }
+      ]
+    },
+    {
+      "root": "xingjie/roleSpine_H30053_show",
+      "members": [
+        {
+          "id": "xingjie/roleSpine_H30053_show",
+          "label": "Show"
+        },
+        {
+          "id": "xingjie/roleSpine_H30053_body",
+          "label": "Body"
+        },
+        {
+          "id": "xingjie/r18_interaction_1050901_action",
+          "label": "R18 · 血色王座"
+        }
+      ]
+    },
+    {
+      "root": "xingjie/roleSpine_H30097_show",
+      "members": [
+        {
+          "id": "xingjie/roleSpine_H30097_show",
+          "label": "Show"
+        },
+        {
+          "id": "xingjie/roleSpine_H30097_body",
+          "label": "Body"
+        },
+        {
+          "id": "xingjie/roleSpine_H30097_skill",
+          "label": "Skill"
+        },
+        {
+          "id": "xingjie/roleSpine_skin2_H30097_show",
+          "label": "冰潮夏梦 (Show)"
+        },
+        {
+          "id": "xingjie/roleSpine_skin2_H30097_body",
+          "label": "冰潮夏梦 (Body)"
+        },
+        {
+          "id": "xingjie/roleSpine_skin2_H30097_skill",
+          "label": "冰潮夏梦 (Skill)"
+        },
+        {
+          "id": "xingjie/roleSpine_skin3_H30097_show",
+          "label": "绯欲魅约 (Show)"
+        },
+        {
+          "id": "xingjie/roleSpine_skin3_H30097_body",
+          "label": "绯欲魅约 (Body)"
+        },
+        {
+          "id": "xingjie/roleSpine_skin3_H30097_skill",
+          "label": "绯欲魅约 (Skill)"
+        },
+        {
+          "id": "xingjie/r18_interaction_1051001_action",
+          "label": "R18 · 绯梦相邀"
+        }
+      ]
+    },
+    {
+      "root": "xingjie/roleSpine_H30079_show",
+      "members": [
+        {
+          "id": "xingjie/roleSpine_H30079_show",
+          "label": "Show"
+        },
+        {
+          "id": "xingjie/roleSpine_H30079_body",
+          "label": "Body"
+        },
+        {
+          "id": "xingjie/roleSpine_H30079_skill",
+          "label": "Skill"
+        }
+      ]
+    },
+    {
+      "root": "xingjie/roleSpine_H30054_show",
+      "members": [
+        {
+          "id": "xingjie/roleSpine_H30054_show",
+          "label": "Show"
+        },
+        {
+          "id": "xingjie/roleSpine_H30054_body",
+          "label": "Body"
+        },
+        {
+          "id": "xingjie/roleSpine_H30054_skill",
+          "label": "Skill"
+        },
+        {
+          "id": "xingjie/roleSpine_skin2_H30054_show",
+          "label": "圣夜妖姬 (Show)"
+        },
+        {
+          "id": "xingjie/roleSpine_skin2_H30054_body",
+          "label": "圣夜妖姬 (Body)"
+        },
+        {
+          "id": "xingjie/roleSpine_skin2_H30054_skill",
+          "label": "圣夜妖姬 (Skill)"
+        },
+        {
+          "id": "xingjie/r18_interaction_1050601_action",
+          "label": "R18 · 圣夜蜜欲"
+        }
+      ]
+    },
+    {
+      "root": "xingjie/roleSpine_H30066_show",
+      "members": [
+        {
+          "id": "xingjie/roleSpine_H30066_show",
+          "label": "Show"
+        },
+        {
+          "id": "xingjie/roleSpine_H30066_body",
+          "label": "Body"
+        }
+      ]
+    },
+    {
+      "root": "xingjie/roleSpine_H30028_show",
+      "members": [
+        {
+          "id": "xingjie/roleSpine_H30028_show",
+          "label": "Show"
+        },
+        {
+          "id": "xingjie/roleSpine_H30028_body",
+          "label": "Body"
+        }
+      ]
+    },
+    {
+      "root": "xingjie/roleSpine_H30069_show",
+      "members": [
+        {
+          "id": "xingjie/roleSpine_H30069_show",
+          "label": "Show"
+        },
+        {
+          "id": "xingjie/roleSpine_H30069_body",
+          "label": "Body"
+        },
+        {
+          "id": "xingjie/r18_interaction_2040201_action",
+          "label": "R18 · 绯樱轻语"
+        }
+      ]
+    },
+    {
+      "root": "xingjie/roleSpine_H30082_show",
+      "members": [
+        {
+          "id": "xingjie/roleSpine_H30082_show",
+          "label": "Show"
+        },
+        {
+          "id": "xingjie/roleSpine_H30082_body",
+          "label": "Body"
+        }
+      ]
+    },
+    {
+      "root": "xingjie/roleSpine_H30062_show",
+      "members": [
+        {
+          "id": "xingjie/roleSpine_H30062_show",
+          "label": "Show"
+        },
+        {
+          "id": "xingjie/roleSpine_H30062_body",
+          "label": "Body"
+        },
+        {
+          "id": "xingjie/roleSpine_H30062_skill",
+          "label": "Skill"
+        }
+      ]
+    },
+    {
+      "root": "xingjie/roleSpine_H30061_show",
+      "members": [
+        {
+          "id": "xingjie/roleSpine_H30061_show",
+          "label": "Show"
+        },
+        {
+          "id": "xingjie/roleSpine_H30061_body",
+          "label": "Body"
+        },
+        {
+          "id": "xingjie/roleSpine_H30061_skill",
+          "label": "Skill"
+        },
+        {
+          "id": "xingjie/r18_interaction_2050201_action",
+          "label": "R18 · 潮汐私域"
+        }
+      ]
+    },
+    {
+      "root": "xingjie/roleSpine_H30050_show",
+      "members": [
+        {
+          "id": "xingjie/roleSpine_H30050_show",
+          "label": "Show"
+        },
+        {
+          "id": "xingjie/roleSpine_H30050_body",
+          "label": "Body"
+        }
+      ]
+    },
+    {
+      "root": "xingjie/roleSpine_H30019_show",
+      "members": [
+        {
+          "id": "xingjie/roleSpine_H30019_show",
+          "label": "Show"
+        },
+        {
+          "id": "xingjie/roleSpine_H30019_body",
+          "label": "Body"
+        },
+        {
+          "id": "xingjie/roleSpine_H30019_skill",
+          "label": "Skill"
+        },
+        {
+          "id": "xingjie/r18_interaction_2050401_action",
+          "label": "R18 · 静室樱语"
+        }
+      ]
+    },
+    {
+      "root": "xingjie/roleSpine_H30060_show",
+      "members": [
+        {
+          "id": "xingjie/roleSpine_H30060_show",
+          "label": "Show"
+        },
+        {
+          "id": "xingjie/roleSpine_H30060_body",
+          "label": "Body"
+        },
+        {
+          "id": "xingjie/r18_interaction_2050601_action",
+          "label": "R18 · 魅夜引诱"
+        }
+      ]
+    },
+    {
+      "root": "xingjie/roleSpine_H30092_show",
+      "members": [
+        {
+          "id": "xingjie/roleSpine_H30092_show",
+          "label": "Show"
+        },
+        {
+          "id": "xingjie/roleSpine_H30092_body",
+          "label": "Body"
+        },
+        {
+          "id": "xingjie/roleSpine_H30092_skill",
+          "label": "Skill"
+        }
+      ]
+    },
+    {
+      "root": "xingjie/roleSpine_H30093_show",
+      "members": [
+        {
+          "id": "xingjie/roleSpine_H30093_show",
+          "label": "Show"
+        },
+        {
+          "id": "xingjie/roleSpine_H30093_body",
+          "label": "Body"
+        },
+        {
+          "id": "xingjie/roleSpine_H30093_skill",
+          "label": "Skill"
+        }
+      ]
+    },
+    {
+      "root": "xingjie/roleSpine_H30096_show",
+      "members": [
+        {
+          "id": "xingjie/roleSpine_H30096_show",
+          "label": "Show"
+        },
+        {
+          "id": "xingjie/roleSpine_H30096_body",
+          "label": "Body"
+        },
+        {
+          "id": "xingjie/roleSpine_H30096_skill",
+          "label": "Skill"
+        },
+        {
+          "id": "xingjie/r18_interaction_2050901_action",
+          "label": "R18 · 性色仙境"
+        }
+      ]
+    },
+    {
+      "root": "xingjie/roleSpine_H30078_show",
+      "members": [
+        {
+          "id": "xingjie/roleSpine_H30078_show",
+          "label": "Show"
+        },
+        {
+          "id": "xingjie/roleSpine_H30078_body",
+          "label": "Body"
+        },
+        {
+          "id": "xingjie/roleSpine_H30078_skill",
+          "label": "Skill"
+        }
+      ]
+    },
+    {
+      "root": "xingjie/roleSpine_H30091_show",
+      "members": [
+        {
+          "id": "xingjie/roleSpine_H30091_show",
+          "label": "Show"
+        },
+        {
+          "id": "xingjie/roleSpine_H30091_body",
+          "label": "Body"
+        },
+        {
+          "id": "xingjie/roleSpine_H30091_skill",
+          "label": "Skill"
+        }
+      ]
+    },
+    {
+      "root": "xingjie/roleSpine_H30025_show",
+      "members": [
+        {
+          "id": "xingjie/roleSpine_H30025_show",
+          "label": "Show"
+        },
+        {
+          "id": "xingjie/roleSpine_H30025_body",
+          "label": "Body"
+        }
+      ]
+    },
+    {
+      "root": "xingjie/roleSpine_H30047_show",
+      "members": [
+        {
+          "id": "xingjie/roleSpine_H30047_show",
+          "label": "Show"
+        },
+        {
+          "id": "xingjie/roleSpine_H30047_body",
+          "label": "Body"
+        }
+      ]
+    },
+    {
+      "root": "xingjie/roleSpine_H30042_show",
+      "members": [
+        {
+          "id": "xingjie/roleSpine_H30042_show",
+          "label": "Show"
+        },
+        {
+          "id": "xingjie/roleSpine_H30042_body",
+          "label": "Body"
+        }
+      ]
+    },
+    {
+      "root": "xingjie/roleSpine_H30036_show",
+      "members": [
+        {
+          "id": "xingjie/roleSpine_H30036_show",
+          "label": "Show"
+        },
+        {
+          "id": "xingjie/roleSpine_H30036_body",
+          "label": "Body"
+        }
+      ]
+    },
+    {
+      "root": "xingjie/roleSpine_H30064_show",
+      "members": [
+        {
+          "id": "xingjie/roleSpine_H30064_show",
+          "label": "Show"
+        },
+        {
+          "id": "xingjie/roleSpine_H30064_body",
+          "label": "Body"
+        },
+        {
+          "id": "xingjie/roleSpine_H30064_skill",
+          "label": "Skill"
+        },
+        {
+          "id": "xingjie/r18_interaction_3050101_action",
+          "label": "R18 · 圣殿监禁"
+        }
+      ]
+    },
+    {
+      "root": "xingjie/roleSpine_H30056_show",
+      "members": [
+        {
+          "id": "xingjie/roleSpine_H30056_show",
+          "label": "Show"
+        },
+        {
+          "id": "xingjie/roleSpine_H30056_body",
+          "label": "Body"
+        },
+        {
+          "id": "xingjie/roleSpine_H30056_skill",
+          "label": "Skill"
+        }
+      ]
+    },
+    {
+      "root": "xingjie/roleSpine_H30051_show",
+      "members": [
+        {
+          "id": "xingjie/roleSpine_H30051_show",
+          "label": "Show"
+        },
+        {
+          "id": "xingjie/roleSpine_H30051_body",
+          "label": "Body"
+        }
+      ]
+    },
+    {
+      "root": "xingjie/roleSpine_H30010_show",
+      "members": [
+        {
+          "id": "xingjie/roleSpine_H30010_show",
+          "label": "Show"
+        },
+        {
+          "id": "xingjie/roleSpine_H30010_body",
+          "label": "Body"
+        },
+        {
+          "id": "xingjie/roleSpine_H30010_skill",
+          "label": "Skill"
+        }
+      ]
+    },
+    {
+      "root": "xingjie/roleSpine_H30085_show",
+      "members": [
+        {
+          "id": "xingjie/roleSpine_H30085_show",
+          "label": "Show"
+        },
+        {
+          "id": "xingjie/roleSpine_H30085_body",
+          "label": "Body"
+        },
+        {
+          "id": "xingjie/r18_interaction_3050501_action",
+          "label": "R18 · 魅影栖榻"
+        }
+      ]
+    },
+    {
+      "root": "xingjie/roleSpine_H30058_show",
+      "members": [
+        {
+          "id": "xingjie/roleSpine_H30058_show",
+          "label": "Show"
+        },
+        {
+          "id": "xingjie/roleSpine_H30058_body",
+          "label": "Body"
+        },
+        {
+          "id": "xingjie/roleSpine_H30058_skill",
+          "label": "Skill"
+        },
+        {
+          "id": "xingjie/r18_interaction_3050601_action",
+          "label": "R18 · 海梦栖息"
+        }
+      ]
+    },
+    {
+      "root": "xingjie/roleSpine_H30094_show",
+      "members": [
+        {
+          "id": "xingjie/roleSpine_H30094_show",
+          "label": "Show"
+        },
+        {
+          "id": "xingjie/roleSpine_H30094_body",
+          "label": "Body"
+        },
+        {
+          "id": "xingjie/roleSpine_H30094_skill",
+          "label": "Skill"
+        },
+        {
+          "id": "xingjie/roleSpine_skin2_H30094_show",
+          "label": "圣诞颂歌 (Show)"
+        },
+        {
+          "id": "xingjie/roleSpine_skin2_H30094_body",
+          "label": "圣诞颂歌 (Body)"
+        },
+        {
+          "id": "xingjie/roleSpine_skin2_H30094_skill",
+          "label": "圣诞颂歌 (Skill)"
+        }
+      ]
+    },
+    {
+      "root": "xingjie/roleSpine_H30095_show",
+      "members": [
+        {
+          "id": "xingjie/roleSpine_H30095_show",
+          "label": "Show"
+        },
+        {
+          "id": "xingjie/roleSpine_H30095_body",
+          "label": "Body"
+        },
+        {
+          "id": "xingjie/roleSpine_H30095_skill",
+          "label": "Skill"
+        },
+        {
+          "id": "xingjie/roleSpine_skin2_H30095_show",
+          "label": "雪夜私语 (Show)"
+        },
+        {
+          "id": "xingjie/roleSpine_skin2_H30095_body",
+          "label": "雪夜私语 (Body)"
+        },
+        {
+          "id": "xingjie/roleSpine_skin2_H30095_skill",
+          "label": "雪夜私语 (Skill)"
+        },
+        {
+          "id": "xingjie/r18_interaction_3050801_action",
+          "label": "R18 · 情盼君归"
+        }
+      ]
+    },
+    {
+      "root": "xingjie/roleSpine_H30081_show",
+      "members": [
+        {
+          "id": "xingjie/roleSpine_H30081_show",
+          "label": "Show"
+        },
+        {
+          "id": "xingjie/roleSpine_H30081_body",
+          "label": "Body"
+        },
+        {
+          "id": "xingjie/roleSpine_H30081_skill",
+          "label": "Skill"
+        }
+      ]
+    },
+    {
+      "root": "xingjie/roleSpine_H30089_show",
+      "members": [
+        {
+          "id": "xingjie/roleSpine_H30089_show",
+          "label": "Show"
+        },
+        {
+          "id": "xingjie/roleSpine_H30089_body",
+          "label": "Body"
+        }
+      ]
+    },
+    {
+      "root": "xingjie/roleSpine_H30048_show",
+      "members": [
+        {
+          "id": "xingjie/roleSpine_H30048_show",
+          "label": "Show"
+        },
+        {
+          "id": "xingjie/roleSpine_H30048_body",
+          "label": "Body"
+        }
+      ]
+    },
+    {
+      "root": "xingjie/roleSpine_H30031_show",
+      "members": [
+        {
+          "id": "xingjie/roleSpine_H30031_show",
+          "label": "Show"
+        },
+        {
+          "id": "xingjie/roleSpine_H30031_body",
+          "label": "Body"
+        },
+        {
+          "id": "xingjie/roleSpine_H30031_skill",
+          "label": "Skill"
+        },
+        {
+          "id": "xingjie/roleSpine_skin2_H30031_show",
+          "label": "绯欲初恋 (Show)"
+        },
+        {
+          "id": "xingjie/roleSpine_skin2_H30031_body",
+          "label": "绯欲初恋 (Body)"
+        },
+        {
+          "id": "xingjie/roleSpine_skin2_H30031_skill",
+          "label": "绯欲初恋 (Skill)"
+        },
+        {
+          "id": "xingjie/r18_interaction_4050201_action",
+          "label": "R18 · 深渊束缚"
+        }
+      ]
+    },
+    {
+      "root": "xingjie/roleSpine_H30077_show",
+      "members": [
+        {
+          "id": "xingjie/roleSpine_H30077_show",
+          "label": "Show"
+        },
+        {
+          "id": "xingjie/roleSpine_H30077_body",
+          "label": "Body"
+        },
+        {
+          "id": "xingjie/roleSpine_H30077_skill",
+          "label": "Skill"
+        }
+      ]
+    },
+    {
+      "root": "xingjie/roleSpine_H30052_show",
+      "members": [
+        {
+          "id": "xingjie/roleSpine_H30052_show",
+          "label": "Show"
+        },
+        {
+          "id": "xingjie/roleSpine_H30052_body",
+          "label": "Body"
+        }
+      ]
+    },
+    {
+      "root": "xingjie/roleSpine_H30090_show",
+      "members": [
+        {
+          "id": "xingjie/roleSpine_H30090_show",
+          "label": "Show"
+        },
+        {
+          "id": "xingjie/roleSpine_H30090_body",
+          "label": "Body"
+        },
+        {
+          "id": "xingjie/roleSpine_H30090_skill",
+          "label": "Skill"
+        },
+        {
+          "id": "xingjie/roleSpine_skin2_H30090_show",
+          "label": "蜜羽诱心 (Show)"
+        },
+        {
+          "id": "xingjie/roleSpine_skin2_H30090_body",
+          "label": "蜜羽诱心 (Body)"
+        },
+        {
+          "id": "xingjie/roleSpine_skin2_H30090_skill",
+          "label": "蜜羽诱心 (Skill)"
+        },
+        {
+          "id": "xingjie/r18_interaction_4050701_action",
+          "label": "R18 · 圣女失守"
+        }
+      ]
+    },
+    {
+      "root": "xingjie/roleSpine_H30075_show",
+      "members": [
+        {
+          "id": "xingjie/roleSpine_H30075_show",
+          "label": "Show"
+        },
+        {
+          "id": "xingjie/roleSpine_H30075_body",
+          "label": "Body"
+        }
+      ]
+    },
+    {
+      "root": "xingjie/roleSpine_H30074_show",
+      "members": [
+        {
+          "id": "xingjie/roleSpine_H30074_show",
+          "label": "Show"
+        },
+        {
+          "id": "xingjie/roleSpine_H30074_body",
+          "label": "Body"
+        },
+        {
+          "id": "xingjie/roleSpine_H30074_skill",
+          "label": "Skill"
+        },
+        {
+          "id": "xingjie/roleSpine_skin2_H30074_show",
+          "label": "罪欲玫瑰 (Show)"
+        },
+        {
+          "id": "xingjie/roleSpine_skin2_H30074_body",
+          "label": "罪欲玫瑰 (Body)"
+        },
+        {
+          "id": "xingjie/roleSpine_skin2_H30074_skill",
+          "label": "罪欲玫瑰 (Skill)"
+        }
+      ]
+    },
+    {
+      "root": "xingjie/roleSpine_H30076_show",
+      "members": [
+        {
+          "id": "xingjie/roleSpine_H30076_show",
+          "label": "Show"
+        },
+        {
+          "id": "xingjie/roleSpine_H30076_body",
+          "label": "Body"
+        },
+        {
+          "id": "xingjie/roleSpine_H30076_skill",
+          "label": "Skill"
+        }
+      ]
+    },
+    {
+      "root": "xingjie/roleSpine_H30071_show",
+      "members": [
+        {
+          "id": "xingjie/roleSpine_H30071_show",
+          "label": "Show"
+        },
+        {
+          "id": "xingjie/roleSpine_H30071_body",
+          "label": "Body"
+        },
+        {
+          "id": "xingjie/roleSpine_H30071_skill",
+          "label": "Skill"
+        }
+      ]
+    },
+    {
+      "root": "xingjie/roleSpine_H30049_show",
+      "members": [
+        {
+          "id": "xingjie/roleSpine_H30049_show",
+          "label": "Show"
+        },
+        {
+          "id": "xingjie/roleSpine_H30049_body",
+          "label": "Body"
+        },
+        {
+          "id": "xingjie/roleSpine_H30049_skill",
+          "label": "Skill"
+        },
+        {
+          "id": "xingjie/r18_interaction_4050901_action",
+          "label": "R18 · 圣权沦陷"
+        }
+      ]
+    },
+    {
+      "root": "xingjie/roleSpine_H30011_show",
+      "members": [
+        {
+          "id": "xingjie/roleSpine_H30011_show",
+          "label": "Show"
+        },
+        {
+          "id": "xingjie/roleSpine_H30011_body",
+          "label": "Body"
+        }
+      ]
+    },
+    {
+      "root": "xingjie/roleSpine_H30073_show",
+      "members": [
+        {
+          "id": "xingjie/roleSpine_H30073_show",
+          "label": "Show"
+        },
+        {
+          "id": "xingjie/roleSpine_H30073_body",
+          "label": "Body"
+        }
+      ]
+    },
+    {
+      "root": "xingjie/roleSpine_H30046_show",
+      "members": [
+        {
+          "id": "xingjie/roleSpine_H30046_show",
+          "label": "Show"
+        },
+        {
+          "id": "xingjie/roleSpine_H30046_body",
+          "label": "Body"
+        },
+        {
+          "id": "xingjie/roleSpine_H30046_skill",
+          "label": "Skill"
+        }
+      ]
+    },
+    {
+      "root": "xingjie/roleSpine_H30063_show",
+      "members": [
+        {
+          "id": "xingjie/roleSpine_H30063_show",
+          "label": "Show"
+        },
+        {
+          "id": "xingjie/roleSpine_H30063_body",
+          "label": "Body"
+        }
+      ]
+    },
+    {
+      "root": "xingjie/roleSpine_H30100_show",
+      "members": [
+        {
+          "id": "xingjie/roleSpine_H30100_show",
+          "label": "Show"
+        },
+        {
+          "id": "xingjie/roleSpine_H30100_body",
+          "label": "Body"
+        },
+        {
+          "id": "xingjie/roleSpine_H30100_skill",
+          "label": "Skill"
+        },
+        {
+          "id": "xingjie/r18_interaction_5050301_action",
+          "label": "R18 · 豹娘秘训"
+        }
+      ]
+    },
+    {
+      "root": "xingjie/roleSpine_H30059_show",
+      "members": [
+        {
+          "id": "xingjie/roleSpine_H30059_show",
+          "label": "Show"
+        },
+        {
+          "id": "xingjie/roleSpine_H30059_body",
+          "label": "Body"
+        }
+      ]
+    },
+    {
+      "root": "xingjie/roleSpine_H31091_show",
+      "members": [
+        {
+          "id": "xingjie/roleSpine_H31091_show",
+          "label": "Show"
+        },
+        {
+          "id": "xingjie/roleSpine_H31091_body",
+          "label": "Body"
+        },
+        {
+          "id": "xingjie/roleSpine_H31091_skill",
+          "label": "Skill"
+        },
+        {
+          "id": "xingjie/r18_interaction_5050501_action",
+          "label": "R18 · 夜宴迷情"
+        }
+      ]
+    },
+    {
+      "root": "xingjie/roleSpine_H31054_show",
+      "members": [
+        {
+          "id": "xingjie/roleSpine_H31054_show",
+          "label": "Show"
+        },
+        {
+          "id": "xingjie/roleSpine_H31054_body",
+          "label": "Body"
+        },
+        {
+          "id": "xingjie/roleSpine_H31054_skill",
+          "label": "Skill"
+        }
+      ]
+    },
+    {
+      "root": "xingjie/roleSpine_H30098_show",
+      "members": [
+        {
+          "id": "xingjie/roleSpine_H30098_show",
+          "label": "Show"
+        },
+        {
+          "id": "xingjie/roleSpine_H30098_body",
+          "label": "Body"
+        },
+        {
+          "id": "xingjie/roleSpine_H30098_skill",
+          "label": "Skill"
+        }
+      ]
+    },
+    {
+      "root": "xingjie/roleSpine_H30057_show",
+      "members": [
+        {
+          "id": "xingjie/roleSpine_H30057_show",
+          "label": "Show"
+        },
+        {
+          "id": "xingjie/roleSpine_H30057_body",
+          "label": "Body"
+        },
+        {
+          "id": "xingjie/roleSpine_H30057_skill",
+          "label": "Skill"
+        }
+      ]
+    },
+    {
+      "root": "xingjie/r18_plotSpineNew_M10001_show",
+      "members": [
+        {
+          "id": "xingjie/r18_plotSpineNew_M10001_show",
+          "label": "Show"
+        },
+        {
+          "id": "xingjie/r18_plotSpineNew_M10001_body",
+          "label": "Body"
+        }
+      ]
+    },
+    {
+      "root": "xingjie/r18_plotSpineNew_M10002_show",
+      "members": [
+        {
+          "id": "xingjie/r18_plotSpineNew_M10002_show",
+          "label": "Show"
+        },
+        {
+          "id": "xingjie/r18_plotSpineNew_M10002_body",
+          "label": "Body"
+        }
+      ]
+    },
+    {
+      "root": "xingjie/r18_plotSpineNew_M10003_show",
+      "members": [
+        {
+          "id": "xingjie/r18_plotSpineNew_M10003_show",
+          "label": "Show"
+        },
+        {
+          "id": "xingjie/r18_plotSpineNew_M10003_body",
+          "label": "Body"
+        }
+      ]
+    },
+    {
+      "root": "xingjie/r18_plotSpineNew_M10004_show",
+      "members": [
+        {
+          "id": "xingjie/r18_plotSpineNew_M10004_show",
+          "label": "Show"
+        },
+        {
+          "id": "xingjie/r18_plotSpineNew_M10004_body",
+          "label": "Body"
+        }
+      ]
+    }
+  ]
+}

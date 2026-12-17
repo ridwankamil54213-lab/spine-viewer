@@ -4457,6 +4457,7 @@ function attachCharacters(models) {
 		{ game: "destinychild", names: "destinychild-names.json", family: "destinychild-family.json" },
 		{ game: "morningmist", names: "morningmist-names.json", family: "morningmist-family.json" },
 		{ game: "apexgirls", names: "apexgirls-names.json", family: "apexgirls-family.json" },
+		{ game: "xingjie", names: "xingjie-names.json", family: "xingjie-family.json" },
 		// Cat Shinobi punya loader nama sendiri (kuncinya id lengkap, bukan
 		// leaf folder), jadi di sini cuma family/varian yang dilekatkan.
 		{ game: "catshinobi", names: null, family: "catshinobi-family.json" },
@@ -5104,6 +5105,11 @@ const UPDATERS = {
 	},
 	apexgirls: {
 		script: path.join(ROOT, "tools", "apexgirls", "update.py"),
+		py: "/srv/venv-spine/bin/python",
+		rescan: true,
+	},
+	xingjie: {
+		script: path.join(ROOT, "tools", "xingjie", "update.py"),
 		py: "/srv/venv-spine/bin/python",
 		rescan: true,
 	},

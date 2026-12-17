@@ -4,6 +4,28 @@ Game ini **Cocos Creator 2.x** dengan build **H5 web**, bukan Unity dan bukan
 Cocos 3.x. Karena versi H5 resminya ada, **tidak perlu APK** — seluruh aset
 dilayani langsung lewat HTTP dan sisa kerja cuma HTTP + base64.
 
+## Live Auto-Updater (`update.py`)
+
+Pembaru live terhubung ke UI Spine Stage memakai [`update.py`](update.py) yang
+langsung mengunduh build H5 terbaru dari `https://h5.spj2web.com/` (tanpa
+hardcode hash build maupun `encriptSign`):
+
+```bash
+/srv/venv-spine/bin/python tools/xingjie/update.py --self-check
+/srv/venv-spine/bin/python tools/xingjie/update.py --check
+/srv/venv-spine/bin/python tools/xingjie/update.py --apply --workers 12
+```
+
+- **State & cache** di `/srv/spine-assets/xingjie/{state.json,settings.js,map.json,data.pack.<md5>}`.
+- **Model APK-only** (`apk_*`) yang sudah ada di `assets/xingjie/` dipertahankan sebagai `disk_only`.
+- **Metadata & Family** dibaca dari tabel JSON di dalam `data.pack` (ZIP base64):
+  `Heros`, `HeroSkins`, `HeroInteractorss`, `InteractionShapes`, `HistoryDatas`, `HistoryLists`, `I18ns`
+  -> menghasilkan `data/xingjie-names.json` dan `data/xingjie-family.json`.
+- **Thumbnail Potret** resmi diambil dari tekstur `heroCard/`, `heroCard/skinCard/`
+  (crop kotak atas 160×160 WebP) dan fallback `head/` ke `public/thumbs/xingjie/_manifest.json`.
+
+## Ekstraksi Manual Lama
+
 ```bash
 # 1. ambil settings + konf serta map aset (butuh node)
 ./tools/xingjie/fetch-settings.sh            # -> /opt/xingjie/{settings.js,map.json,...}
