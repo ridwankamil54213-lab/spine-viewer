@@ -984,6 +984,13 @@ const GAME_ROOTS = [
 		pmaDefault: false,
 	},
 	{
+		match: "swordmaster",
+		key: "swordmaster",
+		label: "Sword Master Story",
+		spineRuntime: "4.3",
+		pmaDefault: false,
+	},
+	{
 		match: "agentx-video",
 		key: "agentx-video",
 		label: "Agent X — Video",
@@ -5086,6 +5093,11 @@ const UPDATERS = {
 	},
 	twinklestarknights: {
 		script: path.join(ROOT, "tools", "twinklestarknights", "update.py"),
+		py: "/srv/venv-spine/bin/python",
+		rescan: true,
+	},
+	swordmaster: {
+		script: path.join(ROOT, "tools", "swordmaster", "update.py"),
 		py: "/srv/venv-spine/bin/python",
 		rescan: true,
 	},

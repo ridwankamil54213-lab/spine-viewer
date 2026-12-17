@@ -149,6 +149,10 @@ const STATIC_ROOTS = {
 		assets: ["twinklestarknights", "twinklestarknights-r18"],
 		thumbs: ["twinklestarknights", "twinklestarknights-r18"],
 	},
+	swordmaster: {
+		assets: ["swordmaster"],
+		thumbs: ["swordmaster"],
+	},
 	"mad-drama": { assets: ["mad-drama"] },
 	muvluv: { assets: ["muvluv"] },
 	epic7: {
