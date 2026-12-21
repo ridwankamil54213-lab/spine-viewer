@@ -3292,6 +3292,45 @@ function makeAtlas(key, atlasText, pageCache) {
 	});
 }
 
+/**
+ * Hapus timeline `deform`/`sequence` yang menunjuk attachment yang hilang
+ * dari skin. Di Spine 4.2 (`SkeletonJson.readAnimation`), `skin.getAttachment()`
+ * mengembalikan `null` lalu `attachment.bones` melempar TypeError, yang membuat
+ * `parseWithAtlases` jatuh ke runtime lama dan memunculkan error
+ * `Cannot read properties of null (reading 'Skeleton')`.
+ */
+function stripDanglingDeforms(raw) {
+	if (!raw || typeof raw !== "object" || !raw.animations || !raw.skins) return;
+	const skinMap = new Map();
+	if (Array.isArray(raw.skins)) {
+		for (const s of raw.skins) if (s && s.name) skinMap.set(s.name, s.attachments || {});
+	} else {
+		for (const [k, v] of Object.entries(raw.skins)) skinMap.set(k, v || {});
+	}
+	for (const anim of Object.values(raw.animations)) {
+		if (!anim || !anim.attachments) continue;
+		for (const [skinName, slotsObj] of Object.entries(anim.attachments)) {
+			const skinAtts = skinMap.get(skinName);
+			for (const [slotName, attObj] of Object.entries(slotsObj)) {
+				const slotAtts = skinAtts && skinAtts[slotName];
+				for (const [attName, timelines] of Object.entries(attObj)) {
+					if (!slotAtts || !slotAtts[attName]) {
+						if (timelines && ("deform" in timelines || "sequence" in timelines)) {
+							delete timelines.deform;
+							delete timelines.sequence;
+						}
+						if (timelines && Object.keys(timelines).length === 0) {
+							delete attObj[attName];
+						}
+					}
+				}
+				if (Object.keys(attObj).length === 0) delete slotsObj[slotName];
+			}
+			if (Object.keys(slotsObj).length === 0) delete anim.attachments[skinName];
+		}
+	}
+}
+
 async function parseSkeletonData({ isBinary, rawSkeleton, atlasText, pageCache, atlas: presetAtlas, scale }) {
 	// Compare-panel callers pass a ready-made atlas with stubbed pages; the
 	// stage passes raw atlasText + a cache of real page textures and lets us
@@ -3373,6 +3412,7 @@ async function parseWithAtlases({ isBinary, rawSkeleton, scale, makeFor }) {
 				normalizeSpine2Json(rawSkeleton, {
 					onWarn: (m) => console.warn("[spine2]", m),
 				});
+				stripDanglingDeforms(rawSkeleton);
 			}
 
 			const data = isBinary
