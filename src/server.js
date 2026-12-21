@@ -403,6 +403,12 @@ const GAME_ROOTS = [
 	{ match: "gfl-live2d", key: "gfl-live2d", label: "Girls' Frontline — Live2D" },
 	// Destiny Child — Live2D Cubism 2 (2.516 model Uncensored KR + Global) dari live2d-dcg.github.io.
 	{ match: "destinychild", key: "destinychild", label: "Destiny Child — Live2D" },
+	// Reverse: 1999 (Bluepoch). Dua root dari satu pembaru
+	// (tools/reverse1999/update.py; sumber dump GitHub myssal/Reverse-1999-CN-Asset):
+	// Live2D Cubism 4 arcanist (reverse1999-l2d/) + Spine 4.2.36 battle
+	// (reverse1999/). Urutan penting: "-l2d" harus sebelum "reverse1999".
+	{ match: "reverse1999-l2d", key: "reverse1999-l2d", label: "Reverse: 1999 — Live2D" },
+	{ match: "reverse1999", key: "reverse1999", label: "Reverse: 1999" },
 	// 猫语：邂逅晨雾 (Morning Mist) — 5 scene Live2D Cubism 4 dari arsip
 	// violet-wdream/GamesArchive, cocok dengan youdianse.com/game/detail/360.
 	{ match: "morningmist", key: "morningmist", label: "猫语：邂逅晨雾 — Live2D" },
@@ -4467,6 +4473,8 @@ function attachCharacters(models) {
 		{ game: "stellasora-l2d", names: "stellasora-l2d-names.json", family: "stellasora-l2d-family.json" },
 		{ game: "gfl-live2d", names: "gfl-live2d-names.json", family: "gfl-live2d-family.json" },
 		{ game: "destinychild", names: "destinychild-names.json", family: "destinychild-family.json" },
+		{ game: "reverse1999", names: "reverse1999-names.json", family: "reverse1999-family.json" },
+		{ game: "reverse1999-l2d", names: "reverse1999-l2d-names.json", family: "reverse1999-l2d-family.json" },
 		{ game: "morningmist", names: "morningmist-names.json", family: "morningmist-family.json" },
 		{ game: "apexgirls", names: "apexgirls-names.json", family: "apexgirls-family.json" },
 		{ game: "xingjie", names: "xingjie-names.json", family: "xingjie-family.json" },
@@ -4490,7 +4498,10 @@ function attachCharacters(models) {
 			const rec = nameMap[leaf];
 			if (!rec) continue;
 			const stem = String(m.id).includes("#") ? String(m.id).split("#")[1] : "";
-			m.name = stem ? `${rec.name} · ${stem}` : rec.name;
+			// Nama varian bisa dipetakan lewat rec.variants (mis. Reverse 1999:
+			// stem "300301_hujisheng_fight" -> "Battle"); tanpa itu pakai stem.
+			const variantLabel = stem && rec.variants ? rec.variants[stem] || stem : stem;
+			m.name = stem ? `${rec.name} · ${variantLabel}` : rec.name;
 			m.character = {
 				name: rec.character || rec.name,
 				skin: rec.skin ?? rec.variant ?? null,
@@ -5196,6 +5207,15 @@ const UPDATERS = {
 		py: "python3",
 		rescan: true,
 	},
+	// Reverse: 1999 — satu pembaru untuk DUA root (Spine battle 4.2.36 +
+	// Live2D Cubism 4 arcanist) dari dump GitHub myssal/Reverse-1999-CN-Asset.
+	// --check cuma fetch tree git (tanpa blob); --apply sparse-checkout folder
+	// yang dipakai (roles / live2d/roles) lalu salin ke assets/.
+	reverse1999: {
+		script: path.join(ROOT, "tools", "reverse1999", "update.py"),
+		py: "/srv/venv-spine/bin/python",
+		rescan: true,
+	},
 };
 
 // Stella Sora punya DUA root aset (stellasora + stellasora-l2d) tapi SATU
@@ -5203,7 +5223,7 @@ const UPDATERS = {
 // alias ini membuat tautan langsung / alat eksternal yang memakai kunci game
 // tidak lagi 404. Sengaja TIDAK dimasukkan ke UPDATERS supaya health dashboard
 // tidak menjalankan skrip yang sama dua kali.
-const UPDATER_ALIASES = { "stellasora-l2d": "stellasora", "girlspact-l2d": "girlspact" };
+const UPDATER_ALIASES = { "stellasora-l2d": "stellasora", "girlspact-l2d": "girlspact", "reverse1999-l2d": "reverse1999" };
 const updaterKey = (g) => UPDATER_ALIASES[g] || g;
 
 let updateJob = null; // { game, running, result, log, startedAt }

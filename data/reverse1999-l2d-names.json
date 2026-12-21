@@ -1,0 +1,2222 @@
+{
+ "300301_hujisheng": {
+  "name": "Druvis III",
+  "character": "Druvis III",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "300303_hujisheng": {
+  "name": "300303 Hujisheng",
+  "character": "300303 Hujisheng",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "300401_hongnujian": {
+  "name": "Lilya",
+  "character": "Lilya",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "300402_hongnujian": {
+  "name": "Lilya — The Barents Witch",
+  "character": "Lilya",
+  "skin": "The Barents Witch",
+  "source": "Reverse: 1999"
+ },
+ "300902_sufubi": {
+  "name": "Sotheby — World on the Other Side",
+  "character": "Sotheby",
+  "skin": "World on the Other Side",
+  "source": "Reverse: 1999"
+ },
+ "300903_sufubi": {
+  "name": "Sotheby — Suspiriorum",
+  "character": "Sotheby",
+  "skin": "Suspiriorum",
+  "source": "Reverse: 1999"
+ },
+ "301001_x": {
+  "name": "X",
+  "character": "X",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "301002_x": {
+  "name": "X — Genius of Useless Inventions",
+  "character": "X",
+  "skin": "Genius of Useless Inventions",
+  "source": "Reverse: 1999"
+ },
+ "301003_x": {
+  "name": "X — Silent Breath",
+  "character": "X",
+  "skin": "Silent Breath",
+  "source": "Reverse: 1999"
+ },
+ "302201_pamiai": {
+  "name": "Dikke",
+  "character": "Dikke",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "302202_pamiai": {
+  "name": "Dikke — Sword of Hammurabi",
+  "character": "Dikke",
+  "skin": "Sword of Hammurabi",
+  "source": "Reverse: 1999"
+ },
+ "302301_shisihangshi": {
+  "name": "Sonetto",
+  "character": "Sonetto",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "302303_shisihangshipifu": {
+  "name": "Sonetto — Parade Anthem",
+  "character": "Sonetto",
+  "skin": "Parade Anthem",
+  "source": "Reverse: 1999"
+ },
+ "303701_fugaoren": {
+  "name": "Necrologist",
+  "character": "Necrologist",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "303702_fugaoren": {
+  "name": "Necrologist — Last Words",
+  "character": "Necrologist",
+  "skin": "Last Words",
+  "source": "Reverse: 1999"
+ },
+ "303801_wuseyue": {
+  "name": "Satsuki",
+  "character": "Satsuki",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "303802_wuseyue": {
+  "name": "Satsuki — Reed Bloom",
+  "character": "Satsuki",
+  "skin": "Reed Bloom",
+  "source": "Reverse: 1999"
+ },
+ "303901_nimengdishi": {
+  "name": "An-an Lee",
+  "character": "An-an Lee",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "303902_nimengdishi": {
+  "name": "An-an Lee — Ghost Predator of HK",
+  "character": "An-an Lee",
+  "skin": "Ghost Predator of HK",
+  "source": "Reverse: 1999"
+ },
+ "304101_madierda": {
+  "name": "Matilda Bouanich",
+  "character": "Matilda Bouanich",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "304102_madierda": {
+  "name": "Matilda Bouanich — Élève Hyperdouée",
+  "character": "Matilda Bouanich",
+  "skin": "Élève Hyperdouée",
+  "source": "Reverse: 1999"
+ },
+ "304103_madierda": {
+  "name": "Matilda Bouanich — The Genius's Holiday",
+  "character": "Matilda Bouanich",
+  "skin": "The Genius's Holiday",
+  "source": "Reverse: 1999"
+ },
+ "304301_tannante": {
+  "name": "Tennant",
+  "character": "Tennant",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "304302_tannante": {
+  "name": "Tennant — Gent Cullinan",
+  "character": "Tennant",
+  "skin": "Gent Cullinan",
+  "source": "Reverse: 1999"
+ },
+ "304303_tannante": {
+  "name": "Tennant — Roaming in Delhi",
+  "character": "Tennant",
+  "skin": "Roaming in Delhi",
+  "source": "Reverse: 1999"
+ },
+ "304701_tumaoshoudai": {
+  "name": "Medicine Pocket",
+  "character": "Medicine Pocket",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "304702_tumaoshoudai": {
+  "name": "Medicine Pocket — Beware of Dog",
+  "character": "Medicine Pocket",
+  "skin": "Beware of Dog",
+  "source": "Reverse: 1999"
+ },
+ "304801_yuanlv": {
+  "name": "Voyager",
+  "character": "Voyager",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "304802_yuanlv": {
+  "name": "Voyager — A Wordless Letter",
+  "character": "Voyager",
+  "skin": "A Wordless Letter",
+  "source": "Reverse: 1999"
+ },
+ "304901_kachakacha": {
+  "name": "Click",
+  "character": "Click",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "304902_kachakacha": {
+  "name": "Click — The Best Angle",
+  "character": "Click",
+  "skin": "The Best Angle",
+  "source": "Reverse: 1999"
+ },
+ "305101_wennifuleide": {
+  "name": "Eternity",
+  "character": "Eternity",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "305102_wennifuleide": {
+  "name": "Eternity — Lady of the Evernight",
+  "character": "Eternity",
+  "skin": "Lady of the Evernight",
+  "source": "Reverse: 1999"
+ },
+ "305201_xinbabieta": {
+  "name": "Ms. NewBabel",
+  "character": "Ms. NewBabel",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "305202_xinbabieta": {
+  "name": "Ms. NewBabel — Creator of the New Era",
+  "character": "Ms. NewBabel",
+  "skin": "Creator of the New Era",
+  "source": "Reverse: 1999"
+ },
+ "305301_yaxian": {
+  "name": "Tooth Fairy",
+  "character": "Tooth Fairy",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "305302_yaxian": {
+  "name": "Tooth Fairy — Sweet Dream",
+  "character": "Tooth Fairy",
+  "skin": "Sweet Dream",
+  "source": "Reverse: 1999"
+ },
+ "305601_jiexika": {
+  "name": "Changeling",
+  "character": "Changeling",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "305602_jiexika": {
+  "name": "Changeling — Hide and Seek",
+  "character": "Changeling",
+  "skin": "Hide and Seek",
+  "source": "Reverse: 1999"
+ },
+ "306001_jinmier": {
+  "name": "Blonney",
+  "character": "Blonney",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "306002_jinmier": {
+  "name": "Blonney — P-P-Pink Lady",
+  "character": "Blonney",
+  "skin": "P-P-Pink Lady",
+  "source": "Reverse: 1999"
+ },
+ "306101_kongbutong": {
+  "name": "Horropedia",
+  "character": "Horropedia",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "306102_kongbutong": {
+  "name": "Horropedia — Scarysm",
+  "character": "Horropedia",
+  "skin": "Scarysm",
+  "source": "Reverse: 1999"
+ },
+ "306201_meilanni": {
+  "name": "Melania",
+  "character": "Melania",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "306202_meilanni": {
+  "name": "Melania — The Ramirez Style",
+  "character": "Melania",
+  "skin": "The Ramirez Style",
+  "source": "Reverse: 1999"
+ },
+ "306301_pikelesi": {
+  "name": "Pickles",
+  "character": "Pickles",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "306302_pikelesi": {
+  "name": "Pickles — An Indigo Fluff",
+  "character": "Pickles",
+  "skin": "An Indigo Fluff",
+  "source": "Reverse: 1999"
+ },
+ "306303_pikelesi": {
+  "name": "Pickles — The Young Dog and The Sea",
+  "character": "Pickles",
+  "skin": "The Young Dog and The Sea",
+  "source": "Reverse: 1999"
+ },
+ "306401_wajueyishu": {
+  "name": "Diggers",
+  "character": "Diggers",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "306402_wajueyishu": {
+  "name": "Diggers — The Digger of Art",
+  "character": "Diggers",
+  "skin": "The Digger of Art",
+  "source": "Reverse: 1999"
+ },
+ "307001_jialabona": {
+  "name": "Black Dwarf",
+  "character": "Black Dwarf",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "307002_jialabona": {
+  "name": "Black Dwarf — The Star Reader",
+  "character": "Black Dwarf",
+  "skin": "The Star Reader",
+  "source": "Reverse: 1999"
+ },
+ "307101_kanjila": {
+  "name": "Kanjira",
+  "character": "Kanjira",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "307102_kanjila": {
+  "name": "Kanjira — Tambourine",
+  "character": "Kanjira",
+  "skin": "Tambourine",
+  "source": "Reverse: 1999"
+ },
+ "307201_zongmaoshali": {
+  "name": "Shamane",
+  "character": "Shamane",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "307202_zongmaoshali": {
+  "name": "Shamane — South of the Mountain",
+  "character": "Shamane",
+  "skin": "South of the Mountain",
+  "source": "Reverse: 1999"
+ },
+ "501201_z": {
+  "name": "501201 Z",
+  "character": "501201 Z",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "505301_hujisheng": {
+  "name": "505301 Hujisheng",
+  "character": "505301 Hujisheng",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "506801_kangsitanding": {
+  "name": "506801 Kangsitanding",
+  "character": "506801 Kangsitanding",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "511101_shisihangshi": {
+  "name": "511101 Shisihangshi",
+  "character": "511101 Shisihangshi",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "511301_shisihangshi": {
+  "name": "511301 Shisihangshi",
+  "character": "511301 Shisihangshi",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "614901_zmsldb": {
+  "name": "614901 Zmsldb",
+  "character": "614901 Zmsldb",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "619501_jinmier": {
+  "name": "619501 Jinmier",
+  "character": "619501 Jinmier",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "s01_305104_wnfld": {
+  "name": "Eternity — The Golden Nurturer",
+  "character": "Eternity",
+  "skin": "The Golden Nurturer",
+  "source": "Reverse: 1999"
+ },
+ "s01_306504_makusi": {
+  "name": "Marcus — To the Gates of the Underworld",
+  "character": "Marcus",
+  "skin": "To the Gates of the Underworld",
+  "source": "Reverse: 1999"
+ },
+ "s01_308704_wl": {
+  "name": "Вила — Daughter of the Wine-Dark Sea",
+  "character": "Вила",
+  "skin": "Daughter of the Wine-Dark Sea",
+  "source": "Reverse: 1999"
+ },
+ "s01_311603_lzl": {
+  "name": "Hissabeth — Serpentine Primavera",
+  "character": "Hissabeth",
+  "skin": "Serpentine Primavera",
+  "source": "Reverse: 1999"
+ },
+ "s01_312201_alexios": {
+  "name": "Alexios",
+  "character": "Alexios",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "s01_312202_alexios": {
+  "name": "Alexios — Second Conquest",
+  "character": "Alexios",
+  "skin": "Second Conquest",
+  "source": "Reverse: 1999"
+ },
+ "s01_312301_aja": {
+  "name": "Ezio Auditore",
+  "character": "Ezio Auditore",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "s01_312302_aja": {
+  "name": "Ezio Auditore — Leap of Faith",
+  "character": "Ezio Auditore",
+  "skin": "Leap of Faith",
+  "source": "Reverse: 1999"
+ },
+ "s01_312401_ksdl": {
+  "name": "Kassandra",
+  "character": "Kassandra",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "s01_312402_ksdl": {
+  "name": "Kassandra — Radiant in Blue",
+  "character": "Kassandra",
+  "skin": "Radiant in Blue",
+  "source": "Reverse: 1999"
+ },
+ "s02_303904_nmds": {
+  "name": "An-an Lee — Symbiotic Lee-ly",
+  "character": "An-an Lee",
+  "skin": "Symbiotic Lee-ly",
+  "source": "Reverse: 1999"
+ },
+ "s02_307705_bfsg": {
+  "name": "Windsong — Silver Isoheight",
+  "character": "Windsong",
+  "skin": "Silver Isoheight",
+  "source": "Reverse: 1999"
+ },
+ "s02_310504_zxqe": {
+  "name": "Flutterpage — Atomic Alarm",
+  "character": "Flutterpage",
+  "skin": "Atomic Alarm",
+  "source": "Reverse: 1999"
+ },
+ "s02_310604_kym": {
+  "name": "Brimley — THOUGHT Ranger",
+  "character": "Brimley",
+  "skin": "THOUGHT Ranger",
+  "source": "Reverse: 1999"
+ },
+ "s02_312606_mlan": {
+  "name": "Sentinel — Weighing Sin and Justice",
+  "character": "Sentinel",
+  "skin": "Weighing Sin and Justice",
+  "source": "Reverse: 1999"
+ },
+ "s02_314901_sswl": {
+  "name": "The Twins",
+  "character": "The Twins",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "s02_314902_sswl": {
+  "name": "The Twins — Visitors from \"Utopia\"",
+  "character": "The Twins",
+  "skin": "Visitors from \"Utopia\"",
+  "source": "Reverse: 1999"
+ },
+ "s02_314903_sswl": {
+  "name": "The Twins — Programmed Eulogy",
+  "character": "The Twins",
+  "skin": "Programmed Eulogy",
+  "source": "Reverse: 1999"
+ },
+ "s02_650803_xsxkzqb": {
+  "name": "650803 Xsxkzqb",
+  "character": "650803 Xsxkzqb",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "v1a4_300403_hongnujian": {
+  "name": "Lilya — The Art of Destreza",
+  "character": "Lilya",
+  "skin": "The Art of Destreza",
+  "source": "Reverse: 1999"
+ },
+ "v1a4_306403_wajueyishu": {
+  "name": "Diggers — Another Assumption",
+  "character": "Diggers",
+  "skin": "Another Assumption",
+  "source": "Reverse: 1999"
+ },
+ "v1a4_306601_37": {
+  "name": "Thirty-seven",
+  "character": "Thirty-seven",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "v1a4_306602_37": {
+  "name": "Thirty-seven — A Prime Number",
+  "character": "Thirty-seven",
+  "skin": "A Prime Number",
+  "source": "Reverse: 1999"
+ },
+ "v1a4_307901_6": {
+  "name": "Six",
+  "character": "Six",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "v1a4_307902_6": {
+  "name": "Six — The Perfect Number",
+  "character": "Six",
+  "skin": "The Perfect Number",
+  "source": "Reverse: 1999"
+ },
+ "v1a4_308501_yami": {
+  "name": "308501 Yami",
+  "character": "308501 Yami",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "v1a4_308601_luxi": {
+  "name": "Lucy",
+  "character": "Lucy",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "v1a5_302203_pamiai": {
+  "name": "Dikke — The Pointy End Up",
+  "character": "Dikke",
+  "skin": "The Pointy End Up",
+  "source": "Reverse: 1999"
+ },
+ "v1a5_305303_yaxian": {
+  "name": "Tooth Fairy — Bagel",
+  "character": "Tooth Fairy",
+  "skin": "Bagel",
+  "source": "Reverse: 1999"
+ },
+ "v1a5_307301_kerandian": {
+  "name": "Spathodea",
+  "character": "Spathodea",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "v1a5_307302_kerandian": {
+  "name": "Spathodea — Sparrow, Hummingbird, Flower",
+  "character": "Spathodea",
+  "skin": "Sparrow, Hummingbird, Flower",
+  "source": "Reverse: 1999"
+ },
+ "v1a5_307401_aizila": {
+  "name": "Ezra Theodore",
+  "character": "Ezra Theodore",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "v1a5_307402_aizila": {
+  "name": "Ezra Theodore — Enlightened by Mushrooms",
+  "character": "Ezra Theodore",
+  "skin": "Enlightened by Mushrooms",
+  "source": "Reverse: 1999"
+ },
+ "v1a5_307501_shasirong": {
+  "name": "Desert Flannel",
+  "character": "Desert Flannel",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "v1a5_307502_shasirong": {
+  "name": "Desert Flannel — Red Desert Special Offer",
+  "character": "Desert Flannel",
+  "skin": "Red Desert Special Offer",
+  "source": "Reverse: 1999"
+ },
+ "v1a5_613701_rskrd": {
+  "name": "613701 Rskrd",
+  "character": "613701 Rskrd",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "v1a5_617001_shasirong": {
+  "name": "617001 Shasirong",
+  "character": "617001 Shasirong",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "v1a5_617101_aizila": {
+  "name": "617101 Aizila",
+  "character": "617101 Aizila",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "v1a5_617201_kerandian": {
+  "name": "617201 Kerandian",
+  "character": "617201 Kerandian",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "v1a5_621401_shasirong": {
+  "name": "621401 Shasirong",
+  "character": "621401 Shasirong",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "v1a6_300305_hujisheng": {
+  "name": "Druvis III — Lady With Nao'E",
+  "character": "Druvis III",
+  "skin": "Lady With Nao'E",
+  "source": "Reverse: 1999"
+ },
+ "v1a6_303903_nmds": {
+  "name": "An-an Lee — Between Clouds and Pine Trees",
+  "character": "An-an Lee",
+  "skin": "Between Clouds and Pine Trees",
+  "source": "Reverse: 1999"
+ },
+ "v1a6_308201_xiaoyenisai": {
+  "name": "Енисей",
+  "character": "Енисей",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "v1a6_308202_xiaoyenisai": {
+  "name": "Енисей — In the Same River",
+  "character": "Енисей",
+  "skin": "In the Same River",
+  "source": "Reverse: 1999"
+ },
+ "v1a6_308301_quniang": {
+  "name": "Jiu Niangzi",
+  "character": "Jiu Niangzi",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "v1a6_308302_quniang": {
+  "name": "Jiu Niangzi — Let There Be Way Out",
+  "character": "Jiu Niangzi",
+  "skin": "Let There Be Way Out",
+  "source": "Reverse: 1999"
+ },
+ "v1a6_308401_gt": {
+  "name": "Getian",
+  "character": "Getian",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "v1a6_308402_gt": {
+  "name": "Getian — The Breeze of Ease",
+  "character": "Getian",
+  "skin": "The Breeze of Ease",
+  "source": "Reverse: 1999"
+ },
+ "v1a6_621701_gt": {
+  "name": "621701 Gt",
+  "character": "621701 Gt",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "v1a6_623501_quniang": {
+  "name": "623501 Quniang",
+  "character": "623501 Quniang",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "v1a7_303803_wuseyue": {
+  "name": "Satsuki — Silver Rose",
+  "character": "Satsuki",
+  "skin": "Silver Rose",
+  "source": "Reverse: 1999"
+ },
+ "v1a7_306203_meilanni": {
+  "name": "Melania — A Peaceful Night",
+  "character": "Melania",
+  "skin": "A Peaceful Night",
+  "source": "Reverse: 1999"
+ },
+ "v1a7_306501_makusi": {
+  "name": "Marcus",
+  "character": "Marcus",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "v1a7_306502_makusi": {
+  "name": "Marcus — A Returning Wind",
+  "character": "Marcus",
+  "skin": "A Returning Wind",
+  "source": "Reverse: 1999"
+ },
+ "v1a7_306603_37": {
+  "name": "Thirty-seven — Happy Bird Catcher",
+  "character": "Thirty-seven",
+  "skin": "Happy Bird Catcher",
+  "source": "Reverse: 1999"
+ },
+ "v1a7_308101_yisuoerde": {
+  "name": "Isolde",
+  "character": "Isolde",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "v1a7_308102_yisuoerde": {
+  "name": "Isolde — Polyphony",
+  "character": "Isolde",
+  "skin": "Polyphony",
+  "source": "Reverse: 1999"
+ },
+ "v1a7_514501_kakaniya": {
+  "name": "514501 Kakaniya",
+  "character": "514501 Kakaniya",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "v1a7_514701_yisuoerde": {
+  "name": "514701 Yisuoerde",
+  "character": "514701 Yisuoerde",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "v1a7_514901_luxi": {
+  "name": "514901 Luxi",
+  "character": "514901 Luxi",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "v1a8_304104_mded": {
+  "name": "Matilda Bouanich — The Great Taste Investigator",
+  "character": "Matilda Bouanich",
+  "skin": "The Great Taste Investigator",
+  "source": "Reverse: 1999"
+ },
+ "v1a8_304703_tumaoshoudai": {
+  "name": "Medicine Pocket — The Cosmos Photographer",
+  "character": "Medicine Pocket",
+  "skin": "The Cosmos Photographer",
+  "source": "Reverse: 1999"
+ },
+ "v1a8_305103_wnfld": {
+  "name": "Eternity — A Visit to the Arctic",
+  "character": "Eternity",
+  "skin": "A Visit to the Arctic",
+  "source": "Reverse: 1999"
+ },
+ "v1a8_307701_beifangshaoge": {
+  "name": "Windsong",
+  "character": "Windsong",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "v1a8_307702_beifangshaoge": {
+  "name": "Windsong — Measuring the World",
+  "character": "Windsong",
+  "skin": "Measuring the World",
+  "source": "Reverse: 1999"
+ },
+ "v1a8_307801_afuxiwei": {
+  "name": "Авксивий",
+  "character": "Авксивий",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "v1a8_307802_afuxiwei": {
+  "name": "Авксивий — His Own Corner on the Square",
+  "character": "Авксивий",
+  "skin": "His Own Corner on the Square",
+  "source": "Reverse: 1999"
+ },
+ "v1a8_308701_weila": {
+  "name": "Вила",
+  "character": "Вила",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "v1a8_308702_weila": {
+  "name": "Вила — Towards the Ideal Life",
+  "character": "Вила",
+  "skin": "Towards the Ideal Life",
+  "source": "Reverse: 1999"
+ },
+ "v1a9_302304_sshs": {
+  "name": "Sonetto — Emotion in Tranquility",
+  "character": "Sonetto",
+  "skin": "Emotion in Tranquility",
+  "source": "Reverse: 1999"
+ },
+ "v1a9_302504_xingti": {
+  "name": "Regulus — Take Off! To the Future",
+  "character": "Regulus",
+  "skin": "Take Off! To the Future",
+  "source": "Reverse: 1999"
+ },
+ "v1a9_304803_yuanlv": {
+  "name": "Voyager — New Journey",
+  "character": "Voyager",
+  "skin": "New Journey",
+  "source": "Reverse: 1999"
+ },
+ "v1a9_305603_jiexika": {
+  "name": "Changeling — Voyage from your Bed",
+  "character": "Changeling",
+  "skin": "Voyage from your Bed",
+  "source": "Reverse: 1999"
+ },
+ "v1a9_307503_shasirong": {
+  "name": "Desert Flannel — Call of the Wild",
+  "character": "Desert Flannel",
+  "skin": "Call of the Wild",
+  "source": "Reverse: 1999"
+ },
+ "v1a9_308001_kakaniya": {
+  "name": "Kakania",
+  "character": "Kakania",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "v1a9_308002_kakaniya": {
+  "name": "Kakania — Reflections within Reflections",
+  "character": "Kakania",
+  "skin": "Reflections within Reflections",
+  "source": "Reverse: 1999"
+ },
+ "v1a9_308601_luxi": {
+  "name": "Lucy",
+  "character": "Lucy",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "v1a9_308602_luxi": {
+  "name": "Lucy — A Robot Is Born",
+  "character": "Lucy",
+  "skin": "A Robot Is Born",
+  "source": "Reverse: 1999"
+ },
+ "v1a9_308801_smews": {
+  "name": "Semmelweis",
+  "character": "Semmelweis",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "v1a9_308802_smews": {
+  "name": "Semmelweis — The Mirror",
+  "character": "Semmelweis",
+  "skin": "The Mirror",
+  "source": "Reverse: 1999"
+ },
+ "v1a9_309101_luoleilai": {
+  "name": "Lorelei",
+  "character": "Lorelei",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "v1a9_309102_luoleilai": {
+  "name": "Lorelei — Time to Pray",
+  "character": "Lorelei",
+  "skin": "Time to Pray",
+  "source": "Reverse: 1999"
+ },
+ "v1a9_516001_sfycszs": {
+  "name": "516001 Sfycszs",
+  "character": "516001 Sfycszs",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "v2a0_307003_jialabona": {
+  "name": "Black Dwarf — Swing, Rise, Suspend",
+  "character": "Black Dwarf",
+  "skin": "Swing, Rise, Suspend",
+  "source": "Reverse: 1999"
+ },
+ "v2a0_307103_kjl": {
+  "name": "Kanjira — The Night Visitor",
+  "character": "Kanjira",
+  "skin": "The Night Visitor",
+  "source": "Reverse: 1999"
+ },
+ "v2a0_307303_kerandian": {
+  "name": "Spathodea — Onwards, To Victory!",
+  "character": "Spathodea",
+  "skin": "Onwards, To Victory!",
+  "source": "Reverse: 1999"
+ },
+ "v2a0_307903_6": {
+  "name": "Six — Time and Location",
+  "character": "Six",
+  "skin": "Time and Location",
+  "source": "Reverse: 1999"
+ },
+ "v2a0_309401_j": {
+  "name": "Joe",
+  "character": "Joe",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "v2a0_309402_j": {
+  "name": "Joe — Top Speed Rider",
+  "character": "Joe",
+  "skin": "Top Speed Rider",
+  "source": "Reverse: 1999"
+ },
+ "v2a0_309501_huanzhuangshuixing": {
+  "name": "Mercuria",
+  "character": "Mercuria",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "v2a0_309502_huanzhuangshuixing": {
+  "name": "Mercuria — The Universe Holds Its Breath",
+  "character": "Mercuria",
+  "skin": "The Universe Holds Its Breath",
+  "source": "Reverse: 1999"
+ },
+ "v2a0_628401_j": {
+  "name": "628401 J",
+  "character": "628401 J",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "v2a1_306003_jinmier": {
+  "name": "Blonney — The Giallo Grind",
+  "character": "Blonney",
+  "skin": "The Giallo Grind",
+  "source": "Reverse: 1999"
+ },
+ "v2a1_307403_aizila": {
+  "name": "Ezra Theodore — Yee-Haw!",
+  "character": "Ezra Theodore",
+  "skin": "Yee-Haw!",
+  "source": "Reverse: 1999"
+ },
+ "v2a1_308103_yisuoerde": {
+  "name": "Isolde — And All That Jazz",
+  "character": "Isolde",
+  "skin": "And All That Jazz",
+  "source": "Reverse: 1999"
+ },
+ "v2a1_309701_aegs": {
+  "name": "Argus",
+  "character": "Argus",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "v2a1_309702_aegs": {
+  "name": "Argus — All Seeing Light",
+  "character": "Argus",
+  "skin": "All Seeing Light",
+  "source": "Reverse: 1999"
+ },
+ "v2a1_309801_lsp": {
+  "name": "Tuesday",
+  "character": "Tuesday",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "v2a1_309802_lsp": {
+  "name": "Tuesday — Miss Horror",
+  "character": "Tuesday",
+  "skin": "Miss Horror",
+  "source": "Reverse: 1999"
+ },
+ "v2a1_309901_syg": {
+  "name": "Barbara",
+  "character": "Barbara",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "v2a1_309902_syg": {
+  "name": "Barbara — A Meadow in Her Dreams",
+  "character": "Barbara",
+  "skin": "A Meadow in Her Dreams",
+  "source": "Reverse: 1999"
+ },
+ "v2a1_628201_lsp": {
+  "name": "628201 Lsp",
+  "character": "628201 Lsp",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "v2a1_628301_aegs": {
+  "name": "628301 Aegs",
+  "character": "628301 Aegs",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "v2a2_306503_mks": {
+  "name": "Marcus — On the White Sand",
+  "character": "Marcus",
+  "skin": "On the White Sand",
+  "source": "Reverse: 1999"
+ },
+ "v2a2_306604_37": {
+  "name": "Thirty-seven — Down in the Grotto",
+  "character": "Thirty-seven",
+  "skin": "Down in the Grotto",
+  "source": "Reverse: 1999"
+ },
+ "v2a2_307203_zmsl": {
+  "name": "Shamane — Beneath the Jungle Canopy",
+  "character": "Shamane",
+  "skin": "Beneath the Jungle Canopy",
+  "source": "Reverse: 1999"
+ },
+ "v2a2_308203_xyns": {
+  "name": "Енисей — Around the Riverbend",
+  "character": "Енисей",
+  "skin": "Around the Riverbend",
+  "source": "Reverse: 1999"
+ },
+ "v2a2_308703_wl": {
+  "name": "Вила — By the Painted City",
+  "character": "Вила",
+  "skin": "By the Painted City",
+  "source": "Reverse: 1999"
+ },
+ "v2a2_310001_anjonala": {
+  "name": "Anjo Nala",
+  "character": "Anjo Nala",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "v2a2_310002_anjonala": {
+  "name": "Anjo Nala — Carefree Days",
+  "character": "Anjo Nala",
+  "skin": "Carefree Days",
+  "source": "Reverse: 1999"
+ },
+ "v2a2_310201_luopeila": {
+  "name": "Lopera",
+  "character": "Lopera",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "v2a2_310202_luopeila": {
+  "name": "Lopera — The Wayward Soul Returns",
+  "character": "Lopera",
+  "skin": "The Wayward Soul Returns",
+  "source": "Reverse: 1999"
+ },
+ "v2a2_310301_dengken": {
+  "name": "Mr. Duncan",
+  "character": "Mr. Duncan",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "v2a2_310302_dengken": {
+  "name": "Mr. Duncan — The Favela Inventor",
+  "character": "Mr. Duncan",
+  "skin": "The Favela Inventor",
+  "source": "Reverse: 1999"
+ },
+ "v2a2_512401_dengken": {
+  "name": "512401 Dengken",
+  "character": "512401 Dengken",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "v2a2_520101_anjonala": {
+  "name": "520101 Anjonala",
+  "character": "520101 Anjonala",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "v2a3_300404_hongnujian": {
+  "name": "Lilya — Justice Cannot Be Delayed",
+  "character": "Lilya",
+  "skin": "Justice Cannot Be Delayed",
+  "source": "Reverse: 1999"
+ },
+ "v2a3_304304_tnt": {
+  "name": "Tennant — Dueling Connoisseurs",
+  "character": "Tennant",
+  "skin": "Dueling Connoisseurs",
+  "source": "Reverse: 1999"
+ },
+ "v2a3_305304_yaxian": {
+  "name": "Tooth Fairy — Fairies Dancing at Dawn",
+  "character": "Tooth Fairy",
+  "skin": "Fairies Dancing at Dawn",
+  "source": "Reverse: 1999"
+ },
+ "v2a3_308404_gt": {
+  "name": "Getian — Herald of Horus",
+  "character": "Getian",
+  "skin": "Herald of Horus",
+  "source": "Reverse: 1999"
+ },
+ "v2a3_308803_smews": {
+  "name": "Semmelweis — A Knock on the Door",
+  "character": "Semmelweis",
+  "skin": "A Knock on the Door",
+  "source": "Reverse: 1999"
+ },
+ "v2a3_310401_ddg": {
+  "name": "Willow",
+  "character": "Willow",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "v2a3_310402_ddg": {
+  "name": "Willow — Lone Dancer",
+  "character": "Willow",
+  "skin": "Lone Dancer",
+  "source": "Reverse: 1999"
+ },
+ "v2a3_310501_zxqe": {
+  "name": "Flutterpage",
+  "character": "Flutterpage",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "v2a3_310502_zxqe": {
+  "name": "Flutterpage — Chirpy Morning Ringer",
+  "character": "Flutterpage",
+  "skin": "Chirpy Morning Ringer",
+  "source": "Reverse: 1999"
+ },
+ "v2a3_310601_kym": {
+  "name": "Brimley",
+  "character": "Brimley",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "v2a3_310602_kym": {
+  "name": "Brimley — Sunset Sartor",
+  "character": "Brimley",
+  "skin": "Sunset Sartor",
+  "source": "Reverse: 1999"
+ },
+ "v2a4_303703_fgr": {
+  "name": "Necrologist — A Voyage with No Return",
+  "character": "Necrologist",
+  "skin": "A Voyage with No Return",
+  "source": "Reverse: 1999"
+ },
+ "v2a4_305203_xbbt": {
+  "name": "Ms. NewBabel — Raise the Bid",
+  "character": "Ms. NewBabel",
+  "skin": "Raise the Bid",
+  "source": "Reverse: 1999"
+ },
+ "v2a4_308003_kakaniya": {
+  "name": "Kakania — Seminars on Serenity",
+  "character": "Kakania",
+  "skin": "Seminars on Serenity",
+  "source": "Reverse: 1999"
+ },
+ "v2a4_309503_hzsx": {
+  "name": "Mercuria — Midnight Mistmancer",
+  "character": "Mercuria",
+  "skin": "Midnight Mistmancer",
+  "source": "Reverse: 1999"
+ },
+ "v2a4_310701_welx": {
+  "name": "Ulrich",
+  "character": "Ulrich",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "v2a4_310801_bkle": {
+  "name": "Barcarola",
+  "character": "Barcarola",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "v2a4_310802_bkle": {
+  "name": "Barcarola — As the Sea Breeze Leads",
+  "character": "Barcarola",
+  "skin": "As the Sea Breeze Leads",
+  "source": "Reverse: 1999"
+ },
+ "v2a4_310901_ttsz": {
+  "name": "Fatutu",
+  "character": "Fatutu",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "v2a4_310901_ttsz_glow": {
+  "name": "Fatutu",
+  "character": "Fatutu",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "v2a4_310902_ttsz": {
+  "name": "Fatutu — Fading Ripples",
+  "character": "Fatutu",
+  "skin": "Fading Ripples",
+  "source": "Reverse: 1999"
+ },
+ "v2a4_520310_ttsz_glow": {
+  "name": "520310 Ttsz Glow",
+  "character": "520310 Ttsz Glow",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "v2a5_300306_hjs": {
+  "name": "Druvis III — Shrouded in Thorns",
+  "character": "Druvis III",
+  "skin": "Shrouded in Thorns",
+  "source": "Reverse: 1999"
+ },
+ "v2a5_300904_sfb": {
+  "name": "Sotheby — The Red Thread of Fate",
+  "character": "Sotheby",
+  "skin": "The Red Thread of Fate",
+  "source": "Reverse: 1999"
+ },
+ "v2a5_307703_bfsg": {
+  "name": "Windsong — Records from the Jade Hunt",
+  "character": "Windsong",
+  "skin": "Records from the Jade Hunt",
+  "source": "Reverse: 1999"
+ },
+ "v2a5_308303_quniang": {
+  "name": "Jiu Niangzi — Blossom Spring Fairy",
+  "character": "Jiu Niangzi",
+  "skin": "Blossom Spring Fairy",
+  "source": "Reverse: 1999"
+ },
+ "v2a5_309803_lsp": {
+  "name": "Tuesday — Story of the Jade Vase",
+  "character": "Tuesday",
+  "skin": "Story of the Jade Vase",
+  "source": "Reverse: 1999"
+ },
+ "v2a5_311001_liangyue": {
+  "name": "Liang",
+  "character": "Liang",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "v2a5_311002_liangyue": {
+  "name": "Liang — Above the Green Tiles",
+  "character": "Liang",
+  "skin": "Above the Green Tiles",
+  "source": "Reverse: 1999"
+ },
+ "v2a5_311101_feilinshiduo": {
+  "name": "Noire",
+  "character": "Noire",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "v2a5_311102_feilinshiduo": {
+  "name": "Noire — On the Red Carpet",
+  "character": "Noire",
+  "skin": "On the Red Carpet",
+  "source": "Reverse: 1999"
+ },
+ "v2a5_311201_knd": {
+  "name": "Loggerhead",
+  "character": "Loggerhead",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "v2a5_311202_knd": {
+  "name": "Loggerhead — A Moment of Leisure",
+  "character": "Loggerhead",
+  "skin": "A Moment of Leisure",
+  "source": "Reverse: 1999"
+ },
+ "v2a6_306204_meilanni": {
+  "name": "Melania — Red and White",
+  "character": "Melania",
+  "skin": "Red and White",
+  "source": "Reverse: 1999"
+ },
+ "v2a6_310203_luopeila": {
+  "name": "Lopera — Friend of the Splintercat",
+  "character": "Lopera",
+  "skin": "Friend of the Splintercat",
+  "source": "Reverse: 1999"
+ },
+ "v2a6_310403_ddg": {
+  "name": "Willow — The Last Portent",
+  "character": "Willow",
+  "skin": "The Last Portent",
+  "source": "Reverse: 1999"
+ },
+ "v2a6_311301_alf": {
+  "name": "Aleph",
+  "character": "Aleph",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "v2a6_311302_alf": {
+  "name": "Aleph — Infinitude",
+  "character": "Aleph",
+  "skin": "Infinitude",
+  "source": "Reverse: 1999"
+ },
+ "v2a6_311401_xgj": {
+  "name": "Recoleta",
+  "character": "Recoleta",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "v2a6_311402_xgj": {
+  "name": "Recoleta — Foreword",
+  "character": "Recoleta",
+  "skin": "Foreword",
+  "source": "Reverse: 1999"
+ },
+ "v2a6_523901_xgj": {
+  "name": "523901 Xgj",
+  "character": "523901 Xgj",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "v2a7_304804_yl": {
+  "name": "Voyager — Choir of the Stars",
+  "character": "Voyager",
+  "skin": "Choir of the Stars",
+  "source": "Reverse: 1999"
+ },
+ "v2a7_307904_6": {
+  "name": "Six — By the Razed Polis",
+  "character": "Six",
+  "skin": "By the Razed Polis",
+  "source": "Reverse: 1999"
+ },
+ "v2a7_309703_aegs": {
+  "name": "Argus — Starbound Bounty Hunter",
+  "character": "Argus",
+  "skin": "Starbound Bounty Hunter",
+  "source": "Reverse: 1999"
+ },
+ "v2a7_310803_bkle": {
+  "name": "Barcarola — Asteroid Allegro",
+  "character": "Barcarola",
+  "skin": "Asteroid Allegro",
+  "source": "Reverse: 1999"
+ },
+ "v2a7_310903_ttsz": {
+  "name": "Fatutu — Casa of the Curved Lines",
+  "character": "Fatutu",
+  "skin": "Casa of the Curved Lines",
+  "source": "Reverse: 1999"
+ },
+ "v2a7_311601_lzl": {
+  "name": "Hissabeth",
+  "character": "Hissabeth",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "v2a7_311602_lzl": {
+  "name": "Hissabeth — Digital Jungle",
+  "character": "Hissabeth",
+  "skin": "Digital Jungle",
+  "source": "Reverse: 1999"
+ },
+ "v2a7_311701_kphh": {
+  "name": "Kiperina",
+  "character": "Kiperina",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "v2a7_311702_kphh": {
+  "name": "Kiperina — A Box of Marbles",
+  "character": "Kiperina",
+  "skin": "A Box of Marbles",
+  "source": "Reverse: 1999"
+ },
+ "v2a7_311801_mmr": {
+  "name": "Name Day",
+  "character": "Name Day",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "v2a7_311802_mmr": {
+  "name": "Name Day — Before the Light Fades",
+  "character": "Name Day",
+  "skin": "Before the Light Fades",
+  "source": "Reverse: 1999"
+ },
+ "v2a8_305604_jxk": {
+  "name": "Changeling — The Sound of Paradise",
+  "character": "Changeling",
+  "skin": "The Sound of Paradise",
+  "source": "Reverse: 1999"
+ },
+ "v2a8_308603_lx": {
+  "name": "Lucy — The Queen's Game",
+  "character": "Lucy",
+  "skin": "The Queen's Game",
+  "source": "Reverse: 1999"
+ },
+ "v2a8_310702_welx": {
+  "name": "Ulrich — Universe in the Tank",
+  "character": "Ulrich",
+  "skin": "Universe in the Tank",
+  "source": "Reverse: 1999"
+ },
+ "v2a8_310703_welx": {
+  "name": "Ulrich — A Glimpse of the Cosmos",
+  "character": "Ulrich",
+  "skin": "A Glimpse of the Cosmos",
+  "source": "Reverse: 1999"
+ },
+ "v2a8_311403_xgj": {
+  "name": "Recoleta — The Knight of La Mancha",
+  "character": "Recoleta",
+  "skin": "The Knight of La Mancha",
+  "source": "Reverse: 1999"
+ },
+ "v2a8_311501_jjsg": {
+  "name": "Buddy Fairchild",
+  "character": "Buddy Fairchild",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "v2a8_311502_jjsg": {
+  "name": "Buddy Fairchild — A Ceremony Among Friends",
+  "character": "Buddy Fairchild",
+  "skin": "A Ceremony Among Friends",
+  "source": "Reverse: 1999"
+ },
+ "v2a8_311703_kphh": {
+  "name": "Kiperina — The Universe in the Rook's Shell",
+  "character": "Kiperina",
+  "skin": "The Universe in the Rook's Shell",
+  "source": "Reverse: 1999"
+ },
+ "v2a8_312001_ndk": {
+  "name": "Nautika",
+  "character": "Nautika",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "v2a8_312002_ndk": {
+  "name": "Nautika — Behind the \"Unknown\"",
+  "character": "Nautika",
+  "skin": "Behind the \"Unknown\"",
+  "source": "Reverse: 1999"
+ },
+ "v2a8_312101_mlde": {
+  "name": "Moldir",
+  "character": "Moldir",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "v2a8_312102_mlde": {
+  "name": "Moldir — Things Never Forgotten",
+  "character": "Moldir",
+  "skin": "Things Never Forgotten",
+  "source": "Reverse: 1999"
+ },
+ "v3a0_308804_smews": {
+  "name": "Semmelweis — The Wax and Wane of the Heart",
+  "character": "Semmelweis",
+  "skin": "The Wax and Wane of the Heart",
+  "source": "Reverse: 1999"
+ },
+ "v3a0_309403_j": {
+  "name": "Joe — The Lone Wolf's Howl",
+  "character": "Joe",
+  "skin": "The Lone Wolf's Howl",
+  "source": "Reverse: 1999"
+ },
+ "v3a0_310503_zxqe": {
+  "name": "Flutterpage — Gently Comes the Thawing Breeze",
+  "character": "Flutterpage",
+  "skin": "Gently Comes the Thawing Breeze",
+  "source": "Reverse: 1999"
+ },
+ "v3a0_312601_mlan": {
+  "name": "Sentinel",
+  "character": "Sentinel",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "v3a0_312602_mlan": {
+  "name": "Sentinel — The Shackles of Sin",
+  "character": "Sentinel",
+  "skin": "The Shackles of Sin",
+  "source": "Reverse: 1999"
+ },
+ "v3a0_312801_kr": {
+  "name": "Charon",
+  "character": "Charon",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "v3a0_312802_kr": {
+  "name": "Charon — Wailing Silence",
+  "character": "Charon",
+  "skin": "Wailing Silence",
+  "source": "Reverse: 1999"
+ },
+ "v3a1_300731_wxk": {
+  "name": "A Knight — The Evergreen Soul",
+  "character": "A Knight",
+  "skin": "The Evergreen Soul",
+  "source": "Reverse: 1999"
+ },
+ "v3a1_307704_bfsg": {
+  "name": "Windsong — The Nightmare's Trespasser",
+  "character": "Windsong",
+  "skin": "The Nightmare's Trespasser",
+  "source": "Reverse: 1999"
+ },
+ "v3a1_311303_alf": {
+  "name": "Aleph — A Feast of Imagery",
+  "character": "Aleph",
+  "skin": "A Feast of Imagery",
+  "source": "Reverse: 1999"
+ },
+ "v3a1_312501_ysm": {
+  "name": "Rubuska",
+  "character": "Rubuska",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "v3a1_312502_ysm": {
+  "name": "Rubuska — The Piper's Dream",
+  "character": "Rubuska",
+  "skin": "The Piper's Dream",
+  "source": "Reverse: 1999"
+ },
+ "v3a1_313201_gsn": {
+  "name": "Corvus",
+  "character": "Corvus",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "v3a1_313202_gsn": {
+  "name": "Corvus — The Warmth She Knitted",
+  "character": "Corvus",
+  "skin": "The Warmth She Knitted",
+  "source": "Reverse: 1999"
+ },
+ "v3a1_566001_msss": {
+  "name": "566001 Msss",
+  "character": "566001 Msss",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "v3a1_637301_am": {
+  "name": "637301 Am",
+  "character": "637301 Am",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "v3a2_307004_glbn": {
+  "name": "Black Dwarf — Till the Sun Falls",
+  "character": "Black Dwarf",
+  "skin": "Till the Sun Falls",
+  "source": "Reverse: 1999"
+ },
+ "v3a2_307004_jlbn": {
+  "name": "Black Dwarf — Till the Sun Falls",
+  "character": "Black Dwarf",
+  "skin": "Till the Sun Falls",
+  "source": "Reverse: 1999"
+ },
+ "v3a2_308004_kkny": {
+  "name": "Kakania — Guardian of the Broken",
+  "character": "Kakania",
+  "skin": "Guardian of the Broken",
+  "source": "Reverse: 1999"
+ },
+ "v3a2_308104_ysed": {
+  "name": "Isolde — The Last Fluttering Beat",
+  "character": "Isolde",
+  "skin": "The Last Fluttering Beat",
+  "source": "Reverse: 1999"
+ },
+ "v3a2_310003_tsnn": {
+  "name": "Anjo Nala — Forbidden Fruit",
+  "character": "Anjo Nala",
+  "skin": "Forbidden Fruit",
+  "source": "Reverse: 1999"
+ },
+ "v3a2_313401_ble": {
+  "name": "Beryl",
+  "character": "Beryl",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "v3a2_313402_ble": {
+  "name": "Beryl — The Flowing Stream's Luster",
+  "character": "Beryl",
+  "skin": "The Flowing Stream's Luster",
+  "source": "Reverse: 1999"
+ },
+ "v3a2_313501_hdl": {
+  "name": "Brume",
+  "character": "Brume",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "v3a2_313502_hdl": {
+  "name": "Brume — A Wayward Intermission",
+  "character": "Brume",
+  "skin": "A Wayward Intermission",
+  "source": "Reverse: 1999"
+ },
+ "v3a2_641701_hdl": {
+  "name": "641701 Hdl",
+  "character": "641701 Hdl",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "v3a3_304704_tmsd": {
+  "name": "Medicine Pocket — Forever Is Too Short",
+  "character": "Medicine Pocket",
+  "skin": "Forever Is Too Short",
+  "source": "Reverse: 1999"
+ },
+ "v3a3_309201_yge": {
+  "name": "Igor",
+  "character": "Igor",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "v3a3_309202_yge": {
+  "name": "Igor — Where the Banner Points",
+  "character": "Igor",
+  "skin": "Where the Banner Points",
+  "source": "Reverse: 1999"
+ },
+ "v3a3_309504_hzsx": {
+  "name": "Mercuria — The Nightmare's Carol",
+  "character": "Mercuria",
+  "skin": "The Nightmare's Carol",
+  "source": "Reverse: 1999"
+ },
+ "v3a3_312103_mlde": {
+  "name": "Moldir — Idyll of the Luberon",
+  "character": "Moldir",
+  "skin": "Idyll of the Luberon",
+  "source": "Reverse: 1999"
+ },
+ "v3a3_312603_mlan": {
+  "name": "Sentinel — By Reflections Witnessed",
+  "character": "Sentinel",
+  "skin": "By Reflections Witnessed",
+  "source": "Reverse: 1999"
+ },
+ "v3a3_312701_mes": {
+  "name": "Marsha",
+  "character": "Marsha",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "v3a3_312702_mes": {
+  "name": "Marsha — And This I Swear",
+  "character": "Marsha",
+  "skin": "And This I Swear",
+  "source": "Reverse: 1999"
+ },
+ "v3a4_305305_yx": {
+  "name": "Tooth Fairy — The Woven Legend",
+  "character": "Tooth Fairy",
+  "skin": "The Woven Legend",
+  "source": "Reverse: 1999"
+ },
+ "v3a4_306103_kbt": {
+  "name": "Horropedia — A Daoist's Madness",
+  "character": "Horropedia",
+  "skin": "A Daoist's Madness",
+  "source": "Reverse: 1999"
+ },
+ "v3a4_307905_6": {
+  "name": "Six — A Hymn to Seclusion",
+  "character": "Six",
+  "skin": "A Hymn to Seclusion",
+  "source": "Reverse: 1999"
+ },
+ "v3a4_310404_ddg": {
+  "name": "Willow — Reborn and Restored",
+  "character": "Willow",
+  "skin": "Reborn and Restored",
+  "source": "Reverse: 1999"
+ },
+ "v3a4_311003_ly": {
+  "name": "Liang — The Moon's Reflection",
+  "character": "Liang",
+  "skin": "The Moon's Reflection",
+  "source": "Reverse: 1999"
+ },
+ "v3a4_311103_flsd": {
+  "name": "Noire — The Trapped Trapmaster",
+  "character": "Noire",
+  "skin": "The Trapped Trapmaster",
+  "source": "Reverse: 1999"
+ },
+ "v3a4_312503_ysm": {
+  "name": "Rubuska — Song of the Shadow Dancer",
+  "character": "Rubuska",
+  "skin": "Song of the Shadow Dancer",
+  "source": "Reverse: 1999"
+ },
+ "v3a4_313701_chg": {
+  "name": "Cheng Heguang",
+  "character": "Cheng Heguang",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "v3a4_313702_chg": {
+  "name": "Cheng Heguang — Breaking Free from a Burning Cage",
+  "character": "Cheng Heguang",
+  "skin": "Breaking Free from a Burning Cage",
+  "source": "Reverse: 1999"
+ },
+ "v3a4_314101_lsj": {
+  "name": "Paper Heron",
+  "character": "Paper Heron",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "v3a4_314102_lsj": {
+  "name": "Paper Heron — Downstream of Letting Go",
+  "character": "Paper Heron",
+  "skin": "Downstream of Letting Go",
+  "source": "Reverse: 1999"
+ },
+ "v3a4_523901_chg": {
+  "name": "523901 Chg",
+  "character": "523901 Chg",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "v3a4_566201_msssyp": {
+  "name": "566201 Msssyp",
+  "character": "566201 Msssyp",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "v3a5_302305_sshs": {
+  "name": "302305 Sshs",
+  "character": "302305 Sshs",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "v3a5_309804_lsp": {
+  "name": "Tuesday — Cold Cradle",
+  "character": "Tuesday",
+  "skin": "Cold Cradle",
+  "source": "Reverse: 1999"
+ },
+ "v3a5_311704_kphh": {
+  "name": "Kiperina — A Utopia in Painted Glass",
+  "character": "Kiperina",
+  "skin": "A Utopia in Painted Glass",
+  "source": "Reverse: 1999"
+ },
+ "v3a5_313203_gsn": {
+  "name": "Corvus — Burning Away Tears",
+  "character": "Corvus",
+  "skin": "Burning Away Tears",
+  "source": "Reverse: 1999"
+ },
+ "v3a5_313901_llzhd": {
+  "name": "Lorentz Butterfly",
+  "character": "Lorentz Butterfly",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "v3a5_313902_llzhd": {
+  "name": "Lorentz Butterfly — Rain, Chaos and Fluttering",
+  "character": "Lorentz Butterfly",
+  "skin": "Rain, Chaos and Fluttering",
+  "source": "Reverse: 1999"
+ },
+ "v3a5_314201_lmn": {
+  "name": "Ramona",
+  "character": "Ramona",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "v3a5_314202_lmn": {
+  "name": "Ramona — Between Spirits and Blossoms",
+  "character": "Ramona",
+  "skin": "Between Spirits and Blossoms",
+  "source": "Reverse: 1999"
+ },
+ "v3a6_311404_xgj": {
+  "name": "Recoleta — The Weight of Words",
+  "character": "Recoleta",
+  "skin": "The Weight of Words",
+  "source": "Reverse: 1999"
+ },
+ "v3a6_312703_mes": {
+  "name": "Marsha — The Ever-Burning Embrace",
+  "character": "Marsha",
+  "skin": "The Ever-Burning Embrace",
+  "source": "Reverse: 1999"
+ },
+ "v3a6_314301_yami": {
+  "name": "Enigma",
+  "character": "Enigma",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "v3a6_314302_yami": {
+  "name": "Enigma — Cloze Testing",
+  "character": "Enigma",
+  "skin": "Cloze Testing",
+  "source": "Reverse: 1999"
+ },
+ "v3a7_306605_37": {
+  "name": "Thirty-seven — A Gift of Nourishment",
+  "character": "Thirty-seven",
+  "skin": "A Gift of Nourishment",
+  "source": "Reverse: 1999"
+ },
+ "v3a7_307304_krd": {
+  "name": "Spathodea — Fire Lotus",
+  "character": "Spathodea",
+  "skin": "Fire Lotus",
+  "source": "Reverse: 1999"
+ },
+ "v3a7_310905_ttsz": {
+  "name": "Fatutu — Fragments of An Old Dream",
+  "character": "Fatutu",
+  "skin": "Fragments of An Old Dream",
+  "source": "Reverse: 1999"
+ },
+ "v3a7_311803_mmr": {
+  "name": "Name Day — The Deathless Quiet",
+  "character": "Name Day",
+  "skin": "The Deathless Quiet",
+  "source": "Reverse: 1999"
+ },
+ "v3a7_312003_ndk": {
+  "name": "Nautika — From Darkness, Light",
+  "character": "Nautika",
+  "skin": "From Darkness, Light",
+  "source": "Reverse: 1999"
+ },
+ "v3a7_312803_kr": {
+  "name": "Charon — Gift of the Dead",
+  "character": "Charon",
+  "skin": "Gift of the Dead",
+  "source": "Reverse: 1999"
+ },
+ "v3a7_314401_fly": {
+  "name": "Coppélia",
+  "character": "Coppélia",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "v3a7_314402_fly": {
+  "name": "Coppélia — Song of the Self-Playing Instrument",
+  "character": "Coppélia",
+  "skin": "Song of the Self-Playing Instrument",
+  "source": "Reverse: 1999"
+ },
+ "v3a7_314403_fly": {
+  "name": "Coppélia — Sounds that Wake Her",
+  "character": "Coppélia",
+  "skin": "Sounds that Wake Her",
+  "source": "Reverse: 1999"
+ },
+ "v3a7_314601_xran": {
+  "name": "Rhiannon",
+  "character": "Rhiannon",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "v3a7_314602_xran": {
+  "name": "Rhiannon — The Migration of Her Heart",
+  "character": "Rhiannon",
+  "skin": "The Migration of Her Heart",
+  "source": "Reverse: 1999"
+ },
+ "v3a7_314701_wmz": {
+  "name": "Ms. Stranger",
+  "character": "Ms. Stranger",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "v3a7_314702_wmz": {
+  "name": "Ms. Stranger — Down a Dark Path",
+  "character": "Ms. Stranger",
+  "skin": "Down a Dark Path",
+  "source": "Reverse: 1999"
+ },
+ "v3a7_315401_spxcqe": {
+  "name": "Silverwing Eagle",
+  "character": "Silverwing Eagle",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "v3a7_315402_spxcqe": {
+  "name": "Silverwing Eagle — Becoming a Scientist, Scientifically",
+  "character": "Silverwing Eagle",
+  "skin": "Becoming a Scientist, Scientifically",
+  "source": "Reverse: 1999"
+ },
+ "v3a8_302306_sshs": {
+  "name": "Sonetto — In Praise of Poetry",
+  "character": "Sonetto",
+  "skin": "In Praise of Poetry",
+  "source": "Reverse: 1999"
+ },
+ "v3a8_309203_yge": {
+  "name": "Igor — Returning Nevermore",
+  "character": "Igor",
+  "skin": "Returning Nevermore",
+  "source": "Reverse: 1999"
+ },
+ "v3a8_311604_lzl": {
+  "name": "Hissabeth — Verses to Heaven",
+  "character": "Hissabeth",
+  "skin": "Verses to Heaven",
+  "source": "Reverse: 1999"
+ },
+ "v3a8_313903_llzhd": {
+  "name": "Lorentz Butterfly — Finale in Silver",
+  "character": "Lorentz Butterfly",
+  "skin": "Finale in Silver",
+  "source": "Reverse: 1999"
+ },
+ "v3a8_314001_djs": {
+  "name": "Cornerstone",
+  "character": "Cornerstone",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "v3a8_314002_djs": {
+  "name": "Cornerstone — Grounded in Imagination",
+  "character": "Cornerstone",
+  "skin": "Grounded in Imagination",
+  "source": "Reverse: 1999"
+ },
+ "v3a8_314501_hsy": {
+  "name": "Everecho",
+  "character": "Everecho",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "v3a8_314502_hsy": {
+  "name": "Everecho — Silence and Light",
+  "character": "Everecho",
+  "skin": "Silence and Light",
+  "source": "Reverse: 1999"
+ },
+ "v3a9_308005_kkny": {
+  "name": "Kakania — The Gourmet Counselor",
+  "character": "Kakania",
+  "skin": "The Gourmet Counselor",
+  "source": "Reverse: 1999"
+ },
+ "v3a9_312104_mlde": {
+  "name": "Moldir — Repose Amidst the Roses",
+  "character": "Moldir",
+  "skin": "Repose Amidst the Roses",
+  "source": "Reverse: 1999"
+ },
+ "v3a9_313503_hdl": {
+  "name": "Brume — Full Quack Ahead",
+  "character": "Brume",
+  "skin": "Full Quack Ahead",
+  "source": "Reverse: 1999"
+ },
+ "v3a9_314303_ym": {
+  "name": "Enigma — To Fathom the Depths",
+  "character": "Enigma",
+  "skin": "To Fathom the Depths",
+  "source": "Reverse: 1999"
+ },
+ "v3a9_314704_wmz": {
+  "name": "Ms. Stranger — Waltz of the Depths",
+  "character": "Ms. Stranger",
+  "skin": "Waltz of the Depths",
+  "source": "Reverse: 1999"
+ },
+ "v3a9_315601_hdn": {
+  "name": "Hedone",
+  "character": "Hedone",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "v3a9_315602_hdn": {
+  "name": "Hedone — A Cheers to the Past",
+  "character": "Hedone",
+  "skin": "A Cheers to the Past",
+  "source": "Reverse: 1999"
+ },
+ "v3a9_315701_nxss": {
+  "name": "Narcissus",
+  "character": "Narcissus",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "v3a9_315702_nxss": {
+  "name": "Narcissus — Ripples Yet to Bloom",
+  "character": "Narcissus",
+  "skin": "Ripples Yet to Bloom",
+  "source": "Reverse: 1999"
+ },
+ "v3a9_655802_hdncszs": {
+  "name": "655802 Hdncszs",
+  "character": "655802 Hdncszs",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "v3a9_655902_hdnjjzs": {
+  "name": "655902 Hdnjjzs",
+  "character": "655902 Hdnjjzs",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "v4a0_302507_xtyg": {
+  "name": "Regulus — The Greatest Chord",
+  "character": "Regulus",
+  "skin": "The Greatest Chord",
+  "source": "Reverse: 1999"
+ },
+ "v4a0_304805_yl": {
+  "name": "Voyager — With the Surge of the Cosmic Tide",
+  "character": "Voyager",
+  "skin": "With the Surge of the Cosmic Tide",
+  "source": "Reverse: 1999"
+ },
+ "v4a0_309103_lll": {
+  "name": "Lorelei — Song of the Skeletal Reefs",
+  "character": "Lorelei",
+  "skin": "Song of the Skeletal Reefs",
+  "source": "Reverse: 1999"
+ },
+ "v4a0_311705_kphh": {
+  "name": "Kiperina — Star Shepherdess",
+  "character": "Kiperina",
+  "skin": "Star Shepherdess",
+  "source": "Reverse: 1999"
+ },
+ "v4a0_313403_ble": {
+  "name": "Beryl — Plucking the Strings of Fate",
+  "character": "Beryl",
+  "skin": "Plucking the Strings of Fate",
+  "source": "Reverse: 1999"
+ },
+ "v4a0_314003_djs": {
+  "name": "Cornerstone — The Cabinet of Vivification",
+  "character": "Cornerstone",
+  "skin": "The Cabinet of Vivification",
+  "source": "Reverse: 1999"
+ },
+ "v4a0_314503_hsy": {
+  "name": "Everecho — A Lullaby for the Spirits",
+  "character": "Everecho",
+  "skin": "A Lullaby for the Spirits",
+  "source": "Reverse: 1999"
+ },
+ "v4a0_315501_sxnwhnj": {
+  "name": "Huntsworn Lilya",
+  "character": "Huntsworn Lilya",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "v4a0_315502_sxnwhnj": {
+  "name": "Huntsworn Lilya — The Arrow That Sunders the Tempest",
+  "character": "Huntsworn Lilya",
+  "skin": "The Arrow That Sunders the Tempest",
+  "source": "Reverse: 1999"
+ },
+ "v4a0_315503_tlzchnj": {
+  "name": "Huntsworn Lilya — Rainbow-Colored Crown",
+  "character": "Huntsworn Lilya",
+  "skin": "Rainbow-Colored Crown",
+  "source": "Reverse: 1999"
+ },
+ "v4a0_315801_dlk": {
+  "name": "Drake",
+  "character": "Drake",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "v4a0_315802_dlk": {
+  "name": "Drake — Idylls of the Knight",
+  "character": "Drake",
+  "skin": "Idylls of the Knight",
+  "source": "Reverse: 1999"
+ },
+ "v4a0_536702_nws": {
+  "name": "536702 Nws",
+  "character": "536702 Nws",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "v4a0_539503_asl": {
+  "name": "539503 Asl",
+  "character": "539503 Asl",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "v4a1_311304_alf": {
+  "name": "Aleph — In His Palace",
+  "character": "Aleph",
+  "skin": "In His Palace",
+  "source": "Reverse: 1999"
+ },
+ "v4a1_312704_mes": {
+  "name": "Marsha — Solace for the Lost",
+  "character": "Marsha",
+  "skin": "Solace for the Lost",
+  "source": "Reverse: 1999"
+ },
+ "v4a1_313703_chg": {
+  "name": "Cheng Heguang — The Third Second",
+  "character": "Cheng Heguang",
+  "skin": "The Third Second",
+  "source": "Reverse: 1999"
+ },
+ "v4a1_313904_llzhd": {
+  "name": "Lorentz Butterfly — The Beast Within Me",
+  "character": "Lorentz Butterfly",
+  "skin": "The Beast Within Me",
+  "source": "Reverse: 1999"
+ },
+ "v4a1_314404_fly": {
+  "name": "Coppélia — A World Through the Porthole",
+  "character": "Coppélia",
+  "skin": "A World Through the Porthole",
+  "source": "Reverse: 1999"
+ },
+ "v4a1_315901_pst": {
+  "name": "Perchta",
+  "character": "Perchta",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "v4a1_315902_pst": {
+  "name": "Perchta — Once Upon a Runaway",
+  "character": "Perchta",
+  "skin": "Once Upon a Runaway",
+  "source": "Reverse: 1999"
+ },
+ "v4a1_316001_yfl": {
+  "name": "Evelyn",
+  "character": "Evelyn",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "v4a1_316002_yfl": {
+  "name": "Evelyn — Mad as a Riddle",
+  "character": "Evelyn",
+  "skin": "Mad as a Riddle",
+  "source": "Reverse: 1999"
+ },
+ "v4a1_657802_pstjqtsdt": {
+  "name": "657802 Pstjqtsdt",
+  "character": "657802 Pstjqtsdt",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "v4a2_312505_ysm": {
+  "name": "Rubuska — The Legend-to-Be",
+  "character": "Rubuska",
+  "skin": "The Legend-to-Be",
+  "source": "Reverse: 1999"
+ },
+ "v4a2_314203_lmn": {
+  "name": "Ramona — Before Dawn's Break",
+  "character": "Ramona",
+  "skin": "Before Dawn's Break",
+  "source": "Reverse: 1999"
+ },
+ "v4a2_315603_hdn": {
+  "name": "Hedone — Beneath the Burning Glow",
+  "character": "Hedone",
+  "skin": "Beneath the Burning Glow",
+  "source": "Reverse: 1999"
+ },
+ "v4a2_315703_nxss": {
+  "name": "Narcissus — Through St. Giles' Fair",
+  "character": "Narcissus",
+  "skin": "Through St. Giles' Fair",
+  "source": "Reverse: 1999"
+ },
+ "v4a2_316101_asl": {
+  "name": "Aisling",
+  "character": "Aisling",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "v4a2_316102_asl": {
+  "name": "Aisling — In the Rising Winds",
+  "character": "Aisling",
+  "skin": "In the Rising Winds",
+  "source": "Reverse: 1999"
+ },
+ "v4a2_316201_ngqz": {
+  "name": "Ògail",
+  "character": "Ògail",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "v4a2_316202_ngqz": {
+  "name": "Ògail — Her Sprouting Years",
+  "character": "Ògail",
+  "skin": "Her Sprouting Years",
+  "source": "Reverse: 1999"
+ },
+ "v4a2_316701_bzd": {
+  "name": "Bozzetto",
+  "character": "Bozzetto",
+  "skin": null,
+  "source": "Reverse: 1999"
+ },
+ "v4a2_316702_bzd": {
+  "name": "Bozzetto — \"Plasticity\"",
+  "character": "Bozzetto",
+  "skin": "\"Plasticity\"",
+  "source": "Reverse: 1999"
+ }
+}

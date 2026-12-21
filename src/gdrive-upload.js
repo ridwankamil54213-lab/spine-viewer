@@ -178,6 +178,10 @@ const STATIC_ROOTS = {
 	talesofangels: { assets: ["talesofangels"] },
 	hazereverb: { assets: ["hazereverb"] },
 	destinychild: { assets: ["destinychild"] },
+	reverse1999: {
+		assets: ["reverse1999", "reverse1999-l2d"],
+		thumbs: ["reverse1999", "reverse1999-l2d"],
+	},
 };
 
 function staticRoots(game) {
