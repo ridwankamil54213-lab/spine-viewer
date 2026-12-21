@@ -595,6 +595,13 @@
     "skin": "I Pledge This Body to You ♥",
     "source": "starlust"
   },
+  "assets_cgcharacter_00401001": {
+    "character": "Hilda",
+    "kind": "cg",
+    "name": "Hilda, the Scarlet Snow Hound — Christmas Eve Dessert",
+    "skin": "Christmas Eve Dessert",
+    "source": "starlust"
+  },
   "assets_cgcharacter_00401201": {
     "character": "Annee Winter",
     "kind": "cg",
@@ -1288,6 +1295,13 @@
     "skin": "Heart of a Paladin",
     "source": "starlust"
   },
+  "assets_character_004010": {
+    "character": "Hilda",
+    "kind": "standing",
+    "name": "Hilda, the Scarlet Snow Hound",
+    "skin": "Scarlet Snow Hound",
+    "source": "starlust"
+  },
   "assets_character_004012": {
     "character": "Annee Winter",
     "kind": "standing",
@@ -1334,6 +1348,13 @@
     "kind": "costume",
     "name": "Mia · Mimetic Tranquil Tide",
     "skin": "Mimetic Tranquil Tide",
+    "source": "starlust"
+  },
+  "assets_character_costume_40101": {
+    "character": "Hilda",
+    "kind": "costume",
+    "name": "Hilda · Snowy Night Patrol",
+    "skin": "Snowy Night Patrol",
     "source": "starlust"
   },
   "assets_character_costume_40121": {
@@ -2208,6 +2229,13 @@
     "skin": "Heart of a Paladin",
     "source": "starlust"
   },
+  "assets_role_004010": {
+    "character": "Hilda",
+    "kind": "sd",
+    "name": "Hilda, the Scarlet Snow Hound (SD)",
+    "skin": "Scarlet Snow Hound",
+    "source": "starlust"
+  },
   "assets_role_004012": {
     "character": "Annee Winter",
     "kind": "sd",
@@ -2248,6 +2276,13 @@
     "kind": "sd",
     "name": "Mia · Mimetic Tranquil Tide (SD)",
     "skin": "Mimetic Tranquil Tide",
+    "source": "starlust"
+  },
+  "assets_role_costume_40101": {
+    "character": "Hilda",
+    "kind": "sd",
+    "name": "Hilda · Snowy Night Patrol (SD)",
+    "skin": "Snowy Night Patrol",
     "source": "starlust"
   },
   "assets_role_costume_40121": {

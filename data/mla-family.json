@@ -1538,11 +1538,27 @@
    "members": [
     {
      "id": "mla/story_youmengnaifudisi",
-     "label": "Story (youmengnaifudisi)"
+     "label": "Default"
+    },
+    {
+     "id": "mla/story_youmengnaifudisi_a1",
+     "label": "Jade Wellspring"
+    },
+    {
+     "id": "mla/head_youmengnaifudisi",
+     "label": "Dynamic Avatar"
     },
     {
      "id": "mla/hero_youmengnaifudisi",
      "label": "Battle — Default"
+    },
+    {
+     "id": "mla/hero_youmengnaifudisi_a1",
+     "label": "Battle — Jade Wellspring"
+    },
+    {
+     "id": "mla/hero_youmengnaifudisi_a1_zhaohuanwu",
+     "label": "Battle (youmengnaifudisi_a1_zhaohuanwu)"
     },
     {
      "id": "mla/hero_youmengnaifudisi_zhaohuanwu",

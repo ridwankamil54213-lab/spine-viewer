@@ -513,8 +513,20 @@
           "label": "Standing · Blade's Bride"
         },
         {
+          "id": "starlust/characterspine/assets_character_004010",
+          "label": "Standing · Scarlet Snow Hound"
+        },
+        {
+          "id": "starlust/characterspine/assets_character_costume_40101",
+          "label": "Costume · Snowy Night Patrol"
+        },
+        {
           "id": "starlust/cgcharacterspine/assets_cgcharacter_00001001",
           "label": "CG · By Your Side"
+        },
+        {
+          "id": "starlust/role/assets_role_costume_40101",
+          "label": "SD · Snowy Night Patrol"
         },
         {
           "id": "starlust/cgcharacterspine/assets_cgcharacter_00201001",
@@ -523,6 +535,10 @@
         {
           "id": "starlust/cgcharacterspine/assets_cgcharacter_00301001",
           "label": "CG · Momma's Love Exercises"
+        },
+        {
+          "id": "starlust/cgcharacterspine/assets_cgcharacter_00401001",
+          "label": "CG · Christmas Eve Dessert"
         },
         {
           "id": "starlust/role/assets_role_000010",
@@ -539,6 +555,10 @@
         {
           "id": "starlust/role/assets_role_003010",
           "label": "SD · Blade's Bride"
+        },
+        {
+          "id": "starlust/role/assets_role_004010",
+          "label": "SD · Scarlet Snow Hound"
         }
       ],
       "name": "Hilda",
