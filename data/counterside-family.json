@@ -1,0 +1,3855 @@
+{
+  "families": [
+    {
+      "root": "counterside/ab_unit_illust_nkm_monster_boss_basic_king",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_monster_boss_basic_king",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_unit_illust_nkm_monster_boss_basic_king_move",
+          "label": "Move"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_monster_boss_basic_look",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_monster_boss_basic_look",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_unit_illust_nkm_monster_boss_basic_look_silhouette",
+          "label": "Silhouette"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_npc_cheolsu_child",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_npc_cheolsu_child",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_unit_illust_nkm_npc_cheolsu_child_serious2",
+          "label": "Serious2"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_npc_reaper",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_npc_reaper",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_unit_illust_nkm_npc_reaper_c_arms_extra",
+          "label": "C Arms Extra"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_academy_c_twintail",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_academy_c_twintail",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_academy_c_twintail",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_academy_c_twintail_change",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_academy_c_twintail_change",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_academy_c_twintail_change",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_academy_c_twintail_sports",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_academy_c_twintail_sports",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_academy_c_twintail_sports",
+          "label": "Cut-in"
+        },
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_academy_c_twintail_sports_all",
+          "label": "All"
+        },
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_academy_c_twintail_sports_jpn",
+          "label": "Jpn"
+        },
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_academy_c_twintail_sports_twn",
+          "label": "Twn"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_academy_c_twintail_x_mas",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_academy_c_twintail_x_mas",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_academy_c_twintail_x_mas",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_academy_ca_twintail",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_academy_ca_twintail",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_academy_ca_twintail",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_admin_c_aura",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_admin_c_aura",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_admin_c_aura",
+          "label": "Cut-in"
+        },
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_admin_c_aura_x_mas",
+          "label": "X Mas"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_admin_c_aura_x_mas",
+          "label": "X Mas · Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_admin_c_rabbit",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_admin_c_rabbit",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_admin_c_rabbit",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_admin_ca_artillery",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_admin_ca_artillery",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_admin_ca_artillery",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_admin_ca_birdcage",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_admin_ca_birdcage",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_admin_ca_birdcage",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_admin_ca_cat",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_admin_ca_cat",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_admin_ca_cat",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_admin_ca_cloud",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_admin_ca_cloud",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_admin_ca_cloud",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_alpha_c_chess",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_alpha_c_chess",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_alpha_c_chess",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_alpha_c_chowon_pr",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_alpha_c_chowon_pr",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_alpha_c_chowon_pr",
+          "label": "Cut-in"
+        },
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_alpha_c_chowon_pr_summer",
+          "label": "Summer"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_alpha_c_chowon_pr_summer",
+          "label": "Summer · Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_alpha_c_spear",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_alpha_c_spear",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_alpha_c_spear",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_alpha_c_spear_bunny",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_alpha_c_spear_bunny",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_alpha_c_spear_bunny",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_alpha_ca_jia",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_alpha_ca_jia",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_alpha_ca_jia",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_alpha_ca_jia_special",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_alpha_ca_jia_special",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_alpha_ca_jia_special",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_alt_c_seo_yoon_pr",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_alt_c_seo_yoon_pr",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_alt_c_seo_yoon_pr",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_alt_ca_seo_yoon",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_alt_ca_seo_yoon",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_alt_ca_seo_yoon",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_alt_ca_seo_yoon_recital",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_alt_ca_seo_yoon_recital",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_alt_ca_seo_yoon_recital",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_alt_ca_seo_yoon_sports",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_alt_ca_seo_yoon_sports",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_alt_ca_seo_yoon_sports",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_anapilis_ca_scythe",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_anapilis_ca_scythe",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_anapilis_ca_scythe",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_atelier_c_jwibul",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_atelier_c_jwibul",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_atelier_c_jwibul",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_atelier_c_timeblade",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_atelier_c_timeblade",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_atelier_c_timeblade",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_bar_c_ceo",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_bar_c_ceo",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_bar_c_ceo",
+          "label": "Cut-in"
+        },
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_bar_c_ceo_summer",
+          "label": "Summer"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_bar_c_ceo_summer",
+          "label": "Summer · Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_bar_s_bartender",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_bar_s_bartender",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_bar_s_bartender_summer",
+          "label": "Summer"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_barcode_c_children",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_barcode_c_children",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_barcode_c_children",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_barcode_c_children_summer",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_barcode_c_children_summer",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_barcode_c_children_summer",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_barcode_c_sister",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_barcode_c_sister",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_barcode_c_sister",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_bd_c_roi_pr",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_bd_c_roi_pr",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_bd_c_roi_pr",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_border_c_bowgun",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_border_c_bowgun",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_border_c_bowgun",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_border_c_bowgun_bunny",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_border_c_bowgun_bunny",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_border_c_bowgun_bunny",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_border_sa_horse",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_border_sa_horse",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_border_sa_horse",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_c_admin_artillery",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_c_admin_artillery",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_c_admin_artillery",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_c_admin_artillery_1birthday",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_c_admin_artillery_1birthday",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_c_admin_artillery_1birthday",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_c_admin_greatsword",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_c_admin_greatsword",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_c_admin_greatsword",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_c_admin_greatsword_sports",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_c_admin_greatsword_sports",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_c_admin_greatsword_sports",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_c_admin_greatsword_x_mas",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_c_admin_greatsword_x_mas",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_c_admin_greatsword_x_mas",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_c_admin_lee_suyeon",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_c_admin_lee_suyeon",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_c_admin_lee_suyeon",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_c_admin_lee_suyeon_school",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_c_admin_lee_suyeon_school",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_c_admin_lee_suyeon_school",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_c_admin_na_yubin",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_c_admin_na_yubin",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_c_admin_na_yubin",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_c_alpha_jia",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_c_alpha_jia",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_c_alpha_jia",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_c_alpha_jia_1birthday",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_c_alpha_jia_1birthday",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_c_alpha_jia_1birthday",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_c_alpha_jia_racing",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_c_alpha_jia_racing",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_c_alpha_jia_racing",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_c_alt_kim_sobin",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_c_alt_kim_sobin",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_c_alt_kim_sobin",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_c_alt_seo_yoon",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_c_alt_seo_yoon",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_c_alt_seo_yoon",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_c_alt_seo_yoon_x_mas",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_c_alt_seo_yoon_x_mas",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_c_alt_seo_yoon_x_mas",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_c_alt_xiaolin",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_c_alt_xiaolin",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_c_alt_xiaolin",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_c_alt_xiaolin_wedding",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_c_alt_xiaolin_wedding",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_c_alt_xiaolin_wedding",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_c_alt_yoo_jin",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_c_alt_yoo_jin",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_c_alt_yoo_jin",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_c_alt_yoo_jin_recital",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_c_alt_yoo_jin_recital",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_c_alt_yoo_jin_recital",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_c_bd_elizabeth",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_c_bd_elizabeth",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_c_bd_elizabeth",
+          "label": "Cut-in"
+        },
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_c_bd_elizabeth_halloween",
+          "label": "Halloween"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_c_bd_elizabeth_halloween",
+          "label": "Halloween · Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_c_bd_elizabeth_summer",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_c_bd_elizabeth_summer",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_c_bd_elizabeth_summer",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_c_bd_elizabeth_valen",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_c_bd_elizabeth_valen",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_c_bd_elizabeth_valen",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_c_bd_roi_change",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_c_bd_roi_change",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_c_bd_roi_change",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_c_civil_cathy_wedding",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_c_civil_cathy_wedding",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_c_civil_cathy_wedding",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_c_civil_irie_spring",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_c_civil_irie_spring",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_c_civil_irie_spring_all",
+          "label": "All"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_c_delta_jake",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_c_delta_jake",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_c_delta_jake",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_c_delta_king",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_c_delta_king",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_c_delta_king",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_c_delta_kyle",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_c_delta_kyle",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_c_delta_kyle",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_c_delta_kyle_ap",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_c_delta_kyle_ap",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_c_delta_kyle_ap",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_c_delta_kyle_ap_summer",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_c_delta_kyle_ap_summer",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_c_delta_kyle_ap_summer",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_c_delta_maria",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_c_delta_maria",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_c_delta_maria",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_c_delta_sylvia",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_c_delta_sylvia",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_c_delta_sylvia",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_c_delta_sylvia_child",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_c_delta_sylvia_child",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_c_delta_sylvia_child",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_c_delta_sylvia_x_mas",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_c_delta_sylvia_x_mas",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_c_delta_sylvia_x_mas",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_c_espr_frozen",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_c_espr_frozen",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_c_espr_frozen",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_c_espr_shadow",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_c_espr_shadow",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_c_espr_shadow",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_c_espr_shadow_clb_003",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_c_espr_shadow_clb_003",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_c_espr_shadow_clb_003",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_c_espr_shadow_summer",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_c_espr_shadow_summer",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_c_espr_shadow_summer",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_c_fallen_doma",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_c_fallen_doma",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_c_fallen_doma",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_c_fallen_rosaria",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_c_fallen_rosaria",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_c_fallen_rosaria",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_c_fallen_rosaria_foolsday",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_c_fallen_rosaria_foolsday",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_c_fallen_rosaria_foolsday_all",
+          "label": "All"
+        },
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_c_fallen_rosaria_foolsday_twn",
+          "label": "Twn"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_c_fallen_rosaria_summer",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_c_fallen_rosaria_summer",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_c_fallen_rosaria_summer",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_c_fallen_rosaria_wedding",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_c_fallen_rosaria_wedding",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_c_fallen_rosaria_wedding",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_c_freedom_lee_minseo",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_c_freedom_lee_minseo",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_c_freedom_lee_minseo_silhouette",
+          "label": "Silhouette"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_c_freedom_lin_spring",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_c_freedom_lin_spring",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_c_freedom_lin_spring",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_c_hb_gaeun",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_c_hb_gaeun",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_c_hb_gaeun",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_c_hb_gaeun_newyear2021",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_c_hb_gaeun_newyear2021",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_c_hb_gaeun_newyear2021",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_c_hb_gaeun_valen",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_c_hb_gaeun_valen",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_c_hb_gaeun_valen",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_c_hb_gaeun_valen_black",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_c_hb_gaeun_valen_black",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_c_hb_gaeun_valen_black",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_c_hb_miya_wedding",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_c_hb_miya_wedding",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_c_hb_miya_wedding",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_c_hb_rumi",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_c_hb_rumi",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_c_hb_rumi",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_c_hilde",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_c_hilde",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_c_hilde",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_c_hilde_admin",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_c_hilde_admin",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_c_hilde_admin",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_c_hilde_foolsday",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_c_hilde_foolsday",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_c_hilde_foolsday_all",
+          "label": "All"
+        },
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_c_hilde_foolsday_twn",
+          "label": "Twn"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_c_hilde_valen",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_c_hilde_valen",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_c_hilde_valen",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_c_japan_chihiro",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_c_japan_chihiro",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_c_japan_chihiro",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_c_japan_senhime",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_c_japan_senhime",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_c_japan_senhime",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_c_japan_senhime_always",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_c_japan_senhime_always",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_c_japan_senhime_always",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_c_japan_senhime_summer",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_c_japan_senhime_summer",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_c_japan_senhime_summer",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_c_japan_setsuna",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_c_japan_setsuna",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_c_japan_setsuna",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_c_japan_setsuna_change",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_c_japan_setsuna_change",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_c_japan_setsuna_change",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_c_joo_shi_yoon",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_c_joo_shi_yoon",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_c_joo_shi_yoon",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_c_joo_shi_yoon_ap",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_c_joo_shi_yoon_ap",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_c_joo_shi_yoon_ap",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_c_joo_shi_yoon_ap_summer",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_c_joo_shi_yoon_ap_summer",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_c_joo_shi_yoon_ap_summer",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_c_joo_shi_yoon_foolsday",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_c_joo_shi_yoon_foolsday",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_c_joo_shi_yoon_foolsday_all",
+          "label": "All"
+        },
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_c_joo_shi_yoon_foolsday_twn",
+          "label": "Twn"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_c_orca",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_c_orca",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_c_orca",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_c_orca_1birthday",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_c_orca_1birthday",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_c_orca_1birthday",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_c_orca_winter",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_c_orca_winter",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_c_orca_winter",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_c_police_lee_yumi",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_c_police_lee_yumi",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_c_police_lee_yumi",
+          "label": "Cut-in"
+        },
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_c_police_lee_yumi_jpn",
+          "label": "Jpn"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_c_police_lee_yumi_child",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_c_police_lee_yumi_child",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_c_police_lee_yumi_child",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_c_school_chair",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_c_school_chair",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_c_school_chair",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_c_school_chair_summer",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_c_school_chair_summer",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_c_school_chair_summer",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_c_school_president",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_c_school_president",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_c_school_president",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_c_school_president_summer",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_c_school_president_summer",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_c_school_president_summer",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_c_sixwing_amy",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_c_sixwing_amy",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_c_sixwing_amy",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_c_sixwing_lee_jisoo",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_c_sixwing_lee_jisoo",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_c_sixwing_lee_jisoo",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_c_sixwing_lee_jisoo_foolsday",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_c_sixwing_lee_jisoo_foolsday",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_c_sixwing_lee_jisoo_foolsday_all",
+          "label": "All"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_c_sixwing_lee_jisoo_summer",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_c_sixwing_lee_jisoo_summer",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_c_sixwing_lee_jisoo_summer",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_c_sixwing_na_yubin",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_c_sixwing_na_yubin",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_c_sixwing_na_yubin",
+          "label": "Cut-in"
+        },
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_c_sixwing_na_yubin_silhouette",
+          "label": "Silhouette"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_c_sixwing_na_yubin_change",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_c_sixwing_na_yubin_change",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_c_sixwing_na_yubin_change",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_c_strega_evelyn_always",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_c_strega_evelyn_always",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_c_strega_evelyn_always",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_c_strega_ingrid_halloween",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_c_strega_ingrid_halloween",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_c_strega_ingrid_halloween",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_c_strega_laura",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_c_strega_laura",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_c_strega_laura_caffe",
+          "label": "Caffe"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_c_strega_laura_wedding",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_c_strega_laura_wedding",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_c_strega_laura_wedding",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_c_vatican_cloudia_x_mas",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_c_vatican_cloudia_x_mas",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_c_vatican_cloudia_x_mas",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_c_yg_harim",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_c_yg_harim",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_c_yg_harim",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_c_yg_harim_clb_003",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_c_yg_harim_clb_003",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_c_yg_harim_clb_003",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_c_yg_harim_sports",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_c_yg_harim_sports",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_c_yg_harim_sports",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_c_yoo_mi_na",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_c_yoo_mi_na",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_c_yoo_mi_na",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_c_yoo_mi_na_foolsday",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_c_yoo_mi_na_foolsday",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_c_yoo_mi_na_foolsday_all",
+          "label": "All"
+        },
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_c_yoo_mi_na_foolsday_twn",
+          "label": "Twn"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_c_yoo_mi_na_summer",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_c_yoo_mi_na_summer",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_c_yoo_mi_na_summer",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_c_zodiac_charlotte",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_c_zodiac_charlotte",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_c_zodiac_charlotte",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_ca_admin_lee_suyeon",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_ca_admin_lee_suyeon",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_ca_admin_lee_suyeon",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_ca_admin_lee_suyeon_recital",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_ca_admin_lee_suyeon_recital",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_ca_admin_lee_suyeon_recital",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_ca_hilde",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_ca_hilde",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_ca_hilde",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_ca_hilde_1birthday",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_ca_hilde_1birthday",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_ca_hilde_1birthday",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_ca_joo_shi_yoon",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_ca_joo_shi_yoon",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_ca_joo_shi_yoon",
+          "label": "Cut-in"
+        },
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_ca_joo_shi_yoon_gauntlet",
+          "label": "Gauntlet"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_ca_strega_yoo_na",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_ca_strega_yoo_na",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_ca_strega_yoo_na",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_ca_strega_yoo_na_clb_003",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_ca_strega_yoo_na_clb_003",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_ca_strega_yoo_na_clb_003",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_ca_strega_yoo_na_halloween",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_ca_strega_yoo_na_halloween",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_ca_strega_yoo_na_halloween",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_ca_strega_yoo_na_special",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_ca_strega_yoo_na_special",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_ca_strega_yoo_na_special",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_ca_yoo_mi_na",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_ca_yoo_mi_na",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_ca_yoo_mi_na",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_ca_yoo_mi_na_1birthday",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_ca_yoo_mi_na_1birthday",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_ca_yoo_mi_na_1birthday",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_ca_yoo_mi_na_special",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_ca_yoo_mi_na_special",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_ca_yoo_mi_na_special",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_canary_s_shield",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_canary_s_shield",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_canary_s_shield_halloween",
+          "label": "Halloween"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_charade_c_crimson",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_charade_c_crimson",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_charade_c_crimson",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_charade_c_crimson_change",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_charade_c_crimson_change",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_charade_c_crimson_change",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_corrupted_c_mimic",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_corrupted_c_mimic",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_corrupted_c_mimic",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_corrupted_c_shadow",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_corrupted_c_shadow",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_corrupted_c_shadow",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_corrupted_ca_ministra",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_corrupted_ca_ministra",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_corrupted_ca_ministra",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_corrupted_ca_ministra_contest",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_corrupted_ca_ministra_contest",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_corrupted_ca_ministra_contest",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_danmachi_c_bell",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_danmachi_c_bell",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_danmachi_c_bell",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_danmachi_c_ryu",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_danmachi_c_ryu",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_danmachi_c_ryu",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_danmachi_ca_ais",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_danmachi_ca_ais",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_danmachi_ca_ais",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_delta_c_queen",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_delta_c_queen",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_delta_c_queen",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_delta_c_queen_summer",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_delta_c_queen_summer",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_delta_c_queen_summer",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_delta_ca_jake",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_delta_ca_jake",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_delta_ca_jake",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_delta_ca_jake_chuseok",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_delta_ca_jake_chuseok",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_delta_ca_jake_chuseok",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_delta_ca_jake_contest",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_delta_ca_jake_contest",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_delta_ca_jake_contest",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_delta_ca_kyle_ap",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_delta_ca_kyle_ap",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_delta_ca_kyle_ap",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_delta_ca_kyle_ap_contest",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_delta_ca_kyle_ap_contest",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_delta_ca_kyle_ap_contest",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_delta_ca_maria",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_delta_ca_maria",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_delta_ca_maria",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_dream_c_nightmare",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_dream_c_nightmare",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_dream_c_nightmare",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_dream_c_nightmare_summer",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_dream_c_nightmare_summer",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_dream_c_nightmare_summer",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_dream_c_writer",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_dream_c_writer",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_dream_c_writer",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_espr_c_goetia",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_espr_c_goetia",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_espr_c_goetia",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_espr_c_sniper",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_espr_c_sniper",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_espr_c_sniper",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_espr_c_sniper_bunny",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_espr_c_sniper_bunny",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_espr_c_sniper_bunny",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_espr_c_sword",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_espr_c_sword",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_espr_c_sword",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_espr_ca_blue",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_espr_ca_blue",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_espr_ca_blue",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_espr_ca_frozen",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_espr_ca_frozen",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_espr_ca_frozen",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_espr_ca_frozen_special",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_espr_ca_frozen_special",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_espr_ca_frozen_special",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_espr_ca_shadow",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_espr_ca_shadow",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_espr_ca_shadow",
+          "label": "Cut-in"
+        },
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_espr_ca_shadow_summer",
+          "label": "Summer"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_espr_ca_shadow_summer",
+          "label": "Summer · Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_express_c_lala",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_express_c_lala",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_express_c_lala",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_fallen_ca_rosaria",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_fallen_ca_rosaria",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_fallen_ca_rosaria",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_fallen_ca_rosaria_special",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_fallen_ca_rosaria_special",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_fallen_ca_rosaria_special",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_fenrir_c_intern",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_fenrir_c_intern",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_fenrir_c_intern",
+          "label": "Cut-in"
+        },
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_fenrir_c_intern_foolsday",
+          "label": "Foolsday"
+        },
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_fenrir_c_intern_summer",
+          "label": "Summer"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_fenrir_c_intern_summer",
+          "label": "Summer · Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_fenrir_ca_hilde_pr",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_fenrir_ca_hilde_pr",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_fenrir_ca_hilde_pr",
+          "label": "Cut-in"
+        },
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_fenrir_ca_hilde_pr_gauntlet",
+          "label": "Gauntlet"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_fenrir_ca_hilde_pr_gauntlet",
+          "label": "Gauntlet · Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_fenrir_ca_intern",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_fenrir_ca_intern",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_fenrir_ca_intern",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_frontbay_c_harpoon",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_frontbay_c_harpoon",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_frontbay_c_harpoon",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_future_ma_loan",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_future_ma_loan",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_future_ma_loan",
+          "label": "Cut-in"
+        },
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_future_ma_loan_gauntlet",
+          "label": "Gauntlet"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_g1_c_taoist",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_g1_c_taoist",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_g1_c_taoist",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_gamecircle_c_star",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_gamecircle_c_star",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_gamecircle_c_star",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_gamecircle_c_star_party",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_gamecircle_c_star_party",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_gamecircle_c_star_party",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_gamecircle_c_star_pr",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_gamecircle_c_star_pr",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_gamecircle_c_star_pr",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_gamecircle_c_violet",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_gamecircle_c_violet",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_gamecircle_c_violet",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_gamecircle_c_violet_bunny",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_gamecircle_c_violet_bunny",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_gamecircle_c_violet_bunny",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_gamecircle_c_violet_party",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_gamecircle_c_violet_party",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_gamecircle_c_violet_party",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_geass_c_lelouch",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_geass_c_lelouch",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_geass_c_lelouch",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_geass_m_lancelot",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_geass_m_lancelot",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_geass_m_lancelot",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_geass_m_lancelot_limited",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_geass_m_lancelot_limited",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_geass_m_lancelot_limited",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_geass_ma_seiten",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_geass_ma_seiten",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_geass_ma_seiten",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_geass_ma_seiten_limited",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_geass_ma_seiten_limited",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_geass_ma_seiten_limited",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_guilty_c_ramlethal",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_guilty_c_ramlethal",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_guilty_c_ramlethal",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_guilty_c_sol",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_guilty_c_sol",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_guilty_c_sol",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_guilty_ca_jacko",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_guilty_ca_jacko",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_guilty_ca_jacko",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_guilty_m_ino",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_guilty_m_ino",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_guilty_m_ino",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_guilty_s_may",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_guilty_s_may",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_guilty_s_may",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_guilty_s_millia",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_guilty_s_millia",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_guilty_s_millia",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_harmony_c_bass",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_harmony_c_bass",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_harmony_c_bass",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_harmony_c_bass_summer",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_harmony_c_bass_summer",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_harmony_c_bass_summer",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_harmony_c_bassoon",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_harmony_c_bassoon",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_harmony_c_bassoon",
+          "label": "Cut-in"
+        },
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_harmony_c_bassoon_summer",
+          "label": "Summer"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_harmony_c_bassoon_summer",
+          "label": "Summer · Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_harmony_c_trumpet",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_harmony_c_trumpet",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_harmony_c_trumpet",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_harmony_c_trumpet_maid",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_harmony_c_trumpet_maid",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_harmony_c_trumpet_maid",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_harmony_c_violin",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_harmony_c_violin",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_harmony_c_violin",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_harmony_c_violin_summer",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_harmony_c_violin_summer",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_harmony_c_violin_summer",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_harmony_ca_armor",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_harmony_ca_armor",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_harmony_ca_armor",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_harmony_ca_armor_special",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_harmony_ca_armor_special",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_harmony_ca_armor_special",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_harmony_ca_conduct",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_harmony_ca_conduct",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_harmony_ca_conduct",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_harmony_ca_conduct_wedding",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_harmony_ca_conduct_wedding",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_harmony_ca_conduct_wedding",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_horizon_c_scythe_bunny",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_horizon_c_scythe_bunny",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_horizon_c_scythe_bunny",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_horizon_c_stand",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_horizon_c_stand",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_horizon_c_stand",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_horizon_c_stand_bunny",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_horizon_c_stand_bunny",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_horizon_c_stand_bunny",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_japan_c_chihiro_pr",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_japan_c_chihiro_pr",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_japan_c_chihiro_pr",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_japan_c_crafter",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_japan_c_crafter",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_japan_c_crafter",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_japan_c_orochi",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_japan_c_orochi",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_japan_c_orochi",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_japan_ca_senhime_memorial",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_japan_ca_senhime_memorial",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_japan_ca_senhime_memorial",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_japan_s_kunoichi",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_japan_s_kunoichi",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_japan_s_kunoichi_mask",
+          "label": "Mask"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_junior_c_polearm",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_junior_c_polearm",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_junior_c_polearm",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_junior_c_polearm_clb_003",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_junior_c_polearm_clb_003",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_junior_c_polearm_clb_003",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_junior_c_ruler",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_junior_c_ruler",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_junior_c_ruler",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_knight_c_emperor",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_knight_c_emperor",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_knight_c_emperor",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_knight_c_flag",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_knight_c_flag",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_knight_c_flag",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_knight_c_flag_school",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_knight_c_flag_school",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_knight_c_flag_school",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_knight_c_holy",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_knight_c_holy",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_knight_c_holy",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_knight_c_holy_clb_003",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_knight_c_holy_clb_003",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_knight_c_holy_clb_003",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_knight_c_holy_memorial",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_knight_c_holy_memorial",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_knight_c_holy_memorial",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_knight_ca_savior",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_knight_ca_savior",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_knight_ca_savior",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_lotus_c_knuckle",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_lotus_c_knuckle",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_lotus_c_knuckle",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_m_ras_tower",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_m_ras_tower",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_m_ras_tower",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_m_ras_tower_recital",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_m_ras_tower_recital",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_m_ras_tower_recital",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_m_ras_tower_summer",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_m_ras_tower_summer",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_m_ras_tower_summer",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_m_ras_tower_wedding",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_m_ras_tower_wedding",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_m_ras_tower_wedding",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_maid_c_mask",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_maid_c_mask",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_maid_c_mask",
+          "label": "Cut-in"
+        },
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_maid_c_mask_newyear2025",
+          "label": "Newyear2025"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_maid_c_mask_newyear2025",
+          "label": "Newyear2025 · Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_maid_c_mask_summer",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_maid_c_mask_summer",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_maid_c_mask_summer",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_maid_c_spear_pr",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_maid_c_spear_pr",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_maid_c_spear_pr",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_militia_c_scissor",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_militia_c_scissor",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_militia_c_scissor",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_militia_c_scissor_bunny",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_militia_c_scissor_bunny",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_militia_c_scissor_bunny",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_oz_c_sword",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_oz_c_sword",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_oz_c_sword",
+          "label": "Cut-in"
+        },
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_oz_c_sword_foolsday",
+          "label": "Foolsday"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_oz_m_puppet",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_oz_m_puppet",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_oz_m_puppet_foolsday",
+          "label": "Foolsday"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_oz_s_runner",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_oz_s_runner",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_oz_s_runner_foolsday",
+          "label": "Foolsday"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_puppet_c_blind_clb_003",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_puppet_c_blind_clb_003",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_puppet_c_blind_clb_003",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_puppet_c_blind_halloween",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_puppet_c_blind_halloween",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_puppet_c_blind_halloween",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_puppet_c_whip_wedding",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_puppet_c_whip_wedding",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_puppet_c_whip_wedding",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_ras_c_ribbon",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_ras_c_ribbon",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_ras_c_ribbon",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_ras_ma_dino",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_ras_ma_dino",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_ras_ma_dino",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_ras_ma_tower",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_ras_ma_tower",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_ras_ma_tower",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_ras_ma_tower_special",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_ras_ma_tower_special",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_ras_ma_tower_special",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_reaper_c_arms",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_reaper_c_arms",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_reaper_c_arms",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_reaper_c_saw",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_reaper_c_saw",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_reaper_c_saw",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_reaper_m_siege",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_reaper_m_siege",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_reaper_m_siege_new",
+          "label": "New"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_reaper_sa_commander",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_reaper_sa_commander",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_reaper_sa_commander",
+          "label": "Cut-in"
+        },
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_reaper_sa_commander_summer",
+          "label": "Summer"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_reaper_sa_commander_summer",
+          "label": "Summer · Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_replacer_c_bishop",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_replacer_c_bishop",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_replacer_c_bishop",
+          "label": "Cut-in"
+        },
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_replacer_c_bishop_gauntlet",
+          "label": "Gauntlet"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_replacer_c_knight",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_replacer_c_knight",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_replacer_c_knight",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_replacer_c_knight_ap",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_replacer_c_knight_ap",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_replacer_c_knight_ap",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_replacer_ca_king",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_replacer_ca_king",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_replacer_ca_king",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_replacer_ca_queen",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_replacer_ca_queen",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_replacer_ca_queen",
+          "label": "Cut-in"
+        },
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_replacer_ca_queen_gauntlet",
+          "label": "Gauntlet"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_replacer_ca_queen_chuseok",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_replacer_ca_queen_chuseok",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_replacer_ca_queen_chuseok",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_root_c_demon",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_root_c_demon",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_root_c_demon",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_root_ca_huntress",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_root_ca_huntress",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_root_ca_huntress",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_s_militia_yuri",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_s_militia_yuri",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_s_militia_yuri",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_s_police_soyeong",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_s_police_soyeong",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_s_police_soyeong_jpn",
+          "label": "Jpn"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_s_police_soyeong_foolsday",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_s_police_soyeong_foolsday",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_s_police_soyeong_foolsday_all",
+          "label": "All"
+        },
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_s_police_soyeong_foolsday_twn",
+          "label": "Twn"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_s_yg_sorim_foolsday",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_s_yg_sorim_foolsday",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_s_yg_sorim_foolsday_all",
+          "label": "All"
+        },
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_s_yg_sorim_foolsday_twn",
+          "label": "Twn"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_sabotage_ca_sword",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_sabotage_ca_sword",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_sabotage_ca_sword",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_scavenger_c_collect",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_scavenger_c_collect",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_scavenger_c_collect",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_scavenger_ma_evolve",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_scavenger_ma_evolve",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_scavenger_ma_evolve",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_school_c_pencil",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_school_c_pencil",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_school_c_pencil",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_school_c_pencil_x_mas",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_school_c_pencil_x_mas",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_school_c_pencil_x_mas",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_school_c_staff",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_school_c_staff",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_school_c_staff",
+          "label": "Cut-in"
+        },
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_school_c_staff_change",
+          "label": "Change"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_school_c_staff_change",
+          "label": "Change · Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_security_c_sergeant",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_security_c_sergeant",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_security_c_sergeant",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_security_c_sergeant_pajamas",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_security_c_sergeant_pajamas",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_security_c_sergeant_pajamas",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_security_ca_sergeant",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_security_ca_sergeant",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_security_ca_sergeant",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_sharks_c_cannon",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_sharks_c_cannon",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_sharks_c_cannon",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_sharks_c_claw_maid",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_sharks_c_claw_maid",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_sharks_c_claw_maid",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_sharks_c_knife",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_sharks_c_knife",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_sharks_c_knife",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_sixwing_ca_actor",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_sixwing_ca_actor",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_sixwing_ca_actor",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_sixwing_ca_actor_special",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_sixwing_ca_actor_special",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_sixwing_ca_actor_special",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_varuna_c_wind",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_varuna_c_wind",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_varuna_c_wind",
+          "label": "Cut-in"
+        },
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_varuna_c_wind_summer",
+          "label": "Summer"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_varuna_c_wind_summer",
+          "label": "Summer · Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_varuna_ca_chakram",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_varuna_ca_chakram",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_varuna_ca_chakram",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_vatican_c_book",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_vatican_c_book",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_vatican_c_book",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_vatican_c_cindy_pr",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_vatican_c_cindy_pr",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_vatican_c_cindy_pr",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_zodiac_c_arrow",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_zodiac_c_arrow",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_zodiac_c_arrow",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_zodiac_c_hammer",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_zodiac_c_hammer",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_zodiac_c_hammer",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_zodiac_c_scissors",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_zodiac_c_scissors",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_zodiac_c_scissors",
+          "label": "Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_nkm_unit_zodiac_ca_charlotte",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_zodiac_ca_charlotte",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_zodiac_ca_charlotte",
+          "label": "Cut-in"
+        },
+        {
+          "id": "counterside/ab_unit_illust_nkm_unit_zodiac_ca_charlotte_x_mas",
+          "label": "X Mas"
+        },
+        {
+          "id": "counterside/ab_fx_skill_cutin_nkm_unit_zodiac_ca_charlotte_x_mas",
+          "label": "X Mas · Cut-in"
+        }
+      ]
+    },
+    {
+      "root": "counterside/ab_unit_illust_opr_serina_summer",
+      "members": [
+        {
+          "id": "counterside/ab_unit_illust_opr_serina_summer",
+          "label": "Base"
+        },
+        {
+          "id": "counterside/ab_unit_illust_opr_serina_summer_nobg",
+          "label": "Nobg"
+        }
+      ]
+    }
+  ]
+}

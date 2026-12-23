@@ -1342,6 +1342,24 @@ const GAME_ROOTS = [
 		spineRuntime: "3.8",
 		pmaDefault: true,
 	},
+	// Counter:Side (StudioBside). Arsip lengkap Spine 3.7.93 dari
+	// myrhhcaiah/counterside_reader: unit chibi combat (counterside-chibi/)
+	// + ilustrasi standing/cut-in/UI/login (counterside/).
+	// Urutan penting: "-chibi" harus sebelum "counterside".
+	{
+		match: "counterside-chibi",
+		key: "counterside-chibi",
+		label: "Counter:Side — Chibi",
+		spineRuntime: "3.7",
+		pmaDefault: false,
+	},
+	{
+		match: "counterside",
+		key: "counterside",
+		label: "Counter:Side",
+		spineRuntime: "3.7",
+		pmaDefault: false,
+	},
 	{ match: "sexdriveisekai", key: "sexdriveisekai", label: "Sex Drive Isekai", spineRuntime: "3.8", pmaDefault: false },
 	{ match: "ai-generated", key: "ai-generated", label: "AI Generated", spineRuntime: "4.2", pmaDefault: false },
 	// Bundled sample models. They live directly under assets/ and are not from
@@ -4480,6 +4498,8 @@ function attachCharacters(models) {
 		{ game: "xingjie", names: "xingjie-names.json", family: "xingjie-family.json" },
 		{ game: "girlspact", names: "girlspact-names.json", family: "girlspact-family.json" },
 		{ game: "girlspact-l2d", names: "girlspact-l2d-names.json", family: "girlspact-l2d-family.json" },
+		{ game: "counterside", names: "counterside-names.json", family: "counterside-family.json" },
+		{ game: "counterside-chibi", names: "counterside-chibi-names.json", family: "counterside-chibi-family.json" },
 		// Cat Shinobi punya loader nama sendiri (kuncinya id lengkap, bukan
 		// leaf folder), jadi di sini cuma family/varian yang dilekatkan.
 		{ game: "catshinobi", names: null, family: "catshinobi-family.json" },
@@ -5216,6 +5236,11 @@ const UPDATERS = {
 		py: "/srv/venv-spine/bin/python",
 		rescan: true,
 	},
+	counterside: {
+		script: path.join(ROOT, "tools", "counterside", "update.py"),
+		py: "/srv/venv-spine/bin/python",
+		rescan: true,
+	},
 };
 
 // Stella Sora punya DUA root aset (stellasora + stellasora-l2d) tapi SATU
@@ -5223,7 +5248,7 @@ const UPDATERS = {
 // alias ini membuat tautan langsung / alat eksternal yang memakai kunci game
 // tidak lagi 404. Sengaja TIDAK dimasukkan ke UPDATERS supaya health dashboard
 // tidak menjalankan skrip yang sama dua kali.
-const UPDATER_ALIASES = { "stellasora-l2d": "stellasora", "girlspact-l2d": "girlspact", "reverse1999-l2d": "reverse1999" };
+const UPDATER_ALIASES = { "stellasora-l2d": "stellasora", "girlspact-l2d": "girlspact", "reverse1999-l2d": "reverse1999", "counterside-chibi": "counterside" };
 const updaterKey = (g) => UPDATER_ALIASES[g] || g;
 
 let updateJob = null; // { game, running, result, log, startedAt }

@@ -182,6 +182,9 @@ const STATIC_ROOTS = {
 		assets: ["reverse1999", "reverse1999-l2d"],
 		thumbs: ["reverse1999", "reverse1999-l2d"],
 	},
+	counterside: {
+		assets: ["counterside", "counterside-chibi"],
+	},
 };
 
 function staticRoots(game) {

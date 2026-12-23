@@ -1,0 +1,746 @@
+{
+  "families": [
+    {
+      "root": "counterside-chibi/ab_unit_game_spine_nkm_unit_admin_c_aura",
+      "members": [
+        {
+          "id": "counterside-chibi/ab_unit_game_spine_nkm_unit_admin_c_aura",
+          "label": "Base"
+        },
+        {
+          "id": "counterside-chibi/ab_unit_game_spine_nkm_unit_admin_c_aura_x_mas",
+          "label": "X Mas"
+        }
+      ]
+    },
+    {
+      "root": "counterside-chibi/ab_unit_game_spine_nkm_unit_alpha_c_chowon_pr",
+      "members": [
+        {
+          "id": "counterside-chibi/ab_unit_game_spine_nkm_unit_alpha_c_chowon_pr",
+          "label": "Base"
+        },
+        {
+          "id": "counterside-chibi/ab_unit_game_spine_nkm_unit_alpha_c_chowon_pr_summer",
+          "label": "Summer"
+        }
+      ]
+    },
+    {
+      "root": "counterside-chibi/ab_unit_game_spine_nkm_unit_alt_ca_seo_yoon",
+      "members": [
+        {
+          "id": "counterside-chibi/ab_unit_game_spine_nkm_unit_alt_ca_seo_yoon",
+          "label": "Base"
+        },
+        {
+          "id": "counterside-chibi/ab_unit_game_spine_nkm_unit_alt_ca_seo_yoon_summon",
+          "label": "Summon"
+        }
+      ]
+    },
+    {
+      "root": "counterside-chibi/ab_unit_game_spine_nkm_unit_bar_c_ceo",
+      "members": [
+        {
+          "id": "counterside-chibi/ab_unit_game_spine_nkm_unit_bar_c_ceo",
+          "label": "Base"
+        },
+        {
+          "id": "counterside-chibi/ab_unit_game_spine_nkm_unit_bar_c_ceo_summer",
+          "label": "Summer"
+        }
+      ]
+    },
+    {
+      "root": "counterside-chibi/ab_unit_game_spine_nkm_unit_bar_s_bartender",
+      "members": [
+        {
+          "id": "counterside-chibi/ab_unit_game_spine_nkm_unit_bar_s_bartender",
+          "label": "Base"
+        },
+        {
+          "id": "counterside-chibi/ab_unit_game_spine_nkm_unit_bar_s_bartender_summer",
+          "label": "Summer"
+        }
+      ]
+    },
+    {
+      "root": "counterside-chibi/ab_unit_game_spine_nkm_unit_barcode_c_children",
+      "members": [
+        {
+          "id": "counterside-chibi/ab_unit_game_spine_nkm_unit_barcode_c_children",
+          "label": "Base"
+        },
+        {
+          "id": "counterside-chibi/ab_unit_game_spine_nkm_unit_barcode_c_children_summon",
+          "label": "Summon"
+        },
+        {
+          "id": "counterside-chibi/ab_unit_game_spine_nkm_unit_barcode_c_children_summon_summer",
+          "label": "Summon Summer"
+        }
+      ]
+    },
+    {
+      "root": "counterside-chibi/ab_unit_game_spine_nkm_unit_border_s_hunter",
+      "members": [
+        {
+          "id": "counterside-chibi/ab_unit_game_spine_nkm_unit_border_s_hunter",
+          "label": "Base"
+        },
+        {
+          "id": "counterside-chibi/ab_unit_game_spine_nkm_unit_border_s_hunter_elite",
+          "label": "Elite"
+        }
+      ]
+    },
+    {
+      "root": "counterside-chibi/ab_unit_game_spine_nkm_unit_c_bd_elizabeth",
+      "members": [
+        {
+          "id": "counterside-chibi/ab_unit_game_spine_nkm_unit_c_bd_elizabeth",
+          "label": "Base"
+        },
+        {
+          "id": "counterside-chibi/ab_unit_game_spine_nkm_unit_c_bd_elizabeth_halloween",
+          "label": "Halloween"
+        }
+      ]
+    },
+    {
+      "root": "counterside-chibi/ab_unit_game_spine_nkm_unit_c_delta_kyle",
+      "members": [
+        {
+          "id": "counterside-chibi/ab_unit_game_spine_nkm_unit_c_delta_kyle",
+          "label": "Base"
+        },
+        {
+          "id": "counterside-chibi/ab_unit_game_spine_nkm_unit_c_delta_kyle_wall",
+          "label": "Wall"
+        }
+      ]
+    },
+    {
+      "root": "counterside-chibi/ab_unit_game_spine_nkm_unit_c_delta_kyle_ap",
+      "members": [
+        {
+          "id": "counterside-chibi/ab_unit_game_spine_nkm_unit_c_delta_kyle_ap",
+          "label": "Base"
+        },
+        {
+          "id": "counterside-chibi/ab_unit_game_spine_nkm_unit_c_delta_kyle_ap_wall",
+          "label": "Wall"
+        }
+      ]
+    },
+    {
+      "root": "counterside-chibi/ab_unit_game_spine_nkm_unit_c_espr_frozen",
+      "members": [
+        {
+          "id": "counterside-chibi/ab_unit_game_spine_nkm_unit_c_espr_frozen",
+          "label": "Base"
+        },
+        {
+          "id": "counterside-chibi/ab_unit_game_spine_nkm_unit_c_espr_frozen_wall",
+          "label": "Wall"
+        }
+      ]
+    },
+    {
+      "root": "counterside-chibi/ab_unit_game_spine_nkm_unit_c_espr_shadow",
+      "members": [
+        {
+          "id": "counterside-chibi/ab_unit_game_spine_nkm_unit_c_espr_shadow",
+          "label": "Base"
+        },
+        {
+          "id": "counterside-chibi/ab_unit_game_spine_nkm_unit_c_espr_shadow_summon_clb_003",
+          "label": "Summon Clb 003"
+        }
+      ]
+    },
+    {
+      "root": "counterside-chibi/ab_unit_game_spine_nkm_unit_c_hb_rumi",
+      "members": [
+        {
+          "id": "counterside-chibi/ab_unit_game_spine_nkm_unit_c_hb_rumi",
+          "label": "Base"
+        },
+        {
+          "id": "counterside-chibi/ab_unit_game_spine_nkm_unit_c_hb_rumi_summon",
+          "label": "Summon"
+        },
+        {
+          "id": "counterside-chibi/ab_unit_game_spine_nkm_unit_c_hb_rumi_summon_racing",
+          "label": "Summon Racing"
+        }
+      ]
+    },
+    {
+      "root": "counterside-chibi/ab_unit_game_spine_nkm_unit_c_japan_setsuna_ra",
+      "members": [
+        {
+          "id": "counterside-chibi/ab_unit_game_spine_nkm_unit_c_japan_setsuna_ra",
+          "label": "Base"
+        },
+        {
+          "id": "counterside-chibi/ab_unit_game_spine_nkm_unit_c_japan_setsuna_ra_summon",
+          "label": "Summon"
+        }
+      ]
+    },
+    {
+      "root": "counterside-chibi/ab_unit_game_spine_nkm_unit_c_school_chair",
+      "members": [
+        {
+          "id": "counterside-chibi/ab_unit_game_spine_nkm_unit_c_school_chair",
+          "label": "Base"
+        },
+        {
+          "id": "counterside-chibi/ab_unit_game_spine_nkm_unit_c_school_chair_air",
+          "label": "Air"
+        }
+      ]
+    },
+    {
+      "root": "counterside-chibi/ab_unit_game_spine_nkm_unit_c_school_chair_ra",
+      "members": [
+        {
+          "id": "counterside-chibi/ab_unit_game_spine_nkm_unit_c_school_chair_ra",
+          "label": "Base"
+        },
+        {
+          "id": "counterside-chibi/ab_unit_game_spine_nkm_unit_c_school_chair_ra_air",
+          "label": "Air"
+        }
+      ]
+    },
+    {
+      "root": "counterside-chibi/ab_unit_game_spine_nkm_unit_c_school_chair_summer",
+      "members": [
+        {
+          "id": "counterside-chibi/ab_unit_game_spine_nkm_unit_c_school_chair_summer",
+          "label": "Base"
+        },
+        {
+          "id": "counterside-chibi/ab_unit_game_spine_nkm_unit_c_school_chair_summer_air",
+          "label": "Air"
+        }
+      ]
+    },
+    {
+      "root": "counterside-chibi/ab_unit_game_spine_nkm_unit_c_strega_laura",
+      "members": [
+        {
+          "id": "counterside-chibi/ab_unit_game_spine_nkm_unit_c_strega_laura",
+          "label": "Base"
+        },
+        {
+          "id": "counterside-chibi/ab_unit_game_spine_nkm_unit_c_strega_laura_caffe",
+          "label": "Caffe"
+        },
+        {
+          "id": "counterside-chibi/ab_unit_game_spine_nkm_unit_c_strega_laura_cat",
+          "label": "Cat"
+        },
+        {
+          "id": "counterside-chibi/ab_unit_game_spine_nkm_unit_c_strega_laura_cat_wedding",
+          "label": "Cat Wedding"
+        }
+      ]
+    },
+    {
+      "root": "counterside-chibi/ab_unit_game_spine_nkm_unit_ca_joo_shi_yoon",
+      "members": [
+        {
+          "id": "counterside-chibi/ab_unit_game_spine_nkm_unit_ca_joo_shi_yoon",
+          "label": "Base"
+        },
+        {
+          "id": "counterside-chibi/ab_unit_game_spine_nkm_unit_ca_joo_shi_yoon_gauntlet",
+          "label": "Gauntlet"
+        }
+      ]
+    },
+    {
+      "root": "counterside-chibi/ab_unit_game_spine_nkm_unit_ca_strega_yoo_na",
+      "members": [
+        {
+          "id": "counterside-chibi/ab_unit_game_spine_nkm_unit_ca_strega_yoo_na",
+          "label": "Base"
+        },
+        {
+          "id": "counterside-chibi/ab_unit_game_spine_nkm_unit_ca_strega_yoo_na_egg",
+          "label": "Egg"
+        },
+        {
+          "id": "counterside-chibi/ab_unit_game_spine_nkm_unit_ca_strega_yoo_na_summon",
+          "label": "Summon"
+        },
+        {
+          "id": "counterside-chibi/ab_unit_game_spine_nkm_unit_ca_strega_yoo_na_summon_clb_003",
+          "label": "Summon Clb 003"
+        },
+        {
+          "id": "counterside-chibi/ab_unit_game_spine_nkm_unit_ca_strega_yoo_na_summon_halloween",
+          "label": "Summon Halloween"
+        },
+        {
+          "id": "counterside-chibi/ab_unit_game_spine_nkm_unit_ca_strega_yoo_na_summon_special",
+          "label": "Summon Special"
+        }
+      ]
+    },
+    {
+      "root": "counterside-chibi/ab_unit_game_spine_nkm_unit_canary_s_shield",
+      "members": [
+        {
+          "id": "counterside-chibi/ab_unit_game_spine_nkm_unit_canary_s_shield",
+          "label": "Base"
+        },
+        {
+          "id": "counterside-chibi/ab_unit_game_spine_nkm_unit_canary_s_shield_halloween",
+          "label": "Halloween"
+        }
+      ]
+    },
+    {
+      "root": "counterside-chibi/ab_unit_game_spine_nkm_unit_corrupted_ca_ministra",
+      "members": [
+        {
+          "id": "counterside-chibi/ab_unit_game_spine_nkm_unit_corrupted_ca_ministra",
+          "label": "Base"
+        },
+        {
+          "id": "counterside-chibi/ab_unit_game_spine_nkm_unit_corrupted_ca_ministra_summon",
+          "label": "Summon"
+        },
+        {
+          "id": "counterside-chibi/ab_unit_game_spine_nkm_unit_corrupted_ca_ministra_summon2_contest",
+          "label": "Summon2 Contest"
+        },
+        {
+          "id": "counterside-chibi/ab_unit_game_spine_nkm_unit_corrupted_ca_ministra_summon_contest",
+          "label": "Summon Contest"
+        }
+      ]
+    },
+    {
+      "root": "counterside-chibi/ab_unit_game_spine_nkm_unit_delta_ca_kyle_ap",
+      "members": [
+        {
+          "id": "counterside-chibi/ab_unit_game_spine_nkm_unit_delta_ca_kyle_ap",
+          "label": "Base"
+        },
+        {
+          "id": "counterside-chibi/ab_unit_game_spine_nkm_unit_delta_ca_kyle_ap_summon",
+          "label": "Summon"
+        }
+      ]
+    },
+    {
+      "root": "counterside-chibi/ab_unit_game_spine_nkm_unit_delta_ca_kyle_ap_contest",
+      "members": [
+        {
+          "id": "counterside-chibi/ab_unit_game_spine_nkm_unit_delta_ca_kyle_ap_contest",
+          "label": "Base"
+        },
+        {
+          "id": "counterside-chibi/ab_unit_game_spine_nkm_unit_delta_ca_kyle_ap_contest_summon",
+          "label": "Summon"
+        }
+      ]
+    },
+    {
+      "root": "counterside-chibi/ab_unit_game_spine_nkm_unit_espr_ca_shadow",
+      "members": [
+        {
+          "id": "counterside-chibi/ab_unit_game_spine_nkm_unit_espr_ca_shadow",
+          "label": "Base"
+        },
+        {
+          "id": "counterside-chibi/ab_unit_game_spine_nkm_unit_espr_ca_shadow_summer",
+          "label": "Summer"
+        }
+      ]
+    },
+    {
+      "root": "counterside-chibi/ab_unit_game_spine_nkm_unit_fenrir_c_intern",
+      "members": [
+        {
+          "id": "counterside-chibi/ab_unit_game_spine_nkm_unit_fenrir_c_intern",
+          "label": "Base"
+        },
+        {
+          "id": "counterside-chibi/ab_unit_game_spine_nkm_unit_fenrir_c_intern_summer",
+          "label": "Summer"
+        }
+      ]
+    },
+    {
+      "root": "counterside-chibi/ab_unit_game_spine_nkm_unit_fenrir_ca_hilde_pr",
+      "members": [
+        {
+          "id": "counterside-chibi/ab_unit_game_spine_nkm_unit_fenrir_ca_hilde_pr",
+          "label": "Base"
+        },
+        {
+          "id": "counterside-chibi/ab_unit_game_spine_nkm_unit_fenrir_ca_hilde_pr_gauntlet",
+          "label": "Gauntlet"
+        }
+      ]
+    },
+    {
+      "root": "counterside-chibi/ab_unit_game_spine_nkm_unit_future_ma_loan",
+      "members": [
+        {
+          "id": "counterside-chibi/ab_unit_game_spine_nkm_unit_future_ma_loan",
+          "label": "Base"
+        },
+        {
+          "id": "counterside-chibi/ab_unit_game_spine_nkm_unit_future_ma_loan_gauntlet",
+          "label": "Gauntlet"
+        }
+      ]
+    },
+    {
+      "root": "counterside-chibi/ab_unit_game_spine_nkm_unit_harmony_c_bassoon",
+      "members": [
+        {
+          "id": "counterside-chibi/ab_unit_game_spine_nkm_unit_harmony_c_bassoon",
+          "label": "Base"
+        },
+        {
+          "id": "counterside-chibi/ab_unit_game_spine_nkm_unit_harmony_c_bassoon_summer",
+          "label": "Summer"
+        }
+      ]
+    },
+    {
+      "root": "counterside-chibi/ab_unit_game_spine_nkm_unit_japan_c_orochi",
+      "members": [
+        {
+          "id": "counterside-chibi/ab_unit_game_spine_nkm_unit_japan_c_orochi",
+          "label": "Base"
+        },
+        {
+          "id": "counterside-chibi/ab_unit_game_spine_nkm_unit_japan_c_orochi_snake",
+          "label": "Snake"
+        },
+        {
+          "id": "counterside-chibi/ab_unit_game_spine_nkm_unit_japan_c_orochi_snake_volcano",
+          "label": "Snake Volcano"
+        }
+      ]
+    },
+    {
+      "root": "counterside-chibi/ab_unit_game_spine_nkm_unit_knight_c_flag",
+      "members": [
+        {
+          "id": "counterside-chibi/ab_unit_game_spine_nkm_unit_knight_c_flag",
+          "label": "Base"
+        },
+        {
+          "id": "counterside-chibi/ab_unit_game_spine_nkm_unit_knight_c_flag_summon",
+          "label": "Summon"
+        }
+      ]
+    },
+    {
+      "root": "counterside-chibi/ab_unit_game_spine_nkm_unit_m_future_harpy",
+      "members": [
+        {
+          "id": "counterside-chibi/ab_unit_game_spine_nkm_unit_m_future_harpy",
+          "label": "Base"
+        },
+        {
+          "id": "counterside-chibi/ab_unit_game_spine_nkm_unit_m_future_harpy_land",
+          "label": "Land"
+        }
+      ]
+    },
+    {
+      "root": "counterside-chibi/ab_unit_game_spine_nkm_unit_m_future_spider",
+      "members": [
+        {
+          "id": "counterside-chibi/ab_unit_game_spine_nkm_unit_m_future_spider",
+          "label": "Base"
+        },
+        {
+          "id": "counterside-chibi/ab_unit_game_spine_nkm_unit_m_future_spider_r",
+          "label": "R"
+        }
+      ]
+    },
+    {
+      "root": "counterside-chibi/ab_unit_game_spine_nkm_unit_m_future_titan",
+      "members": [
+        {
+          "id": "counterside-chibi/ab_unit_game_spine_nkm_unit_m_future_titan",
+          "label": "Base"
+        },
+        {
+          "id": "counterside-chibi/ab_unit_game_spine_nkm_unit_m_future_titan_r",
+          "label": "R"
+        }
+      ]
+    },
+    {
+      "root": "counterside-chibi/ab_unit_game_spine_nkm_unit_m_ras_tower",
+      "members": [
+        {
+          "id": "counterside-chibi/ab_unit_game_spine_nkm_unit_m_ras_tower",
+          "label": "Base"
+        },
+        {
+          "id": "counterside-chibi/ab_unit_game_spine_nkm_unit_m_ras_tower_original",
+          "label": "Original"
+        },
+        {
+          "id": "counterside-chibi/ab_unit_game_spine_nkm_unit_m_ras_tower_summon",
+          "label": "Summon"
+        },
+        {
+          "id": "counterside-chibi/ab_unit_game_spine_nkm_unit_m_ras_tower_summon_recital",
+          "label": "Summon Recital"
+        },
+        {
+          "id": "counterside-chibi/ab_unit_game_spine_nkm_unit_m_ras_tower_summon_summer",
+          "label": "Summon Summer"
+        },
+        {
+          "id": "counterside-chibi/ab_unit_game_spine_nkm_unit_m_ras_tower_summon_wedding",
+          "label": "Summon Wedding"
+        }
+      ]
+    },
+    {
+      "root": "counterside-chibi/ab_unit_game_spine_nkm_unit_m_sl_cargo",
+      "members": [
+        {
+          "id": "counterside-chibi/ab_unit_game_spine_nkm_unit_m_sl_cargo",
+          "label": "Base"
+        },
+        {
+          "id": "counterside-chibi/ab_unit_game_spine_nkm_unit_m_sl_cargo_gamecircle",
+          "label": "Gamecircle"
+        }
+      ]
+    },
+    {
+      "root": "counterside-chibi/ab_unit_game_spine_nkm_unit_maid_c_mask",
+      "members": [
+        {
+          "id": "counterside-chibi/ab_unit_game_spine_nkm_unit_maid_c_mask",
+          "label": "Base"
+        },
+        {
+          "id": "counterside-chibi/ab_unit_game_spine_nkm_unit_maid_c_mask_newyear2025",
+          "label": "Newyear2025"
+        }
+      ]
+    },
+    {
+      "root": "counterside-chibi/ab_unit_game_spine_nkm_unit_ras_ma_dino",
+      "members": [
+        {
+          "id": "counterside-chibi/ab_unit_game_spine_nkm_unit_ras_ma_dino",
+          "label": "Base"
+        },
+        {
+          "id": "counterside-chibi/ab_unit_game_spine_nkm_unit_ras_ma_dino_only",
+          "label": "Only"
+        }
+      ]
+    },
+    {
+      "root": "counterside-chibi/ab_unit_game_spine_nkm_unit_ras_ma_tower",
+      "members": [
+        {
+          "id": "counterside-chibi/ab_unit_game_spine_nkm_unit_ras_ma_tower",
+          "label": "Base"
+        },
+        {
+          "id": "counterside-chibi/ab_unit_game_spine_nkm_unit_ras_ma_tower_summon",
+          "label": "Summon"
+        }
+      ]
+    },
+    {
+      "root": "counterside-chibi/ab_unit_game_spine_nkm_unit_reaper_sa_commander",
+      "members": [
+        {
+          "id": "counterside-chibi/ab_unit_game_spine_nkm_unit_reaper_sa_commander",
+          "label": "Base"
+        },
+        {
+          "id": "counterside-chibi/ab_unit_game_spine_nkm_unit_reaper_sa_commander_summer",
+          "label": "Summer"
+        },
+        {
+          "id": "counterside-chibi/ab_unit_game_spine_nkm_unit_reaper_sa_commander_summon",
+          "label": "Summon"
+        },
+        {
+          "id": "counterside-chibi/ab_unit_game_spine_nkm_unit_reaper_sa_commander_summon_rifle",
+          "label": "Summon Rifle"
+        },
+        {
+          "id": "counterside-chibi/ab_unit_game_spine_nkm_unit_reaper_sa_commander_summon_rifle_summer",
+          "label": "Summon Rifle Summer"
+        },
+        {
+          "id": "counterside-chibi/ab_unit_game_spine_nkm_unit_reaper_sa_commander_summon_shield",
+          "label": "Summon Shield"
+        },
+        {
+          "id": "counterside-chibi/ab_unit_game_spine_nkm_unit_reaper_sa_commander_summon_shield_summer",
+          "label": "Summon Shield Summer"
+        },
+        {
+          "id": "counterside-chibi/ab_unit_game_spine_nkm_unit_reaper_sa_commander_summon_sniper",
+          "label": "Summon Sniper"
+        },
+        {
+          "id": "counterside-chibi/ab_unit_game_spine_nkm_unit_reaper_sa_commander_summon_sniper_summer",
+          "label": "Summon Sniper Summer"
+        },
+        {
+          "id": "counterside-chibi/ab_unit_game_spine_nkm_unit_reaper_sa_commander_summon_summer",
+          "label": "Summon Summer"
+        }
+      ]
+    },
+    {
+      "root": "counterside-chibi/ab_unit_game_spine_nkm_unit_replacer_c_bishop",
+      "members": [
+        {
+          "id": "counterside-chibi/ab_unit_game_spine_nkm_unit_replacer_c_bishop",
+          "label": "Base"
+        },
+        {
+          "id": "counterside-chibi/ab_unit_game_spine_nkm_unit_replacer_c_bishop_gauntlet",
+          "label": "Gauntlet"
+        }
+      ]
+    },
+    {
+      "root": "counterside-chibi/ab_unit_game_spine_nkm_unit_replacer_ca_queen",
+      "members": [
+        {
+          "id": "counterside-chibi/ab_unit_game_spine_nkm_unit_replacer_ca_queen",
+          "label": "Base"
+        },
+        {
+          "id": "counterside-chibi/ab_unit_game_spine_nkm_unit_replacer_ca_queen_gauntlet",
+          "label": "Gauntlet"
+        }
+      ]
+    },
+    {
+      "root": "counterside-chibi/ab_unit_game_spine_nkm_unit_s_fox_sniper",
+      "members": [
+        {
+          "id": "counterside-chibi/ab_unit_game_spine_nkm_unit_s_fox_sniper",
+          "label": "Base"
+        },
+        {
+          "id": "counterside-chibi/ab_unit_game_spine_nkm_unit_s_fox_sniper_sub",
+          "label": "Sub"
+        }
+      ]
+    },
+    {
+      "root": "counterside-chibi/ab_unit_game_spine_nkm_unit_s_sl_rifle",
+      "members": [
+        {
+          "id": "counterside-chibi/ab_unit_game_spine_nkm_unit_s_sl_rifle",
+          "label": "Base"
+        },
+        {
+          "id": "counterside-chibi/ab_unit_game_spine_nkm_unit_s_sl_rifle_gamecircle",
+          "label": "Gamecircle"
+        }
+      ]
+    },
+    {
+      "root": "counterside-chibi/ab_unit_game_spine_nkm_unit_s_sl_shotgun",
+      "members": [
+        {
+          "id": "counterside-chibi/ab_unit_game_spine_nkm_unit_s_sl_shotgun",
+          "label": "Base"
+        },
+        {
+          "id": "counterside-chibi/ab_unit_game_spine_nkm_unit_s_sl_shotgun_gamecircle",
+          "label": "Gamecircle"
+        }
+      ]
+    },
+    {
+      "root": "counterside-chibi/ab_unit_game_spine_nkm_unit_s_sof_john",
+      "members": [
+        {
+          "id": "counterside-chibi/ab_unit_game_spine_nkm_unit_s_sof_john",
+          "label": "Base"
+        },
+        {
+          "id": "counterside-chibi/ab_unit_game_spine_nkm_unit_s_sof_john_drone",
+          "label": "Drone"
+        }
+      ]
+    },
+    {
+      "root": "counterside-chibi/ab_unit_game_spine_nkm_unit_school_c_staff",
+      "members": [
+        {
+          "id": "counterside-chibi/ab_unit_game_spine_nkm_unit_school_c_staff",
+          "label": "Base"
+        },
+        {
+          "id": "counterside-chibi/ab_unit_game_spine_nkm_unit_school_c_staff_change",
+          "label": "Change"
+        }
+      ]
+    },
+    {
+      "root": "counterside-chibi/ab_unit_game_spine_nkm_unit_varuna_c_wind",
+      "members": [
+        {
+          "id": "counterside-chibi/ab_unit_game_spine_nkm_unit_varuna_c_wind",
+          "label": "Base"
+        },
+        {
+          "id": "counterside-chibi/ab_unit_game_spine_nkm_unit_varuna_c_wind_summer",
+          "label": "Summer"
+        }
+      ]
+    },
+    {
+      "root": "counterside-chibi/ab_unit_game_spine_nkm_unit_zodiac_c_hammer",
+      "members": [
+        {
+          "id": "counterside-chibi/ab_unit_game_spine_nkm_unit_zodiac_c_hammer",
+          "label": "Base"
+        },
+        {
+          "id": "counterside-chibi/ab_unit_game_spine_nkm_unit_zodiac_c_hammer_summon",
+          "label": "Summon"
+        }
+      ]
+    },
+    {
+      "root": "counterside-chibi/ab_unit_game_spine_nkm_unit_zodiac_ca_charlotte",
+      "members": [
+        {
+          "id": "counterside-chibi/ab_unit_game_spine_nkm_unit_zodiac_ca_charlotte",
+          "label": "Base"
+        },
+        {
+          "id": "counterside-chibi/ab_unit_game_spine_nkm_unit_zodiac_ca_charlotte_x_mas",
+          "label": "X Mas"
+        }
+      ]
+    }
+  ]
+}
