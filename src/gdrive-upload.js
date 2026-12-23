@@ -189,6 +189,10 @@ const STATIC_ROOTS = {
 		assets: ["codenexia"],
 		thumbs: ["codenexia"],
 	},
+	isekaislowlife: {
+		assets: ["isekaislowlife"],
+		thumbs: ["isekaislowlife"],
+	},
 };
 
 function staticRoots(game) {

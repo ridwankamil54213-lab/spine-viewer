@@ -1370,6 +1370,16 @@ const GAME_ROOTS = [
 		spineRuntime: "4.2",
 		pmaDefault: true,
 	},
+	// Isekai: Slow Life (Mars-Games, com.iskslowtest.mislen).
+	// Live AWS CDN (BundleInfo_*.mmc + MOMC UnityFS, Unity 2021.3.57f2):
+	// model Spine 4.1 PMA di subfolder hero/, wife/, npc/, pet/.
+	{
+		match: "isekaislowlife",
+		key: "isekaislowlife",
+		label: "Isekai: Slow Life",
+		spineRuntime: "4.1",
+		pmaDefault: true,
+	},
 	{ match: "sexdriveisekai", key: "sexdriveisekai", label: "Sex Drive Isekai", spineRuntime: "3.8", pmaDefault: false },
 	{ match: "ai-generated", key: "ai-generated", label: "AI Generated", spineRuntime: "4.2", pmaDefault: false },
 	// Bundled sample models. They live directly under assets/ and are not from
@@ -4511,6 +4521,7 @@ function attachCharacters(models) {
 		{ game: "counterside", names: "counterside-names.json", family: "counterside-family.json" },
 		{ game: "counterside-chibi", names: "counterside-chibi-names.json", family: "counterside-chibi-family.json" },
 		{ game: "codenexia", names: "codenexia-names.json", family: "codenexia-family.json" },
+		{ game: "isekaislowlife", names: "isekaislowlife-names.json", family: "isekaislowlife-family.json" },
 		// Cat Shinobi punya loader nama sendiri (kuncinya id lengkap, bukan
 		// leaf folder), jadi di sini cuma family/varian yang dilekatkan.
 		{ game: "catshinobi", names: null, family: "catshinobi-family.json" },
@@ -5254,6 +5265,11 @@ const UPDATERS = {
 	},
 	codenexia: {
 		script: path.join(ROOT, "tools", "codenexia", "update.py"),
+		py: "/srv/venv-spine/bin/python",
+		rescan: true,
+	},
+	isekaislowlife: {
+		script: path.join(ROOT, "tools", "isekaislowlife", "update.py"),
 		py: "/srv/venv-spine/bin/python",
 		rescan: true,
 	},

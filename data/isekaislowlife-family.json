@@ -1,0 +1,7512 @@
+{
+  "families": [
+    {
+      "name": "Fifi",
+      "root": "isekaislowlife/hero/hero_01",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_01",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_01c1",
+          "label": "Flowing Dress"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_01c2",
+          "label": "Delicious Congrats"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_01c3",
+          "label": "Bad Fifi!"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_01c4",
+          "label": "Exotic Etiquette"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_01c5",
+          "label": "H1C5"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_01",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Emosen",
+      "root": "isekaislowlife/hero/hero_101",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_101",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_101c1",
+          "label": "Sea Explorer!"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_101c2",
+          "label": "Polar Rescue"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_101c3",
+          "label": "Pudding Day"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_101c4",
+          "label": "Time for a Walk!"
+        },
+        {
+          "id": "isekaislowlife/hero/cutin_hero_101c2",
+          "label": "Polar Rescue (Cut-In)"
+        },
+        {
+          "id": "isekaislowlife/hero/cutin_hero_101c3",
+          "label": "Pudding Day (Cut-In)"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_101",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Jewlry",
+      "root": "isekaislowlife/hero/hero_102",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_102",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_102c1",
+          "label": "Mascot Trainee Maid"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_102c2",
+          "label": "Bug Catcher Jewlry!"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_102c3",
+          "label": "Planned Surprise"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_102c4",
+          "label": "Foodie Night"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_102c5",
+          "label": "A Little Wish"
+        },
+        {
+          "id": "isekaislowlife/hero/cutin_hero_102c3",
+          "label": "Planned Surprise (Cut-In)"
+        },
+        {
+          "id": "isekaislowlife/hero/cutin_hero_102c4",
+          "label": "Foodie Night (Cut-In)"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_102",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Anne",
+      "root": "isekaislowlife/hero/hero_103",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_103",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_103c1",
+          "label": "Storm Slasher"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_103c2",
+          "label": "Shelter Guardian"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_103c3",
+          "label": "Corner of the Banquet"
+        },
+        {
+          "id": "isekaislowlife/hero/cutin_hero_103c2",
+          "label": "Shelter Guardian (Cut-In)"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_103",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Loya",
+      "root": "isekaislowlife/hero/hero_104",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_104",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_104c1",
+          "label": "Maid's Secret Hobby"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_104c2",
+          "label": "Dark Heart, Transform!"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_104c3",
+          "label": "Exotic Maid Doll"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_104c4",
+          "label": "Armed Maid"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_104c5",
+          "label": "Sakura Fubuki"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_104c6",
+          "label": "Doll's Sincerity"
+        },
+        {
+          "id": "isekaislowlife/hero/cutin_hero_104c3",
+          "label": "Exotic Maid Doll (Cut-In)"
+        },
+        {
+          "id": "isekaislowlife/hero/cutin_hero_104c4",
+          "label": "Armed Maid (Cut-In)"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_104",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Augustine",
+      "root": "isekaislowlife/hero/hero_105",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_105",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_105c1",
+          "label": "[Magic King]"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_105",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Ida",
+      "root": "isekaislowlife/hero/hero_106",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_106",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_106c1",
+          "label": "Winter Night's Tale"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_106c2",
+          "label": "Tales Under a Maple Tree"
+        },
+        {
+          "id": "isekaislowlife/hero/cutin_hero_106c2",
+          "label": "Tales Under a Maple Tree (Cut-In)"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_106",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Björnson",
+      "root": "isekaislowlife/hero/hero_11",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_11",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_11c1",
+          "label": "Welcome Bear"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_11",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Tigirl",
+      "root": "isekaislowlife/hero/hero_111",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_111",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_111c1",
+          "label": "Water Gun Showdown!"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_111c2",
+          "label": "Temporary Maid"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_111",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Iori",
+      "root": "isekaislowlife/hero/hero_112",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_112",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_112c1",
+          "label": "The Joys Bringer"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_112c2",
+          "label": "Riding the Waves"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_112",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Leon",
+      "root": "isekaislowlife/hero/hero_113",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_113",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_113",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Orivita",
+      "root": "isekaislowlife/hero/hero_114",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_114",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_114c1",
+          "label": "Avatar's Loving Gaze"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_114c2",
+          "label": "Stars in Hand"
+        },
+        {
+          "id": "isekaislowlife/hero/cutin_hero_114c1",
+          "label": "Avatar's Loving Gaze (Cut-In)"
+        },
+        {
+          "id": "isekaislowlife/hero/cutin_hero_114c2",
+          "label": "Stars in Hand (Cut-In)"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_114",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Kerr & Bel & Ross",
+      "root": "isekaislowlife/hero/hero_115",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_115",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_115c1",
+          "label": "Judgment: Never to Separate"
+        },
+        {
+          "id": "isekaislowlife/hero/cutin_hero_115c1",
+          "label": "Judgment: Never to Separate (Cut-In)"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_115",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Nierus",
+      "root": "isekaislowlife/hero/hero_116",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_116",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_116c1",
+          "label": "Underwater Train Conductor"
+        },
+        {
+          "id": "isekaislowlife/hero/cutin_hero_116c1",
+          "label": "Underwater Train Conductor (Cut-In)"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_116",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Amaterasu",
+      "root": "isekaislowlife/hero/hero_117",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_117",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_117c1",
+          "label": "Divine Favor"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_117c2",
+          "label": "Spinning Sunny Day"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_117c3",
+          "label": "Eternal Sunset"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_117c5",
+          "label": "After the Rain"
+        },
+        {
+          "id": "isekaislowlife/hero/cutin_hero_117c1",
+          "label": "Divine Favor (Cut-In)"
+        },
+        {
+          "id": "isekaislowlife/hero/cutin_hero_117c2",
+          "label": "Spinning Sunny Day (Cut-In)"
+        },
+        {
+          "id": "isekaislowlife/hero/cutin_hero_117c3",
+          "label": "Eternal Sunset (Cut-In)"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_117",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Sunna",
+      "root": "isekaislowlife/hero/hero_118",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_118",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_118c1",
+          "label": "Light in the Dark"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_118c2",
+          "label": "Little Match Mouse"
+        },
+        {
+          "id": "isekaislowlife/hero/cutin_hero_118c1",
+          "label": "Light in the Dark (Cut-In)"
+        },
+        {
+          "id": "isekaislowlife/hero/cutin_hero_118c2",
+          "label": "Little Match Mouse (Cut-In)"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_118",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Paat",
+      "root": "isekaislowlife/hero/hero_119",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_119",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_119c1",
+          "label": "Glacial Glint"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_119c2",
+          "label": "Undercover Operation"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_119c3",
+          "label": "Training Afternoon"
+        },
+        {
+          "id": "isekaislowlife/hero/cutin_hero_119c2",
+          "label": "Undercover Operation (Cut-In)"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_119",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Belle",
+      "root": "isekaislowlife/hero/hero_12",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_12",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_12c1",
+          "label": "Sorbet Girl"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_12c2",
+          "label": "Azure Wanderer"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_12",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Eter & NAL",
+      "root": "isekaislowlife/hero/hero_120",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_120",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_120c1",
+          "label": "Airborne Savior"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_120c2",
+          "label": "Here, Kitty"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_120",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Tomoe",
+      "root": "isekaislowlife/hero/hero_121",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_121",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_121c1",
+          "label": "Justice in the Night"
+        },
+        {
+          "id": "isekaislowlife/hero/cutin_hero_121c1",
+          "label": "Justice in the Night (Cut-In)"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_121",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Mio",
+      "root": "isekaislowlife/hero/hero_122",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_122",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_122",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Shiki",
+      "root": "isekaislowlife/hero/hero_123",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_123",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_123",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Flos",
+      "root": "isekaislowlife/hero/hero_124",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_124",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_124c1",
+          "label": "Miracle Observation"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_124",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Onikiri",
+      "root": "isekaislowlife/hero/hero_125",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_125",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_125c1",
+          "label": "After-School Kendo"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_125",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Thalia",
+      "root": "isekaislowlife/hero/hero_126",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_126",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_126c1",
+          "label": "Stunning Entrance"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_126c2",
+          "label": "Inspiration Burst"
+        },
+        {
+          "id": "isekaislowlife/hero/cutin_hero_126c1",
+          "label": "Stunning Entrance (Cut-In)"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_126",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Myner",
+      "root": "isekaislowlife/hero/hero_127",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_127",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_127c1",
+          "label": "After Work Drinks"
+        },
+        {
+          "id": "isekaislowlife/hero/cutin_hero_127c1",
+          "label": "After Work Drinks (Cut-In)"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_127",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Beelsebub",
+      "root": "isekaislowlife/hero/hero_128",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_128",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_128c1",
+          "label": "Reckless Devouring"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_128c2",
+          "label": "Welcome to the Shadow Kingdom Hotel"
+        },
+        {
+          "id": "isekaislowlife/hero/cutin_hero_128c1",
+          "label": "Reckless Devouring (Cut-In)"
+        },
+        {
+          "id": "isekaislowlife/hero/cutin_hero_128c2",
+          "label": "Welcome to the Shadow Kingdom Hotel (Cut-In)"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_128",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Black",
+      "root": "isekaislowlife/hero/hero_129",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_129",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_129c1",
+          "label": "Diagnosis at the Museum"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_129",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Lincale",
+      "root": "isekaislowlife/hero/hero_13",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_13",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_13c1",
+          "label": "Waiter in Disguise"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_13c2",
+          "label": "Experiments and Side Effects"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_13",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Healora",
+      "root": "isekaislowlife/hero/hero_130",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_130",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_130c1",
+          "label": "Mountain Rescue"
+        },
+        {
+          "id": "isekaislowlife/hero/cutin_hero_130c1",
+          "label": "Mountain Rescue (Cut-In)"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_130",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Hakuren",
+      "root": "isekaislowlife/hero/hero_131",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_131",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_131",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Anpu",
+      "root": "isekaislowlife/hero/hero_132",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_132",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_132c1",
+          "label": "Divine Light Reborn"
+        },
+        {
+          "id": "isekaislowlife/hero/cutin_hero_132c1",
+          "label": "Divine Light Reborn (Cut-In)"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_132",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Bubo",
+      "root": "isekaislowlife/hero/hero_133",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_133",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_133c1",
+          "label": "Rest Under Fireworks"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_133",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Freesia",
+      "root": "isekaislowlife/hero/hero_134",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_134",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_134c1",
+          "label": "The Birth of Freesia"
+        },
+        {
+          "id": "isekaislowlife/hero/cutin_hero_134c1",
+          "label": "The Birth of Freesia (Cut-In)"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_134",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Aegle",
+      "root": "isekaislowlife/hero/hero_135",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_135",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_135c1",
+          "label": "Dance of Remembrance"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_135c2",
+          "label": "Eternal Gold"
+        },
+        {
+          "id": "isekaislowlife/hero/cutin_hero_135c1",
+          "label": "Dance of Remembrance (Cut-In)"
+        },
+        {
+          "id": "isekaislowlife/hero/cutin_hero_135c2",
+          "label": "Eternal Gold (Cut-In)"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_135",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Frogella",
+      "root": "isekaislowlife/hero/hero_136",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_136",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_136",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Phinphinx",
+      "root": "isekaislowlife/hero/hero_137",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_137",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_137c1",
+          "label": "Dungeon Master's Diversion"
+        },
+        {
+          "id": "isekaislowlife/hero/cutin_hero_137c1",
+          "label": "Dungeon Master's Diversion (Cut-In)"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_137",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Lula",
+      "root": "isekaislowlife/hero/hero_138",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_138",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_138",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Tohru",
+      "root": "isekaislowlife/hero/hero_139",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_139",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_139",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Woolf",
+      "root": "isekaislowlife/hero/hero_14",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_14",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_14c1",
+          "label": "Kind Painter"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_14",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Elma",
+      "root": "isekaislowlife/hero/hero_140",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_140",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_140",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Fafnir",
+      "root": "isekaislowlife/hero/hero_141",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_141",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_141",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Kanna",
+      "root": "isekaislowlife/hero/hero_142",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_142",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_142m1",
+          "label": "Form M1"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_142m2",
+          "label": "Form M2"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_142",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Milim Nava",
+      "root": "isekaislowlife/hero/hero_143m1",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_143m1",
+          "label": "Form M1"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_143m2",
+          "label": "Form M2"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_143",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Benimaru",
+      "root": "isekaislowlife/hero/hero_144",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_144",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_144",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Heracles",
+      "root": "isekaislowlife/hero/hero_145",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_145",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_145",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Allucia",
+      "root": "isekaislowlife/hero/hero_146",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_146",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_146",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Surena",
+      "root": "isekaislowlife/hero/hero_147",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_147",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_147",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Master Tongxuan",
+      "root": "isekaislowlife/hero/hero_148",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_148",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_148c1",
+          "label": "Encounter Below Cliff"
+        },
+        {
+          "id": "isekaislowlife/hero/cutin_hero_148c1",
+          "label": "Encounter Below Cliff (Cut-In)"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_148",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Tigris",
+      "root": "isekaislowlife/hero/hero_149",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_149",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_149",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Kaity",
+      "root": "isekaislowlife/hero/hero_15",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_15",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_15c1",
+          "label": "Growing Fish!"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_15c2",
+          "label": "Kaity's Winter Fishing"
+        },
+        {
+          "id": "isekaislowlife/hero/card_hero_15",
+          "label": "Card"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_15",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Avril",
+      "root": "isekaislowlife/hero/hero_151",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_151",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_151c1",
+          "label": "Rebellious Adventurer"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_151c2",
+          "label": "Taiko Master"
+        },
+        {
+          "id": "isekaislowlife/hero/cutin_hero_151c1",
+          "label": "Rebellious Adventurer (Cut-In)"
+        },
+        {
+          "id": "isekaislowlife/hero/cutin_hero_151c2",
+          "label": "Taiko Master (Cut-In)"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_151",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Stephanie",
+      "root": "isekaislowlife/hero/hero_152",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_152",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_152c1",
+          "label": "Open the Treasure Chest!"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_152c2",
+          "label": "Full Blast Launch"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_152c3",
+          "label": "Enhancement Day"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_152",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Salvo",
+      "root": "isekaislowlife/hero/hero_153",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_153",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_153c1",
+          "label": "Fearless Adventurer"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_153",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Kaye",
+      "root": "isekaislowlife/hero/hero_154",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_154",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_154c1",
+          "label": "Resolute Guardian"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_154",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Nip",
+      "root": "isekaislowlife/hero/hero_155",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_155",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_155c1",
+          "label": "Kitty the Rescuer"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_155c2",
+          "label": "Fruit Salesperson"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_155c3",
+          "label": "A Meow-llow Summer"
+        },
+        {
+          "id": "isekaislowlife/hero/cutin_hero_155c3",
+          "label": "A Meow-llow Summer (Cut-In)"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_155",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Lux",
+      "root": "isekaislowlife/hero/hero_156",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_156",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_156c1",
+          "label": "Scarlet Lady"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_156c2",
+          "label": "The Birth of Beauty"
+        },
+        {
+          "id": "isekaislowlife/hero/cutin_hero_156c1",
+          "label": "Scarlet Lady (Cut-In)"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_156",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Super",
+      "root": "isekaislowlife/hero/hero_157",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_157",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_157c1",
+          "label": "Fate Musician"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_157c2",
+          "label": "Among the Sakura Clusters"
+        },
+        {
+          "id": "isekaislowlife/hero/cutin_hero_157c2",
+          "label": "Among the Sakura Clusters (Cut-In)"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_157",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Ira",
+      "root": "isekaislowlife/hero/hero_158",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_158",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_158c1",
+          "label": "The Archdemon's Arrival"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_158c2",
+          "label": "The Beast Nian"
+        },
+        {
+          "id": "isekaislowlife/hero/cutin_hero_158c1",
+          "label": "The Archdemon's Arrival (Cut-In)"
+        },
+        {
+          "id": "isekaislowlife/hero/cutin_hero_158c2",
+          "label": "The Beast Nian (Cut-In)"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_158",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Acedia",
+      "root": "isekaislowlife/hero/hero_159",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_159",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_159c1",
+          "label": "New Adventurer Pro"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_159c2",
+          "label": "Cozy on the Beach"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_159c3",
+          "label": "Reward for Hard Work"
+        },
+        {
+          "id": "isekaislowlife/hero/cutin_hero_159c1",
+          "label": "New Adventurer Pro (Cut-In)"
+        },
+        {
+          "id": "isekaislowlife/hero/cutin_hero_159c3",
+          "label": "Reward for Hard Work (Cut-In)"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_159",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Geast",
+      "root": "isekaislowlife/hero/hero_16",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_16",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_16c1",
+          "label": "Fresh Honey Bread!"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_16c2",
+          "label": "Bread Taster"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_16",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Avar",
+      "root": "isekaislowlife/hero/hero_160",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_160",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_160c1",
+          "label": "Vigorous Writing"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_160c2",
+          "label": "Falling Maple Leaf"
+        },
+        {
+          "id": "isekaislowlife/hero/cutin_hero_160c1",
+          "label": "Vigorous Writing (Cut-In)"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_160",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Mulberry",
+      "root": "isekaislowlife/hero/hero_161",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_161",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_161c1",
+          "label": "By Your Side"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_161",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Tamamo",
+      "root": "isekaislowlife/hero/hero_162",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_162",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_162",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Stheno",
+      "root": "isekaislowlife/hero/hero_163",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_163",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_163",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Crysta",
+      "root": "isekaislowlife/hero/hero_164",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_164",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_164c1",
+          "label": "Beauty by the Window"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_164c2",
+          "label": "Vow of the Crystal Queen"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_164m1",
+          "label": "Form M1"
+        },
+        {
+          "id": "isekaislowlife/hero/cutin_hero_164c1",
+          "label": "Beauty by the Window (Cut-In)"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_164",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Ryu Lion",
+      "root": "isekaislowlife/hero/hero_165",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_165",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_165",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Ais Wallenstein",
+      "root": "isekaislowlife/hero/hero_166",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_166",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_166",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Bell Cranel",
+      "root": "isekaislowlife/hero/hero_167",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_167",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_167",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Athena",
+      "root": "isekaislowlife/hero/hero_168",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_168",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_168",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Nyar",
+      "root": "isekaislowlife/hero/hero_169",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_169",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_169c1",
+          "label": "Advent"
+        },
+        {
+          "id": "isekaislowlife/hero/cutin_hero_169c1",
+          "label": "Advent (Cut-In)"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_169",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Meaden",
+      "root": "isekaislowlife/hero/hero_17",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_17",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_17c1",
+          "label": "Bathing Time"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_17c2",
+          "label": "Sweet Autumn"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_17c3",
+          "label": "New Year Ink"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_17",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Magellan",
+      "root": "isekaislowlife/hero/hero_170",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_170",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_170",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Gale",
+      "root": "isekaislowlife/hero/hero_171",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_171",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_171m1",
+          "label": "Form M1"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_171",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Umbra",
+      "root": "isekaislowlife/hero/hero_172",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_172",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_172m1",
+          "label": "Form M1"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_172",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Erza",
+      "root": "isekaislowlife/hero/hero_173",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_173",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_173",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Gray",
+      "root": "isekaislowlife/hero/hero_174",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_174",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_174",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Thora",
+      "root": "isekaislowlife/hero/hero_175",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_175",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_175m1",
+          "label": "Form M1"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_175",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Rudeus Greyrat",
+      "root": "isekaislowlife/hero/hero_176",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_176",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_176",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Aisha Greyrat",
+      "root": "isekaislowlife/hero/hero_177",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_177",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_177",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Norn Greyrat",
+      "root": "isekaislowlife/hero/hero_178",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_178",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_178",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Lokia",
+      "root": "isekaislowlife/hero/hero_179",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_179",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_179m1",
+          "label": "Form M1"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_179",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Dr.Dotor",
+      "root": "isekaislowlife/hero/hero_18",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_18",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_18c1",
+          "label": "Night Play"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_18",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Luminus Valentine",
+      "root": "isekaislowlife/hero/hero_180",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_180",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_180",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Kuku",
+      "root": "isekaislowlife/hero/hero_182",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_182",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_182m1",
+          "label": "Form M1"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_182",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Veldora Tempest",
+      "root": "isekaislowlife/hero/hero_183",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_183",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_183",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Kazuma",
+      "root": "isekaislowlife/hero/hero_184",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_184",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_184",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Darkness",
+      "root": "isekaislowlife/hero/hero_185",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_185",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_185",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Liona",
+      "root": "isekaislowlife/hero/hero_186",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_186",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_186m1",
+          "label": "Form M1"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_186m2",
+          "label": "Form M2"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_186",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Ainz Ooal Gown",
+      "root": "isekaislowlife/hero/hero_187",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_187",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_187",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Narberal Gamma",
+      "root": "isekaislowlife/hero/hero_188",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_188",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_188",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Verity",
+      "root": "isekaislowlife/hero/hero_189",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_189",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_189m1",
+          "label": "Form M1"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_189",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Prim",
+      "root": "isekaislowlife/hero/hero_19",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_19",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_19c1",
+          "label": "A Perfect Answer"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_19c2",
+          "label": "Little Merchant's Promo"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_19c3",
+          "label": "The Secret to Be Taller"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_19",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Elise",
+      "root": "isekaislowlife/hero/hero_190",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_190",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_190c1",
+          "label": "[Baggage Storage]"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_190",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Trady",
+      "root": "isekaislowlife/hero/hero_191",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_191",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_191c1",
+          "label": "Top-Rated Sale"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_191c2",
+          "label": "Owner of the Yacht"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_191c3",
+          "label": "Hunter or Prey?"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_191c4",
+          "label": "Invitation to the Airship"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_191",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Mescal",
+      "root": "isekaislowlife/hero/hero_192",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_192",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_192c1",
+          "label": "Return of the Victor"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_192c2",
+          "label": "The Final Mass"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_192",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Mammon",
+      "root": "isekaislowlife/hero/hero_193",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_193",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_193c1",
+          "label": "Emerald Glinting"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_193c2",
+          "label": "Rest in Wild"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_193c3",
+          "label": "Warm Affections"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_193",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Shlomo",
+      "root": "isekaislowlife/hero/hero_194",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_194",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_194c1",
+          "label": "To Wear the Crown"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_194",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Neptune",
+      "root": "isekaislowlife/hero/hero_195",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_195",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_195",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Ixchel",
+      "root": "isekaislowlife/hero/hero_196",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_196",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_196",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Fifi",
+      "root": "isekaislowlife/hero/hero_197",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_197",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_197m1",
+          "label": "Form M1"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_197",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Future Maxim",
+      "root": "isekaislowlife/hero/hero_198",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_198",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_198m1",
+          "label": "Form M1"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_198",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Aurora",
+      "root": "isekaislowlife/hero/hero_199",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_199",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_199m1",
+          "label": "Form M1"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_199",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Maxim",
+      "root": "isekaislowlife/hero/hero_02",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_02",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_02c1",
+          "label": "Shining Wisdom"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_02c2",
+          "label": "Trainee Teacher"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_02",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Guarg",
+      "root": "isekaislowlife/hero/hero_20",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_20",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_20c1",
+          "label": "Special Cleansing"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_20",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Lailah",
+      "root": "isekaislowlife/hero/hero_200",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_200",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_200m1",
+          "label": "Form M1"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_200",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Mirac",
+      "root": "isekaislowlife/hero/hero_21",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_21",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_21c1",
+          "label": "In Rabbits' Company"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_21c2",
+          "label": "Bunny Tour Group"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_21",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Phanes",
+      "root": "isekaislowlife/hero/hero_211",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_211",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_211",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Ao Li",
+      "root": "isekaislowlife/hero/hero_212",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_212",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_212",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Andras",
+      "root": "isekaislowlife/hero/hero_213",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_213",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_213",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Nemetona",
+      "root": "isekaislowlife/hero/hero_214",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_214",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_214c1",
+          "label": "Night on the Galactic Railroad"
+        },
+        {
+          "id": "isekaislowlife/hero/cutin_hero_214c1",
+          "label": "Night on the Galactic Railroad (Cut-In)"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_214",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Hermes",
+      "root": "isekaislowlife/hero/hero_215",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_215",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_215c1",
+          "label": "Surprising Prankster"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_215c2",
+          "label": "Early Spring Bloom"
+        },
+        {
+          "id": "isekaislowlife/hero/cutin_hero_215c1",
+          "label": "Surprising Prankster (Cut-In)"
+        },
+        {
+          "id": "isekaislowlife/hero/cutin_hero_215c2",
+          "label": "Early Spring Bloom (Cut-In)"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_215",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Hawker",
+      "root": "isekaislowlife/hero/hero_22",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_22",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_22c1",
+          "label": "Rookie Dad"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_22",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Rogile",
+      "root": "isekaislowlife/hero/hero_23",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_23",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_23c1",
+          "label": "Lil Helper in Ship"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_23c2",
+          "label": "Intimate Interaction"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_23",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Arake",
+      "root": "isekaislowlife/hero/hero_24",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_24",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_24c1",
+          "label": "Magician's Assistant"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_24c2",
+          "label": "Wonder Sickle"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_24c3",
+          "label": "Pumpkin Field Party"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_24",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Boatter",
+      "root": "isekaislowlife/hero/hero_25",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_25",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_25c1",
+          "label": "Fishing—Nailed It!"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_25c2",
+          "label": "Aim, smash!"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_25",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Rimuru Tempest",
+      "root": "isekaislowlife/hero/hero_251",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_251",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_251c1",
+          "label": "Surging Through Cascades"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_251m1",
+          "label": "Form M1"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_251m2",
+          "label": "Form M2"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_251m3",
+          "label": "Form M3"
+        },
+        {
+          "id": "isekaislowlife/hero/cutin_hero_251c1",
+          "label": "Surging Through Cascades (Cut-In)"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_251",
+          "label": "Chibi"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_251m1",
+          "label": "Form M1 (Chibi)"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_251m2",
+          "label": "Form M2 (Chibi)"
+        }
+      ]
+    },
+    {
+      "name": "Beryl",
+      "root": "isekaislowlife/hero/hero_253",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_253",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_253",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Gabrael",
+      "root": "isekaislowlife/hero/hero_254",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_254",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_254m1",
+          "label": "Form M1"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_254m2",
+          "label": "Form M2"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_254",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Mushimi",
+      "root": "isekaislowlife/hero/hero_255",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_255",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_255c1",
+          "label": "Rainbow Magic"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_255m1",
+          "label": "Form M1"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_255m2",
+          "label": "Form M2"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_255s1",
+          "label": "Form S1"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_255s2",
+          "label": "Form S2"
+        },
+        {
+          "id": "isekaislowlife/hero/cutin_hero_255c1",
+          "label": "Rainbow Magic (Cut-In)"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_255",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Natsu",
+      "root": "isekaislowlife/hero/hero_256",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_256",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_256c1",
+          "label": "Ignite the field!"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_256m1",
+          "label": "Form M1"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_256m2",
+          "label": "Form M2"
+        },
+        {
+          "id": "isekaislowlife/hero/cutin_hero_256c1",
+          "label": "Ignite the field! (Cut-In)"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_256",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Roxy Migurdia",
+      "root": "isekaislowlife/hero/hero_257",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_257",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_257m1",
+          "label": "Form M1"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_257m2",
+          "label": "Form M2"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_257",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Dionysia",
+      "root": "isekaislowlife/hero/hero_258",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_258",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_258m1",
+          "label": "Form M1"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_258",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Fafnyria",
+      "root": "isekaislowlife/hero/hero_259",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_259",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_259m1",
+          "label": "Form M1"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_259",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Aqua",
+      "root": "isekaislowlife/hero/hero_260",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_260",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_260m2",
+          "label": "Form M2"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_260",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Albedo",
+      "root": "isekaislowlife/hero/hero_261",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_261",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_261m3",
+          "label": "Form M3"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_261",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Hattie",
+      "root": "isekaislowlife/hero/hero_262",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_262",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_262m1",
+          "label": "Form M1"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_262m2",
+          "label": "Form M2"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_262",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Chisato Nishikigi",
+      "root": "isekaislowlife/hero/hero_263",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_263",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_263m3",
+          "label": "Form M3"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_263",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Shinobu Kocho",
+      "root": "isekaislowlife/hero/hero_264",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_264",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_264m2",
+          "label": "Form M2"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_264",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Terrible Tornado",
+      "root": "isekaislowlife/hero/hero_265",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_265",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_265m3",
+          "label": "Form M3"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_265",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Violetta",
+      "root": "isekaislowlife/hero/hero_267",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_267",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_267m1",
+          "label": "Form M1"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_267",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Hero 268",
+      "root": "isekaislowlife/hero/cutin_hero_268c1",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/cutin_hero_268c1",
+          "label": "H268C1 (Cut-In)"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_268",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Valerie",
+      "root": "isekaislowlife/hero/hero_278",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_278",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_278m1",
+          "label": "Form M1"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_278",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Reir",
+      "root": "isekaislowlife/hero/hero_03",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_03",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_03c1",
+          "label": "Focus Please"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_03c2",
+          "label": "Playing to Breathlessness"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_03c3",
+          "label": "Lingering Melody"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_03c4",
+          "label": "Silver Strings of Spring"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_03",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Giyu Tomioka",
+      "root": "isekaislowlife/hero/hero_301",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_301",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_301",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Tanjiro Kamado",
+      "root": "isekaislowlife/hero/hero_302",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_302",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_302",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Zenitsu Agatsuma",
+      "root": "isekaislowlife/hero/hero_303",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_303",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_303",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Inosuke Hashibira",
+      "root": "isekaislowlife/hero/hero_304",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_304",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_304m1",
+          "label": "Form M1"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_304",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Linlang",
+      "root": "isekaislowlife/hero/hero_305",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_305",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_305m1",
+          "label": "Form M1"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_305m2",
+          "label": "Form M2"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_305",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Genos",
+      "root": "isekaislowlife/hero/hero_306",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_306",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_306",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Saitama",
+      "root": "isekaislowlife/hero/hero_307",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_307",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_307",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Rissette",
+      "root": "isekaislowlife/hero/hero_308",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_308",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_308c1",
+          "label": "Super-Rookie!"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_308c2",
+          "label": "The Ultimate Adventure!"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_308m1",
+          "label": "Form M1"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_308m2",
+          "label": "Form M2"
+        },
+        {
+          "id": "isekaislowlife/hero/cutin_hero_308c2",
+          "label": "The Ultimate Adventure! (Cut-In)"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_308",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Serious Acedia",
+      "root": "isekaislowlife/hero/hero_309",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_309",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_309m1",
+          "label": "Form M1"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_309",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Formal Reir",
+      "root": "isekaislowlife/hero/hero_311",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_311",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_311m1",
+          "label": "Form M1"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_311",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Demon Queen Stephanie",
+      "root": "isekaislowlife/hero/hero_314",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_314",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_314m1",
+          "label": "Form M1"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_314",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Knivi",
+      "root": "isekaislowlife/hero/hero_04",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_04",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_04c1",
+          "label": "Howl of the Night"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_04c2",
+          "label": "Cost-Effective Shopping"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_04c3",
+          "label": "First Sakura Viewing"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_04c4",
+          "label": "Wolfgirl Red Riding Hood"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_04",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Pump",
+      "root": "isekaislowlife/hero/hero_05",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_05",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_05c1",
+          "label": "Suit in Style"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_05c2",
+          "label": "Carving Pumpkins"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_05",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Quenchy",
+      "root": "isekaislowlife/hero/hero_51",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_51",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_51c1",
+          "label": "Little Mascot"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_51",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Angie",
+      "root": "isekaislowlife/hero/hero_52",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_52",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_52c1",
+          "label": "Night Fragrance"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_52c2",
+          "label": "Angie Scissorhands"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_52c3",
+          "label": "Awaiting the Bloom"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_52",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Adeline",
+      "root": "isekaislowlife/hero/hero_53",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_53",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_53c1",
+          "label": "Sunny Travel"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_53c2",
+          "label": "Fresh and Sweet"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_53",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Rani",
+      "root": "isekaislowlife/hero/hero_54",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_54",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_54c1",
+          "label": "Awakening Exercise"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_54",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Moork",
+      "root": "isekaislowlife/hero/hero_55",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_55",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_55c1",
+          "label": "Dangerous Dishes"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_55",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Liz",
+      "root": "isekaislowlife/hero/hero_56",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_56",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_56c1",
+          "label": "Morning Sweet"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_56c2",
+          "label": "New Year First Bite"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_56",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Denisa",
+      "root": "isekaislowlife/hero/hero_58",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_58",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_58c1",
+          "label": "A Beauty off Duty"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_58c2",
+          "label": "Morning Routine"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_58",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Spipi",
+      "root": "isekaislowlife/hero/hero_59",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_59",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_59c1",
+          "label": "Seize Every Opportunity"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_59c2",
+          "label": "We're All Good Friends"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_59",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Kamakura",
+      "root": "isekaislowlife/hero/hero_60",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_60",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_60",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Cimitir",
+      "root": "isekaislowlife/hero/hero_61",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_61",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_61c1",
+          "label": "A Designer's Service"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_61c2",
+          "label": "Field Sketching"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_61c3",
+          "label": "A Vampire's \"Morning\""
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_61",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Grayce",
+      "root": "isekaislowlife/hero/hero_62",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_62",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_62c1",
+          "label": "Butler's Vacation"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_62",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Brotein",
+      "root": "isekaislowlife/hero/hero_65",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_65",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_65c1",
+          "label": "A Rest Day"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_65",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Witty",
+      "root": "isekaislowlife/hero/hero_66",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_66",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_66c1",
+          "label": "Culture Fit-In"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_66c2",
+          "label": "Detective on the Case!"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_66",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Emma",
+      "root": "isekaislowlife/hero/hero_67",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_67",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_67",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Nalu",
+      "root": "isekaislowlife/hero/hero_68",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_68",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_68c1",
+          "label": "Dancing Sunshine"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_68",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Floaty",
+      "root": "isekaislowlife/hero/hero_69",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_69",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_69",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Barbara",
+      "root": "isekaislowlife/hero/hero_71",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_71",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_71c1",
+          "label": "What's the Letter?"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_71c2",
+          "label": "Go, Little Bellhop!"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_71",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Carrotte",
+      "root": "isekaislowlife/hero/hero_72",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_72",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/hero_72c1",
+          "label": "Check-up Day"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_72",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Scorion",
+      "root": "isekaislowlife/hero/hero_73",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_73",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_73",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Lucoa",
+      "root": "isekaislowlife/hero/hero_74",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_74",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_74",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Eros",
+      "root": "isekaislowlife/hero/hero_75",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_75",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_75",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Huowang Dade",
+      "root": "isekaislowlife/hero/hero_76",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_76",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_76",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Searin",
+      "root": "isekaislowlife/hero/hero_77",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_77",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_77",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Justitia",
+      "root": "isekaislowlife/hero/hero_78",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_78",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_78",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Fawna",
+      "root": "isekaislowlife/hero/hero_79",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_79",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_79",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Demiurge",
+      "root": "isekaislowlife/hero/hero_81",
+      "members": [
+        {
+          "id": "isekaislowlife/hero/hero_81",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/hero/small_hero_81",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Poundme",
+      "root": "isekaislowlife/pet/pet_11111",
+      "members": [
+        {
+          "id": "isekaislowlife/pet/pet_11111",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/pet/pet_11111a",
+          "label": "Awakened"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_11111",
+          "label": "Chibi"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_11111a",
+          "label": "Awakened · Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Grimacat",
+      "root": "isekaislowlife/pet/pet_11131",
+      "members": [
+        {
+          "id": "isekaislowlife/pet/pet_11131",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/pet/pet_11131a",
+          "label": "Awakened"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_11131",
+          "label": "Chibi"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_11131a",
+          "label": "Awakened · Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Umbranther",
+      "root": "isekaislowlife/pet/pet_11141",
+      "members": [
+        {
+          "id": "isekaislowlife/pet/pet_11141",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/pet/pet_11141a",
+          "label": "Awakened"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_11141",
+          "label": "Chibi"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_11141a",
+          "label": "Awakened · Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Scruffpuppy",
+      "root": "isekaislowlife/pet/pet_11321",
+      "members": [
+        {
+          "id": "isekaislowlife/pet/pet_11321",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/pet/pet_11321a",
+          "label": "Awakened"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_11321",
+          "label": "Chibi"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_11321a",
+          "label": "Awakened · Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Heartcoon",
+      "root": "isekaislowlife/pet/pet_11331",
+      "members": [
+        {
+          "id": "isekaislowlife/pet/pet_11331",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/pet/pet_11331a",
+          "label": "Awakened"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_11331",
+          "label": "Chibi"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_11331a",
+          "label": "Awakened · Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Rainbel",
+      "root": "isekaislowlife/pet/pet_1191",
+      "members": [
+        {
+          "id": "isekaislowlife/pet/pet_1191",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/pet/pet_1191a",
+          "label": "Awakened"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_1191",
+          "label": "Chibi"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_1191a",
+          "label": "Awakened · Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Snipme",
+      "root": "isekaislowlife/pet/pet_12111",
+      "members": [
+        {
+          "id": "isekaislowlife/pet/pet_12111",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/pet/pet_12111a",
+          "label": "Awakened"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_12111",
+          "label": "Chibi"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_12111a",
+          "label": "Awakened · Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Glutizard",
+      "root": "isekaislowlife/pet/pet_12131",
+      "members": [
+        {
+          "id": "isekaislowlife/pet/pet_12131",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/pet/pet_12131a",
+          "label": "Awakened"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_12131",
+          "label": "Chibi"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_12131a",
+          "label": "Awakened · Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Wumeow",
+      "root": "isekaislowlife/pet/pet_12141",
+      "members": [
+        {
+          "id": "isekaislowlife/pet/pet_12141",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/pet/pet_12141a",
+          "label": "Awakened"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_12141",
+          "label": "Chibi"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_12141a",
+          "label": "Awakened · Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Charmeye",
+      "root": "isekaislowlife/pet/pet_12221",
+      "members": [
+        {
+          "id": "isekaislowlife/pet/pet_12221",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/pet/pet_12221a",
+          "label": "Awakened"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_12221",
+          "label": "Chibi"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_12221a",
+          "label": "Awakened · Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Goodychest",
+      "root": "isekaislowlife/pet/pet_12231",
+      "members": [
+        {
+          "id": "isekaislowlife/pet/pet_12231",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/pet/pet_12231a",
+          "label": "Awakened"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_12231",
+          "label": "Chibi"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_12231a",
+          "label": "Awakened · Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Clapme",
+      "root": "isekaislowlife/pet/pet_13111",
+      "members": [
+        {
+          "id": "isekaislowlife/pet/pet_13111",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/pet/pet_13111a",
+          "label": "Awakened"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_13111",
+          "label": "Chibi"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_13111a",
+          "label": "Awakened · Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Califox",
+      "root": "isekaislowlife/pet/pet_13131",
+      "members": [
+        {
+          "id": "isekaislowlife/pet/pet_13131",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/pet/pet_13131a",
+          "label": "Awakened"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_13131",
+          "label": "Chibi"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_13131a",
+          "label": "Awakened · Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Shibataro",
+      "root": "isekaislowlife/pet/pet_13141",
+      "members": [
+        {
+          "id": "isekaislowlife/pet/pet_13141",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/pet/pet_13141a",
+          "label": "Awakened"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_13141",
+          "label": "Chibi"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_13141a",
+          "label": "Awakened · Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Spikiehog",
+      "root": "isekaislowlife/pet/pet_13221",
+      "members": [
+        {
+          "id": "isekaislowlife/pet/pet_13221",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/pet/pet_13221a",
+          "label": "Awakened"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_13221",
+          "label": "Chibi"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_13221a",
+          "label": "Awakened · Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Aubersprite",
+      "root": "isekaislowlife/pet/pet_21121",
+      "members": [
+        {
+          "id": "isekaislowlife/pet/pet_21121",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/pet/pet_21121a",
+          "label": "Awakened"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_21121",
+          "label": "Chibi"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_21121a",
+          "label": "Awakened · Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Nightscout",
+      "root": "isekaislowlife/pet/pet_21131",
+      "members": [
+        {
+          "id": "isekaislowlife/pet/pet_21131",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/pet/pet_21131a",
+          "label": "Awakened"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_21131",
+          "label": "Chibi"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_21131a",
+          "label": "Awakened · Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Jivebird",
+      "root": "isekaislowlife/pet/pet_21231",
+      "members": [
+        {
+          "id": "isekaislowlife/pet/pet_21231",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/pet/pet_21231a",
+          "label": "Awakened"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_21231",
+          "label": "Chibi"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_21231a",
+          "label": "Awakened · Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Swagalpaca",
+      "root": "isekaislowlife/pet/pet_21341",
+      "members": [
+        {
+          "id": "isekaislowlife/pet/pet_21341",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/pet/pet_21341a",
+          "label": "Awakened"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_21341",
+          "label": "Chibi"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_21341a",
+          "label": "Awakened · Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Chatterfrog",
+      "root": "isekaislowlife/pet/pet_22121",
+      "members": [
+        {
+          "id": "isekaislowlife/pet/pet_22121",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/pet/pet_22121a",
+          "label": "Awakened"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_22121",
+          "label": "Chibi"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_22121a",
+          "label": "Awakened · Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Arachnidmeow",
+      "root": "isekaislowlife/pet/pet_22131",
+      "members": [
+        {
+          "id": "isekaislowlife/pet/pet_22131",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/pet/pet_22131a",
+          "label": "Awakened"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_22131",
+          "label": "Chibi"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_22131a",
+          "label": "Awakened · Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Forestme",
+      "root": "isekaislowlife/pet/pet_22241",
+      "members": [
+        {
+          "id": "isekaislowlife/pet/pet_22241",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/pet/pet_22241a",
+          "label": "Awakened"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_22241",
+          "label": "Chibi"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_22241a",
+          "label": "Awakened · Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Flaremouse",
+      "root": "isekaislowlife/pet/pet_23121",
+      "members": [
+        {
+          "id": "isekaislowlife/pet/pet_23121",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/pet/pet_23121a",
+          "label": "Awakened"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_23121",
+          "label": "Chibi"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_23121a",
+          "label": "Awakened · Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Honeybat",
+      "root": "isekaislowlife/pet/pet_23131",
+      "members": [
+        {
+          "id": "isekaislowlife/pet/pet_23131",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/pet/pet_23131a",
+          "label": "Awakened"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_23131",
+          "label": "Chibi"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_23131a",
+          "label": "Awakened · Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Thiefomyini",
+      "root": "isekaislowlife/pet/pet_23331",
+      "members": [
+        {
+          "id": "isekaislowlife/pet/pet_23331",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/pet/pet_23331a",
+          "label": "Awakened"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_23331",
+          "label": "Chibi"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_23331a",
+          "label": "Awakened · Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Nestsparrow",
+      "root": "isekaislowlife/pet/pet_23341",
+      "members": [
+        {
+          "id": "isekaislowlife/pet/pet_23341",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/pet/pet_23341a",
+          "label": "Awakened"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_23341",
+          "label": "Chibi"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_23341a",
+          "label": "Awakened · Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Everwool",
+      "root": "isekaislowlife/pet/pet_2391",
+      "members": [
+        {
+          "id": "isekaislowlife/pet/pet_2391",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/pet/pet_2391a",
+          "label": "Awakened"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_2391",
+          "label": "Chibi"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_2391a",
+          "label": "Awakened · Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Legbunny",
+      "root": "isekaislowlife/pet/pet_31121",
+      "members": [
+        {
+          "id": "isekaislowlife/pet/pet_31121",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/pet/pet_31121a",
+          "label": "Awakened"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_31121",
+          "label": "Chibi"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_31121a",
+          "label": "Awakened · Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Scarfmink",
+      "root": "isekaislowlife/pet/pet_31131",
+      "members": [
+        {
+          "id": "isekaislowlife/pet/pet_31131",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/pet/pet_31131a",
+          "label": "Awakened"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_31131",
+          "label": "Chibi"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_31131a",
+          "label": "Awakened · Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Icyowl",
+      "root": "isekaislowlife/pet/pet_31241",
+      "members": [
+        {
+          "id": "isekaislowlife/pet/pet_31241",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/pet/pet_31241a",
+          "label": "Awakened"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_31241",
+          "label": "Chibi"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_31241a",
+          "label": "Awakened · Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Cake Horse",
+      "root": "isekaislowlife/pet/pet_3191",
+      "members": [
+        {
+          "id": "isekaislowlife/pet/pet_3191",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/pet/pet_3191a",
+          "label": "Awakened"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_3191",
+          "label": "Chibi"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_3191a",
+          "label": "Awakened · Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Knockotter",
+      "root": "isekaislowlife/pet/pet_32121",
+      "members": [
+        {
+          "id": "isekaislowlife/pet/pet_32121",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/pet/pet_32121a",
+          "label": "Awakened"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_32121",
+          "label": "Chibi"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_32121a",
+          "label": "Awakened · Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Eggypenguin",
+      "root": "isekaislowlife/pet/pet_32131",
+      "members": [
+        {
+          "id": "isekaislowlife/pet/pet_32131",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/pet/pet_32131a",
+          "label": "Awakened"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_32131",
+          "label": "Chibi"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_32131a",
+          "label": "Awakened · Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Stackiebara",
+      "root": "isekaislowlife/pet/pet_32331",
+      "members": [
+        {
+          "id": "isekaislowlife/pet/pet_32331",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/pet/pet_32331a",
+          "label": "Awakened"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_32331",
+          "label": "Chibi"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_32331a",
+          "label": "Awakened · Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Snowbear",
+      "root": "isekaislowlife/pet/pet_32341",
+      "members": [
+        {
+          "id": "isekaislowlife/pet/pet_32341",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/pet/pet_32341a",
+          "label": "Awakened"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_32341",
+          "label": "Chibi"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_32341a",
+          "label": "Awakened · Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Roundseal",
+      "root": "isekaislowlife/pet/pet_33121",
+      "members": [
+        {
+          "id": "isekaislowlife/pet/pet_33121",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/pet/pet_33121a",
+          "label": "Awakened"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_33121",
+          "label": "Chibi"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_33121a",
+          "label": "Awakened · Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Frostmoth",
+      "root": "isekaislowlife/pet/pet_33131",
+      "members": [
+        {
+          "id": "isekaislowlife/pet/pet_33131",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/pet/pet_33131a",
+          "label": "Awakened"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_33131",
+          "label": "Chibi"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_33131a",
+          "label": "Awakened · Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Furcrab",
+      "root": "isekaislowlife/pet/pet_33231",
+      "members": [
+        {
+          "id": "isekaislowlife/pet/pet_33231",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/pet/pet_33231a",
+          "label": "Awakened"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_33231",
+          "label": "Chibi"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_33231a",
+          "label": "Awakened · Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Grandstag",
+      "root": "isekaislowlife/pet/pet_33241",
+      "members": [
+        {
+          "id": "isekaislowlife/pet/pet_33241",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/pet/pet_33241a",
+          "label": "Awakened"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_33241",
+          "label": "Chibi"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_33241a",
+          "label": "Awakened · Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Meerbaws",
+      "root": "isekaislowlife/pet/pet_41121",
+      "members": [
+        {
+          "id": "isekaislowlife/pet/pet_41121",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/pet/pet_41121a",
+          "label": "Awakened"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_41121",
+          "label": "Chibi"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_41121a",
+          "label": "Awakened · Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Porcagave",
+      "root": "isekaislowlife/pet/pet_41131",
+      "members": [
+        {
+          "id": "isekaislowlife/pet/pet_41131",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/pet/pet_41131a",
+          "label": "Awakened"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_41131",
+          "label": "Chibi"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_41131a",
+          "label": "Awakened · Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Meteostrich",
+      "root": "isekaislowlife/pet/pet_41141",
+      "members": [
+        {
+          "id": "isekaislowlife/pet/pet_41141",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/pet/pet_41141a",
+          "label": "Awakened"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_41141",
+          "label": "Chibi"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_41141a",
+          "label": "Awakened · Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Fenrir",
+      "root": "isekaislowlife/pet/pet_4151",
+      "members": [
+        {
+          "id": "isekaislowlife/pet/pet_4151",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/pet/pet_4151a",
+          "label": "Awakened"
+        },
+        {
+          "id": "isekaislowlife/pet/pet_4151aa",
+          "label": "Awakened+"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_4151",
+          "label": "Chibi"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_4151a",
+          "label": "Awakened · Chibi"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_4151aa",
+          "label": "Awakened+ · Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Jumpouse",
+      "root": "isekaislowlife/pet/pet_42121",
+      "members": [
+        {
+          "id": "isekaislowlife/pet/pet_42121",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/pet/pet_42121a",
+          "label": "Awakened"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_42121",
+          "label": "Chibi"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_42121a",
+          "label": "Awakened · Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Tristones",
+      "root": "isekaislowlife/pet/pet_42131",
+      "members": [
+        {
+          "id": "isekaislowlife/pet/pet_42131",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/pet/pet_42131a",
+          "label": "Awakened"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_42131",
+          "label": "Chibi"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_42131a",
+          "label": "Awakened · Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Treeraffe",
+      "root": "isekaislowlife/pet/pet_42141",
+      "members": [
+        {
+          "id": "isekaislowlife/pet/pet_42141",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/pet/pet_42141a",
+          "label": "Awakened"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_42141",
+          "label": "Chibi"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_42141a",
+          "label": "Awakened · Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Cactora",
+      "root": "isekaislowlife/pet/pet_42331",
+      "members": [
+        {
+          "id": "isekaislowlife/pet/pet_42331",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/pet/pet_42331a",
+          "label": "Awakened"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_42331",
+          "label": "Chibi"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_42331a",
+          "label": "Awakened · Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Taniadraco",
+      "root": "isekaislowlife/pet/pet_4251",
+      "members": [
+        {
+          "id": "isekaislowlife/pet/pet_4251",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/pet/pet_4251a",
+          "label": "Awakened"
+        },
+        {
+          "id": "isekaislowlife/pet/pet_4251aa",
+          "label": "Awakened+"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_4251",
+          "label": "Chibi"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_4251a",
+          "label": "Awakened · Chibi"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_4251aa",
+          "label": "Awakened+ · Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Maracanake",
+      "root": "isekaislowlife/pet/pet_43121",
+      "members": [
+        {
+          "id": "isekaislowlife/pet/pet_43121",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/pet/pet_43121a",
+          "label": "Awakened"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_43121",
+          "label": "Chibi"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_43121a",
+          "label": "Awakened · Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Charcozard",
+      "root": "isekaislowlife/pet/pet_43131",
+      "members": [
+        {
+          "id": "isekaislowlife/pet/pet_43131",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/pet/pet_43131a",
+          "label": "Awakened"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_43131",
+          "label": "Chibi"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_43131a",
+          "label": "Awakened · Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Rhinocryst",
+      "root": "isekaislowlife/pet/pet_43141",
+      "members": [
+        {
+          "id": "isekaislowlife/pet/pet_43141",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/pet/pet_43141a",
+          "label": "Awakened"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_43141",
+          "label": "Chibi"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_43141a",
+          "label": "Awakened · Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Rolling Beetle",
+      "root": "isekaislowlife/pet/pet_43231",
+      "members": [
+        {
+          "id": "isekaislowlife/pet/pet_43231",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/pet/pet_43231a",
+          "label": "Awakened"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_43231",
+          "label": "Chibi"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_43231a",
+          "label": "Awakened · Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Ouro",
+      "root": "isekaislowlife/pet/pet_4351",
+      "members": [
+        {
+          "id": "isekaislowlife/pet/pet_4351",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/pet/pet_4351a",
+          "label": "Awakened"
+        },
+        {
+          "id": "isekaislowlife/pet/pet_4351aa",
+          "label": "Awakened+"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_4351",
+          "label": "Chibi"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_4351a",
+          "label": "Awakened · Chibi"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_4351aa",
+          "label": "Awakened+ · Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Bubble Axolotl",
+      "root": "isekaislowlife/pet/pet_8012901",
+      "members": [
+        {
+          "id": "isekaislowlife/pet/pet_8012901",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/pet/pet_8012901a",
+          "label": "Awakened"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_8012901",
+          "label": "Chibi"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_8012901a",
+          "label": "Awakened · Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Brushcat",
+      "root": "isekaislowlife/pet/pet_8021901",
+      "members": [
+        {
+          "id": "isekaislowlife/pet/pet_8021901",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/pet/pet_8021901a",
+          "label": "Awakened"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_8021901",
+          "label": "Chibi"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_8021901a",
+          "label": "Awakened · Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Jewel Serploom",
+      "root": "isekaislowlife/pet/pet_8031901",
+      "members": [
+        {
+          "id": "isekaislowlife/pet/pet_8031901",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/pet/pet_8031901a",
+          "label": "Awakened"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_8031901",
+          "label": "Chibi"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_8031901a",
+          "label": "Awakened · Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Winged Firelion",
+      "root": "isekaislowlife/pet/pet_8041501",
+      "members": [
+        {
+          "id": "isekaislowlife/pet/pet_8041501",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/pet/pet_8041501a",
+          "label": "Awakened"
+        },
+        {
+          "id": "isekaislowlife/pet/pet_8041501aa",
+          "label": "Awakened+"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_8041501",
+          "label": "Chibi"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_8041501a",
+          "label": "Awakened · Chibi"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_8041501aa",
+          "label": "Awakened+ · Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Thunderdrac",
+      "root": "isekaislowlife/pet/pet_8041502",
+      "members": [
+        {
+          "id": "isekaislowlife/pet/pet_8041502",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/pet/pet_8041502a",
+          "label": "Awakened"
+        },
+        {
+          "id": "isekaislowlife/pet/pet_8041502aa",
+          "label": "Awakened+"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_8041502",
+          "label": "Chibi"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_8041502a",
+          "label": "Awakened · Chibi"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_8041502aa",
+          "label": "Awakened+ · Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Lightning Hawk",
+      "root": "isekaislowlife/pet/pet_8041503",
+      "members": [
+        {
+          "id": "isekaislowlife/pet/pet_8041503",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/pet/pet_8041503a",
+          "label": "Awakened"
+        },
+        {
+          "id": "isekaislowlife/pet/pet_8041503aa",
+          "label": "Awakened+"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_8041503",
+          "label": "Chibi"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_8041503a",
+          "label": "Awakened · Chibi"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_8041503aa",
+          "label": "Awakened+ · Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Umbradrake",
+      "root": "isekaislowlife/pet/pet_8041504",
+      "members": [
+        {
+          "id": "isekaislowlife/pet/pet_8041504",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/pet/pet_8041504a",
+          "label": "Awakened"
+        },
+        {
+          "id": "isekaislowlife/pet/pet_8041504aa",
+          "label": "Awakened+"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_8041504",
+          "label": "Chibi"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_8041504a",
+          "label": "Awakened · Chibi"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_8041504aa",
+          "label": "Awakened+ · Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Phoenix",
+      "root": "isekaislowlife/pet/pet_8041505",
+      "members": [
+        {
+          "id": "isekaislowlife/pet/pet_8041505",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/pet/pet_8041505a",
+          "label": "Awakened"
+        },
+        {
+          "id": "isekaislowlife/pet/pet_8041505aa",
+          "label": "Awakened+"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_8041505",
+          "label": "Chibi"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_8041505a",
+          "label": "Awakened · Chibi"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_8041505aa",
+          "label": "Awakened+ · Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Seasonfox",
+      "root": "isekaislowlife/pet/pet_8042501",
+      "members": [
+        {
+          "id": "isekaislowlife/pet/pet_8042501",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/pet/pet_8042501a",
+          "label": "Awakened"
+        },
+        {
+          "id": "isekaislowlife/pet/pet_8042501aa",
+          "label": "Awakened+"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_8042501",
+          "label": "Chibi"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_8042501a",
+          "label": "Awakened · Chibi"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_8042501aa",
+          "label": "Awakened+ · Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Hellhound",
+      "root": "isekaislowlife/pet/pet_8042502",
+      "members": [
+        {
+          "id": "isekaislowlife/pet/pet_8042502",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/pet/pet_8042502a",
+          "label": "Awakened"
+        },
+        {
+          "id": "isekaislowlife/pet/pet_8042502aa",
+          "label": "Awakened+"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_8042502",
+          "label": "Chibi"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_8042502a",
+          "label": "Awakened · Chibi"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_8042502aa",
+          "label": "Awakened+ · Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Ness",
+      "root": "isekaislowlife/pet/pet_8043501",
+      "members": [
+        {
+          "id": "isekaislowlife/pet/pet_8043501",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/pet/pet_8043501a",
+          "label": "Awakened"
+        },
+        {
+          "id": "isekaislowlife/pet/pet_8043501aa",
+          "label": "Awakened+"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_8043501",
+          "label": "Chibi"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_8043501a",
+          "label": "Awakened · Chibi"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_8043501aa",
+          "label": "Awakened+ · Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Dream Eater",
+      "root": "isekaislowlife/pet/pet_8043502",
+      "members": [
+        {
+          "id": "isekaislowlife/pet/pet_8043502",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/pet/pet_8043502a",
+          "label": "Awakened"
+        },
+        {
+          "id": "isekaislowlife/pet/pet_8043502aa",
+          "label": "Awakened+"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_8043502",
+          "label": "Chibi"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_8043502a",
+          "label": "Awakened · Chibi"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_8043502aa",
+          "label": "Awakened+ · Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Pegasus",
+      "root": "isekaislowlife/pet/pet_8043503",
+      "members": [
+        {
+          "id": "isekaislowlife/pet/pet_8043503",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/pet/pet_8043503a",
+          "label": "Awakened"
+        },
+        {
+          "id": "isekaislowlife/pet/pet_8043503aa",
+          "label": "Awakened+"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_8043503",
+          "label": "Chibi"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_8043503a",
+          "label": "Awakened · Chibi"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_8043503aa",
+          "label": "Awakened+ · Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Carla",
+      "root": "isekaislowlife/pet/pet_9011901",
+      "members": [
+        {
+          "id": "isekaislowlife/pet/pet_9011901",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/pet/pet_9011901a",
+          "label": "Awakened"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_9011901",
+          "label": "Chibi"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_9011901a",
+          "label": "Awakened · Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Slumberbear",
+      "root": "isekaislowlife/pet/pet_9013901",
+      "members": [
+        {
+          "id": "isekaislowlife/pet/pet_9013901",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/pet/pet_9013901a",
+          "label": "Awakened"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_9013901",
+          "label": "Chibi"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_9013901a",
+          "label": "Awakened · Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Happy",
+      "root": "isekaislowlife/pet/pet_9023401",
+      "members": [
+        {
+          "id": "isekaislowlife/pet/pet_9023401",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/pet/pet_9023401a",
+          "label": "Awakened"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_9023401",
+          "label": "Chibi"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_9023401a",
+          "label": "Awakened · Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Bread Dog",
+      "root": "isekaislowlife/pet/pet_9032901",
+      "members": [
+        {
+          "id": "isekaislowlife/pet/pet_9032901",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/pet/pet_9032901a",
+          "label": "Awakened"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_9032901",
+          "label": "Chibi"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_9032901a",
+          "label": "Awakened · Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Igneel",
+      "root": "isekaislowlife/pet/pet_9041501",
+      "members": [
+        {
+          "id": "isekaislowlife/pet/pet_9041501",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/pet/pet_9041501a",
+          "label": "Awakened"
+        },
+        {
+          "id": "isekaislowlife/pet/pet_9041501aa",
+          "label": "Awakened+"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_9041501",
+          "label": "Chibi"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_9041501a",
+          "label": "Awakened · Chibi"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_9041501aa",
+          "label": "Awakened+ · Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Ranga",
+      "root": "isekaislowlife/pet/pet_9041502",
+      "members": [
+        {
+          "id": "isekaislowlife/pet/pet_9041502",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/pet/pet_9041502a",
+          "label": "Awakened"
+        },
+        {
+          "id": "isekaislowlife/pet/pet_9041502aa",
+          "label": "Awakened+"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_9041502",
+          "label": "Chibi"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_9041502a",
+          "label": "Awakened · Chibi"
+        },
+        {
+          "id": "isekaislowlife/pet/small_pet_9041502aa",
+          "label": "Awakened+ · Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Gina",
+      "root": "isekaislowlife/wife/wife_01",
+      "members": [
+        {
+          "id": "isekaislowlife/wife/wife_01",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_01c1",
+          "label": "Talented Gardener"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_01c2",
+          "label": "Highly Praised Business!"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_01c3",
+          "label": "First Day of School"
+        },
+        {
+          "id": "isekaislowlife/wife/small_wife_01",
+          "label": "Chibi"
+        },
+        {
+          "id": "isekaislowlife/wife/small_wife_01c1",
+          "label": "Talented Gardener (Chibi)"
+        }
+      ]
+    },
+    {
+      "name": "Kosuzu",
+      "root": "isekaislowlife/wife/wife_101",
+      "members": [
+        {
+          "id": "isekaislowlife/wife/wife_101",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_101c1",
+          "label": "Catnap by the Sea"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_101c2",
+          "label": "Another Round!"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_101c3",
+          "label": "Swaying Wind Chimes"
+        },
+        {
+          "id": "isekaislowlife/wife/cutin_wife_101c2",
+          "label": "Another Round! (Cut-In)"
+        },
+        {
+          "id": "isekaislowlife/wife/small_wife_101",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Sera",
+      "root": "isekaislowlife/wife/wife_102",
+      "members": [
+        {
+          "id": "isekaislowlife/wife/wife_102",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_102c1",
+          "label": "A Gift Just for You"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_102c2",
+          "label": "Coco Bowl and Service"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_102c3",
+          "label": "End of the Festival"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_102c4",
+          "label": "Full of Heart"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_102c5",
+          "label": "Full-Power Swing"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_102c6",
+          "label": "Leisure Time"
+        },
+        {
+          "id": "isekaislowlife/wife/cutin_wife_102c3",
+          "label": "End of the Festival (Cut-In)"
+        },
+        {
+          "id": "isekaislowlife/wife/cutin_wife_102c4",
+          "label": "Full of Heart (Cut-In)"
+        },
+        {
+          "id": "isekaislowlife/wife/cutin_wife_102c5",
+          "label": "Full-Power Swing (Cut-In)"
+        },
+        {
+          "id": "isekaislowlife/wife/small_wife_102",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Lina",
+      "root": "isekaislowlife/wife/wife_103",
+      "members": [
+        {
+          "id": "isekaislowlife/wife/wife_103",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_103c1",
+          "label": "Perfect Trainee Maid"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_103c2",
+          "label": "Run Toward Happiness"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_103c3",
+          "label": "Your Exclusive Idol"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_103c4",
+          "label": "A Break on Practice Day"
+        },
+        {
+          "id": "isekaislowlife/wife/cutin_wife_103c3",
+          "label": "Your Exclusive Idol (Cut-In)"
+        },
+        {
+          "id": "isekaislowlife/wife/small_wife_103",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Denier",
+      "root": "isekaislowlife/wife/wife_104",
+      "members": [
+        {
+          "id": "isekaislowlife/wife/wife_104",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_104c1",
+          "label": "Queen of the Night"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_104c2",
+          "label": "Night Journey"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_104c3",
+          "label": "Sensory Training"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_104c4",
+          "label": "Room Service Hours"
+        },
+        {
+          "id": "isekaislowlife/wife/cutin_wife_104c2",
+          "label": "Night Journey (Cut-In)"
+        },
+        {
+          "id": "isekaislowlife/wife/cutin_wife_104c4",
+          "label": "Room Service Hours (Cut-In)"
+        },
+        {
+          "id": "isekaislowlife/wife/small_wife_104",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Baity",
+      "root": "isekaislowlife/wife/wife_105",
+      "members": [
+        {
+          "id": "isekaislowlife/wife/wife_105",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_105c1",
+          "label": "Unexpected Doctor"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_105c2",
+          "label": "Afternoon Tea by the Pool"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_105c3",
+          "label": "Fortune Arrives"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_105c4",
+          "label": "Crimson Honey"
+        },
+        {
+          "id": "isekaislowlife/wife/cutin_wife_105c3",
+          "label": "Fortune Arrives (Cut-In)"
+        },
+        {
+          "id": "isekaislowlife/wife/cutin_wife_105c4",
+          "label": "Crimson Honey (Cut-In)"
+        },
+        {
+          "id": "isekaislowlife/wife/small_wife_105",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Lilith",
+      "root": "isekaislowlife/wife/wife_106",
+      "members": [
+        {
+          "id": "isekaislowlife/wife/wife_106",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_106c1",
+          "label": "Dream of a Giant"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_106c2",
+          "label": "Caged Bird"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_106c3",
+          "label": "Evinced by Fireflies"
+        },
+        {
+          "id": "isekaislowlife/wife/cutin_wife_106c2",
+          "label": "Caged Bird (Cut-In)"
+        },
+        {
+          "id": "isekaislowlife/wife/cutin_wife_106c3",
+          "label": "Evinced by Fireflies (Cut-In)"
+        },
+        {
+          "id": "isekaislowlife/wife/small_wife_106",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Ookami",
+      "root": "isekaislowlife/wife/wife_11",
+      "members": [
+        {
+          "id": "isekaislowlife/wife/wife_11",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_11c1",
+          "label": "A Nap on Calming Waves"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_11c2",
+          "label": "A Good Wife's Fruit List"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_11c3",
+          "label": "A Candlelight Dinner"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_11c4",
+          "label": "Cleaning Day"
+        },
+        {
+          "id": "isekaislowlife/wife/small_wife_11",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Bren",
+      "root": "isekaislowlife/wife/wife_111",
+      "members": [
+        {
+          "id": "isekaislowlife/wife/wife_111",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_111c1",
+          "label": "Speech of Royal Heir"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_111c2",
+          "label": "Princess's Harvest"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_111c3",
+          "label": "Fluffy Chirp Park"
+        },
+        {
+          "id": "isekaislowlife/wife/cutin_wife_111c2",
+          "label": "Princess's Harvest (Cut-In)"
+        },
+        {
+          "id": "isekaislowlife/wife/cutin_wife_111c3",
+          "label": "Fluffy Chirp Park (Cut-In)"
+        },
+        {
+          "id": "isekaislowlife/wife/small_wife_111",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Kagura",
+      "root": "isekaislowlife/wife/wife_112",
+      "members": [
+        {
+          "id": "isekaislowlife/wife/wife_112",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_112c1",
+          "label": "Fleeting Glimpse"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_112c2",
+          "label": "Nighttime Elegance"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_112c3",
+          "label": "Fox-Favored Fortune"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_112c4",
+          "label": "Nap Under the Shade"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_112c5",
+          "label": "A Summer Treat"
+        },
+        {
+          "id": "isekaislowlife/wife/cutin_wife_112c1",
+          "label": "Fleeting Glimpse (Cut-In)"
+        },
+        {
+          "id": "isekaislowlife/wife/cutin_wife_112c2",
+          "label": "Nighttime Elegance (Cut-In)"
+        },
+        {
+          "id": "isekaislowlife/wife/cutin_wife_112c4",
+          "label": "Nap Under the Shade (Cut-In)"
+        },
+        {
+          "id": "isekaislowlife/wife/small_wife_112",
+          "label": "Chibi"
+        },
+        {
+          "id": "isekaislowlife/wife/small_wife_112c1",
+          "label": "Fleeting Glimpse (Chibi)"
+        }
+      ]
+    },
+    {
+      "name": "Willo",
+      "root": "isekaislowlife/wife/wife_113",
+      "members": [
+        {
+          "id": "isekaislowlife/wife/wife_113",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_113c1",
+          "label": "Chilled Ghost Special"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_113c2",
+          "label": "Glow under the Sea"
+        },
+        {
+          "id": "isekaislowlife/wife/cutin_wife_113c2",
+          "label": "Glow under the Sea (Cut-In)"
+        },
+        {
+          "id": "isekaislowlife/wife/small_wife_113",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Phetia",
+      "root": "isekaislowlife/wife/wife_114",
+      "members": [
+        {
+          "id": "isekaislowlife/wife/wife_114",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_114c1",
+          "label": "Night as a Gown"
+        },
+        {
+          "id": "isekaislowlife/wife/cutin_wife_114c1",
+          "label": "Night as a Gown (Cut-In)"
+        },
+        {
+          "id": "isekaislowlife/wife/small_wife_114",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Holly",
+      "root": "isekaislowlife/wife/wife_115",
+      "members": [
+        {
+          "id": "isekaislowlife/wife/wife_115",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_115c1",
+          "label": "Playing with Water"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_115c2",
+          "label": "Swirling Skirt"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_115c3",
+          "label": "Soaring High"
+        },
+        {
+          "id": "isekaislowlife/wife/cutin_wife_115c1",
+          "label": "Playing with Water (Cut-In)"
+        },
+        {
+          "id": "isekaislowlife/wife/cutin_wife_115c2",
+          "label": "Swirling Skirt (Cut-In)"
+        },
+        {
+          "id": "isekaislowlife/wife/cutin_wife_115c3",
+          "label": "Soaring High (Cut-In)"
+        },
+        {
+          "id": "isekaislowlife/wife/small_wife_115",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Mia",
+      "root": "isekaislowlife/wife/wife_116",
+      "members": [
+        {
+          "id": "isekaislowlife/wife/wife_116",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/wife/small_wife_116",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Vlad XIII",
+      "root": "isekaislowlife/wife/wife_117",
+      "members": [
+        {
+          "id": "isekaislowlife/wife/wife_117",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_117c1",
+          "label": "The Noble Escort"
+        },
+        {
+          "id": "isekaislowlife/wife/small_wife_117",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Pthahnil",
+      "root": "isekaislowlife/wife/wife_118",
+      "members": [
+        {
+          "id": "isekaislowlife/wife/wife_118",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/wife/small_wife_118",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Alanna",
+      "root": "isekaislowlife/wife/wife_119",
+      "members": [
+        {
+          "id": "isekaislowlife/wife/wife_119",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/wife/small_wife_119",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Rachel",
+      "root": "isekaislowlife/wife/wife_12",
+      "members": [
+        {
+          "id": "isekaislowlife/wife/wife_12",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_12c1",
+          "label": "The Ocean, How Scary!"
+        },
+        {
+          "id": "isekaislowlife/wife/small_wife_12",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Connie",
+      "root": "isekaislowlife/wife/wife_120",
+      "members": [
+        {
+          "id": "isekaislowlife/wife/wife_120",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/wife/small_wife_120",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Usuri",
+      "root": "isekaislowlife/wife/wife_121",
+      "members": [
+        {
+          "id": "isekaislowlife/wife/wife_121",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/wife/small_wife_121",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Tsukuyomi",
+      "root": "isekaislowlife/wife/wife_122",
+      "members": [
+        {
+          "id": "isekaislowlife/wife/wife_122",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_122c1",
+          "label": "Moon Rabbit Mochi Fest"
+        },
+        {
+          "id": "isekaislowlife/wife/cutin_wife_122c1",
+          "label": "Moon Rabbit Mochi Fest (Cut-In)"
+        },
+        {
+          "id": "isekaislowlife/wife/small_wife_122",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Puffair",
+      "root": "isekaislowlife/wife/wife_123",
+      "members": [
+        {
+          "id": "isekaislowlife/wife/wife_123",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_123c1",
+          "label": "Alabaster Girl's Heart"
+        },
+        {
+          "id": "isekaislowlife/wife/cutin_wife_123c1",
+          "label": "Alabaster Girl's Heart (Cut-In)"
+        },
+        {
+          "id": "isekaislowlife/wife/small_wife_123",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Namiko",
+      "root": "isekaislowlife/wife/wife_124",
+      "members": [
+        {
+          "id": "isekaislowlife/wife/wife_124",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/wife/small_wife_124",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Devileer",
+      "root": "isekaislowlife/wife/wife_125",
+      "members": [
+        {
+          "id": "isekaislowlife/wife/wife_125",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/wife/small_wife_125",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Skogul",
+      "root": "isekaislowlife/wife/wife_126",
+      "members": [
+        {
+          "id": "isekaislowlife/wife/wife_126",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/wife/small_wife_126",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Mors",
+      "root": "isekaislowlife/wife/wife_127",
+      "members": [
+        {
+          "id": "isekaislowlife/wife/wife_127",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/wife/small_wife_127",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Loo",
+      "root": "isekaislowlife/wife/wife_128",
+      "members": [
+        {
+          "id": "isekaislowlife/wife/wife_128",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/wife/small_wife_128",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Tier",
+      "root": "isekaislowlife/wife/wife_129",
+      "members": [
+        {
+          "id": "isekaislowlife/wife/wife_129",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/wife/small_wife_129",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Joyce",
+      "root": "isekaislowlife/wife/wife_13",
+      "members": [
+        {
+          "id": "isekaislowlife/wife/wife_13",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_13c1",
+          "label": "Surprise!"
+        },
+        {
+          "id": "isekaislowlife/wife/small_wife_13",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Flora",
+      "root": "isekaislowlife/wife/wife_130",
+      "members": [
+        {
+          "id": "isekaislowlife/wife/wife_130",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/wife/small_wife_130",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Raphael",
+      "root": "isekaislowlife/wife/wife_131",
+      "members": [
+        {
+          "id": "isekaislowlife/wife/wife_131",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/wife/small_wife_131",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Curren",
+      "root": "isekaislowlife/wife/wife_132",
+      "members": [
+        {
+          "id": "isekaislowlife/wife/wife_132",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/wife/small_wife_132",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Bathery",
+      "root": "isekaislowlife/wife/wife_133",
+      "members": [
+        {
+          "id": "isekaislowlife/wife/wife_133",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/wife/small_wife_133",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Jin Yu",
+      "root": "isekaislowlife/wife/wife_134",
+      "members": [
+        {
+          "id": "isekaislowlife/wife/wife_134",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_134c1",
+          "label": "Above the Lanterns"
+        },
+        {
+          "id": "isekaislowlife/wife/cutin_wife_134c1",
+          "label": "Above the Lanterns (Cut-In)"
+        },
+        {
+          "id": "isekaislowlife/wife/card_wife_134",
+          "label": "Card"
+        },
+        {
+          "id": "isekaislowlife/wife/small_wife_134",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Lud",
+      "root": "isekaislowlife/wife/wife_135",
+      "members": [
+        {
+          "id": "isekaislowlife/wife/wife_135",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/wife/small_wife_135",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Squeaky",
+      "root": "isekaislowlife/wife/wife_136",
+      "members": [
+        {
+          "id": "isekaislowlife/wife/wife_136",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_136c1",
+          "label": "Festival Explorer"
+        },
+        {
+          "id": "isekaislowlife/wife/small_wife_136",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Lunaria",
+      "root": "isekaislowlife/wife/wife_137",
+      "members": [
+        {
+          "id": "isekaislowlife/wife/wife_137",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/wife/small_wife_137",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Wadjetta",
+      "root": "isekaislowlife/wife/wife_138",
+      "members": [
+        {
+          "id": "isekaislowlife/wife/wife_138",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/wife/small_wife_138",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Sofia",
+      "root": "isekaislowlife/wife/wife_14",
+      "members": [
+        {
+          "id": "isekaislowlife/wife/wife_14",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_14c1",
+          "label": "Cool Feast"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_14c2",
+          "label": "The Lost Hiking Bento"
+        },
+        {
+          "id": "isekaislowlife/wife/small_wife_14",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Leopolda",
+      "root": "isekaislowlife/wife/wife_143",
+      "members": [
+        {
+          "id": "isekaislowlife/wife/wife_143",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_143c1",
+          "label": "White Leopard Princess"
+        },
+        {
+          "id": "isekaislowlife/wife/cutin_wife_143c1",
+          "label": "White Leopard Princess (Cut-In)"
+        },
+        {
+          "id": "isekaislowlife/wife/small_wife_143",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Shuna",
+      "root": "isekaislowlife/wife/wife_144",
+      "members": [
+        {
+          "id": "isekaislowlife/wife/wife_144",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/wife/small_wife_144",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Diablo",
+      "root": "isekaislowlife/wife/wife_145",
+      "members": [
+        {
+          "id": "isekaislowlife/wife/wife_145",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/wife/small_wife_145",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Athena",
+      "root": "isekaislowlife/wife/wife_146",
+      "members": [
+        {
+          "id": "isekaislowlife/wife/wife_146",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/wife/small_wife_146",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Lucy",
+      "root": "isekaislowlife/wife/wife_148",
+      "members": [
+        {
+          "id": "isekaislowlife/wife/wife_148",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/wife/small_wife_148",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Mewi",
+      "root": "isekaislowlife/wife/wife_149",
+      "members": [
+        {
+          "id": "isekaislowlife/wife/wife_149",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/wife/small_wife_149",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Chihaya",
+      "root": "isekaislowlife/wife/wife_15",
+      "members": [
+        {
+          "id": "isekaislowlife/wife/wife_15",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_15c1",
+          "label": "Seaside Scholar"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_15c2",
+          "label": "Vibrant"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_15c3",
+          "label": "Poetry of Spring"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_15c4",
+          "label": "First Sunrise With You"
+        },
+        {
+          "id": "isekaislowlife/wife/card_wife_15",
+          "label": "Card"
+        },
+        {
+          "id": "isekaislowlife/wife/small_wife_15",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Mercuria",
+      "root": "isekaislowlife/wife/wife_150",
+      "members": [
+        {
+          "id": "isekaislowlife/wife/wife_150",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/wife/small_wife_150",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Pengia",
+      "root": "isekaislowlife/wife/wife_151",
+      "members": [
+        {
+          "id": "isekaislowlife/wife/wife_151",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/wife/small_wife_151",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Pan Pan",
+      "root": "isekaislowlife/wife/wife_152",
+      "members": [
+        {
+          "id": "isekaislowlife/wife/wife_152",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/wife/small_wife_152",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Cranelia",
+      "root": "isekaislowlife/wife/wife_153",
+      "members": [
+        {
+          "id": "isekaislowlife/wife/wife_153",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/wife/small_wife_153",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Chitana",
+      "root": "isekaislowlife/wife/wife_154",
+      "members": [
+        {
+          "id": "isekaislowlife/wife/wife_154",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/wife/small_wife_154",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Futaba",
+      "root": "isekaislowlife/wife/wife_155",
+      "members": [
+        {
+          "id": "isekaislowlife/wife/wife_155",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_155c1",
+          "label": "\"Surprise\" Service"
+        },
+        {
+          "id": "isekaislowlife/wife/small_wife_155",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Liliruca Arde",
+      "root": "isekaislowlife/wife/wife_156",
+      "members": [
+        {
+          "id": "isekaislowlife/wife/wife_156",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/wife/small_wife_156",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Sylthiel",
+      "root": "isekaislowlife/wife/wife_157",
+      "members": [
+        {
+          "id": "isekaislowlife/wife/wife_157",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/wife/small_wife_157",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Nyar",
+      "root": "isekaislowlife/wife/wife_158",
+      "members": [
+        {
+          "id": "isekaislowlife/wife/wife_158",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/wife/small_wife_158",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Roxy Migurdia",
+      "root": "isekaislowlife/wife/wife_159",
+      "members": [
+        {
+          "id": "isekaislowlife/wife/wife_159",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/wife/small_wife_159",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Kaka",
+      "root": "isekaislowlife/wife/wife_16",
+      "members": [
+        {
+          "id": "isekaislowlife/wife/wife_16",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_16c1",
+          "label": "Not So Relaxing Holiday"
+        },
+        {
+          "id": "isekaislowlife/wife/small_wife_16",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Sylphiette Greyrat",
+      "root": "isekaislowlife/wife/wife_160",
+      "members": [
+        {
+          "id": "isekaislowlife/wife/wife_160",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/wife/small_wife_160",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Lucy",
+      "root": "isekaislowlife/wife/wife_161",
+      "members": [
+        {
+          "id": "isekaislowlife/wife/wife_161",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/wife/small_wife_161",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Wendy",
+      "root": "isekaislowlife/wife/wife_162",
+      "members": [
+        {
+          "id": "isekaislowlife/wife/wife_162",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/wife/small_wife_162",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Thubran",
+      "root": "isekaislowlife/wife/wife_163",
+      "members": [
+        {
+          "id": "isekaislowlife/wife/wife_163",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_163c1",
+          "label": "Gilded Sweet Affection"
+        },
+        {
+          "id": "isekaislowlife/wife/small_wife_163",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Yunseul",
+      "root": "isekaislowlife/wife/wife_164",
+      "members": [
+        {
+          "id": "isekaislowlife/wife/wife_164",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/wife/small_wife_164",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Lancelot",
+      "root": "isekaislowlife/wife/wife_165",
+      "members": [
+        {
+          "id": "isekaislowlife/wife/wife_165",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_165m1",
+          "label": "Form M1"
+        },
+        {
+          "id": "isekaislowlife/wife/small_wife_165",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Zenow",
+      "root": "isekaislowlife/wife/wife_166",
+      "members": [
+        {
+          "id": "isekaislowlife/wife/wife_166",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_166m1",
+          "label": "Form M1"
+        },
+        {
+          "id": "isekaislowlife/wife/small_wife_166",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Mushimi",
+      "root": "isekaislowlife/wife/wife_167",
+      "members": [
+        {
+          "id": "isekaislowlife/wife/wife_167",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_167s1",
+          "label": "Form S1"
+        },
+        {
+          "id": "isekaislowlife/wife/small_wife_167",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Shion",
+      "root": "isekaislowlife/wife/wife_168",
+      "members": [
+        {
+          "id": "isekaislowlife/wife/wife_168",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/wife/small_wife_168",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Ixchel",
+      "root": "isekaislowlife/wife/wife_169",
+      "members": [
+        {
+          "id": "isekaislowlife/wife/wife_169",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_169m1",
+          "label": "Form M1"
+        },
+        {
+          "id": "isekaislowlife/wife/small_wife_169",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Freyja",
+      "root": "isekaislowlife/wife/wife_17",
+      "members": [
+        {
+          "id": "isekaislowlife/wife/wife_17",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_17c1",
+          "label": "Secrets after Work"
+        },
+        {
+          "id": "isekaislowlife/wife/small_wife_17",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Dionysia",
+      "root": "isekaislowlife/wife/wife_170",
+      "members": [
+        {
+          "id": "isekaislowlife/wife/wife_170",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/wife/small_wife_170",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Fafnyria",
+      "root": "isekaislowlife/wife/wife_171",
+      "members": [
+        {
+          "id": "isekaislowlife/wife/wife_171",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/wife/small_wife_171",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Aqua",
+      "root": "isekaislowlife/wife/wife_173",
+      "members": [
+        {
+          "id": "isekaislowlife/wife/wife_173",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/wife/small_wife_173",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Megumin",
+      "root": "isekaislowlife/wife/wife_174",
+      "members": [
+        {
+          "id": "isekaislowlife/wife/wife_174",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/wife/small_wife_174",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Philo",
+      "root": "isekaislowlife/wife/wife_175",
+      "members": [
+        {
+          "id": "isekaislowlife/wife/wife_175",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_175m1",
+          "label": "Form M1"
+        },
+        {
+          "id": "isekaislowlife/wife/small_wife_175",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Albedo",
+      "root": "isekaislowlife/wife/wife_176",
+      "members": [
+        {
+          "id": "isekaislowlife/wife/wife_176",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/wife/small_wife_176",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Shalltear Bloodfallen",
+      "root": "isekaislowlife/wife/wife_177",
+      "members": [
+        {
+          "id": "isekaislowlife/wife/wife_177",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/wife/small_wife_177",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Genessa",
+      "root": "isekaislowlife/wife/wife_178",
+      "members": [
+        {
+          "id": "isekaislowlife/wife/wife_178",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_178m1",
+          "label": "Form M1"
+        },
+        {
+          "id": "isekaislowlife/wife/small_wife_178",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Catherine",
+      "root": "isekaislowlife/wife/wife_18",
+      "members": [
+        {
+          "id": "isekaislowlife/wife/wife_18",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_18c1",
+          "label": "Witch in the Wind"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_18c2",
+          "label": "Leisurely Shopping Spree"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_18c3",
+          "label": "Moonlight Tea Party"
+        },
+        {
+          "id": "isekaislowlife/wife/small_wife_18",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Dante",
+      "root": "isekaislowlife/wife/wife_181",
+      "members": [
+        {
+          "id": "isekaislowlife/wife/wife_181",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_181m1",
+          "label": "Form M1"
+        },
+        {
+          "id": "isekaislowlife/wife/small_wife_181",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Nonnette",
+      "root": "isekaislowlife/wife/wife_182",
+      "members": [
+        {
+          "id": "isekaislowlife/wife/wife_182",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_182m1",
+          "label": "Form M1"
+        },
+        {
+          "id": "isekaislowlife/wife/small_wife_182",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Takina Inoue",
+      "root": "isekaislowlife/wife/wife_184",
+      "members": [
+        {
+          "id": "isekaislowlife/wife/wife_184",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/wife/small_wife_184",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Nezuko Kamado",
+      "root": "isekaislowlife/wife/wife_186",
+      "members": [
+        {
+          "id": "isekaislowlife/wife/wife_186",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/wife/small_wife_186",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Otherin",
+      "root": "isekaislowlife/wife/wife_19",
+      "members": [
+        {
+          "id": "isekaislowlife/wife/wife_19",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_19c1",
+          "label": "Woodland Red Hood"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_19c2",
+          "label": "Exclusive Performance"
+        },
+        {
+          "id": "isekaislowlife/wife/small_wife_19",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Bridget",
+      "root": "isekaislowlife/wife/wife_191",
+      "members": [
+        {
+          "id": "isekaislowlife/wife/wife_191",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_191c1",
+          "label": "Mazarine Waltz"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_191c2",
+          "label": "Fallen! Shining Heart!"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_191c3",
+          "label": "Decorating for New Year"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_191c4",
+          "label": "\"Perfect\" Disguise"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_191c5",
+          "label": "Delusion, Set Sail!"
+        },
+        {
+          "id": "isekaislowlife/wife/cutin_wife_191c5",
+          "label": "Delusion, Set Sail! (Cut-In)"
+        },
+        {
+          "id": "isekaislowlife/wife/small_wife_191",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Nibel",
+      "root": "isekaislowlife/wife/wife_192",
+      "members": [
+        {
+          "id": "isekaislowlife/wife/wife_192",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/wife/small_wife_192",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Hellish Blizzard",
+      "root": "isekaislowlife/wife/wife_194",
+      "members": [
+        {
+          "id": "isekaislowlife/wife/wife_194",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/wife/small_wife_194",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Charlotte",
+      "root": "isekaislowlife/wife/wife_02",
+      "members": [
+        {
+          "id": "isekaislowlife/wife/wife_02",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_02c1",
+          "label": "Fresh Experience"
+        },
+        {
+          "id": "isekaislowlife/wife/small_wife_02",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Mater",
+      "root": "isekaislowlife/wife/wife_20",
+      "members": [
+        {
+          "id": "isekaislowlife/wife/wife_20",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_20c1",
+          "label": "Sculpt Perfect Curves"
+        },
+        {
+          "id": "isekaislowlife/wife/small_wife_20",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Nirvana",
+      "root": "isekaislowlife/wife/wife_201",
+      "members": [
+        {
+          "id": "isekaislowlife/wife/wife_201",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_201m1",
+          "label": "Form M1"
+        },
+        {
+          "id": "isekaislowlife/wife/small_wife_201",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Dia",
+      "root": "isekaislowlife/wife/wife_21",
+      "members": [
+        {
+          "id": "isekaislowlife/wife/wife_21",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_21c1",
+          "label": "Spring Sunshine"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_21c2",
+          "label": "Late Night Story Session"
+        },
+        {
+          "id": "isekaislowlife/wife/small_wife_21",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Herna",
+      "root": "isekaislowlife/wife/wife_22",
+      "members": [
+        {
+          "id": "isekaislowlife/wife/wife_22",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_22c1",
+          "label": "Afternoon Downtime"
+        },
+        {
+          "id": "isekaislowlife/wife/small_wife_22",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Hina",
+      "root": "isekaislowlife/wife/wife_251",
+      "members": [
+        {
+          "id": "isekaislowlife/wife/wife_251",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_251m1",
+          "label": "Form M1"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_251m2",
+          "label": "Form M2"
+        },
+        {
+          "id": "isekaislowlife/wife/small_wife_251",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Hanamiya Rica",
+      "root": "isekaislowlife/wife/wife_252",
+      "members": [
+        {
+          "id": "isekaislowlife/wife/wife_252",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_252m1",
+          "label": "Form M1"
+        },
+        {
+          "id": "isekaislowlife/wife/small_wife_252",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Hestia",
+      "root": "isekaislowlife/wife/wife_253",
+      "members": [
+        {
+          "id": "isekaislowlife/wife/wife_253",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_253m1",
+          "label": "Form M1"
+        },
+        {
+          "id": "isekaislowlife/wife/small_wife_253",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Emiru",
+      "root": "isekaislowlife/wife/wife_254",
+      "members": [
+        {
+          "id": "isekaislowlife/wife/wife_254",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_254m1",
+          "label": "Form M1"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_254m2",
+          "label": "Form M2"
+        },
+        {
+          "id": "isekaislowlife/wife/small_wife_254",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Epona",
+      "root": "isekaislowlife/wife/wife_03",
+      "members": [
+        {
+          "id": "isekaislowlife/wife/wife_03",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_03c1",
+          "label": "A Special Delivery"
+        },
+        {
+          "id": "isekaislowlife/wife/small_wife_03",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Nene",
+      "root": "isekaislowlife/wife/wife_04",
+      "members": [
+        {
+          "id": "isekaislowlife/wife/wife_04",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_04c1",
+          "label": "Morning after Overtime"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_04c2",
+          "label": "Skeleton Ninja"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_04c3",
+          "label": "In the Spring Basin"
+        },
+        {
+          "id": "isekaislowlife/wife/small_wife_04",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Susie",
+      "root": "isekaislowlife/wife/wife_05",
+      "members": [
+        {
+          "id": "isekaislowlife/wife/wife_05",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_05c1",
+          "label": "Gift of Harvest"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_05c2",
+          "label": "Step Right In, Guests!"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_05c3",
+          "label": "The Perfect \"Flower\""
+        },
+        {
+          "id": "isekaislowlife/wife/small_wife_05",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Selena",
+      "root": "isekaislowlife/wife/wife_51",
+      "members": [
+        {
+          "id": "isekaislowlife/wife/wife_51",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_51c1",
+          "label": "Blissful Bride"
+        },
+        {
+          "id": "isekaislowlife/wife/small_wife_51",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Melody",
+      "root": "isekaislowlife/wife/wife_52",
+      "members": [
+        {
+          "id": "isekaislowlife/wife/wife_52",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_52c1",
+          "label": "Wisteria Beauty"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_52c2",
+          "label": "Luscious Champagne"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_52c3",
+          "label": "A Nap While It Rains"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_52c4",
+          "label": "Swing and Fragrant Breeze"
+        },
+        {
+          "id": "isekaislowlife/wife/small_wife_52",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Merry",
+      "root": "isekaislowlife/wife/wife_53",
+      "members": [
+        {
+          "id": "isekaislowlife/wife/wife_53",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_53c1",
+          "label": "Shy Cheerleader"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_53c2",
+          "label": "The Best Public Place"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_53c3",
+          "label": "A Riot of Color"
+        },
+        {
+          "id": "isekaislowlife/wife/small_wife_53",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Ena",
+      "root": "isekaislowlife/wife/wife_54",
+      "members": [
+        {
+          "id": "isekaislowlife/wife/wife_54",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_54c1",
+          "label": "Archmage of Light"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_54c2",
+          "label": "Diligent Genius"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_54c3",
+          "label": "Magic Circle and Omelet Rice"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_54c4",
+          "label": "Junior Penglai Taoist"
+        },
+        {
+          "id": "isekaislowlife/wife/small_wife_54",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Lulu",
+      "root": "isekaislowlife/wife/wife_55",
+      "members": [
+        {
+          "id": "isekaislowlife/wife/wife_55",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_55c1",
+          "label": "Royal Cheerleader"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_55c2",
+          "label": "Flavor or Blossom: A Tough Call"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_55c3",
+          "label": "Secrets Beneath the Curtains"
+        },
+        {
+          "id": "isekaislowlife/wife/small_wife_55",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Maynard",
+      "root": "isekaislowlife/wife/wife_56",
+      "members": [
+        {
+          "id": "isekaislowlife/wife/wife_56",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_56c1",
+          "label": "Dreamy Bubbles"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_56c2",
+          "label": "Sweet Incubus"
+        },
+        {
+          "id": "isekaislowlife/wife/small_wife_56",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Sadako",
+      "root": "isekaislowlife/wife/wife_57",
+      "members": [
+        {
+          "id": "isekaislowlife/wife/wife_57",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_57c1",
+          "label": "A Loving Painting"
+        },
+        {
+          "id": "isekaislowlife/wife/small_wife_57",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Clarice",
+      "root": "isekaislowlife/wife/wife_58",
+      "members": [
+        {
+          "id": "isekaislowlife/wife/wife_58",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_58c1",
+          "label": "Under the Spotlight"
+        },
+        {
+          "id": "isekaislowlife/wife/small_wife_58",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Bullety",
+      "root": "isekaislowlife/wife/wife_59",
+      "members": [
+        {
+          "id": "isekaislowlife/wife/wife_59",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_59c1",
+          "label": "Cool Trainee Maid"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_59c2",
+          "label": "Who's Next"
+        },
+        {
+          "id": "isekaislowlife/wife/small_wife_59",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Will",
+      "root": "isekaislowlife/wife/wife_06",
+      "members": [
+        {
+          "id": "isekaislowlife/wife/wife_06",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/wife/small_wife_06",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Wenreesa",
+      "root": "isekaislowlife/wife/wife_60",
+      "members": [
+        {
+          "id": "isekaislowlife/wife/wife_60",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_60c1",
+          "label": "An Unexpected Outfit"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_60c2",
+          "label": "The Silent Dealer"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_60c3",
+          "label": "Cool Time"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_60c4",
+          "label": "Sakura Breeze"
+        },
+        {
+          "id": "isekaislowlife/wife/small_wife_60",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Isatilra",
+      "root": "isekaislowlife/wife/wife_61",
+      "members": [
+        {
+          "id": "isekaislowlife/wife/wife_61",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_61c1",
+          "label": "Charming Flower"
+        },
+        {
+          "id": "isekaislowlife/wife/small_wife_61",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Nousa",
+      "root": "isekaislowlife/wife/wife_62",
+      "members": [
+        {
+          "id": "isekaislowlife/wife/wife_62",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_62c1",
+          "label": "Artistic Guidance"
+        },
+        {
+          "id": "isekaislowlife/wife/small_wife_62",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Pinor",
+      "root": "isekaislowlife/wife/wife_63",
+      "members": [
+        {
+          "id": "isekaislowlife/wife/wife_63",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_63c1",
+          "label": "Late Night Reverie"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_63c2",
+          "label": "Drinking Beer Rules"
+        },
+        {
+          "id": "isekaislowlife/wife/small_wife_63",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Vivian",
+      "root": "isekaislowlife/wife/wife_64",
+      "members": [
+        {
+          "id": "isekaislowlife/wife/wife_64",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_64c1",
+          "label": "A Bold Change"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_64c2",
+          "label": "New Year Preparation"
+        },
+        {
+          "id": "isekaislowlife/wife/cutin_wife_64c2",
+          "label": "New Year Preparation (Cut-In)"
+        },
+        {
+          "id": "isekaislowlife/wife/small_wife_64",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Elora",
+      "root": "isekaislowlife/wife/wife_65",
+      "members": [
+        {
+          "id": "isekaislowlife/wife/wife_65",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/wife/small_wife_65",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Sachiko",
+      "root": "isekaislowlife/wife/wife_66",
+      "members": [
+        {
+          "id": "isekaislowlife/wife/wife_66",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_66c1",
+          "label": "\"Super Scary\" Ghost"
+        },
+        {
+          "id": "isekaislowlife/wife/small_wife_66",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Ria",
+      "root": "isekaislowlife/wife/wife_67",
+      "members": [
+        {
+          "id": "isekaislowlife/wife/wife_67",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/wife/small_wife_67",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Emily",
+      "root": "isekaislowlife/wife/wife_70",
+      "members": [
+        {
+          "id": "isekaislowlife/wife/wife_70",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_70c1",
+          "label": "Post-Performance Cleanup"
+        },
+        {
+          "id": "isekaislowlife/wife/small_wife_70",
+          "label": "Chibi"
+        }
+      ]
+    },
+    {
+      "name": "Orpheus",
+      "root": "isekaislowlife/wife/wife_71",
+      "members": [
+        {
+          "id": "isekaislowlife/wife/wife_71",
+          "label": "Base"
+        },
+        {
+          "id": "isekaislowlife/wife/wife_71c1",
+          "label": "Deep Sea Tea Party"
+        },
+        {
+          "id": "isekaislowlife/wife/small_wife_71",
+          "label": "Chibi"
+        }
+      ]
+    }
+  ]
+}
