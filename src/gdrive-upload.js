@@ -185,6 +185,10 @@ const STATIC_ROOTS = {
 	counterside: {
 		assets: ["counterside", "counterside-chibi"],
 	},
+	codenexia: {
+		assets: ["codenexia"],
+		thumbs: ["codenexia"],
+	},
 };
 
 function staticRoots(game) {

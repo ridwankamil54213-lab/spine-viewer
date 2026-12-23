@@ -1,0 +1,1067 @@
+{
+  "avgcg_10011": {
+    "name": "Yayoi Kisaragi — H-Scene",
+    "character": "Yayoi Kisaragi",
+    "skin": "H-Scene",
+    "kind": "hscene",
+    "source": "codenexia"
+  },
+  "avgcg_10013": {
+    "name": "Yayoi Kisaragi — Moonveil Dance (H-Scene)",
+    "character": "Yayoi Kisaragi",
+    "skin": "Moonveil Dance · H-Scene",
+    "kind": "hscene",
+    "source": "codenexia"
+  },
+  "avgcg_10021": {
+    "name": "Rion Usagi — H-Scene",
+    "character": "Rion Usagi",
+    "skin": "H-Scene",
+    "kind": "hscene",
+    "source": "codenexia"
+  },
+  "avgcg_10023": {
+    "name": "Rion Usagi — Bunny Protocol (H-Scene)",
+    "character": "Rion Usagi",
+    "skin": "Bunny Protocol · H-Scene",
+    "kind": "hscene",
+    "source": "codenexia"
+  },
+  "avgcg_10031": {
+    "name": "Aria Asagiri — H-Scene",
+    "character": "Aria Asagiri",
+    "skin": "H-Scene",
+    "kind": "hscene",
+    "source": "codenexia"
+  },
+  "avgcg_10033": {
+    "name": "Aria Asagiri — Bunny at Your Service (H-Scene)",
+    "character": "Aria Asagiri",
+    "skin": "Bunny at Your Service · H-Scene",
+    "kind": "hscene",
+    "source": "codenexia"
+  },
+  "avgcg_10041": {
+    "name": "Ruka Fujisaki — H-Scene",
+    "character": "Ruka Fujisaki",
+    "skin": "H-Scene",
+    "kind": "hscene",
+    "source": "codenexia"
+  },
+  "avgcg_10043": {
+    "name": "Ruka Fujisaki — Golden Invitation (H-Scene)",
+    "character": "Ruka Fujisaki",
+    "skin": "Golden Invitation · H-Scene",
+    "kind": "hscene",
+    "source": "codenexia"
+  },
+  "avgcg_10051": {
+    "name": "Meru Sakuraba — H-Scene",
+    "character": "Meru Sakuraba",
+    "skin": "H-Scene",
+    "kind": "hscene",
+    "source": "codenexia"
+  },
+  "avgcg_10061": {
+    "name": "Miu Kujo — H-Scene",
+    "character": "Miu Kujo",
+    "skin": "H-Scene",
+    "kind": "hscene",
+    "source": "codenexia"
+  },
+  "avgcg_10071": {
+    "name": "Rin Fudosaka — H-Scene",
+    "character": "Rin Fudosaka",
+    "skin": "H-Scene",
+    "kind": "hscene",
+    "source": "codenexia"
+  },
+  "avgcg_10081": {
+    "name": "Mio Shinonome — H-Scene",
+    "character": "Mio Shinonome",
+    "skin": "H-Scene",
+    "kind": "hscene",
+    "source": "codenexia"
+  },
+  "avgcg_10091": {
+    "name": "Saku Futaba — H-Scene",
+    "character": "Saku Futaba",
+    "skin": "H-Scene",
+    "kind": "hscene",
+    "source": "codenexia"
+  },
+  "avgcg_10093": {
+    "name": "Saku Futaba — Pink Noise (H-Scene)",
+    "character": "Saku Futaba",
+    "skin": "Pink Noise · H-Scene",
+    "kind": "hscene",
+    "source": "codenexia"
+  },
+  "avgcg_10101": {
+    "name": "Nozomi Futaba — H-Scene",
+    "character": "Nozomi Futaba",
+    "skin": "H-Scene",
+    "kind": "hscene",
+    "source": "codenexia"
+  },
+  "avgcg_10103": {
+    "name": "Nozomi Futaba — Washed Blues (H-Scene)",
+    "character": "Nozomi Futaba",
+    "skin": "Washed Blues · H-Scene",
+    "kind": "hscene",
+    "source": "codenexia"
+  },
+  "avgcg_20011": {
+    "name": "Nanaka Fujino — H-Scene",
+    "character": "Nanaka Fujino",
+    "skin": "H-Scene",
+    "kind": "hscene",
+    "source": "codenexia"
+  },
+  "character_1001": {
+    "name": "Yayoi Kisaragi (Battle)",
+    "character": "Yayoi Kisaragi",
+    "skin": "Battle",
+    "kind": "battle",
+    "source": "codenexia"
+  },
+  "character_10013": {
+    "name": "Yayoi Kisaragi — Moonveil Dance (Battle)",
+    "character": "Yayoi Kisaragi",
+    "skin": "Moonveil Dance · Battle",
+    "kind": "battle_skin",
+    "source": "codenexia"
+  },
+  "character_1002": {
+    "name": "Rion Usagi (Battle)",
+    "character": "Rion Usagi",
+    "skin": "Battle",
+    "kind": "battle",
+    "source": "codenexia"
+  },
+  "character_10023": {
+    "name": "Rion Usagi — Bunny Protocol (Battle)",
+    "character": "Rion Usagi",
+    "skin": "Bunny Protocol · Battle",
+    "kind": "battle_skin",
+    "source": "codenexia"
+  },
+  "character_1003": {
+    "name": "Aria Asagiri (Battle)",
+    "character": "Aria Asagiri",
+    "skin": "Battle",
+    "kind": "battle",
+    "source": "codenexia"
+  },
+  "character_10033": {
+    "name": "Aria Asagiri — Bunny at Your Service (Battle)",
+    "character": "Aria Asagiri",
+    "skin": "Bunny at Your Service · Battle",
+    "kind": "battle_skin",
+    "source": "codenexia"
+  },
+  "character_1004": {
+    "name": "Ruka Fujisaki (Battle)",
+    "character": "Ruka Fujisaki",
+    "skin": "Battle",
+    "kind": "battle",
+    "source": "codenexia"
+  },
+  "character_10043": {
+    "name": "Ruka Fujisaki — Golden Invitation (Battle)",
+    "character": "Ruka Fujisaki",
+    "skin": "Golden Invitation · Battle",
+    "kind": "battle_skin",
+    "source": "codenexia"
+  },
+  "character_1005": {
+    "name": "Meru Sakuraba (Battle)",
+    "character": "Meru Sakuraba",
+    "skin": "Battle",
+    "kind": "battle",
+    "source": "codenexia"
+  },
+  "character_1006": {
+    "name": "Miu Kujo (Battle)",
+    "character": "Miu Kujo",
+    "skin": "Battle",
+    "kind": "battle",
+    "source": "codenexia"
+  },
+  "character_1007": {
+    "name": "Rin Fudosaka (Battle)",
+    "character": "Rin Fudosaka",
+    "skin": "Battle",
+    "kind": "battle",
+    "source": "codenexia"
+  },
+  "character_1008": {
+    "name": "Mio Shinonome (Battle)",
+    "character": "Mio Shinonome",
+    "skin": "Battle",
+    "kind": "battle",
+    "source": "codenexia"
+  },
+  "character_1009": {
+    "name": "Saku Futaba (Battle)",
+    "character": "Saku Futaba",
+    "skin": "Battle",
+    "kind": "battle",
+    "source": "codenexia"
+  },
+  "character_10093": {
+    "name": "Saku Futaba — Pink Noise (Battle)",
+    "character": "Saku Futaba",
+    "skin": "Pink Noise · Battle",
+    "kind": "battle_skin",
+    "source": "codenexia"
+  },
+  "character_1010": {
+    "name": "Nozomi Futaba (Battle)",
+    "character": "Nozomi Futaba",
+    "skin": "Battle",
+    "kind": "battle",
+    "source": "codenexia"
+  },
+  "character_10103": {
+    "name": "Nozomi Futaba — Washed Blues (Battle)",
+    "character": "Nozomi Futaba",
+    "skin": "Washed Blues · Battle",
+    "kind": "battle_skin",
+    "source": "codenexia"
+  },
+  "character_1011": {
+    "name": "Character 1011 (Battle)",
+    "character": "Character 1011",
+    "skin": "Battle",
+    "kind": "battle",
+    "source": "codenexia"
+  },
+  "common_hitpoint": {
+    "name": "FX — Hitpoint",
+    "character": "FX — Hitpoint",
+    "kind": "fx",
+    "source": "codenexia"
+  },
+  "common_shield": {
+    "name": "FX — Shield",
+    "character": "FX — Shield",
+    "kind": "fx",
+    "source": "codenexia"
+  },
+  "figure_10011": {
+    "name": "Yayoi Kisaragi",
+    "character": "Yayoi Kisaragi",
+    "kind": "hero",
+    "source": "codenexia"
+  },
+  "figure_10012": {
+    "name": "Yayoi Kisaragi — Figure 2",
+    "character": "Yayoi Kisaragi",
+    "skin": "Figure 2",
+    "kind": "figure",
+    "source": "codenexia"
+  },
+  "figure_10013": {
+    "name": "Yayoi Kisaragi — Moonveil Dance",
+    "character": "Yayoi Kisaragi",
+    "skin": "Moonveil Dance",
+    "kind": "skin",
+    "source": "codenexia"
+  },
+  "figure_10021": {
+    "name": "Rion Usagi",
+    "character": "Rion Usagi",
+    "kind": "hero",
+    "source": "codenexia"
+  },
+  "figure_10022": {
+    "name": "Rion Usagi — Figure 2",
+    "character": "Rion Usagi",
+    "skin": "Figure 2",
+    "kind": "figure",
+    "source": "codenexia"
+  },
+  "figure_10023": {
+    "name": "Rion Usagi — Bunny Protocol",
+    "character": "Rion Usagi",
+    "skin": "Bunny Protocol",
+    "kind": "skin",
+    "source": "codenexia"
+  },
+  "figure_10024": {
+    "name": "Rion Usagi — Figure 4",
+    "character": "Rion Usagi",
+    "skin": "Figure 4",
+    "kind": "figure",
+    "source": "codenexia"
+  },
+  "figure_10031": {
+    "name": "Aria Asagiri",
+    "character": "Aria Asagiri",
+    "kind": "hero",
+    "source": "codenexia"
+  },
+  "figure_10032": {
+    "name": "Aria Asagiri — Figure 2",
+    "character": "Aria Asagiri",
+    "skin": "Figure 2",
+    "kind": "figure",
+    "source": "codenexia"
+  },
+  "figure_10033": {
+    "name": "Aria Asagiri — Bunny at Your Service",
+    "character": "Aria Asagiri",
+    "skin": "Bunny at Your Service",
+    "kind": "skin",
+    "source": "codenexia"
+  },
+  "figure_10041": {
+    "name": "Ruka Fujisaki",
+    "character": "Ruka Fujisaki",
+    "kind": "hero",
+    "source": "codenexia"
+  },
+  "figure_10042": {
+    "name": "Ruka Fujisaki — Figure 2",
+    "character": "Ruka Fujisaki",
+    "skin": "Figure 2",
+    "kind": "figure",
+    "source": "codenexia"
+  },
+  "figure_10043": {
+    "name": "Ruka Fujisaki — Golden Invitation",
+    "character": "Ruka Fujisaki",
+    "skin": "Golden Invitation",
+    "kind": "skin",
+    "source": "codenexia"
+  },
+  "figure_10051": {
+    "name": "Meru Sakuraba",
+    "character": "Meru Sakuraba",
+    "kind": "hero",
+    "source": "codenexia"
+  },
+  "figure_10052": {
+    "name": "Meru Sakuraba — Figure 2",
+    "character": "Meru Sakuraba",
+    "skin": "Figure 2",
+    "kind": "figure",
+    "source": "codenexia"
+  },
+  "figure_10061": {
+    "name": "Miu Kujo",
+    "character": "Miu Kujo",
+    "kind": "hero",
+    "source": "codenexia"
+  },
+  "figure_10062": {
+    "name": "Miu Kujo — Figure 2",
+    "character": "Miu Kujo",
+    "skin": "Figure 2",
+    "kind": "figure",
+    "source": "codenexia"
+  },
+  "figure_10071": {
+    "name": "Rin Fudosaka",
+    "character": "Rin Fudosaka",
+    "kind": "hero",
+    "source": "codenexia"
+  },
+  "figure_10072": {
+    "name": "Rin Fudosaka — Figure 2",
+    "character": "Rin Fudosaka",
+    "skin": "Figure 2",
+    "kind": "figure",
+    "source": "codenexia"
+  },
+  "figure_10081": {
+    "name": "Mio Shinonome",
+    "character": "Mio Shinonome",
+    "kind": "hero",
+    "source": "codenexia"
+  },
+  "figure_10082": {
+    "name": "Mio Shinonome — Figure 2",
+    "character": "Mio Shinonome",
+    "skin": "Figure 2",
+    "kind": "figure",
+    "source": "codenexia"
+  },
+  "figure_10091": {
+    "name": "Saku Futaba",
+    "character": "Saku Futaba",
+    "kind": "hero",
+    "source": "codenexia"
+  },
+  "figure_10092": {
+    "name": "Saku Futaba — Figure 2",
+    "character": "Saku Futaba",
+    "skin": "Figure 2",
+    "kind": "figure",
+    "source": "codenexia"
+  },
+  "figure_10093": {
+    "name": "Saku Futaba — Pink Noise",
+    "character": "Saku Futaba",
+    "skin": "Pink Noise",
+    "kind": "skin",
+    "source": "codenexia"
+  },
+  "figure_10101": {
+    "name": "Nozomi Futaba",
+    "character": "Nozomi Futaba",
+    "kind": "hero",
+    "source": "codenexia"
+  },
+  "figure_10102": {
+    "name": "Nozomi Futaba — Figure 2",
+    "character": "Nozomi Futaba",
+    "skin": "Figure 2",
+    "kind": "figure",
+    "source": "codenexia"
+  },
+  "figure_10103": {
+    "name": "Nozomi Futaba — Washed Blues",
+    "character": "Nozomi Futaba",
+    "skin": "Washed Blues",
+    "kind": "skin",
+    "source": "codenexia"
+  },
+  "figure_10111": {
+    "name": "Character 1011",
+    "character": "Character 1011",
+    "kind": "hero",
+    "source": "codenexia"
+  },
+  "figure_20011": {
+    "name": "Nanaka Fujino",
+    "character": "Nanaka Fujino",
+    "kind": "hero",
+    "source": "codenexia"
+  },
+  "figure_20021": {
+    "name": "Rei Kurose",
+    "character": "Rei Kurose",
+    "kind": "hero",
+    "source": "codenexia"
+  },
+  "figure_20031": {
+    "name": "Rio Shiramine",
+    "character": "Rio Shiramine",
+    "kind": "hero",
+    "source": "codenexia"
+  },
+  "monster_1_1_1": {
+    "name": "Facet",
+    "character": "Facet",
+    "kind": "monster",
+    "source": "codenexia"
+  },
+  "monster_1_1_2": {
+    "name": "Cluster",
+    "character": "Cluster",
+    "kind": "monster",
+    "source": "codenexia"
+  },
+  "monster_1_1_3": {
+    "name": "Spike",
+    "character": "Spike",
+    "kind": "monster",
+    "source": "codenexia"
+  },
+  "monster_1_1_4": {
+    "name": "Obelisk",
+    "character": "Obelisk",
+    "kind": "monster",
+    "source": "codenexia"
+  },
+  "monster_1_1_5": {
+    "name": "Crest",
+    "character": "Crest",
+    "kind": "monster",
+    "source": "codenexia"
+  },
+  "monster_1_1_6": {
+    "name": "Crystal",
+    "character": "Crystal",
+    "kind": "monster",
+    "source": "codenexia"
+  },
+  "monster_1_1_7": {
+    "name": "Bloom",
+    "character": "Bloom",
+    "kind": "monster",
+    "source": "codenexia"
+  },
+  "monster_1_2_1": {
+    "name": "Facet Prime",
+    "character": "Facet Prime",
+    "kind": "monster",
+    "source": "codenexia"
+  },
+  "monster_1_2_2": {
+    "name": "Cluster Prime",
+    "character": "Cluster Prime",
+    "kind": "monster",
+    "source": "codenexia"
+  },
+  "monster_1_2_3": {
+    "name": "Spike Prime",
+    "character": "Spike Prime",
+    "kind": "monster",
+    "source": "codenexia"
+  },
+  "monster_1_2_5": {
+    "name": "Monster 1-2-5",
+    "character": "Monster 1-2-5",
+    "kind": "monster",
+    "source": "codenexia"
+  },
+  "monster_1_3_1": {
+    "name": "Anomaly I · Origin",
+    "character": "Anomaly I · Origin",
+    "kind": "monster",
+    "source": "codenexia"
+  },
+  "monster_1_3_2": {
+    "name": "Anomaly II · Singularity",
+    "character": "Anomaly II · Singularity",
+    "kind": "monster",
+    "source": "codenexia"
+  },
+  "monster_1_3_3": {
+    "name": "Anomalous Evolution · N",
+    "character": "Anomalous Evolution · N",
+    "kind": "monster",
+    "source": "codenexia"
+  },
+  "monster_1_3_4": {
+    "name": "Anomaly III · Fractal",
+    "character": "Anomaly III · Fractal",
+    "kind": "monster",
+    "source": "codenexia"
+  },
+  "monster_1_3_5": {
+    "name": "Anomaly IV · Manifold",
+    "character": "Anomaly IV · Manifold",
+    "kind": "monster",
+    "source": "codenexia"
+  },
+  "monster_1_3_6": {
+    "name": "Anomalous Composite · Entropy",
+    "character": "Anomalous Composite · Entropy",
+    "kind": "monster",
+    "source": "codenexia"
+  },
+  "monster_2_1_1": {
+    "name": "Jackal",
+    "character": "Jackal",
+    "kind": "monster",
+    "source": "codenexia"
+  },
+  "monster_2_1_2": {
+    "name": "Hornet",
+    "character": "Hornet",
+    "kind": "monster",
+    "source": "codenexia"
+  },
+  "monster_2_1_3": {
+    "name": "Raptor",
+    "character": "Raptor",
+    "kind": "monster",
+    "source": "codenexia"
+  },
+  "monster_2_1_4": {
+    "name": "Mantis",
+    "character": "Mantis",
+    "kind": "monster",
+    "source": "codenexia"
+  },
+  "monster_2_1_5": {
+    "name": "Debris",
+    "character": "Debris",
+    "kind": "monster",
+    "source": "codenexia"
+  },
+  "monster_2_1_6": {
+    "name": "Bastion",
+    "character": "Bastion",
+    "kind": "monster",
+    "source": "codenexia"
+  },
+  "monster_2_1_7": {
+    "name": "Monster 2-1-7",
+    "character": "Monster 2-1-7",
+    "kind": "monster",
+    "source": "codenexia"
+  },
+  "monster_2_2_1": {
+    "name": "Alpha Jackal",
+    "character": "Alpha Jackal",
+    "kind": "monster",
+    "source": "codenexia"
+  },
+  "monster_2_2_2": {
+    "name": "Alpha Hornet",
+    "character": "Alpha Hornet",
+    "kind": "monster",
+    "source": "codenexia"
+  },
+  "monster_2_2_3": {
+    "name": "Alpha Raptor",
+    "character": "Alpha Raptor",
+    "kind": "monster",
+    "source": "codenexia"
+  },
+  "monster_2_2_4": {
+    "name": "Alpha Mantis",
+    "character": "Alpha Mantis",
+    "kind": "monster",
+    "source": "codenexia"
+  },
+  "monster_2_2_5": {
+    "name": "Juggernaut",
+    "character": "Juggernaut",
+    "kind": "monster",
+    "source": "codenexia"
+  },
+  "monster_2_2_6": {
+    "name": "Monster 2-2-6",
+    "character": "Monster 2-2-6",
+    "kind": "monster",
+    "source": "codenexia"
+  },
+  "monster_2_3_1": {
+    "name": "Nemesis",
+    "character": "Nemesis",
+    "kind": "monster",
+    "source": "codenexia"
+  },
+  "monster_2_3_2": {
+    "name": "Dominion",
+    "character": "Dominion",
+    "kind": "monster",
+    "source": "codenexia"
+  },
+  "monster_2_3_3": {
+    "name": "Fury",
+    "character": "Fury",
+    "kind": "monster",
+    "source": "codenexia"
+  },
+  "monster_2_3_4": {
+    "name": "Leviathan",
+    "character": "Leviathan",
+    "kind": "monster",
+    "source": "codenexia"
+  },
+  "monster_2_3_5": {
+    "name": "Sandstorm",
+    "character": "Sandstorm",
+    "kind": "monster",
+    "source": "codenexia"
+  },
+  "monster_2_3_6": {
+    "name": "Volcano",
+    "character": "Volcano",
+    "kind": "monster",
+    "source": "codenexia"
+  },
+  "monster_2_3_7_1": {
+    "name": "Monster 2-3-7-1",
+    "character": "Monster 2-3-7-1",
+    "kind": "monster",
+    "source": "codenexia"
+  },
+  "monster_2_3_7_2": {
+    "name": "Monster 2-3-7-2",
+    "character": "Monster 2-3-7-2",
+    "kind": "monster",
+    "source": "codenexia"
+  },
+  "monster_2_3_7_3": {
+    "name": "Monster 2-3-7-3",
+    "character": "Monster 2-3-7-3",
+    "kind": "monster",
+    "source": "codenexia"
+  },
+  "monster_3_1_1": {
+    "name": "Watcher",
+    "character": "Watcher",
+    "kind": "monster",
+    "source": "codenexia"
+  },
+  "monster_3_1_2": {
+    "name": "Punisher",
+    "character": "Punisher",
+    "kind": "monster",
+    "source": "codenexia"
+  },
+  "monster_3_1_3": {
+    "name": "Suppressor",
+    "character": "Suppressor",
+    "kind": "monster",
+    "source": "codenexia"
+  },
+  "monster_3_1_4": {
+    "name": "Chaser",
+    "character": "Chaser",
+    "kind": "monster",
+    "source": "codenexia"
+  },
+  "monster_3_1_5": {
+    "name": "Monster 3-1-5",
+    "character": "Monster 3-1-5",
+    "kind": "monster",
+    "source": "codenexia"
+  },
+  "monster_3_2_1": {
+    "name": "Advanced Watcher",
+    "character": "Advanced Watcher",
+    "kind": "monster",
+    "source": "codenexia"
+  },
+  "monster_3_2_2": {
+    "name": "Advanced Punisher",
+    "character": "Advanced Punisher",
+    "kind": "monster",
+    "source": "codenexia"
+  },
+  "monster_3_2_3": {
+    "name": "Advanced Suppressor",
+    "character": "Advanced Suppressor",
+    "kind": "monster",
+    "source": "codenexia"
+  },
+  "monster_3_2_4": {
+    "name": "Advanced Chaser",
+    "character": "Advanced Chaser",
+    "kind": "monster",
+    "source": "codenexia"
+  },
+  "monster_3_2_5": {
+    "name": "Monster 3-2-5",
+    "character": "Monster 3-2-5",
+    "kind": "monster",
+    "source": "codenexia"
+  },
+  "monster_3_3_1": {
+    "name": "Guardian",
+    "character": "Guardian",
+    "kind": "monster",
+    "source": "codenexia"
+  },
+  "monster_3_3_2_1": {
+    "name": "Executor (Part 1)",
+    "character": "Executor (Part 1)",
+    "kind": "monster",
+    "source": "codenexia"
+  },
+  "monster_3_3_2_2": {
+    "name": "Executor (Part 2)",
+    "character": "Executor (Part 2)",
+    "kind": "monster",
+    "source": "codenexia"
+  },
+  "monster_3_3_2_3": {
+    "name": "Executor (Part 3)",
+    "character": "Executor (Part 3)",
+    "kind": "monster",
+    "source": "codenexia"
+  },
+  "monster_3_3_3": {
+    "name": "Judicator",
+    "character": "Judicator",
+    "kind": "monster",
+    "source": "codenexia"
+  },
+  "monster_3_3_4": {
+    "name": "Arbiter",
+    "character": "Arbiter",
+    "kind": "monster",
+    "source": "codenexia"
+  },
+  "monster_3_3_5": {
+    "name": "Sentencer",
+    "character": "Sentencer",
+    "kind": "monster",
+    "source": "codenexia"
+  },
+  "monster_3_3_6": {
+    "name": "Sovereign",
+    "character": "Sovereign",
+    "kind": "monster",
+    "source": "codenexia"
+  },
+  "uianimation_alarm": {
+    "name": "UI — Alarm",
+    "character": "UI — Alarm",
+    "kind": "ui",
+    "source": "codenexia"
+  },
+  "uianimation_battlecardelement": {
+    "name": "UI — Battlecardelement",
+    "character": "UI — Battlecardelement",
+    "kind": "ui",
+    "source": "codenexia"
+  },
+  "uianimation_closeup": {
+    "name": "UI — Closeup",
+    "character": "UI — Closeup",
+    "kind": "ui",
+    "source": "codenexia"
+  },
+  "uianimation_respawn": {
+    "name": "UI — Respawn",
+    "character": "UI — Respawn",
+    "kind": "ui",
+    "source": "codenexia"
+  },
+  "uianimation_turntable": {
+    "name": "UI — Turntable",
+    "character": "UI — Turntable",
+    "kind": "ui",
+    "source": "codenexia"
+  },
+  "wingman_101_1": {
+    "name": "Razor",
+    "character": "Razor",
+    "kind": "wingman",
+    "source": "codenexia"
+  },
+  "wingman_101_2": {
+    "name": "Fang",
+    "character": "Fang",
+    "kind": "wingman",
+    "source": "codenexia"
+  },
+  "wingman_101_3": {
+    "name": "Reaper",
+    "character": "Reaper",
+    "kind": "wingman",
+    "source": "codenexia"
+  },
+  "wingman_101_4": {
+    "name": "Encore",
+    "character": "Encore",
+    "kind": "wingman",
+    "source": "codenexia"
+  },
+  "wingman_102_1": {
+    "name": "Cracker",
+    "character": "Cracker",
+    "kind": "wingman",
+    "source": "codenexia"
+  },
+  "wingman_102_2": {
+    "name": "Butcher",
+    "character": "Butcher",
+    "kind": "wingman",
+    "source": "codenexia"
+  },
+  "wingman_102_3": {
+    "name": "Abattoir",
+    "character": "Abattoir",
+    "kind": "wingman",
+    "source": "codenexia"
+  },
+  "wingman_103_1": {
+    "name": "Bunker",
+    "character": "Bunker",
+    "kind": "wingman",
+    "source": "codenexia"
+  },
+  "wingman_103_2": {
+    "name": "Breaker",
+    "character": "Breaker",
+    "kind": "wingman",
+    "source": "codenexia"
+  },
+  "wingman_103_3": {
+    "name": "Siege",
+    "character": "Siege",
+    "kind": "wingman",
+    "source": "codenexia"
+  },
+  "wingman_103_4": {
+    "name": "Nocturne",
+    "character": "Nocturne",
+    "kind": "wingman",
+    "source": "codenexia"
+  },
+  "wingman_103_5": {
+    "name": "Glow Ring",
+    "character": "Glow Ring",
+    "kind": "wingman",
+    "source": "codenexia"
+  },
+  "wingman_201_1": {
+    "name": "Tracker",
+    "character": "Tracker",
+    "kind": "wingman",
+    "source": "codenexia"
+  },
+  "wingman_201_2": {
+    "name": "Hunter",
+    "character": "Hunter",
+    "kind": "wingman",
+    "source": "codenexia"
+  },
+  "wingman_201_3": {
+    "name": "Executioner",
+    "character": "Executioner",
+    "kind": "wingman",
+    "source": "codenexia"
+  },
+  "wingman_201_4": {
+    "name": "Scarlet Fang",
+    "character": "Scarlet Fang",
+    "kind": "wingman",
+    "source": "codenexia"
+  },
+  "wingman_202_1": {
+    "name": "Melt Core",
+    "character": "Melt Core",
+    "kind": "wingman",
+    "source": "codenexia"
+  },
+  "wingman_202_2": {
+    "name": "Crimson",
+    "character": "Crimson",
+    "kind": "wingman",
+    "source": "codenexia"
+  },
+  "wingman_202_3": {
+    "name": "Hellfire",
+    "character": "Hellfire",
+    "kind": "wingman",
+    "source": "codenexia"
+  },
+  "wingman_301_1": {
+    "name": "Focus",
+    "character": "Focus",
+    "kind": "wingman",
+    "source": "codenexia"
+  },
+  "wingman_301_2": {
+    "name": "Prism",
+    "character": "Prism",
+    "kind": "wingman",
+    "source": "codenexia"
+  },
+  "wingman_301_3": {
+    "name": "Judgment",
+    "character": "Judgment",
+    "kind": "wingman",
+    "source": "codenexia"
+  },
+  "wingman_301_4": {
+    "name": "Aubade",
+    "character": "Aubade",
+    "kind": "wingman",
+    "source": "codenexia"
+  },
+  "wingman_302_1": {
+    "name": "Split",
+    "character": "Split",
+    "kind": "wingman",
+    "source": "codenexia"
+  },
+  "wingman_302_2": {
+    "name": "Scatter",
+    "character": "Scatter",
+    "kind": "wingman",
+    "source": "codenexia"
+  },
+  "wingman_302_3": {
+    "name": "Nova",
+    "character": "Nova",
+    "kind": "wingman",
+    "source": "codenexia"
+  },
+  "wingman_302_4": {
+    "name": "Wingman 302-4",
+    "character": "Wingman 302-4",
+    "kind": "wingman",
+    "source": "codenexia"
+  },
+  "wingman_303_1": {
+    "name": "Halo",
+    "character": "Halo",
+    "kind": "wingman",
+    "source": "codenexia"
+  },
+  "wingman_303_2": {
+    "name": "Aurora",
+    "character": "Aurora",
+    "kind": "wingman",
+    "source": "codenexia"
+  },
+  "wingman_303_3": {
+    "name": "Prominence",
+    "character": "Prominence",
+    "kind": "wingman",
+    "source": "codenexia"
+  },
+  "wingman_401_1": {
+    "name": "Spark",
+    "character": "Spark",
+    "kind": "wingman",
+    "source": "codenexia"
+  },
+  "wingman_401_2": {
+    "name": "Flare",
+    "character": "Flare",
+    "kind": "wingman",
+    "source": "codenexia"
+  },
+  "wingman_401_3": {
+    "name": "Meltdown",
+    "character": "Meltdown",
+    "kind": "wingman",
+    "source": "codenexia"
+  },
+  "wingman_401_4": {
+    "name": "Wingman 401-4",
+    "character": "Wingman 401-4",
+    "kind": "wingman",
+    "source": "codenexia"
+  },
+  "wingman_402_1": {
+    "name": "Pulse",
+    "character": "Pulse",
+    "kind": "wingman",
+    "source": "codenexia"
+  },
+  "wingman_402_2": {
+    "name": "Disrupt",
+    "character": "Disrupt",
+    "kind": "wingman",
+    "source": "codenexia"
+  },
+  "wingman_402_3": {
+    "name": "Collapse",
+    "character": "Collapse",
+    "kind": "wingman",
+    "source": "codenexia"
+  },
+  "wingman_403_1": {
+    "name": "Arc",
+    "character": "Arc",
+    "kind": "wingman",
+    "source": "codenexia"
+  },
+  "wingman_403_2": {
+    "name": "Thunder Chain",
+    "character": "Thunder Chain",
+    "kind": "wingman",
+    "source": "codenexia"
+  },
+  "wingman_403_3": {
+    "name": "Punishment",
+    "character": "Punishment",
+    "kind": "wingman",
+    "source": "codenexia"
+  }
+}

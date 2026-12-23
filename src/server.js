@@ -1360,6 +1360,16 @@ const GAME_ROOTS = [
 		spineRuntime: "3.7",
 		pmaDefault: false,
 	},
+	// CODE//NEXIA (Doubao Technology / EroLabs, gameId=362).
+	// Unity YooAsset DefaultPackage: 169 model Spine 4.2.43 PMA (standing
+	// figure, animasi H-scene AVGCG, battle mecha, monster, wingman, UI/FX).
+	{
+		match: "codenexia",
+		key: "codenexia",
+		label: "CODE//NEXIA",
+		spineRuntime: "4.2",
+		pmaDefault: true,
+	},
 	{ match: "sexdriveisekai", key: "sexdriveisekai", label: "Sex Drive Isekai", spineRuntime: "3.8", pmaDefault: false },
 	{ match: "ai-generated", key: "ai-generated", label: "AI Generated", spineRuntime: "4.2", pmaDefault: false },
 	// Bundled sample models. They live directly under assets/ and are not from
@@ -4500,6 +4510,7 @@ function attachCharacters(models) {
 		{ game: "girlspact-l2d", names: "girlspact-l2d-names.json", family: "girlspact-l2d-family.json" },
 		{ game: "counterside", names: "counterside-names.json", family: "counterside-family.json" },
 		{ game: "counterside-chibi", names: "counterside-chibi-names.json", family: "counterside-chibi-family.json" },
+		{ game: "codenexia", names: "codenexia-names.json", family: "codenexia-family.json" },
 		// Cat Shinobi punya loader nama sendiri (kuncinya id lengkap, bukan
 		// leaf folder), jadi di sini cuma family/varian yang dilekatkan.
 		{ game: "catshinobi", names: null, family: "catshinobi-family.json" },
@@ -5238,6 +5249,11 @@ const UPDATERS = {
 	},
 	counterside: {
 		script: path.join(ROOT, "tools", "counterside", "update.py"),
+		py: "/srv/venv-spine/bin/python",
+		rescan: true,
+	},
+	codenexia: {
+		script: path.join(ROOT, "tools", "codenexia", "update.py"),
 		py: "/srv/venv-spine/bin/python",
 		rescan: true,
 	},

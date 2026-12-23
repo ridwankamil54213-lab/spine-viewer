@@ -1,0 +1,316 @@
+{
+  "families": [
+    {
+      "root": "codenexia/figure_10011",
+      "members": [
+        {
+          "id": "codenexia/figure_10011",
+          "label": "Standing"
+        },
+        {
+          "id": "codenexia/figure_10012",
+          "label": "Figure 2"
+        },
+        {
+          "id": "codenexia/figure_10013",
+          "label": "Moonveil Dance"
+        },
+        {
+          "id": "codenexia/avgcg_10011",
+          "label": "H-Scene"
+        },
+        {
+          "id": "codenexia/avgcg_10013",
+          "label": "Moonveil Dance · H-Scene"
+        },
+        {
+          "id": "codenexia/character_1001",
+          "label": "Battle"
+        },
+        {
+          "id": "codenexia/character_10013",
+          "label": "Moonveil Dance · Battle"
+        }
+      ]
+    },
+    {
+      "root": "codenexia/figure_10021",
+      "members": [
+        {
+          "id": "codenexia/figure_10021",
+          "label": "Standing"
+        },
+        {
+          "id": "codenexia/figure_10022",
+          "label": "Figure 2"
+        },
+        {
+          "id": "codenexia/figure_10024",
+          "label": "Figure 4"
+        },
+        {
+          "id": "codenexia/figure_10023",
+          "label": "Bunny Protocol"
+        },
+        {
+          "id": "codenexia/avgcg_10021",
+          "label": "H-Scene"
+        },
+        {
+          "id": "codenexia/avgcg_10023",
+          "label": "Bunny Protocol · H-Scene"
+        },
+        {
+          "id": "codenexia/character_1002",
+          "label": "Battle"
+        },
+        {
+          "id": "codenexia/character_10023",
+          "label": "Bunny Protocol · Battle"
+        }
+      ]
+    },
+    {
+      "root": "codenexia/figure_10031",
+      "members": [
+        {
+          "id": "codenexia/figure_10031",
+          "label": "Standing"
+        },
+        {
+          "id": "codenexia/figure_10032",
+          "label": "Figure 2"
+        },
+        {
+          "id": "codenexia/figure_10033",
+          "label": "Bunny at Your Service"
+        },
+        {
+          "id": "codenexia/avgcg_10031",
+          "label": "H-Scene"
+        },
+        {
+          "id": "codenexia/avgcg_10033",
+          "label": "Bunny at Your Service · H-Scene"
+        },
+        {
+          "id": "codenexia/character_1003",
+          "label": "Battle"
+        },
+        {
+          "id": "codenexia/character_10033",
+          "label": "Bunny at Your Service · Battle"
+        }
+      ]
+    },
+    {
+      "root": "codenexia/figure_10041",
+      "members": [
+        {
+          "id": "codenexia/figure_10041",
+          "label": "Standing"
+        },
+        {
+          "id": "codenexia/figure_10042",
+          "label": "Figure 2"
+        },
+        {
+          "id": "codenexia/figure_10043",
+          "label": "Golden Invitation"
+        },
+        {
+          "id": "codenexia/avgcg_10041",
+          "label": "H-Scene"
+        },
+        {
+          "id": "codenexia/avgcg_10043",
+          "label": "Golden Invitation · H-Scene"
+        },
+        {
+          "id": "codenexia/character_1004",
+          "label": "Battle"
+        },
+        {
+          "id": "codenexia/character_10043",
+          "label": "Golden Invitation · Battle"
+        }
+      ]
+    },
+    {
+      "root": "codenexia/figure_10051",
+      "members": [
+        {
+          "id": "codenexia/figure_10051",
+          "label": "Standing"
+        },
+        {
+          "id": "codenexia/figure_10052",
+          "label": "Figure 2"
+        },
+        {
+          "id": "codenexia/avgcg_10051",
+          "label": "H-Scene"
+        },
+        {
+          "id": "codenexia/character_1005",
+          "label": "Battle"
+        }
+      ]
+    },
+    {
+      "root": "codenexia/figure_10061",
+      "members": [
+        {
+          "id": "codenexia/figure_10061",
+          "label": "Standing"
+        },
+        {
+          "id": "codenexia/figure_10062",
+          "label": "Figure 2"
+        },
+        {
+          "id": "codenexia/avgcg_10061",
+          "label": "H-Scene"
+        },
+        {
+          "id": "codenexia/character_1006",
+          "label": "Battle"
+        }
+      ]
+    },
+    {
+      "root": "codenexia/figure_10071",
+      "members": [
+        {
+          "id": "codenexia/figure_10071",
+          "label": "Standing"
+        },
+        {
+          "id": "codenexia/figure_10072",
+          "label": "Figure 2"
+        },
+        {
+          "id": "codenexia/avgcg_10071",
+          "label": "H-Scene"
+        },
+        {
+          "id": "codenexia/character_1007",
+          "label": "Battle"
+        }
+      ]
+    },
+    {
+      "root": "codenexia/figure_10081",
+      "members": [
+        {
+          "id": "codenexia/figure_10081",
+          "label": "Standing"
+        },
+        {
+          "id": "codenexia/figure_10082",
+          "label": "Figure 2"
+        },
+        {
+          "id": "codenexia/avgcg_10081",
+          "label": "H-Scene"
+        },
+        {
+          "id": "codenexia/character_1008",
+          "label": "Battle"
+        }
+      ]
+    },
+    {
+      "root": "codenexia/figure_10091",
+      "members": [
+        {
+          "id": "codenexia/figure_10091",
+          "label": "Standing"
+        },
+        {
+          "id": "codenexia/figure_10092",
+          "label": "Figure 2"
+        },
+        {
+          "id": "codenexia/figure_10093",
+          "label": "Pink Noise"
+        },
+        {
+          "id": "codenexia/avgcg_10091",
+          "label": "H-Scene"
+        },
+        {
+          "id": "codenexia/avgcg_10093",
+          "label": "Pink Noise · H-Scene"
+        },
+        {
+          "id": "codenexia/character_1009",
+          "label": "Battle"
+        },
+        {
+          "id": "codenexia/character_10093",
+          "label": "Pink Noise · Battle"
+        }
+      ]
+    },
+    {
+      "root": "codenexia/figure_10101",
+      "members": [
+        {
+          "id": "codenexia/figure_10101",
+          "label": "Standing"
+        },
+        {
+          "id": "codenexia/figure_10102",
+          "label": "Figure 2"
+        },
+        {
+          "id": "codenexia/figure_10103",
+          "label": "Washed Blues"
+        },
+        {
+          "id": "codenexia/avgcg_10101",
+          "label": "H-Scene"
+        },
+        {
+          "id": "codenexia/avgcg_10103",
+          "label": "Washed Blues · H-Scene"
+        },
+        {
+          "id": "codenexia/character_1010",
+          "label": "Battle"
+        },
+        {
+          "id": "codenexia/character_10103",
+          "label": "Washed Blues · Battle"
+        }
+      ]
+    },
+    {
+      "root": "codenexia/figure_10111",
+      "members": [
+        {
+          "id": "codenexia/figure_10111",
+          "label": "Standing"
+        },
+        {
+          "id": "codenexia/character_1011",
+          "label": "Battle"
+        }
+      ]
+    },
+    {
+      "root": "codenexia/figure_20011",
+      "members": [
+        {
+          "id": "codenexia/figure_20011",
+          "label": "Standing"
+        },
+        {
+          "id": "codenexia/avgcg_20011",
+          "label": "H-Scene"
+        }
+      ]
+    }
+  ]
+}
