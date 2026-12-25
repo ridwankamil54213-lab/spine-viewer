@@ -1,0 +1,2674 @@
+{
+  "l2d_arm10019004_battle": {
+    "name": "KV-1 — 鉄腕の女帝 (Battle)",
+    "character": "KV-1",
+    "skin": "鉄腕の女帝 · Battle",
+    "rarity": "★★★",
+    "type": "重戦車",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm10019004_normal": {
+    "name": "KV-1 — 鉄腕の女帝 (Normal)",
+    "character": "KV-1",
+    "skin": "鉄腕の女帝 · Normal",
+    "rarity": "★★★",
+    "type": "重戦車",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm10019005_battle": {
+    "name": "KV-1 — 変わらぬ最愛 (Battle)",
+    "character": "KV-1",
+    "skin": "変わらぬ最愛 · Battle",
+    "rarity": "★★★",
+    "type": "重戦車",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm10019005_normal": {
+    "name": "KV-1 — 変わらぬ最愛 (Normal)",
+    "character": "KV-1",
+    "skin": "変わらぬ最愛 · Normal",
+    "rarity": "★★★",
+    "type": "重戦車",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm10039001_battle": {
+    "name": "Ⅷ号戦車マウス 試作A0型 — 超重魔女兵器 (Battle)",
+    "character": "Ⅷ号戦車マウス 試作A0型",
+    "skin": "超重魔女兵器 · Battle",
+    "rarity": "★★★",
+    "type": "重戦車",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm10039001_normal": {
+    "name": "Ⅷ号戦車マウス 試作A0型 — 超重魔女兵器 (Normal)",
+    "character": "Ⅷ号戦車マウス 試作A0型",
+    "skin": "超重魔女兵器 · Normal",
+    "rarity": "★★★",
+    "type": "重戦車",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm10039002_battle": {
+    "name": "Ⅷ号戦車マウス 試作A0型 — 子年の超重鼠 (Battle)",
+    "character": "Ⅷ号戦車マウス 試作A0型",
+    "skin": "子年の超重鼠 · Battle",
+    "rarity": "★★★",
+    "type": "重戦車",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm10039002_normal": {
+    "name": "Ⅷ号戦車マウス 試作A0型 — 子年の超重鼠 (Normal)",
+    "character": "Ⅷ号戦車マウス 試作A0型",
+    "skin": "子年の超重鼠 · Normal",
+    "rarity": "★★★",
+    "type": "重戦車",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm10039004_battle": {
+    "name": "Ⅷ号戦車マウス 試作A0型 — ミニプールの制海権 (Battle)",
+    "character": "Ⅷ号戦車マウス 試作A0型",
+    "skin": "ミニプールの制海権 · Battle",
+    "rarity": "★★★",
+    "type": "重戦車",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm10039004_normal": {
+    "name": "Ⅷ号戦車マウス 試作A0型 — ミニプールの制海権 (Normal)",
+    "character": "Ⅷ号戦車マウス 試作A0型",
+    "skin": "ミニプールの制海権 · Normal",
+    "rarity": "★★★",
+    "type": "重戦車",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm10039005_battle": {
+    "name": "Ⅷ号戦車マウス 試作A0型 — 無垢な誓い (Battle)",
+    "character": "Ⅷ号戦車マウス 試作A0型",
+    "skin": "無垢な誓い · Battle",
+    "rarity": "★★★",
+    "type": "重戦車",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm10039005_normal": {
+    "name": "Ⅷ号戦車マウス 試作A0型 — 無垢な誓い (Normal)",
+    "character": "Ⅷ号戦車マウス 試作A0型",
+    "skin": "無垢な誓い · Normal",
+    "rarity": "★★★",
+    "type": "重戦車",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm10039008_battle": {
+    "name": "Ⅷ号戦車マウス 試作A0型 — 黄昏の鉄血総帥 (Battle)",
+    "character": "Ⅷ号戦車マウス 試作A0型",
+    "skin": "黄昏の鉄血総帥 · Battle",
+    "rarity": "★★★",
+    "type": "重戦車",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm10039008_normal": {
+    "name": "Ⅷ号戦車マウス 試作A0型 — 黄昏の鉄血総帥 (Normal)",
+    "character": "Ⅷ号戦車マウス 試作A0型",
+    "skin": "黄昏の鉄血総帥 · Normal",
+    "rarity": "★★★",
+    "type": "重戦車",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm10049002_battle": {
+    "name": "Ⅵ号戦車ティーガー 初期型 — 猛虎招福の獅子舞 (Battle)",
+    "character": "Ⅵ号戦車ティーガー 初期型",
+    "skin": "猛虎招福の獅子舞 · Battle",
+    "rarity": "★★★",
+    "type": "重戦車",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm10049002_normal": {
+    "name": "Ⅵ号戦車ティーガー 初期型 — 猛虎招福の獅子舞 (Normal)",
+    "character": "Ⅵ号戦車ティーガー 初期型",
+    "skin": "猛虎招福の獅子舞 · Normal",
+    "rarity": "★★★",
+    "type": "重戦車",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm10049003_battle": {
+    "name": "Ⅵ号戦車ティーガー 初期型 — 炎夏のエルヴィラ (Battle)",
+    "character": "Ⅵ号戦車ティーガー 初期型",
+    "skin": "炎夏のエルヴィラ · Battle",
+    "rarity": "★★★",
+    "type": "重戦車",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm10049003_normal": {
+    "name": "Ⅵ号戦車ティーガー 初期型 — 炎夏のエルヴィラ (Normal)",
+    "character": "Ⅵ号戦車ティーガー 初期型",
+    "skin": "炎夏のエルヴィラ · Normal",
+    "rarity": "★★★",
+    "type": "重戦車",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm10049004_battle": {
+    "name": "Ⅵ号戦車ティーガー 初期型 — エルヴィラの唄 (Battle)",
+    "character": "Ⅵ号戦車ティーガー 初期型",
+    "skin": "エルヴィラの唄 · Battle",
+    "rarity": "★★★",
+    "type": "重戦車",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm10049004_normal": {
+    "name": "Ⅵ号戦車ティーガー 初期型 — エルヴィラの唄 (Normal)",
+    "character": "Ⅵ号戦車ティーガー 初期型",
+    "skin": "エルヴィラの唄 · Normal",
+    "rarity": "★★★",
+    "type": "重戦車",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm10099003_battle": {
+    "name": "T-34 — そこに山があるから！ (Battle)",
+    "character": "T-34",
+    "skin": "そこに山があるから！ · Battle",
+    "rarity": "★★",
+    "type": "中戦車",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm10099003_normal": {
+    "name": "T-34 — そこに山があるから！ (Normal)",
+    "character": "T-34",
+    "skin": "そこに山があるから！ · Normal",
+    "rarity": "★★",
+    "type": "中戦車",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm10279001_battle": {
+    "name": "T-126 — 小悪魔〜甘美なる誘惑 (Battle)",
+    "character": "T-126",
+    "skin": "小悪魔〜甘美なる誘惑 · Battle",
+    "rarity": "★★★",
+    "type": "軽戦車",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm10279001_normal": {
+    "name": "T-126 — 小悪魔〜甘美なる誘惑 (Normal)",
+    "character": "T-126",
+    "skin": "小悪魔〜甘美なる誘惑 · Normal",
+    "rarity": "★★★",
+    "type": "軽戦車",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm10289003_battle": {
+    "name": "ヤークトティーガー(P) — 高地の深林に潜むもの (Battle)",
+    "character": "ヤークトティーガー(P)",
+    "skin": "高地の深林に潜むもの · Battle",
+    "rarity": "★★★",
+    "type": "重駆逐戦車",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm10289003_normal": {
+    "name": "ヤークトティーガー(P) — 高地の深林に潜むもの (Normal)",
+    "character": "ヤークトティーガー(P)",
+    "skin": "高地の深林に潜むもの · Normal",
+    "rarity": "★★★",
+    "type": "重駆逐戦車",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm10359001_battle": {
+    "name": "IS-4(701) — 海風の囁き (Battle)",
+    "character": "IS-4(701)",
+    "skin": "海風の囁き · Battle",
+    "rarity": "★★★",
+    "type": "重戦車",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm10359001_normal": {
+    "name": "IS-4(701) — 海風の囁き (Normal)",
+    "character": "IS-4(701)",
+    "skin": "海風の囁き · Normal",
+    "rarity": "★★★",
+    "type": "重戦車",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm10359004_battle": {
+    "name": "IS-4(701) — 配信少女と草むら依存 (Battle)",
+    "character": "IS-4(701)",
+    "skin": "配信少女と草むら依存 · Battle",
+    "rarity": "★★★",
+    "type": "重戦車",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm10359004_normal": {
+    "name": "IS-4(701) — 配信少女と草むら依存 (Normal)",
+    "character": "IS-4(701)",
+    "skin": "配信少女と草むら依存 · Normal",
+    "rarity": "★★★",
+    "type": "重戦車",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm10379002_battle": {
+    "name": "B-4 — ハムハムナイト (Battle)",
+    "character": "B-4",
+    "skin": "ハムハムナイト · Battle",
+    "rarity": "★★★",
+    "type": "重火砲",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm10379002_normal": {
+    "name": "B-4 — ハムハムナイト (Normal)",
+    "character": "B-4",
+    "skin": "ハムハムナイト · Normal",
+    "rarity": "★★★",
+    "type": "重火砲",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm10429001_battle": {
+    "name": "ホリⅠ — Touch the heart！ (Battle)",
+    "character": "ホリⅠ",
+    "skin": "Touch the heart！ · Battle",
+    "rarity": "★★★",
+    "type": "重駆逐戦車",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm10429001_normal": {
+    "name": "ホリⅠ — Touch the heart！ (Normal)",
+    "character": "ホリⅠ",
+    "skin": "Touch the heart！ · Normal",
+    "rarity": "★★★",
+    "type": "重駆逐戦車",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm10449002_battle": {
+    "name": "VK1602 試作型 — オニャンコ神拳 (Battle)",
+    "character": "VK1602 試作型",
+    "skin": "オニャンコ神拳 · Battle",
+    "rarity": "★★★",
+    "type": "軽戦車",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm10449002_normal": {
+    "name": "VK1602 試作型 — オニャンコ神拳 (Normal)",
+    "character": "VK1602 試作型",
+    "skin": "オニャンコ神拳 · Normal",
+    "rarity": "★★★",
+    "type": "軽戦車",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm10449004_battle": {
+    "name": "VK1602 試作型 — 春眠暁を覚えず (Battle)",
+    "character": "VK1602 試作型",
+    "skin": "春眠暁を覚えず · Battle",
+    "rarity": "★★★",
+    "type": "軽戦車",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm10449004_normal": {
+    "name": "VK1602 試作型 — 春眠暁を覚えず (Normal)",
+    "character": "VK1602 試作型",
+    "skin": "春眠暁を覚えず · Normal",
+    "rarity": "★★★",
+    "type": "軽戦車",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm10449005_battle": {
+    "name": "VK1602 試作型 — 失楽園の明星 (Battle)",
+    "character": "VK1602 試作型",
+    "skin": "失楽園の明星 · Battle",
+    "rarity": "★★★",
+    "type": "軽戦車",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm10449005_normal": {
+    "name": "VK1602 試作型 — 失楽園の明星 (Normal)",
+    "character": "VK1602 試作型",
+    "skin": "失楽園の明星 · Normal",
+    "rarity": "★★★",
+    "type": "軽戦車",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm10450101_battle": {
+    "name": "88mm FlaK36 アハトアハト — 88mm FlaK36アハトアハト (Battle)",
+    "character": "88mm FlaK36 アハトアハト",
+    "skin": "88mm FlaK36アハトアハト · Battle",
+    "rarity": "★★★",
+    "type": "重型対空砲",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm10450101_normal": {
+    "name": "88mm FlaK36 アハトアハト — 88mm FlaK36アハトアハト (Normal)",
+    "character": "88mm FlaK36 アハトアハト",
+    "skin": "88mm FlaK36アハトアハト · Normal",
+    "rarity": "★★★",
+    "type": "重型対空砲",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm10450201_battle": {
+    "name": "88mm FlaK36 アハトアハト — 88mm FlaK41アハトアハト (Battle)",
+    "character": "88mm FlaK36 アハトアハト",
+    "skin": "88mm FlaK41アハトアハト · Battle",
+    "rarity": "★★★",
+    "type": "重型対空砲",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm10450201_normal": {
+    "name": "88mm FlaK36 アハトアハト — 88mm FlaK41アハトアハト (Normal)",
+    "character": "88mm FlaK36 アハトアハト",
+    "skin": "88mm FlaK41アハトアハト · Normal",
+    "rarity": "★★★",
+    "type": "重型対空砲",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm10459001_battle": {
+    "name": "88mm FlaK36 アハトアハト — 墓場ノ屍嫁 (Battle)",
+    "character": "88mm FlaK36 アハトアハト",
+    "skin": "墓場ノ屍嫁 · Battle",
+    "rarity": "★★★",
+    "type": "重型対空砲",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm10459001_normal": {
+    "name": "88mm FlaK36 アハトアハト — 墓場ノ屍嫁 (Normal)",
+    "character": "88mm FlaK36 アハトアハト",
+    "skin": "墓場ノ屍嫁 · Normal",
+    "rarity": "★★★",
+    "type": "重型対空砲",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm10459004_battle": {
+    "name": "88mm FlaK36 アハトアハト — 怒涛と泡沫 (Battle)",
+    "character": "88mm FlaK36 アハトアハト",
+    "skin": "怒涛と泡沫 · Battle",
+    "rarity": "★★★",
+    "type": "重型対空砲",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm10459004_normal": {
+    "name": "88mm FlaK36 アハトアハト — 怒涛と泡沫 (Normal)",
+    "character": "88mm FlaK36 アハトアハト",
+    "skin": "怒涛と泡沫 · Normal",
+    "rarity": "★★★",
+    "type": "重型対空砲",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm10469002_battle": {
+    "name": "M26 パーシング — 七日目の余暇 (Battle)",
+    "character": "M26 パーシング",
+    "skin": "七日目の余暇 · Battle",
+    "rarity": "★★★",
+    "type": "重戦車",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm10469002_normal": {
+    "name": "M26 パーシング — 七日目の余暇 (Normal)",
+    "character": "M26 パーシング",
+    "skin": "七日目の余暇 · Normal",
+    "rarity": "★★★",
+    "type": "重戦車",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm10469004_battle": {
+    "name": "M26 パーシング — 敵軍識別訓練強化週間 (Battle)",
+    "character": "M26 パーシング",
+    "skin": "敵軍識別訓練強化週間 · Battle",
+    "rarity": "★★★",
+    "type": "重戦車",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm10469004_normal": {
+    "name": "M26 パーシング — 敵軍識別訓練強化週間 (Normal)",
+    "character": "M26 パーシング",
+    "skin": "敵軍識別訓練強化週間 · Normal",
+    "rarity": "★★★",
+    "type": "重戦車",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm10479002_battle": {
+    "name": "センチュリオンMK.Ⅰ — 紅茶は零さない (Battle)",
+    "character": "センチュリオンMK.Ⅰ",
+    "skin": "紅茶は零さない · Battle",
+    "rarity": "★★★",
+    "type": "中戦車",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm10479002_normal": {
+    "name": "センチュリオンMK.Ⅰ — 紅茶は零さない (Normal)",
+    "character": "センチュリオンMK.Ⅰ",
+    "skin": "紅茶は零さない · Normal",
+    "rarity": "★★★",
+    "type": "中戦車",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm10569004_battle": {
+    "name": "KV-2 — 居眠りくまさん (Battle)",
+    "character": "KV-2",
+    "skin": "居眠りくまさん · Battle",
+    "rarity": "★★★",
+    "type": "重戦車",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm10569004_normal": {
+    "name": "KV-2 — 居眠りくまさん (Normal)",
+    "character": "KV-2",
+    "skin": "居眠りくまさん · Normal",
+    "rarity": "★★★",
+    "type": "重戦車",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm10579001_battle": {
+    "name": "IS-1 — オートメーション (Battle)",
+    "character": "IS-1",
+    "skin": "オートメーション · Battle",
+    "rarity": "★★★",
+    "type": "重戦車",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm10579001_normal": {
+    "name": "IS-1 — オートメーション (Normal)",
+    "character": "IS-1",
+    "skin": "オートメーション · Normal",
+    "rarity": "★★★",
+    "type": "重戦車",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm10579004_battle": {
+    "name": "IS-1 — 君と迎える朝 (Battle)",
+    "character": "IS-1",
+    "skin": "君と迎える朝 · Battle",
+    "rarity": "★★★",
+    "type": "重戦車",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm10579004_normal": {
+    "name": "IS-1 — 君と迎える朝 (Normal)",
+    "character": "IS-1",
+    "skin": "君と迎える朝 · Normal",
+    "rarity": "★★★",
+    "type": "重戦車",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm10649003_battle": {
+    "name": "M18 ヘルキャット — エンジン全開の湾岸ナイト (Battle)",
+    "character": "M18 ヘルキャット",
+    "skin": "エンジン全開の湾岸ナイト · Battle",
+    "rarity": "★★★",
+    "type": "軽駆逐戦車",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm10649003_normal": {
+    "name": "M18 ヘルキャット — エンジン全開の湾岸ナイト (Normal)",
+    "character": "M18 ヘルキャット",
+    "skin": "エンジン全開の湾岸ナイト · Normal",
+    "rarity": "★★★",
+    "type": "軽駆逐戦車",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm10659001_battle": {
+    "name": "M41 ウォーカー・ブルドッグ — この夏で待ってる (Battle)",
+    "character": "M41 ウォーカー・ブルドッグ",
+    "skin": "この夏で待ってる · Battle",
+    "rarity": "★★★",
+    "type": "軽戦車",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm10659001_normal": {
+    "name": "M41 ウォーカー・ブルドッグ — この夏で待ってる (Normal)",
+    "character": "M41 ウォーカー・ブルドッグ",
+    "skin": "この夏で待ってる · Normal",
+    "rarity": "★★★",
+    "type": "軽戦車",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm10709001_battle": {
+    "name": "チャーチルMK.Ⅱ — 海辺のウンディーネ (Battle)",
+    "character": "チャーチルMK.Ⅱ",
+    "skin": "海辺のウンディーネ · Battle",
+    "rarity": "★★★",
+    "type": "重戦車",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm10709001_normal": {
+    "name": "チャーチルMK.Ⅱ — 海辺のウンディーネ (Normal)",
+    "character": "チャーチルMK.Ⅱ",
+    "skin": "海辺のウンディーネ · Normal",
+    "rarity": "★★★",
+    "type": "重戦車",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm10779001_battle": {
+    "name": "M46 パットン — 星屑の将軍 (Battle)",
+    "character": "M46 パットン",
+    "skin": "星屑の将軍 · Battle",
+    "rarity": "★★★",
+    "type": "中戦車",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm10779001_normal": {
+    "name": "M46 パットン — 星屑の将軍 (Normal)",
+    "character": "M46 パットン",
+    "skin": "星屑の将軍 · Normal",
+    "rarity": "★★★",
+    "type": "中戦車",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm10779002_battle": {
+    "name": "M46 パットン — ウサギちゃんとの聖夜 (Battle)",
+    "character": "M46 パットン",
+    "skin": "ウサギちゃんとの聖夜 · Battle",
+    "rarity": "★★★",
+    "type": "中戦車",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm10779002_normal": {
+    "name": "M46 パットン — ウサギちゃんとの聖夜 (Normal)",
+    "character": "M46 パットン",
+    "skin": "ウサギちゃんとの聖夜 · Normal",
+    "rarity": "★★★",
+    "type": "中戦車",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm10809001_battle": {
+    "name": "四式中戦車 チト — 破邪の神子 (Battle)",
+    "character": "四式中戦車 チト",
+    "skin": "破邪の神子 · Battle",
+    "rarity": "★★★",
+    "type": "中戦車",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm10809001_normal": {
+    "name": "四式中戦車 チト — 破邪の神子 (Normal)",
+    "character": "四式中戦車 チト",
+    "skin": "破邪の神子 · Normal",
+    "rarity": "★★★",
+    "type": "中戦車",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm10809003_battle": {
+    "name": "四式中戦車 チト — 赤いハートが育む甘美な夢 (Battle)",
+    "character": "四式中戦車 チト",
+    "skin": "赤いハートが育む甘美な夢 · Battle",
+    "rarity": "★★★",
+    "type": "中戦車",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm10809003_normal": {
+    "name": "四式中戦車 チト — 赤いハートが育む甘美な夢 (Normal)",
+    "character": "四式中戦車 チト",
+    "skin": "赤いハートが育む甘美な夢 · Normal",
+    "rarity": "★★★",
+    "type": "中戦車",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm10819001_battle": {
+    "name": "ティーガーⅡ 初期型 — 白雪と令嬢 (Battle)",
+    "character": "ティーガーⅡ 初期型",
+    "skin": "白雪と令嬢 · Battle",
+    "rarity": "★★★",
+    "type": "重戦車",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm10819001_normal": {
+    "name": "ティーガーⅡ 初期型 — 白雪と令嬢 (Normal)",
+    "character": "ティーガーⅡ 初期型",
+    "skin": "白雪と令嬢 · Normal",
+    "rarity": "★★★",
+    "type": "重戦車",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm10819003_battle": {
+    "name": "ティーガーⅡ 初期型 — 心を盗む怪盗 (Battle)",
+    "character": "ティーガーⅡ 初期型",
+    "skin": "心を盗む怪盗 · Battle",
+    "rarity": "★★★",
+    "type": "重戦車",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm10819003_normal": {
+    "name": "ティーガーⅡ 初期型 — 心を盗む怪盗 (Normal)",
+    "character": "ティーガーⅡ 初期型",
+    "skin": "心を盗む怪盗 · Normal",
+    "rarity": "★★★",
+    "type": "重戦車",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm10819004_battle": {
+    "name": "ティーガーⅡ 初期型 — 天女十相 (Battle)",
+    "character": "ティーガーⅡ 初期型",
+    "skin": "天女十相 · Battle",
+    "rarity": "★★★",
+    "type": "重戦車",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm10819004_normal": {
+    "name": "ティーガーⅡ 初期型 — 天女十相 (Normal)",
+    "character": "ティーガーⅡ 初期型",
+    "skin": "天女十相 · Normal",
+    "rarity": "★★★",
+    "type": "重戦車",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm10819006_battle": {
+    "name": "ティーガーⅡ 初期型 — プールサイドの饗宴 (Battle)",
+    "character": "ティーガーⅡ 初期型",
+    "skin": "プールサイドの饗宴 · Battle",
+    "rarity": "★★★",
+    "type": "重戦車",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm10819006_normal": {
+    "name": "ティーガーⅡ 初期型 — プールサイドの饗宴 (Normal)",
+    "character": "ティーガーⅡ 初期型",
+    "skin": "プールサイドの饗宴 · Normal",
+    "rarity": "★★★",
+    "type": "重戦車",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm10829001_battle": {
+    "name": "T95 GMC — 歩みに生むは蓮の花 (Battle)",
+    "character": "T95 GMC",
+    "skin": "歩みに生むは蓮の花 · Battle",
+    "rarity": "★★★",
+    "type": "重駆逐戦車",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm10829001_normal": {
+    "name": "T95 GMC — 歩みに生むは蓮の花 (Normal)",
+    "character": "T95 GMC",
+    "skin": "歩みに生むは蓮の花 · Normal",
+    "rarity": "★★★",
+    "type": "重駆逐戦車",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm10829002_battle": {
+    "name": "T95 GMC — 急がば回れ (Battle)",
+    "character": "T95 GMC",
+    "skin": "急がば回れ · Battle",
+    "rarity": "★★★",
+    "type": "重駆逐戦車",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm10829002_normal": {
+    "name": "T95 GMC — 急がば回れ (Normal)",
+    "character": "T95 GMC",
+    "skin": "急がば回れ · Normal",
+    "rarity": "★★★",
+    "type": "重駆逐戦車",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm10869001_battle": {
+    "name": "グリーンメイス 試作型 — 魔を祓う聖なる炎 (Battle)",
+    "character": "グリーンメイス 試作型",
+    "skin": "魔を祓う聖なる炎 · Battle",
+    "rarity": "★★★",
+    "type": "重型対空砲",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm10869001_normal": {
+    "name": "グリーンメイス 試作型 — 魔を祓う聖なる炎 (Normal)",
+    "character": "グリーンメイス 試作型",
+    "skin": "魔を祓う聖なる炎 · Normal",
+    "rarity": "★★★",
+    "type": "重型対空砲",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm10929001_battle": {
+    "name": "パンジャンドラム — 至高なる女神の降臨 (Battle)",
+    "character": "パンジャンドラム",
+    "skin": "至高なる女神の降臨 · Battle",
+    "rarity": "★★★",
+    "type": "軽火砲",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm10929001_normal": {
+    "name": "パンジャンドラム — 至高なる女神の降臨 (Normal)",
+    "character": "パンジャンドラム",
+    "skin": "至高なる女神の降臨 · Normal",
+    "rarity": "★★★",
+    "type": "軽火砲",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm10929002_battle": {
+    "name": "パンジャンドラム — 家政婦大ピンチ！ピンクアラート (Battle)",
+    "character": "パンジャンドラム",
+    "skin": "家政婦大ピンチ！ピンクアラート · Battle",
+    "rarity": "★★★",
+    "type": "軽火砲",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm10929002_normal": {
+    "name": "パンジャンドラム — 家政婦大ピンチ！ピンクアラート (Normal)",
+    "character": "パンジャンドラム",
+    "skin": "家政婦大ピンチ！ピンクアラート · Normal",
+    "rarity": "★★★",
+    "type": "軽火砲",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm10939001_battle": {
+    "name": "ライントホターⅠ — ブラックパールの伝説 (Battle)",
+    "character": "ライントホターⅠ",
+    "skin": "ブラックパールの伝説 · Battle",
+    "rarity": "★★★",
+    "type": "重型対空砲",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm10939001_normal": {
+    "name": "ライントホターⅠ — ブラックパールの伝説 (Normal)",
+    "character": "ライントホターⅠ",
+    "skin": "ブラックパールの伝説 · Normal",
+    "rarity": "★★★",
+    "type": "重型対空砲",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm10939002_battle": {
+    "name": "ライントホターⅠ — ローレライの歌 (Battle)",
+    "character": "ライントホターⅠ",
+    "skin": "ローレライの歌 · Battle",
+    "rarity": "★★★",
+    "type": "重型対空砲",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm10939002_normal": {
+    "name": "ライントホターⅠ — ローレライの歌 (Normal)",
+    "character": "ライントホターⅠ",
+    "skin": "ローレライの歌 · Normal",
+    "rarity": "★★★",
+    "type": "重型対空砲",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm10939003_battle": {
+    "name": "ライントホターⅠ — ニーベルンゲンの夏の夢 (Battle)",
+    "character": "ライントホターⅠ",
+    "skin": "ニーベルンゲンの夏の夢 · Battle",
+    "rarity": "★★★",
+    "type": "重型対空砲",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm10939003_normal": {
+    "name": "ライントホターⅠ — ニーベルンゲンの夏の夢 (Normal)",
+    "character": "ライントホターⅠ",
+    "skin": "ニーベルンゲンの夏の夢 · Normal",
+    "rarity": "★★★",
+    "type": "重型対空砲",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm10939005_battle": {
+    "name": "ライントホターⅠ — 黄金の残照 (Battle)",
+    "character": "ライントホターⅠ",
+    "skin": "黄金の残照 · Battle",
+    "rarity": "★★★",
+    "type": "重型対空砲",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm10939005_normal": {
+    "name": "ライントホターⅠ — 黄金の残照 (Normal)",
+    "character": "ライントホターⅠ",
+    "skin": "黄金の残照 · Normal",
+    "rarity": "★★★",
+    "type": "重型対空砲",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm10989001_battle": {
+    "name": "VK30.01(P) — 宴にて月を眺める (Battle)",
+    "character": "VK30.01(P)",
+    "skin": "宴にて月を眺める · Battle",
+    "rarity": "★★★",
+    "type": "重戦車",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm10989001_normal": {
+    "name": "VK30.01(P) — 宴にて月を眺める (Normal)",
+    "character": "VK30.01(P)",
+    "skin": "宴にて月を眺める · Normal",
+    "rarity": "★★★",
+    "type": "重戦車",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm10999001_battle": {
+    "name": "フェルディナント — 月影に捧げて (Battle)",
+    "character": "フェルディナント",
+    "skin": "月影に捧げて · Battle",
+    "rarity": "★★★",
+    "type": "重駆逐戦車",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm10999001_normal": {
+    "name": "フェルディナント — 月影に捧げて (Normal)",
+    "character": "フェルディナント",
+    "skin": "月影に捧げて · Normal",
+    "rarity": "★★★",
+    "type": "重駆逐戦車",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm10999002_battle": {
+    "name": "フェルディナント — 万象あれど風情はここにあり (Battle)",
+    "character": "フェルディナント",
+    "skin": "万象あれど風情はここにあり · Battle",
+    "rarity": "★★★",
+    "type": "重駆逐戦車",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm10999002_normal": {
+    "name": "フェルディナント — 万象あれど風情はここにあり (Normal)",
+    "character": "フェルディナント",
+    "skin": "万象あれど風情はここにあり · Normal",
+    "rarity": "★★★",
+    "type": "重駆逐戦車",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm11049001_battle": {
+    "name": "StuIG33B — 現実主義者 (Battle)",
+    "character": "StuIG33B",
+    "skin": "現実主義者 · Battle",
+    "rarity": "★★★",
+    "type": "重駆逐戦車",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm11049001_normal": {
+    "name": "StuIG33B — 現実主義者 (Normal)",
+    "character": "StuIG33B",
+    "skin": "現実主義者 · Normal",
+    "rarity": "★★★",
+    "type": "重駆逐戦車",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm11049002_battle": {
+    "name": "StuIG33B — ヘビメタルの聖歌 (Battle)",
+    "character": "StuIG33B",
+    "skin": "ヘビメタルの聖歌 · Battle",
+    "rarity": "★★★",
+    "type": "重駆逐戦車",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm11049002_normal": {
+    "name": "StuIG33B — ヘビメタルの聖歌 (Normal)",
+    "character": "StuIG33B",
+    "skin": "ヘビメタルの聖歌 · Normal",
+    "rarity": "★★★",
+    "type": "重駆逐戦車",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm11179001_battle": {
+    "name": "シュトルムティーガー初期型 — ロンドのリズム (Battle)",
+    "character": "シュトルムティーガー初期型",
+    "skin": "ロンドのリズム · Battle",
+    "rarity": "★★★",
+    "type": "重火砲",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm11179001_normal": {
+    "name": "シュトルムティーガー初期型 — ロンドのリズム (Normal)",
+    "character": "シュトルムティーガー初期型",
+    "skin": "ロンドのリズム · Normal",
+    "rarity": "★★★",
+    "type": "重火砲",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm11179002_battle": {
+    "name": "シュトルムティーガー初期型 — フルボア・レディのマジック花火 (Battle)",
+    "character": "シュトルムティーガー初期型",
+    "skin": "フルボア・レディのマジック花火 · Battle",
+    "rarity": "★★★",
+    "type": "重火砲",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm11179002_normal": {
+    "name": "シュトルムティーガー初期型 — フルボア・レディのマジック花火 (Normal)",
+    "character": "シュトルムティーガー初期型",
+    "skin": "フルボア・レディのマジック花火 · Normal",
+    "rarity": "★★★",
+    "type": "重火砲",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm11239002_battle": {
+    "name": "BM-8 カチューシャ — BRIDE×FAMILY (Battle)",
+    "character": "BM-8 カチューシャ",
+    "skin": "BRIDE×FAMILY · Battle",
+    "rarity": "★★★",
+    "type": "軽火砲",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm11239002_normal": {
+    "name": "BM-8 カチューシャ — BRIDE×FAMILY (Normal)",
+    "character": "BM-8 カチューシャ",
+    "skin": "BRIDE×FAMILY · Normal",
+    "rarity": "★★★",
+    "type": "軽火砲",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm11239003_battle": {
+    "name": "BM-8 カチューシャ — 約束されたハンティング・シーズン (Battle)",
+    "character": "BM-8 カチューシャ",
+    "skin": "約束されたハンティング・シーズン · Battle",
+    "rarity": "★★★",
+    "type": "軽火砲",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm11239003_normal": {
+    "name": "BM-8 カチューシャ — 約束されたハンティング・シーズン (Normal)",
+    "character": "BM-8 カチューシャ",
+    "skin": "約束されたハンティング・シーズン · Normal",
+    "rarity": "★★★",
+    "type": "軽火砲",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm11239005_battle": {
+    "name": "BM-8 カチューシャ — 930億光年の奇跡 (Battle)",
+    "character": "BM-8 カチューシャ",
+    "skin": "930億光年の奇跡 · Battle",
+    "rarity": "★★★",
+    "type": "軽火砲",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm11239005_normal": {
+    "name": "BM-8 カチューシャ — 930億光年の奇跡 (Normal)",
+    "character": "BM-8 カチューシャ",
+    "skin": "930億光年の奇跡 · Normal",
+    "rarity": "★★★",
+    "type": "軽火砲",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm11379002_battle": {
+    "name": "パンツァーヴェルファー — 薄煙忍法帖 (Battle)",
+    "character": "パンツァーヴェルファー",
+    "skin": "薄煙忍法帖 · Battle",
+    "rarity": "★★★",
+    "type": "軽火砲",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm11379002_normal": {
+    "name": "パンツァーヴェルファー — 薄煙忍法帖 (Normal)",
+    "character": "パンツァーヴェルファー",
+    "skin": "薄煙忍法帖 · Normal",
+    "rarity": "★★★",
+    "type": "軽火砲",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm11379003_battle": {
+    "name": "パンツァーヴェルファー — ファイト・バック・トゥ・スクール (Battle)",
+    "character": "パンツァーヴェルファー",
+    "skin": "ファイト・バック・トゥ・スクール · Battle",
+    "rarity": "★★★",
+    "type": "軽火砲",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm11379003_normal": {
+    "name": "パンツァーヴェルファー — ファイト・バック・トゥ・スクール (Normal)",
+    "character": "パンツァーヴェルファー",
+    "skin": "ファイト・バック・トゥ・スクール · Normal",
+    "rarity": "★★★",
+    "type": "軽火砲",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm11379004_battle": {
+    "name": "パンツァーヴェルファー — 宇宙から料理の愛を捧ぐ (Battle)",
+    "character": "パンツァーヴェルファー",
+    "skin": "宇宙から料理の愛を捧ぐ · Battle",
+    "rarity": "★★★",
+    "type": "軽火砲",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm11379004_normal": {
+    "name": "パンツァーヴェルファー — 宇宙から料理の愛を捧ぐ (Normal)",
+    "character": "パンツァーヴェルファー",
+    "skin": "宇宙から料理の愛を捧ぐ · Normal",
+    "rarity": "★★★",
+    "type": "軽火砲",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm11569001_battle": {
+    "name": "Sd.Kfz.231 8-Rad — 無慈悲な殺陣 (Battle)",
+    "character": "Sd.Kfz.231 8-Rad",
+    "skin": "無慈悲な殺陣 · Battle",
+    "rarity": "★★★",
+    "type": "軽戦車",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm11569001_normal": {
+    "name": "Sd.Kfz.231 8-Rad — 無慈悲な殺陣 (Normal)",
+    "character": "Sd.Kfz.231 8-Rad",
+    "skin": "無慈悲な殺陣 · Normal",
+    "rarity": "★★★",
+    "type": "軽戦車",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm11589001_battle": {
+    "name": "ISU-122 — 赤き空の卒業式 (Battle)",
+    "character": "ISU-122",
+    "skin": "赤き空の卒業式 · Battle",
+    "rarity": "★★★",
+    "type": "重駆逐戦車",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm11589001_normal": {
+    "name": "ISU-122 — 赤き空の卒業式 (Normal)",
+    "character": "ISU-122",
+    "skin": "赤き空の卒業式 · Normal",
+    "rarity": "★★★",
+    "type": "重駆逐戦車",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm11589002_battle": {
+    "name": "ISU-122 — 強襲部隊の先駆け (Battle)",
+    "character": "ISU-122",
+    "skin": "強襲部隊の先駆け · Battle",
+    "rarity": "★★★",
+    "type": "重駆逐戦車",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm11589002_normal": {
+    "name": "ISU-122 — 強襲部隊の先駆け (Normal)",
+    "character": "ISU-122",
+    "skin": "強襲部隊の先駆け · Normal",
+    "rarity": "★★★",
+    "type": "重駆逐戦車",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm11619002_battle": {
+    "name": "マルフーシャ — 残照に佇む戦乙女 (Battle)",
+    "character": "マルフーシャ",
+    "skin": "残照に佇む戦乙女 · Battle",
+    "rarity": "★★★",
+    "type": "軽戦車",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm11619002_normal": {
+    "name": "マルフーシャ — 残照に佇む戦乙女 (Normal)",
+    "character": "マルフーシャ",
+    "skin": "残照に佇む戦乙女 · Normal",
+    "rarity": "★★★",
+    "type": "軽戦車",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm11669001_battle": {
+    "name": "E-10 — 玉泉凝脂 (Battle)",
+    "character": "E-10",
+    "skin": "玉泉凝脂 · Battle",
+    "rarity": "★★★",
+    "type": "軽駆逐戦車",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm11669001_normal": {
+    "name": "E-10 — 玉泉凝脂 (Normal)",
+    "character": "E-10",
+    "skin": "玉泉凝脂 · Normal",
+    "rarity": "★★★",
+    "type": "軽駆逐戦車",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm11689001_battle": {
+    "name": "ティーガー・マウス — EVOL極地戦闘服 (Battle)",
+    "character": "ティーガー・マウス",
+    "skin": "EVOL極地戦闘服 · Battle",
+    "rarity": "★★★",
+    "type": "重戦車",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm11689001_normal": {
+    "name": "ティーガー・マウス — EVOL極地戦闘服 (Normal)",
+    "character": "ティーガー・マウス",
+    "skin": "EVOL極地戦闘服 · Normal",
+    "rarity": "★★★",
+    "type": "重戦車",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm11689002_battle": {
+    "name": "ティーガー・マウス — ふんわりとした時間 (Battle)",
+    "character": "ティーガー・マウス",
+    "skin": "ふんわりとした時間 · Battle",
+    "rarity": "★★★",
+    "type": "重戦車",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm11689002_normal": {
+    "name": "ティーガー・マウス — ふんわりとした時間 (Normal)",
+    "character": "ティーガー・マウス",
+    "skin": "ふんわりとした時間 · Normal",
+    "rarity": "★★★",
+    "type": "重戦車",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm11709003_battle": {
+    "name": "KV-6F — 神機合体KV-6！ (Battle)",
+    "character": "KV-6F",
+    "skin": "神機合体KV-6！ · Battle",
+    "rarity": "★★★",
+    "type": "重戦車",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm11709003_normal": {
+    "name": "KV-6F — 神機合体KV-6！ (Normal)",
+    "character": "KV-6F",
+    "skin": "神機合体KV-6！ · Normal",
+    "rarity": "★★★",
+    "type": "重戦車",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm11719002_battle": {
+    "name": "スネジンカ — 自由への導き手 (Battle)",
+    "character": "スネジンカ",
+    "skin": "自由への導き手 · Battle",
+    "rarity": "★★★",
+    "type": "軽火砲",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm11719002_normal": {
+    "name": "スネジンカ — 自由への導き手 (Normal)",
+    "character": "スネジンカ",
+    "skin": "自由への導き手 · Normal",
+    "rarity": "★★★",
+    "type": "軽火砲",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm11809001_battle": {
+    "name": "FV4004 — 宮中の秘め事 (Battle)",
+    "character": "FV4004",
+    "skin": "宮中の秘め事 · Battle",
+    "rarity": "★★★",
+    "type": "重駆逐戦車",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm11809001_normal": {
+    "name": "FV4004 — 宮中の秘め事 (Normal)",
+    "character": "FV4004",
+    "skin": "宮中の秘め事 · Normal",
+    "rarity": "★★★",
+    "type": "重駆逐戦車",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm11890201_battle": {
+    "name": "ハチロクVer. TARDIS Device (Battle)",
+    "character": "ハチロクVer. TARDIS Device",
+    "skin": "Base · Battle",
+    "rarity": "★★★",
+    "type": "重戦車",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm11890201_normal": {
+    "name": "ハチロクVer. TARDIS Device (Normal)",
+    "character": "ハチロクVer. TARDIS Device",
+    "skin": "Base · Normal",
+    "rarity": "★★★",
+    "type": "重戦車",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm11899001_battle": {
+    "name": "ハチロクVer. TARDIS Device — 聖夜の小さき貨物列車 (Battle)",
+    "character": "ハチロクVer. TARDIS Device",
+    "skin": "聖夜の小さき貨物列車 · Battle",
+    "rarity": "★★★",
+    "type": "重戦車",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm11899001_normal": {
+    "name": "ハチロクVer. TARDIS Device — 聖夜の小さき貨物列車 (Normal)",
+    "character": "ハチロクVer. TARDIS Device",
+    "skin": "聖夜の小さき貨物列車 · Normal",
+    "rarity": "★★★",
+    "type": "重戦車",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20039001_battle": {
+    "name": "Tu-4 — 碧波霧雨 (Battle)",
+    "character": "Tu-4",
+    "skin": "碧波霧雨 · Battle",
+    "rarity": "★★★",
+    "type": "重爆撃機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20039001_normal": {
+    "name": "Tu-4 — 碧波霧雨 (Normal)",
+    "character": "Tu-4",
+    "skin": "碧波霧雨 · Normal",
+    "rarity": "★★★",
+    "type": "重爆撃機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20039003_battle": {
+    "name": "Tu-4 — 純白の騎士 (Battle)",
+    "character": "Tu-4",
+    "skin": "純白の騎士 · Battle",
+    "rarity": "★★★",
+    "type": "重爆撃機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20039003_normal": {
+    "name": "Tu-4 — 純白の騎士 (Normal)",
+    "character": "Tu-4",
+    "skin": "純白の騎士 · Normal",
+    "rarity": "★★★",
+    "type": "重爆撃機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20069002_battle": {
+    "name": "Bf109E-4 — 君へのラプソディー (Battle)",
+    "character": "Bf109E-4",
+    "skin": "君へのラプソディー · Battle",
+    "rarity": "★★★",
+    "type": "軽戦闘機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20069002_normal": {
+    "name": "Bf109E-4 — 君へのラプソディー (Normal)",
+    "character": "Bf109E-4",
+    "skin": "君へのラプソディー · Normal",
+    "rarity": "★★★",
+    "type": "軽戦闘機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20069004_battle": {
+    "name": "Bf109E-4 — 黒いチューリップ (Battle)",
+    "character": "Bf109E-4",
+    "skin": "黒いチューリップ · Battle",
+    "rarity": "★★★",
+    "type": "軽戦闘機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20069004_normal": {
+    "name": "Bf109E-4 — 黒いチューリップ (Normal)",
+    "character": "Bf109E-4",
+    "skin": "黒いチューリップ · Normal",
+    "rarity": "★★★",
+    "type": "軽戦闘機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20079001_battle": {
+    "name": "F4U-1 コルセア — 灼眼のセイレーン (Battle)",
+    "character": "F4U-1 コルセア",
+    "skin": "灼眼のセイレーン · Battle",
+    "rarity": "★★",
+    "type": "軽戦闘機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20079001_normal": {
+    "name": "F4U-1 コルセア — 灼眼のセイレーン (Normal)",
+    "character": "F4U-1 コルセア",
+    "skin": "灼眼のセイレーン · Normal",
+    "rarity": "★★",
+    "type": "軽戦闘機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20089002_battle": {
+    "name": "スピットファイアMK.Ⅰ — 凱旋と栄誉 (Battle)",
+    "character": "スピットファイアMK.Ⅰ",
+    "skin": "凱旋と栄誉 · Battle",
+    "rarity": "★★★",
+    "type": "軽戦闘機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20089002_normal": {
+    "name": "スピットファイアMK.Ⅰ — 凱旋と栄誉 (Normal)",
+    "character": "スピットファイアMK.Ⅰ",
+    "skin": "凱旋と栄誉 · Normal",
+    "rarity": "★★★",
+    "type": "軽戦闘機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20149001_battle": {
+    "name": "テンペストMk.Ⅱ — 七星貫通剣 (Battle)",
+    "character": "テンペストMk.Ⅱ",
+    "skin": "七星貫通剣 · Battle",
+    "rarity": "★★★",
+    "type": "軽攻撃機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20149001_normal": {
+    "name": "テンペストMk.Ⅱ — 七星貫通剣 (Normal)",
+    "character": "テンペストMk.Ⅱ",
+    "skin": "七星貫通剣 · Normal",
+    "rarity": "★★★",
+    "type": "軽攻撃機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20159001_battle": {
+    "name": "ランカスターMK.Ⅰ — 紅蓮ノ魔女 (Battle)",
+    "character": "ランカスターMK.Ⅰ",
+    "skin": "紅蓮ノ魔女 · Battle",
+    "rarity": "★★★",
+    "type": "重爆撃機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20159001_normal": {
+    "name": "ランカスターMK.Ⅰ — 紅蓮ノ魔女 (Normal)",
+    "character": "ランカスターMK.Ⅰ",
+    "skin": "紅蓮ノ魔女 · Normal",
+    "rarity": "★★★",
+    "type": "重爆撃機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20169001_battle": {
+    "name": "B-25Bミッチェル — 長旅のトナカイ (Battle)",
+    "character": "B-25Bミッチェル",
+    "skin": "長旅のトナカイ · Battle",
+    "rarity": "★★",
+    "type": "中爆撃機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20169001_normal": {
+    "name": "B-25Bミッチェル — 長旅のトナカイ (Normal)",
+    "character": "B-25Bミッチェル",
+    "skin": "長旅のトナカイ · Normal",
+    "rarity": "★★",
+    "type": "中爆撃機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20169002_battle": {
+    "name": "B-25Bミッチェル — 海風と休暇 (Battle)",
+    "character": "B-25Bミッチェル",
+    "skin": "海風と休暇 · Battle",
+    "rarity": "★★",
+    "type": "中爆撃機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20169002_normal": {
+    "name": "B-25Bミッチェル — 海風と休暇 (Normal)",
+    "character": "B-25Bミッチェル",
+    "skin": "海風と休暇 · Normal",
+    "rarity": "★★",
+    "type": "中爆撃機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20219001_battle": {
+    "name": "Ju87Bスツーカ — 黄昏ノ仮装魔王 (Battle)",
+    "character": "Ju87Bスツーカ",
+    "skin": "黄昏ノ仮装魔王 · Battle",
+    "rarity": "★★",
+    "type": "軽攻撃機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20219001_normal": {
+    "name": "Ju87Bスツーカ — 黄昏ノ仮装魔王 (Normal)",
+    "character": "Ju87Bスツーカ",
+    "skin": "黄昏ノ仮装魔王 · Normal",
+    "rarity": "★★",
+    "type": "軽攻撃機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20219004_battle": {
+    "name": "Ju87Bスツーカ — オーロラの女神 (Battle)",
+    "character": "Ju87Bスツーカ",
+    "skin": "オーロラの女神 · Battle",
+    "rarity": "★★",
+    "type": "軽攻撃機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20219004_normal": {
+    "name": "Ju87Bスツーカ — オーロラの女神 (Normal)",
+    "character": "Ju87Bスツーカ",
+    "skin": "オーロラの女神 · Normal",
+    "rarity": "★★",
+    "type": "軽攻撃機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20219006_battle": {
+    "name": "Ju87Bスツーカ — 墨染めの誓い (Battle)",
+    "character": "Ju87Bスツーカ",
+    "skin": "墨染めの誓い · Battle",
+    "rarity": "★★",
+    "type": "軽攻撃機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20219006_normal": {
+    "name": "Ju87Bスツーカ — 墨染めの誓い (Normal)",
+    "character": "Ju87Bスツーカ",
+    "skin": "墨染めの誓い · Normal",
+    "rarity": "★★",
+    "type": "軽攻撃機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20219104_battle": {
+    "name": "Ju87Bスツーカ — オーロラの女神G (Battle)",
+    "character": "Ju87Bスツーカ",
+    "skin": "オーロラの女神G · Battle",
+    "rarity": "★★",
+    "type": "軽攻撃機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20219104_normal": {
+    "name": "Ju87Bスツーカ — オーロラの女神G (Normal)",
+    "character": "Ju87Bスツーカ",
+    "skin": "オーロラの女神G · Normal",
+    "rarity": "★★",
+    "type": "軽攻撃機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20219106_battle": {
+    "name": "Ju87Bスツーカ — 墨染めの誓い (Battle)",
+    "character": "Ju87Bスツーカ",
+    "skin": "墨染めの誓い · Battle",
+    "rarity": "★★",
+    "type": "軽攻撃機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20219106_normal": {
+    "name": "Ju87Bスツーカ — 墨染めの誓い (Normal)",
+    "character": "Ju87Bスツーカ",
+    "skin": "墨染めの誓い · Normal",
+    "rarity": "★★",
+    "type": "軽攻撃機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20259003_battle": {
+    "name": "P-51A マスタング — 空を勝ち取る者 (Battle)",
+    "character": "P-51A マスタング",
+    "skin": "空を勝ち取る者 · Battle",
+    "rarity": "★★★",
+    "type": "軽攻撃機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20259003_normal": {
+    "name": "P-51A マスタング — 空を勝ち取る者 (Normal)",
+    "character": "P-51A マスタング",
+    "skin": "空を勝ち取る者 · Normal",
+    "rarity": "★★★",
+    "type": "軽攻撃機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20269003_battle": {
+    "name": "Fw190A — 快刀、桜花を断つ！ (Battle)",
+    "character": "Fw190A",
+    "skin": "快刀、桜花を断つ！ · Battle",
+    "rarity": "★★★",
+    "type": "軽戦闘機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20269003_normal": {
+    "name": "Fw190A — 快刀、桜花を断つ！ (Normal)",
+    "character": "Fw190A",
+    "skin": "快刀、桜花を断つ！ · Normal",
+    "rarity": "★★★",
+    "type": "軽戦闘機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20299001_battle": {
+    "name": "B-29A スーパーフォートレス — 蒼穹の支配者 (Battle)",
+    "character": "B-29A スーパーフォートレス",
+    "skin": "蒼穹の支配者 · Battle",
+    "rarity": "★★★",
+    "type": "重爆撃機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20299001_normal": {
+    "name": "B-29A スーパーフォートレス — 蒼穹の支配者 (Normal)",
+    "character": "B-29A スーパーフォートレス",
+    "skin": "蒼穹の支配者 · Normal",
+    "rarity": "★★★",
+    "type": "重爆撃機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20299002_battle": {
+    "name": "B-29A スーパーフォートレス — 聖夜の不落城 (Battle)",
+    "character": "B-29A スーパーフォートレス",
+    "skin": "聖夜の不落城 · Battle",
+    "rarity": "★★★",
+    "type": "重爆撃機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20299002_normal": {
+    "name": "B-29A スーパーフォートレス — 聖夜の不落城 (Normal)",
+    "character": "B-29A スーパーフォートレス",
+    "skin": "聖夜の不落城 · Normal",
+    "rarity": "★★★",
+    "type": "重爆撃機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20299003_battle": {
+    "name": "B-29A スーパーフォートレス — ジークフリートの勇気 (Battle)",
+    "character": "B-29A スーパーフォートレス",
+    "skin": "ジークフリートの勇気 · Battle",
+    "rarity": "★★★",
+    "type": "重爆撃機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20299003_normal": {
+    "name": "B-29A スーパーフォートレス — ジークフリートの勇気 (Normal)",
+    "character": "B-29A スーパーフォートレス",
+    "skin": "ジークフリートの勇気 · Normal",
+    "rarity": "★★★",
+    "type": "重爆撃機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20309001_battle": {
+    "name": "Ho229 — 夜空の守護神 (Battle)",
+    "character": "Ho229",
+    "skin": "夜空の守護神 · Battle",
+    "rarity": "★★★",
+    "type": "重戦闘機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20309001_normal": {
+    "name": "Ho229 — 夜空の守護神 (Normal)",
+    "character": "Ho229",
+    "skin": "夜空の守護神 · Normal",
+    "rarity": "★★★",
+    "type": "重戦闘機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20309002_battle": {
+    "name": "Ho229 — 地下アイドル229 (Battle)",
+    "character": "Ho229",
+    "skin": "地下アイドル229 · Battle",
+    "rarity": "★★★",
+    "type": "重戦闘機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20309002_normal": {
+    "name": "Ho229 — 地下アイドル229 (Normal)",
+    "character": "Ho229",
+    "skin": "地下アイドル229 · Normal",
+    "rarity": "★★★",
+    "type": "重戦闘機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20319002_battle": {
+    "name": "AD-1 スカイレイダー — トラブルメーカー (Battle)",
+    "character": "AD-1 スカイレイダー",
+    "skin": "トラブルメーカー · Battle",
+    "rarity": "★★★",
+    "type": "軽攻撃機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20319002_normal": {
+    "name": "AD-1 スカイレイダー — トラブルメーカー (Normal)",
+    "character": "AD-1 スカイレイダー",
+    "skin": "トラブルメーカー · Normal",
+    "rarity": "★★★",
+    "type": "軽攻撃機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20329001_battle": {
+    "name": "モスキートNF Mk.Ⅰ — ブロッケン山を超えて (Battle)",
+    "character": "モスキートNF Mk.Ⅰ",
+    "skin": "ブロッケン山を超えて · Battle",
+    "rarity": "★★",
+    "type": "重戦闘機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20329001_normal": {
+    "name": "モスキートNF Mk.Ⅰ — ブロッケン山を超えて (Normal)",
+    "character": "モスキートNF Mk.Ⅰ",
+    "skin": "ブロッケン山を超えて · Normal",
+    "rarity": "★★",
+    "type": "重戦闘機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20369001_battle": {
+    "name": "零戦二一型 — 零ノ神楽 (Battle)",
+    "character": "零戦二一型",
+    "skin": "零ノ神楽 · Battle",
+    "rarity": "★★★",
+    "type": "軽戦闘機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20369001_normal": {
+    "name": "零戦二一型 — 零ノ神楽 (Normal)",
+    "character": "零戦二一型",
+    "skin": "零ノ神楽 · Normal",
+    "rarity": "★★★",
+    "type": "軽戦闘機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20369002_battle": {
+    "name": "零戦二一型 — 清爽なる殲刀姫 (Battle)",
+    "character": "零戦二一型",
+    "skin": "清爽なる殲刀姫 · Battle",
+    "rarity": "★★★",
+    "type": "軽戦闘機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20369002_normal": {
+    "name": "零戦二一型 — 清爽なる殲刀姫 (Normal)",
+    "character": "零戦二一型",
+    "skin": "清爽なる殲刀姫 · Normal",
+    "rarity": "★★★",
+    "type": "軽戦闘機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20369003_battle": {
+    "name": "零戦二一型 — 心地よき納涼気分 (Battle)",
+    "character": "零戦二一型",
+    "skin": "心地よき納涼気分 · Battle",
+    "rarity": "★★★",
+    "type": "軽戦闘機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20369003_normal": {
+    "name": "零戦二一型 — 心地よき納涼気分 (Normal)",
+    "character": "零戦二一型",
+    "skin": "心地よき納涼気分 · Normal",
+    "rarity": "★★★",
+    "type": "軽戦闘機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20399002_battle": {
+    "name": "P-47B サンダーボルト — 花の守り人と収穫と (Battle)",
+    "character": "P-47B サンダーボルト",
+    "skin": "花の守り人と収穫と · Battle",
+    "rarity": "★★★",
+    "type": "軽戦闘機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20399002_normal": {
+    "name": "P-47B サンダーボルト — 花の守り人と収穫と (Normal)",
+    "character": "P-47B サンダーボルト",
+    "skin": "花の守り人と収穫と · Normal",
+    "rarity": "★★★",
+    "type": "軽戦闘機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20399003_battle": {
+    "name": "P-47B サンダーボルト — 日焼け対策と特別サービス (Battle)",
+    "character": "P-47B サンダーボルト",
+    "skin": "日焼け対策と特別サービス · Battle",
+    "rarity": "★★★",
+    "type": "軽戦闘機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20399003_normal": {
+    "name": "P-47B サンダーボルト — 日焼け対策と特別サービス (Normal)",
+    "character": "P-47B サンダーボルト",
+    "skin": "日焼け対策と特別サービス · Normal",
+    "rarity": "★★★",
+    "type": "軽戦闘機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20419003_battle": {
+    "name": "B-24 リベレーター — ワールドオープン (Battle)",
+    "character": "B-24 リベレーター",
+    "skin": "ワールドオープン · Battle",
+    "rarity": "★★",
+    "type": "重爆撃機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20419003_normal": {
+    "name": "B-24 リベレーター — ワールドオープン (Normal)",
+    "character": "B-24 リベレーター",
+    "skin": "ワールドオープン · Normal",
+    "rarity": "★★",
+    "type": "重爆撃機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20419004_battle": {
+    "name": "B-24 リベレーター — Skin 9004 (Battle)",
+    "character": "B-24 リベレーター",
+    "skin": "Skin 9004 · Battle",
+    "rarity": "★★",
+    "type": "重爆撃機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20419004_normal": {
+    "name": "B-24 リベレーター — Skin 9004 (Normal)",
+    "character": "B-24 リベレーター",
+    "skin": "Skin 9004 · Normal",
+    "rarity": "★★",
+    "type": "重爆撃機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20449001_battle": {
+    "name": "P-61A ブラックウィドウ — 百機夜航 (Battle)",
+    "character": "P-61A ブラックウィドウ",
+    "skin": "百機夜航 · Battle",
+    "rarity": "★★★",
+    "type": "重戦闘機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20449001_normal": {
+    "name": "P-61A ブラックウィドウ — 百機夜航 (Normal)",
+    "character": "P-61A ブラックウィドウ",
+    "skin": "百機夜航 · Normal",
+    "rarity": "★★★",
+    "type": "重戦闘機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20449002_battle": {
+    "name": "P-61A ブラックウィドウ — 雍容たる2人だけの宴 (Battle)",
+    "character": "P-61A ブラックウィドウ",
+    "skin": "雍容たる2人だけの宴 · Battle",
+    "rarity": "★★★",
+    "type": "重戦闘機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20449002_normal": {
+    "name": "P-61A ブラックウィドウ — 雍容たる2人だけの宴 (Normal)",
+    "character": "P-61A ブラックウィドウ",
+    "skin": "雍容たる2人だけの宴 · Normal",
+    "rarity": "★★★",
+    "type": "重戦闘機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20449003_battle": {
+    "name": "P-61A ブラックウィドウ — さぁ、恐れることはないわよ… (Battle)",
+    "character": "P-61A ブラックウィドウ",
+    "skin": "さぁ、恐れることはないわよ… · Battle",
+    "rarity": "★★★",
+    "type": "重戦闘機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20449003_normal": {
+    "name": "P-61A ブラックウィドウ — さぁ、恐れることはないわよ… (Normal)",
+    "character": "P-61A ブラックウィドウ",
+    "skin": "さぁ、恐れることはないわよ… · Normal",
+    "rarity": "★★★",
+    "type": "重戦闘機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20459001_battle": {
+    "name": "He219A-0 — 聖夜に唄うウーフー (Battle)",
+    "character": "He219A-0",
+    "skin": "聖夜に唄うウーフー · Battle",
+    "rarity": "★★★",
+    "type": "重戦闘機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20459001_normal": {
+    "name": "He219A-0 — 聖夜に唄うウーフー (Normal)",
+    "character": "He219A-0",
+    "skin": "聖夜に唄うウーフー · Normal",
+    "rarity": "★★★",
+    "type": "重戦闘機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20529002_battle": {
+    "name": "Pe-8 — 白金工作員 (Battle)",
+    "character": "Pe-8",
+    "skin": "白金工作員 · Battle",
+    "rarity": "★★",
+    "type": "重爆撃機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20529002_normal": {
+    "name": "Pe-8 — 白金工作員 (Normal)",
+    "character": "Pe-8",
+    "skin": "白金工作員 · Normal",
+    "rarity": "★★",
+    "type": "重爆撃機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20549001_battle": {
+    "name": "P-39D エアラコブラ — エアラコブラ、山海を往く (Battle)",
+    "character": "P-39D エアラコブラ",
+    "skin": "エアラコブラ、山海を往く · Battle",
+    "rarity": "★★★",
+    "type": "重戦闘機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20549001_normal": {
+    "name": "P-39D エアラコブラ — エアラコブラ、山海を往く (Normal)",
+    "character": "P-39D エアラコブラ",
+    "skin": "エアラコブラ、山海を往く · Normal",
+    "rarity": "★★★",
+    "type": "重戦闘機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20549002_battle": {
+    "name": "P-39D エアラコブラ — 蝶と恋と花と (Battle)",
+    "character": "P-39D エアラコブラ",
+    "skin": "蝶と恋と花と · Battle",
+    "rarity": "★★★",
+    "type": "重戦闘機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20549002_normal": {
+    "name": "P-39D エアラコブラ — 蝶と恋と花と (Normal)",
+    "character": "P-39D エアラコブラ",
+    "skin": "蝶と恋と花と · Normal",
+    "rarity": "★★★",
+    "type": "重戦闘機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20579001_battle": {
+    "name": "I-220 — 夜の街に潜む希少価値 (Battle)",
+    "character": "I-220",
+    "skin": "夜の街に潜む希少価値 · Battle",
+    "rarity": "★★★",
+    "type": "軽戦闘機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20579001_normal": {
+    "name": "I-220 — 夜の街に潜む希少価値 (Normal)",
+    "character": "I-220",
+    "skin": "夜の街に潜む希少価値 · Normal",
+    "rarity": "★★★",
+    "type": "軽戦闘機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20589001_battle": {
+    "name": "F8F-1 ベアキャット — 黒船忍法帖 (Battle)",
+    "character": "F8F-1 ベアキャット",
+    "skin": "黒船忍法帖 · Battle",
+    "rarity": "★★★",
+    "type": "軽戦闘機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20589001_normal": {
+    "name": "F8F-1 ベアキャット — 黒船忍法帖 (Normal)",
+    "character": "F8F-1 ベアキャット",
+    "skin": "黒船忍法帖 · Normal",
+    "rarity": "★★★",
+    "type": "軽戦闘機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20599001_battle": {
+    "name": "彗星一一型 — スター・オフ・レースクイーン (Battle)",
+    "character": "彗星一一型",
+    "skin": "スター・オフ・レースクイーン · Battle",
+    "rarity": "★★",
+    "type": "軽攻撃機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20599001_normal": {
+    "name": "彗星一一型 — スター・オフ・レースクイーン (Normal)",
+    "character": "彗星一一型",
+    "skin": "スター・オフ・レースクイーン · Normal",
+    "rarity": "★★",
+    "type": "軽攻撃機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20609001_battle": {
+    "name": "雷電一一型 — 快刀乱麻を断つ！ (Battle)",
+    "character": "雷電一一型",
+    "skin": "快刀乱麻を断つ！ · Battle",
+    "rarity": "★★★",
+    "type": "軽戦闘機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20609001_normal": {
+    "name": "雷電一一型 — 快刀乱麻を断つ！ (Normal)",
+    "character": "雷電一一型",
+    "skin": "快刀乱麻を断つ！ · Normal",
+    "rarity": "★★★",
+    "type": "軽戦闘機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20689001_battle": {
+    "name": "試製烈風 — 風そよぐ夢浮橋 (Battle)",
+    "character": "試製烈風",
+    "skin": "風そよぐ夢浮橋 · Battle",
+    "rarity": "★★★",
+    "type": "軽戦闘機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20689001_normal": {
+    "name": "試製烈風 — 風そよぐ夢浮橋 (Normal)",
+    "character": "試製烈風",
+    "skin": "風そよぐ夢浮橋 · Normal",
+    "rarity": "★★★",
+    "type": "軽戦闘機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20689002_battle": {
+    "name": "試製烈風 — 白い絶景 (Battle)",
+    "character": "試製烈風",
+    "skin": "白い絶景 · Battle",
+    "rarity": "★★★",
+    "type": "軽戦闘機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20689002_normal": {
+    "name": "試製烈風 — 白い絶景 (Normal)",
+    "character": "試製烈風",
+    "skin": "白い絶景 · Normal",
+    "rarity": "★★★",
+    "type": "軽戦闘機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20709002_battle": {
+    "name": "深山 — 夜勤の看護師 (Battle)",
+    "character": "深山",
+    "skin": "夜勤の看護師 · Battle",
+    "rarity": "★★★",
+    "type": "重爆撃機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20709002_normal": {
+    "name": "深山 — 夜勤の看護師 (Normal)",
+    "character": "深山",
+    "skin": "夜勤の看護師 · Normal",
+    "rarity": "★★★",
+    "type": "重爆撃機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20719001_battle": {
+    "name": "Yer-2 M-105 — 雪国からの使者 (Battle)",
+    "character": "Yer-2 M-105",
+    "skin": "雪国からの使者 · Battle",
+    "rarity": "★★",
+    "type": "中爆撃機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20719001_normal": {
+    "name": "Yer-2 M-105 — 雪国からの使者 (Normal)",
+    "character": "Yer-2 M-105",
+    "skin": "雪国からの使者 · Normal",
+    "rarity": "★★",
+    "type": "中爆撃機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20759001_battle": {
+    "name": "Me262A-1a シュヴァルべ — 闇然礼装・コンツェルト (Battle)",
+    "character": "Me262A-1a シュヴァルべ",
+    "skin": "闇然礼装・コンツェルト · Battle",
+    "rarity": "★★★",
+    "type": "重戦闘機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20759001_normal": {
+    "name": "Me262A-1a シュヴァルべ — 闇然礼装・コンツェルト (Normal)",
+    "character": "Me262A-1a シュヴァルべ",
+    "skin": "闇然礼装・コンツェルト · Normal",
+    "rarity": "★★★",
+    "type": "重戦闘機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20759006_battle": {
+    "name": "Me262A-1a シュヴァルべ — 波を切り裂く燕 (Battle)",
+    "character": "Me262A-1a シュヴァルべ",
+    "skin": "波を切り裂く燕 · Battle",
+    "rarity": "★★★",
+    "type": "重戦闘機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20759006_normal": {
+    "name": "Me262A-1a シュヴァルべ — 波を切り裂く燕 (Normal)",
+    "character": "Me262A-1a シュヴァルべ",
+    "skin": "波を切り裂く燕 · Normal",
+    "rarity": "★★★",
+    "type": "重戦闘機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20779002_battle": {
+    "name": "試製震電 — 先輩と訓練のひととき (Battle)",
+    "character": "試製震電",
+    "skin": "先輩と訓練のひととき · Battle",
+    "rarity": "★★★",
+    "type": "軽戦闘機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20779002_normal": {
+    "name": "試製震電 — 先輩と訓練のひととき (Normal)",
+    "character": "試製震電",
+    "skin": "先輩と訓練のひととき · Normal",
+    "rarity": "★★★",
+    "type": "軽戦闘機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20789001_battle": {
+    "name": "月光一一型 — 月下の踊り子 (Battle)",
+    "character": "月光一一型",
+    "skin": "月下の踊り子 · Battle",
+    "rarity": "★★★",
+    "type": "重戦闘機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20789001_normal": {
+    "name": "月光一一型 — 月下の踊り子 (Normal)",
+    "character": "月光一一型",
+    "skin": "月下の踊り子 · Normal",
+    "rarity": "★★★",
+    "type": "重戦闘機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20789002_battle": {
+    "name": "月光一一型 — 月下の麗姿 (Battle)",
+    "character": "月光一一型",
+    "skin": "月下の麗姿 · Battle",
+    "rarity": "★★★",
+    "type": "重戦闘機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20789002_normal": {
+    "name": "月光一一型 — 月下の麗姿 (Normal)",
+    "character": "月光一一型",
+    "skin": "月下の麗姿 · Normal",
+    "rarity": "★★★",
+    "type": "重戦闘機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20799001_battle": {
+    "name": "XP-55 アセンダー — 波の頂へ！ (Battle)",
+    "character": "XP-55 アセンダー",
+    "skin": "波の頂へ！ · Battle",
+    "rarity": "★★★",
+    "type": "軽戦闘機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20799001_normal": {
+    "name": "XP-55 アセンダー — 波の頂へ！ (Normal)",
+    "character": "XP-55 アセンダー",
+    "skin": "波の頂へ！ · Normal",
+    "rarity": "★★★",
+    "type": "軽戦闘機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20819002_battle": {
+    "name": "ハリファックスB MK.Ⅰ — 基本戦争法 (Battle)",
+    "character": "ハリファックスB MK.Ⅰ",
+    "skin": "基本戦争法 · Battle",
+    "rarity": "★★★",
+    "type": "重爆撃機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20819002_normal": {
+    "name": "ハリファックスB MK.Ⅰ — 基本戦争法 (Normal)",
+    "character": "ハリファックスB MK.Ⅰ",
+    "skin": "基本戦争法 · Normal",
+    "rarity": "★★★",
+    "type": "重爆撃機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20829001_battle": {
+    "name": "CW-21 デーモン — 飛虎美食団 (Battle)",
+    "character": "CW-21 デーモン",
+    "skin": "飛虎美食団 · Battle",
+    "rarity": "★★★",
+    "type": "軽戦闘機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20829001_normal": {
+    "name": "CW-21 デーモン — 飛虎美食団 (Normal)",
+    "character": "CW-21 デーモン",
+    "skin": "飛虎美食団 · Normal",
+    "rarity": "★★★",
+    "type": "軽戦闘機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20829003_battle": {
+    "name": "CW-21 デーモン — 今日は無礼講だ (Battle)",
+    "character": "CW-21 デーモン",
+    "skin": "今日は無礼講だ · Battle",
+    "rarity": "★★★",
+    "type": "軽戦闘機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20829003_normal": {
+    "name": "CW-21 デーモン — 今日は無礼講だ (Normal)",
+    "character": "CW-21 デーモン",
+    "skin": "今日は無礼講だ · Normal",
+    "rarity": "★★★",
+    "type": "軽戦闘機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20869001_battle": {
+    "name": "Tu-2Sh 初期型 — 氷と風の狂想曲 (Battle)",
+    "character": "Tu-2Sh 初期型",
+    "skin": "氷と風の狂想曲 · Battle",
+    "rarity": "★★★",
+    "type": "重攻撃機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20869001_normal": {
+    "name": "Tu-2Sh 初期型 — 氷と風の狂想曲 (Normal)",
+    "character": "Tu-2Sh 初期型",
+    "skin": "氷と風の狂想曲 · Normal",
+    "rarity": "★★★",
+    "type": "重攻撃機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20869003_battle": {
+    "name": "Tu-2Sh 初期型 — ビーナスの新生 (Battle)",
+    "character": "Tu-2Sh 初期型",
+    "skin": "ビーナスの新生 · Battle",
+    "rarity": "★★★",
+    "type": "重攻撃機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20869003_normal": {
+    "name": "Tu-2Sh 初期型 — ビーナスの新生 (Normal)",
+    "character": "Tu-2Sh 初期型",
+    "skin": "ビーナスの新生 · Normal",
+    "rarity": "★★★",
+    "type": "重攻撃機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20919001_battle": {
+    "name": "B-50 スーパーフォートレス — 計画的な放浪行動 (Battle)",
+    "character": "B-50 スーパーフォートレス",
+    "skin": "計画的な放浪行動 · Battle",
+    "rarity": "★★★",
+    "type": "重爆撃機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20919001_normal": {
+    "name": "B-50 スーパーフォートレス — 計画的な放浪行動 (Normal)",
+    "character": "B-50 スーパーフォートレス",
+    "skin": "計画的な放浪行動 · Normal",
+    "rarity": "★★★",
+    "type": "重爆撃機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20919003_battle": {
+    "name": "B-50 スーパーフォートレス — 海渡りの装備 (Battle)",
+    "character": "B-50 スーパーフォートレス",
+    "skin": "海渡りの装備 · Battle",
+    "rarity": "★★★",
+    "type": "重爆撃機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20919003_normal": {
+    "name": "B-50 スーパーフォートレス — 海渡りの装備 (Normal)",
+    "character": "B-50 スーパーフォートレス",
+    "skin": "海渡りの装備 · Normal",
+    "rarity": "★★★",
+    "type": "重爆撃機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20919006_battle": {
+    "name": "B-50 スーパーフォートレス — 嵐を乗り越える不死鳥 (Battle)",
+    "character": "B-50 スーパーフォートレス",
+    "skin": "嵐を乗り越える不死鳥 · Battle",
+    "rarity": "★★★",
+    "type": "重爆撃機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20919006_normal": {
+    "name": "B-50 スーパーフォートレス — 嵐を乗り越える不死鳥 (Normal)",
+    "character": "B-50 スーパーフォートレス",
+    "skin": "嵐を乗り越える不死鳥 · Normal",
+    "rarity": "★★★",
+    "type": "重爆撃機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20929002_battle": {
+    "name": "Ta152H — 危険なトラップ (Battle)",
+    "character": "Ta152H",
+    "skin": "危険なトラップ · Battle",
+    "rarity": "★★★",
+    "type": "軽戦闘機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20929002_normal": {
+    "name": "Ta152H — 危険なトラップ (Normal)",
+    "character": "Ta152H",
+    "skin": "危険なトラップ · Normal",
+    "rarity": "★★★",
+    "type": "軽戦闘機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20929003_battle": {
+    "name": "Ta152H — 天を衝く峰 (Battle)",
+    "character": "Ta152H",
+    "skin": "天を衝く峰 · Battle",
+    "rarity": "★★★",
+    "type": "軽戦闘機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20929003_normal": {
+    "name": "Ta152H — 天を衝く峰 (Normal)",
+    "character": "Ta152H",
+    "skin": "天を衝く峰 · Normal",
+    "rarity": "★★★",
+    "type": "軽戦闘機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20929004_battle": {
+    "name": "Ta152H — 炉火純青 (Battle)",
+    "character": "Ta152H",
+    "skin": "炉火純青 · Battle",
+    "rarity": "★★★",
+    "type": "軽戦闘機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20929004_normal": {
+    "name": "Ta152H — 炉火純青 (Normal)",
+    "character": "Ta152H",
+    "skin": "炉火純青 · Normal",
+    "rarity": "★★★",
+    "type": "軽戦闘機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20949001_battle": {
+    "name": "スパイトフル — 花火に照らされて (Battle)",
+    "character": "スパイトフル",
+    "skin": "花火に照らされて · Battle",
+    "rarity": "★★★",
+    "type": "軽戦闘機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20949001_normal": {
+    "name": "スパイトフル — 花火に照らされて (Normal)",
+    "character": "スパイトフル",
+    "skin": "花火に照らされて · Normal",
+    "rarity": "★★★",
+    "type": "軽戦闘機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20949002_battle": {
+    "name": "スパイトフル — 断罪レンジャー (Battle)",
+    "character": "スパイトフル",
+    "skin": "断罪レンジャー · Battle",
+    "rarity": "★★★",
+    "type": "軽戦闘機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20949002_normal": {
+    "name": "スパイトフル — 断罪レンジャー (Normal)",
+    "character": "スパイトフル",
+    "skin": "断罪レンジャー · Normal",
+    "rarity": "★★★",
+    "type": "軽戦闘機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20949003_battle": {
+    "name": "スパイトフル — 水墨美人 (Battle)",
+    "character": "スパイトフル",
+    "skin": "水墨美人 · Battle",
+    "rarity": "★★★",
+    "type": "軽戦闘機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm20949003_normal": {
+    "name": "スパイトフル — 水墨美人 (Normal)",
+    "character": "スパイトフル",
+    "skin": "水墨美人 · Normal",
+    "rarity": "★★★",
+    "type": "軽戦闘機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm21009001_battle": {
+    "name": "スクア Mk.Ⅰ — ピンスポットライトの先にあるのは (Battle)",
+    "character": "スクア Mk.Ⅰ",
+    "skin": "ピンスポットライトの先にあるのは · Battle",
+    "rarity": "★★★",
+    "type": "軽攻撃機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm21009001_normal": {
+    "name": "スクア Mk.Ⅰ — ピンスポットライトの先にあるのは (Normal)",
+    "character": "スクア Mk.Ⅰ",
+    "skin": "ピンスポットライトの先にあるのは · Normal",
+    "rarity": "★★★",
+    "type": "軽攻撃機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm21019001_battle": {
+    "name": "TIS(A) — 灼熱と氷結 (Battle)",
+    "character": "TIS(A)",
+    "skin": "灼熱と氷結 · Battle",
+    "rarity": "★★★",
+    "type": "重戦闘機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm21019001_normal": {
+    "name": "TIS(A) — 灼熱と氷結 (Normal)",
+    "character": "TIS(A)",
+    "skin": "灼熱と氷結 · Normal",
+    "rarity": "★★★",
+    "type": "重戦闘機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm21049001_battle": {
+    "name": "バンパイアF Mk.Ⅰ — 血に飢える猛毒 (Battle)",
+    "character": "バンパイアF Mk.Ⅰ",
+    "skin": "血に飢える猛毒 · Battle",
+    "rarity": "★★★",
+    "type": "軽戦闘機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm21049001_normal": {
+    "name": "バンパイアF Mk.Ⅰ — 血に飢える猛毒 (Normal)",
+    "character": "バンパイアF Mk.Ⅰ",
+    "skin": "血に飢える猛毒 · Normal",
+    "rarity": "★★★",
+    "type": "軽戦闘機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm21059001_battle": {
+    "name": "Me163 コメート — 片羽の恋歌 (Battle)",
+    "character": "Me163 コメート",
+    "skin": "片羽の恋歌 · Battle",
+    "rarity": "★★★",
+    "type": "軽戦闘機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm21059001_normal": {
+    "name": "Me163 コメート — 片羽の恋歌 (Normal)",
+    "character": "Me163 コメート",
+    "skin": "片羽の恋歌 · Normal",
+    "rarity": "★★★",
+    "type": "軽戦闘機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm21059002_battle": {
+    "name": "Me163 コメート — トリック・スワロー (Battle)",
+    "character": "Me163 コメート",
+    "skin": "トリック・スワロー · Battle",
+    "rarity": "★★★",
+    "type": "軽戦闘機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm21059002_normal": {
+    "name": "Me163 コメート — トリック・スワロー (Normal)",
+    "character": "Me163 コメート",
+    "skin": "トリック・スワロー · Normal",
+    "rarity": "★★★",
+    "type": "軽戦闘機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm21059003_battle": {
+    "name": "Me163 コメート — 田舎の夏休み、妹と一緒に (Battle)",
+    "character": "Me163 コメート",
+    "skin": "田舎の夏休み、妹と一緒に · Battle",
+    "rarity": "★★★",
+    "type": "軽戦闘機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm21059003_normal": {
+    "name": "Me163 コメート — 田舎の夏休み、妹と一緒に (Normal)",
+    "character": "Me163 コメート",
+    "skin": "田舎の夏休み、妹と一緒に · Normal",
+    "rarity": "★★★",
+    "type": "軽戦闘機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm21059005_battle": {
+    "name": "Me163 コメート — 星明かりをこの胸に (Battle)",
+    "character": "Me163 コメート",
+    "skin": "星明かりをこの胸に · Battle",
+    "rarity": "★★★",
+    "type": "軽戦闘機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm21059005_normal": {
+    "name": "Me163 コメート — 星明かりをこの胸に (Normal)",
+    "character": "Me163 コメート",
+    "skin": "星明かりをこの胸に · Normal",
+    "rarity": "★★★",
+    "type": "軽戦闘機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm21079002_battle": {
+    "name": "二式飛行艇一一型 — 沖つ波の白無垢 (Battle)",
+    "character": "二式飛行艇一一型",
+    "skin": "沖つ波の白無垢 · Battle",
+    "rarity": "★★★",
+    "type": "重爆撃機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm21079002_normal": {
+    "name": "二式飛行艇一一型 — 沖つ波の白無垢 (Normal)",
+    "character": "二式飛行艇一一型",
+    "skin": "沖つ波の白無垢 · Normal",
+    "rarity": "★★★",
+    "type": "重爆撃機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm21089001_battle": {
+    "name": "フォッカー Dr.Ⅰ — 赤死病の風 (Battle)",
+    "character": "フォッカー Dr.Ⅰ",
+    "skin": "赤死病の風 · Battle",
+    "rarity": "★★★",
+    "type": "軽戦闘機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm21089001_normal": {
+    "name": "フォッカー Dr.Ⅰ — 赤死病の風 (Normal)",
+    "character": "フォッカー Dr.Ⅰ",
+    "skin": "赤死病の風 · Normal",
+    "rarity": "★★★",
+    "type": "軽戦闘機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm21089003_battle": {
+    "name": "フォッカー Dr.Ⅰ — 東洋の趣 (Battle)",
+    "character": "フォッカー Dr.Ⅰ",
+    "skin": "東洋の趣 · Battle",
+    "rarity": "★★★",
+    "type": "軽戦闘機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm21089003_normal": {
+    "name": "フォッカー Dr.Ⅰ — 東洋の趣 (Normal)",
+    "character": "フォッカー Dr.Ⅰ",
+    "skin": "東洋の趣 · Normal",
+    "rarity": "★★★",
+    "type": "軽戦闘機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm21089004_battle": {
+    "name": "フォッカー Dr.Ⅰ — 時代を超えて立ち会う者 (Battle)",
+    "character": "フォッカー Dr.Ⅰ",
+    "skin": "時代を超えて立ち会う者 · Battle",
+    "rarity": "★★★",
+    "type": "軽戦闘機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm21089004_normal": {
+    "name": "フォッカー Dr.Ⅰ — 時代を超えて立ち会う者 (Normal)",
+    "character": "フォッカー Dr.Ⅰ",
+    "skin": "時代を超えて立ち会う者 · Normal",
+    "rarity": "★★★",
+    "type": "軽戦闘機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm21089005_battle": {
+    "name": "フォッカー Dr.Ⅰ — 綯交ぜる赤と黒の輝き (Battle)",
+    "character": "フォッカー Dr.Ⅰ",
+    "skin": "綯交ぜる赤と黒の輝き · Battle",
+    "rarity": "★★★",
+    "type": "軽戦闘機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm21089005_normal": {
+    "name": "フォッカー Dr.Ⅰ — 綯交ぜる赤と黒の輝き (Normal)",
+    "character": "フォッカー Dr.Ⅰ",
+    "skin": "綯交ぜる赤と黒の輝き · Normal",
+    "rarity": "★★★",
+    "type": "軽戦闘機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm21299001_battle": {
+    "name": "キ102 — 鬼女紅葉 (Battle)",
+    "character": "キ102",
+    "skin": "鬼女紅葉 · Battle",
+    "rarity": "★★★",
+    "type": "重攻撃機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm21299001_normal": {
+    "name": "キ102 — 鬼女紅葉 (Normal)",
+    "character": "キ102",
+    "skin": "鬼女紅葉 · Normal",
+    "rarity": "★★★",
+    "type": "重攻撃機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm21309002_battle": {
+    "name": "XB-35 — 純白なる叡智 (Battle)",
+    "character": "XB-35",
+    "skin": "純白なる叡智 · Battle",
+    "rarity": "★★★",
+    "type": "重爆撃機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm21309002_normal": {
+    "name": "XB-35 — 純白なる叡智 (Normal)",
+    "character": "XB-35",
+    "skin": "純白なる叡智 · Normal",
+    "rarity": "★★★",
+    "type": "重爆撃機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm21319001_battle": {
+    "name": "メシア Ver. TARDIS Device — 神の裁き (Battle)",
+    "character": "メシア Ver. TARDIS Device",
+    "skin": "神の裁き · Battle",
+    "rarity": "★★★",
+    "type": "重攻撃機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm21319001_normal": {
+    "name": "メシア Ver. TARDIS Device — 神の裁き (Normal)",
+    "character": "メシア Ver. TARDIS Device",
+    "skin": "神の裁き · Normal",
+    "rarity": "★★★",
+    "type": "重攻撃機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm21319003_battle": {
+    "name": "メシア Ver. TARDIS Device — 聖なる光の運び手 (Battle)",
+    "character": "メシア Ver. TARDIS Device",
+    "skin": "聖なる光の運び手 · Battle",
+    "rarity": "★★★",
+    "type": "重攻撃機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm21319003_normal": {
+    "name": "メシア Ver. TARDIS Device — 聖なる光の運び手 (Normal)",
+    "character": "メシア Ver. TARDIS Device",
+    "skin": "聖なる光の運び手 · Normal",
+    "rarity": "★★★",
+    "type": "重攻撃機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm21339002_battle": {
+    "name": "Ta183 — 時間管理の専門家 (Battle)",
+    "character": "Ta183",
+    "skin": "時間管理の専門家 · Battle",
+    "rarity": "★★★",
+    "type": "軽戦闘機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm21339002_normal": {
+    "name": "Ta183 — 時間管理の専門家 (Normal)",
+    "character": "Ta183",
+    "skin": "時間管理の専門家 · Normal",
+    "rarity": "★★★",
+    "type": "軽戦闘機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm21349002_battle": {
+    "name": "MiG-9 — 深紅の訪問客 (Battle)",
+    "character": "MiG-9",
+    "skin": "深紅の訪問客 · Battle",
+    "rarity": "★★★",
+    "type": "重戦闘機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm21349002_normal": {
+    "name": "MiG-9 — 深紅の訪問客 (Normal)",
+    "character": "MiG-9",
+    "skin": "深紅の訪問客 · Normal",
+    "rarity": "★★★",
+    "type": "重戦闘機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm21379001_battle": {
+    "name": "B-36B　ピースメーカー — 煌めくプラズマ (Battle)",
+    "character": "B-36B　ピースメーカー",
+    "skin": "煌めくプラズマ · Battle",
+    "rarity": "★★★",
+    "type": "重爆撃機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm21379001_normal": {
+    "name": "B-36B　ピースメーカー — 煌めくプラズマ (Normal)",
+    "character": "B-36B　ピースメーカー",
+    "skin": "煌めくプラズマ · Normal",
+    "rarity": "★★★",
+    "type": "重爆撃機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm21379002_battle": {
+    "name": "B-36B　ピースメーカー — 「ピースちゃん」の甘～い遊び (Battle)",
+    "character": "B-36B　ピースメーカー",
+    "skin": "「ピースちゃん」の甘～い遊び · Battle",
+    "rarity": "★★★",
+    "type": "重爆撃機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm21379002_normal": {
+    "name": "B-36B　ピースメーカー — 「ピースちゃん」の甘～い遊び (Normal)",
+    "character": "B-36B　ピースメーカー",
+    "skin": "「ピースちゃん」の甘～い遊び · Normal",
+    "rarity": "★★★",
+    "type": "重爆撃機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm21379005_battle": {
+    "name": "B-36B　ピースメーカー — 平和の女神さま (Battle)",
+    "character": "B-36B　ピースメーカー",
+    "skin": "平和の女神さま · Battle",
+    "rarity": "★★★",
+    "type": "重爆撃機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm21379005_normal": {
+    "name": "B-36B　ピースメーカー — 平和の女神さま (Normal)",
+    "character": "B-36B　ピースメーカー",
+    "skin": "平和の女神さま · Normal",
+    "rarity": "★★★",
+    "type": "重爆撃機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm21389001_battle": {
+    "name": "XP-51G マスタング — 凌雲の志 (Battle)",
+    "character": "XP-51G マスタング",
+    "skin": "凌雲の志 · Battle",
+    "rarity": "★★★",
+    "type": "軽戦闘機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm21389001_normal": {
+    "name": "XP-51G マスタング — 凌雲の志 (Normal)",
+    "character": "XP-51G マスタング",
+    "skin": "凌雲の志 · Normal",
+    "rarity": "★★★",
+    "type": "軽戦闘機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm21389002_battle": {
+    "name": "XP-51G マスタング — アクセル全開！火花と栄光 (Battle)",
+    "character": "XP-51G マスタング",
+    "skin": "アクセル全開！火花と栄光 · Battle",
+    "rarity": "★★★",
+    "type": "軽戦闘機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm21389002_normal": {
+    "name": "XP-51G マスタング — アクセル全開！火花と栄光 (Normal)",
+    "character": "XP-51G マスタング",
+    "skin": "アクセル全開！火花と栄光 · Normal",
+    "rarity": "★★★",
+    "type": "軽戦闘機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm21399001_battle": {
+    "name": "F-82E ツインマスタング — あなたには黙秘権があります (Battle)",
+    "character": "F-82E ツインマスタング",
+    "skin": "あなたには黙秘権があります · Battle",
+    "rarity": "★★★",
+    "type": "重戦闘機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm21399001_normal": {
+    "name": "F-82E ツインマスタング — あなたには黙秘権があります (Normal)",
+    "character": "F-82E ツインマスタング",
+    "skin": "あなたには黙秘権があります · Normal",
+    "rarity": "★★★",
+    "type": "重戦闘機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm21409001_battle": {
+    "name": "F6F-3 ヘルキャット — 荒野の「早撃ち名手」 (Battle)",
+    "character": "F6F-3 ヘルキャット",
+    "skin": "荒野の「早撃ち名手」 · Battle",
+    "rarity": "★★★",
+    "type": "軽戦闘機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm21409001_normal": {
+    "name": "F6F-3 ヘルキャット — 荒野の「早撃ち名手」 (Normal)",
+    "character": "F6F-3 ヘルキャット",
+    "skin": "荒野の「早撃ち名手」 · Normal",
+    "rarity": "★★★",
+    "type": "軽戦闘機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm21430201_battle": {
+    "name": "XP-58 チェイン・ライトニング (Battle)",
+    "character": "XP-58 チェイン・ライトニング",
+    "skin": "Base · Battle",
+    "rarity": "★★★",
+    "type": "重戦闘機",
+    "source": "asharms-l2d"
+  },
+  "l2d_arm21430201_normal": {
+    "name": "XP-58 チェイン・ライトニング (Normal)",
+    "character": "XP-58 チェイン・ライトニング",
+    "skin": "Base · Normal",
+    "rarity": "★★★",
+    "type": "重戦闘機",
+    "source": "asharms-l2d"
+  }
+}

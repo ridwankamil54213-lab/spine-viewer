@@ -193,6 +193,10 @@ const STATIC_ROOTS = {
 		assets: ["isekaislowlife"],
 		thumbs: ["isekaislowlife"],
 	},
+	asharms: {
+		assets: ["asharms", "asharms-l2d"],
+		thumbs: ["asharms", "asharms-l2d"],
+	},
 };
 
 function staticRoots(game) {

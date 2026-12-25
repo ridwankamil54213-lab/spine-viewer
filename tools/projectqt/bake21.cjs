@@ -32,7 +32,9 @@ function loadSpine21() {
 	ctx.window = ctx;
 	vm.createContext(ctx);
 	const src = path.join(__dirname, "..", "..", "vendor", "spine21", "spine.js");
-	vm.runInContext(fs.readFileSync(src, "utf8"), ctx);
+	// Fix upstream Spine 2.1.27 bug: FlipXTimeline/FlipYTimeline reference `boneIndex` instead of `this.boneIndex`.
+	const code = fs.readFileSync(src, "utf8").replace(/skeleton\.bones\[boneIndex\]/g, "skeleton.bones[this.boneIndex]");
+	vm.runInContext(code, ctx);
 	return ctx.spine;
 }
 
@@ -110,7 +112,19 @@ function main() {
 		newSkinnedMeshAttachment: (s, n) => new sp.SkinnedMeshAttachment(n),
 		newBoundingBoxAttachment: (s, n) => new sp.BoundingBoxAttachment(n),
 	};
-	const data = new sp.SkeletonJson(loader).readSkeletonData(raw);
+	// Strip FFD timelines before Spine 2.1 load: bake21 only samples bone transforms,
+	// and Spine 2.1 throws if an FFD references a missing/skin-mismatched mesh attachment.
+	const rawForBones = {
+		...raw,
+		animations: Object.fromEntries(
+			Object.entries(raw.animations || {}).map(([k, v]) => {
+				if (!v || typeof v !== "object" || !v.ffd) return [k, v];
+				const { ffd: _drop, ...rest } = v;
+				return [k, rest];
+			}),
+		),
+	};
+	const data = new sp.SkeletonJson(loader).readSkeletonData(rawForBones);
 	const sk = new sp.Skeleton(data);
 	const sample = () => {
 		sk.updateWorldTransform();

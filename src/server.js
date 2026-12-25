@@ -1380,6 +1380,18 @@ const GAME_ROOTS = [
 		spineRuntime: "4.1",
 		pmaDefault: true,
 	},
+	// Ash Arms / アッシュアームズ-灰燼戦線- (Cydonia, com.cydonia.asharmdolls).
+	// Dua root dari satu pembaru live CDN (tools/asharms/update.py):
+	// Live2D Cubism 4 (asharms-l2d/) dan Spine 3.7 JSON PMA (asharms/).
+	// Urutan penting: "-l2d" harus sebelum "asharms".
+	{ match: "asharms-l2d", key: "asharms-l2d", label: "Ash Arms — Live2D" },
+	{
+		match: "asharms",
+		key: "asharms",
+		label: "Ash Arms — Spine",
+		spineRuntime: "3.7",
+		pmaDefault: true,
+	},
 	{ match: "sexdriveisekai", key: "sexdriveisekai", label: "Sex Drive Isekai", spineRuntime: "3.8", pmaDefault: false },
 	{ match: "ai-generated", key: "ai-generated", label: "AI Generated", spineRuntime: "4.2", pmaDefault: false },
 	// Bundled sample models. They live directly under assets/ and are not from
@@ -4522,6 +4534,8 @@ function attachCharacters(models) {
 		{ game: "counterside-chibi", names: "counterside-chibi-names.json", family: "counterside-chibi-family.json" },
 		{ game: "codenexia", names: "codenexia-names.json", family: "codenexia-family.json" },
 		{ game: "isekaislowlife", names: "isekaislowlife-names.json", family: "isekaislowlife-family.json" },
+		{ game: "asharms", names: "asharms-names.json", family: "asharms-family.json" },
+		{ game: "asharms-l2d", names: "asharms-l2d-names.json", family: "asharms-l2d-family.json" },
 		// Cat Shinobi punya loader nama sendiri (kuncinya id lengkap, bukan
 		// leaf folder), jadi di sini cuma family/varian yang dilekatkan.
 		{ game: "catshinobi", names: null, family: "catshinobi-family.json" },
@@ -5273,6 +5287,11 @@ const UPDATERS = {
 		py: "/srv/venv-spine/bin/python",
 		rescan: true,
 	},
+	asharms: {
+		script: path.join(ROOT, "tools", "asharms", "update.py"),
+		py: "/srv/venv-spine/bin/python",
+		rescan: true,
+	},
 };
 
 // Stella Sora punya DUA root aset (stellasora + stellasora-l2d) tapi SATU
@@ -5280,7 +5299,7 @@ const UPDATERS = {
 // alias ini membuat tautan langsung / alat eksternal yang memakai kunci game
 // tidak lagi 404. Sengaja TIDAK dimasukkan ke UPDATERS supaya health dashboard
 // tidak menjalankan skrip yang sama dua kali.
-const UPDATER_ALIASES = { "stellasora-l2d": "stellasora", "girlspact-l2d": "girlspact", "reverse1999-l2d": "reverse1999", "counterside-chibi": "counterside" };
+const UPDATER_ALIASES = { "stellasora-l2d": "stellasora", "girlspact-l2d": "girlspact", "reverse1999-l2d": "reverse1999", "counterside-chibi": "counterside", "asharms-l2d": "asharms" };
 const updaterKey = (g) => UPDATER_ALIASES[g] || g;
 
 let updateJob = null; // { game, running, result, log, startedAt }

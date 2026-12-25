@@ -1,0 +1,1904 @@
+{
+  "families": [
+    {
+      "root": "asharms-l2d/l2d_arm10019004_normal",
+      "name": "KV-1",
+      "members": [
+        {
+          "id": "asharms-l2d/l2d_arm10019004_normal",
+          "label": "鉄腕の女帝 · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm10019004_battle",
+          "label": "鉄腕の女帝 · Battle"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm10019005_normal",
+          "label": "変わらぬ最愛 · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm10019005_battle",
+          "label": "変わらぬ最愛 · Battle"
+        }
+      ]
+    },
+    {
+      "root": "asharms-l2d/l2d_arm10039001_normal",
+      "name": "Ⅷ号戦車マウス 試作A0型",
+      "members": [
+        {
+          "id": "asharms-l2d/l2d_arm10039001_normal",
+          "label": "超重魔女兵器 · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm10039001_battle",
+          "label": "超重魔女兵器 · Battle"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm10039002_normal",
+          "label": "子年の超重鼠 · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm10039002_battle",
+          "label": "子年の超重鼠 · Battle"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm10039004_normal",
+          "label": "ミニプールの制海権 · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm10039004_battle",
+          "label": "ミニプールの制海権 · Battle"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm10039005_normal",
+          "label": "無垢な誓い · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm10039005_battle",
+          "label": "無垢な誓い · Battle"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm10039008_normal",
+          "label": "黄昏の鉄血総帥 · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm10039008_battle",
+          "label": "黄昏の鉄血総帥 · Battle"
+        }
+      ]
+    },
+    {
+      "root": "asharms-l2d/l2d_arm10049002_normal",
+      "name": "Ⅵ号戦車ティーガー 初期型",
+      "members": [
+        {
+          "id": "asharms-l2d/l2d_arm10049002_normal",
+          "label": "猛虎招福の獅子舞 · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm10049002_battle",
+          "label": "猛虎招福の獅子舞 · Battle"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm10049003_normal",
+          "label": "炎夏のエルヴィラ · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm10049003_battle",
+          "label": "炎夏のエルヴィラ · Battle"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm10049004_normal",
+          "label": "エルヴィラの唄 · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm10049004_battle",
+          "label": "エルヴィラの唄 · Battle"
+        }
+      ]
+    },
+    {
+      "root": "asharms-l2d/l2d_arm10099003_normal",
+      "name": "T-34",
+      "members": [
+        {
+          "id": "asharms-l2d/l2d_arm10099003_normal",
+          "label": "そこに山があるから！ · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm10099003_battle",
+          "label": "そこに山があるから！ · Battle"
+        }
+      ]
+    },
+    {
+      "root": "asharms-l2d/l2d_arm10279001_normal",
+      "name": "T-126",
+      "members": [
+        {
+          "id": "asharms-l2d/l2d_arm10279001_normal",
+          "label": "小悪魔〜甘美なる誘惑 · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm10279001_battle",
+          "label": "小悪魔〜甘美なる誘惑 · Battle"
+        }
+      ]
+    },
+    {
+      "root": "asharms-l2d/l2d_arm10289003_normal",
+      "name": "ヤークトティーガー(P)",
+      "members": [
+        {
+          "id": "asharms-l2d/l2d_arm10289003_normal",
+          "label": "高地の深林に潜むもの · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm10289003_battle",
+          "label": "高地の深林に潜むもの · Battle"
+        }
+      ]
+    },
+    {
+      "root": "asharms-l2d/l2d_arm10359001_normal",
+      "name": "IS-4(701)",
+      "members": [
+        {
+          "id": "asharms-l2d/l2d_arm10359001_normal",
+          "label": "海風の囁き · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm10359001_battle",
+          "label": "海風の囁き · Battle"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm10359004_normal",
+          "label": "配信少女と草むら依存 · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm10359004_battle",
+          "label": "配信少女と草むら依存 · Battle"
+        }
+      ]
+    },
+    {
+      "root": "asharms-l2d/l2d_arm10379002_normal",
+      "name": "B-4",
+      "members": [
+        {
+          "id": "asharms-l2d/l2d_arm10379002_normal",
+          "label": "ハムハムナイト · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm10379002_battle",
+          "label": "ハムハムナイト · Battle"
+        }
+      ]
+    },
+    {
+      "root": "asharms-l2d/l2d_arm10429001_normal",
+      "name": "ホリⅠ",
+      "members": [
+        {
+          "id": "asharms-l2d/l2d_arm10429001_normal",
+          "label": "Touch the heart！ · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm10429001_battle",
+          "label": "Touch the heart！ · Battle"
+        }
+      ]
+    },
+    {
+      "root": "asharms-l2d/l2d_arm10449002_normal",
+      "name": "VK1602 試作型",
+      "members": [
+        {
+          "id": "asharms-l2d/l2d_arm10449002_normal",
+          "label": "オニャンコ神拳 · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm10449002_battle",
+          "label": "オニャンコ神拳 · Battle"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm10449004_normal",
+          "label": "春眠暁を覚えず · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm10449004_battle",
+          "label": "春眠暁を覚えず · Battle"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm10449005_normal",
+          "label": "失楽園の明星 · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm10449005_battle",
+          "label": "失楽園の明星 · Battle"
+        }
+      ]
+    },
+    {
+      "root": "asharms-l2d/l2d_arm10450101_normal",
+      "name": "88mm FlaK36 アハトアハト",
+      "members": [
+        {
+          "id": "asharms-l2d/l2d_arm10450101_normal",
+          "label": "88mm FlaK36アハトアハト · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm10450101_battle",
+          "label": "88mm FlaK36アハトアハト · Battle"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm10450201_normal",
+          "label": "88mm FlaK41アハトアハト · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm10450201_battle",
+          "label": "88mm FlaK41アハトアハト · Battle"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm10459001_normal",
+          "label": "墓場ノ屍嫁 · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm10459001_battle",
+          "label": "墓場ノ屍嫁 · Battle"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm10459004_normal",
+          "label": "怒涛と泡沫 · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm10459004_battle",
+          "label": "怒涛と泡沫 · Battle"
+        }
+      ]
+    },
+    {
+      "root": "asharms-l2d/l2d_arm10469002_normal",
+      "name": "M26 パーシング",
+      "members": [
+        {
+          "id": "asharms-l2d/l2d_arm10469002_normal",
+          "label": "七日目の余暇 · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm10469002_battle",
+          "label": "七日目の余暇 · Battle"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm10469004_normal",
+          "label": "敵軍識別訓練強化週間 · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm10469004_battle",
+          "label": "敵軍識別訓練強化週間 · Battle"
+        }
+      ]
+    },
+    {
+      "root": "asharms-l2d/l2d_arm10479002_normal",
+      "name": "センチュリオンMK.Ⅰ",
+      "members": [
+        {
+          "id": "asharms-l2d/l2d_arm10479002_normal",
+          "label": "紅茶は零さない · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm10479002_battle",
+          "label": "紅茶は零さない · Battle"
+        }
+      ]
+    },
+    {
+      "root": "asharms-l2d/l2d_arm10569004_normal",
+      "name": "KV-2",
+      "members": [
+        {
+          "id": "asharms-l2d/l2d_arm10569004_normal",
+          "label": "居眠りくまさん · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm10569004_battle",
+          "label": "居眠りくまさん · Battle"
+        }
+      ]
+    },
+    {
+      "root": "asharms-l2d/l2d_arm10579001_normal",
+      "name": "IS-1",
+      "members": [
+        {
+          "id": "asharms-l2d/l2d_arm10579001_normal",
+          "label": "オートメーション · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm10579001_battle",
+          "label": "オートメーション · Battle"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm10579004_normal",
+          "label": "君と迎える朝 · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm10579004_battle",
+          "label": "君と迎える朝 · Battle"
+        }
+      ]
+    },
+    {
+      "root": "asharms-l2d/l2d_arm10649003_normal",
+      "name": "M18 ヘルキャット",
+      "members": [
+        {
+          "id": "asharms-l2d/l2d_arm10649003_normal",
+          "label": "エンジン全開の湾岸ナイト · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm10649003_battle",
+          "label": "エンジン全開の湾岸ナイト · Battle"
+        }
+      ]
+    },
+    {
+      "root": "asharms-l2d/l2d_arm10659001_normal",
+      "name": "M41 ウォーカー・ブルドッグ",
+      "members": [
+        {
+          "id": "asharms-l2d/l2d_arm10659001_normal",
+          "label": "この夏で待ってる · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm10659001_battle",
+          "label": "この夏で待ってる · Battle"
+        }
+      ]
+    },
+    {
+      "root": "asharms-l2d/l2d_arm10709001_normal",
+      "name": "チャーチルMK.Ⅱ",
+      "members": [
+        {
+          "id": "asharms-l2d/l2d_arm10709001_normal",
+          "label": "海辺のウンディーネ · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm10709001_battle",
+          "label": "海辺のウンディーネ · Battle"
+        }
+      ]
+    },
+    {
+      "root": "asharms-l2d/l2d_arm10779001_normal",
+      "name": "M46 パットン",
+      "members": [
+        {
+          "id": "asharms-l2d/l2d_arm10779001_normal",
+          "label": "星屑の将軍 · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm10779001_battle",
+          "label": "星屑の将軍 · Battle"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm10779002_normal",
+          "label": "ウサギちゃんとの聖夜 · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm10779002_battle",
+          "label": "ウサギちゃんとの聖夜 · Battle"
+        }
+      ]
+    },
+    {
+      "root": "asharms-l2d/l2d_arm10809001_normal",
+      "name": "四式中戦車 チト",
+      "members": [
+        {
+          "id": "asharms-l2d/l2d_arm10809001_normal",
+          "label": "破邪の神子 · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm10809001_battle",
+          "label": "破邪の神子 · Battle"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm10809003_normal",
+          "label": "赤いハートが育む甘美な夢 · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm10809003_battle",
+          "label": "赤いハートが育む甘美な夢 · Battle"
+        }
+      ]
+    },
+    {
+      "root": "asharms-l2d/l2d_arm10819001_normal",
+      "name": "ティーガーⅡ 初期型",
+      "members": [
+        {
+          "id": "asharms-l2d/l2d_arm10819001_normal",
+          "label": "白雪と令嬢 · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm10819001_battle",
+          "label": "白雪と令嬢 · Battle"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm10819003_normal",
+          "label": "心を盗む怪盗 · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm10819003_battle",
+          "label": "心を盗む怪盗 · Battle"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm10819004_normal",
+          "label": "天女十相 · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm10819004_battle",
+          "label": "天女十相 · Battle"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm10819006_normal",
+          "label": "プールサイドの饗宴 · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm10819006_battle",
+          "label": "プールサイドの饗宴 · Battle"
+        }
+      ]
+    },
+    {
+      "root": "asharms-l2d/l2d_arm10829001_normal",
+      "name": "T95 GMC",
+      "members": [
+        {
+          "id": "asharms-l2d/l2d_arm10829001_normal",
+          "label": "歩みに生むは蓮の花 · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm10829001_battle",
+          "label": "歩みに生むは蓮の花 · Battle"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm10829002_normal",
+          "label": "急がば回れ · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm10829002_battle",
+          "label": "急がば回れ · Battle"
+        }
+      ]
+    },
+    {
+      "root": "asharms-l2d/l2d_arm10869001_normal",
+      "name": "グリーンメイス 試作型",
+      "members": [
+        {
+          "id": "asharms-l2d/l2d_arm10869001_normal",
+          "label": "魔を祓う聖なる炎 · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm10869001_battle",
+          "label": "魔を祓う聖なる炎 · Battle"
+        }
+      ]
+    },
+    {
+      "root": "asharms-l2d/l2d_arm10929001_normal",
+      "name": "パンジャンドラム",
+      "members": [
+        {
+          "id": "asharms-l2d/l2d_arm10929001_normal",
+          "label": "至高なる女神の降臨 · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm10929001_battle",
+          "label": "至高なる女神の降臨 · Battle"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm10929002_normal",
+          "label": "家政婦大ピンチ！ピンクアラート · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm10929002_battle",
+          "label": "家政婦大ピンチ！ピンクアラート · Battle"
+        }
+      ]
+    },
+    {
+      "root": "asharms-l2d/l2d_arm10939001_normal",
+      "name": "ライントホターⅠ",
+      "members": [
+        {
+          "id": "asharms-l2d/l2d_arm10939001_normal",
+          "label": "ブラックパールの伝説 · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm10939001_battle",
+          "label": "ブラックパールの伝説 · Battle"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm10939002_normal",
+          "label": "ローレライの歌 · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm10939002_battle",
+          "label": "ローレライの歌 · Battle"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm10939003_normal",
+          "label": "ニーベルンゲンの夏の夢 · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm10939003_battle",
+          "label": "ニーベルンゲンの夏の夢 · Battle"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm10939005_normal",
+          "label": "黄金の残照 · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm10939005_battle",
+          "label": "黄金の残照 · Battle"
+        }
+      ]
+    },
+    {
+      "root": "asharms-l2d/l2d_arm10989001_normal",
+      "name": "VK30.01(P)",
+      "members": [
+        {
+          "id": "asharms-l2d/l2d_arm10989001_normal",
+          "label": "宴にて月を眺める · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm10989001_battle",
+          "label": "宴にて月を眺める · Battle"
+        }
+      ]
+    },
+    {
+      "root": "asharms-l2d/l2d_arm10999001_normal",
+      "name": "フェルディナント",
+      "members": [
+        {
+          "id": "asharms-l2d/l2d_arm10999001_normal",
+          "label": "月影に捧げて · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm10999001_battle",
+          "label": "月影に捧げて · Battle"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm10999002_normal",
+          "label": "万象あれど風情はここにあり · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm10999002_battle",
+          "label": "万象あれど風情はここにあり · Battle"
+        }
+      ]
+    },
+    {
+      "root": "asharms-l2d/l2d_arm11049001_normal",
+      "name": "StuIG33B",
+      "members": [
+        {
+          "id": "asharms-l2d/l2d_arm11049001_normal",
+          "label": "現実主義者 · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm11049001_battle",
+          "label": "現実主義者 · Battle"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm11049002_normal",
+          "label": "ヘビメタルの聖歌 · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm11049002_battle",
+          "label": "ヘビメタルの聖歌 · Battle"
+        }
+      ]
+    },
+    {
+      "root": "asharms-l2d/l2d_arm11179001_normal",
+      "name": "シュトルムティーガー初期型",
+      "members": [
+        {
+          "id": "asharms-l2d/l2d_arm11179001_normal",
+          "label": "ロンドのリズム · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm11179001_battle",
+          "label": "ロンドのリズム · Battle"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm11179002_normal",
+          "label": "フルボア・レディのマジック花火 · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm11179002_battle",
+          "label": "フルボア・レディのマジック花火 · Battle"
+        }
+      ]
+    },
+    {
+      "root": "asharms-l2d/l2d_arm11239002_normal",
+      "name": "BM-8 カチューシャ",
+      "members": [
+        {
+          "id": "asharms-l2d/l2d_arm11239002_normal",
+          "label": "BRIDE×FAMILY · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm11239002_battle",
+          "label": "BRIDE×FAMILY · Battle"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm11239003_normal",
+          "label": "約束されたハンティング・シーズン · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm11239003_battle",
+          "label": "約束されたハンティング・シーズン · Battle"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm11239005_normal",
+          "label": "930億光年の奇跡 · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm11239005_battle",
+          "label": "930億光年の奇跡 · Battle"
+        }
+      ]
+    },
+    {
+      "root": "asharms-l2d/l2d_arm11379002_normal",
+      "name": "パンツァーヴェルファー",
+      "members": [
+        {
+          "id": "asharms-l2d/l2d_arm11379002_normal",
+          "label": "薄煙忍法帖 · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm11379002_battle",
+          "label": "薄煙忍法帖 · Battle"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm11379003_normal",
+          "label": "ファイト・バック・トゥ・スクール · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm11379003_battle",
+          "label": "ファイト・バック・トゥ・スクール · Battle"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm11379004_normal",
+          "label": "宇宙から料理の愛を捧ぐ · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm11379004_battle",
+          "label": "宇宙から料理の愛を捧ぐ · Battle"
+        }
+      ]
+    },
+    {
+      "root": "asharms-l2d/l2d_arm11569001_normal",
+      "name": "Sd.Kfz.231 8-Rad",
+      "members": [
+        {
+          "id": "asharms-l2d/l2d_arm11569001_normal",
+          "label": "無慈悲な殺陣 · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm11569001_battle",
+          "label": "無慈悲な殺陣 · Battle"
+        }
+      ]
+    },
+    {
+      "root": "asharms-l2d/l2d_arm11589001_normal",
+      "name": "ISU-122",
+      "members": [
+        {
+          "id": "asharms-l2d/l2d_arm11589001_normal",
+          "label": "赤き空の卒業式 · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm11589001_battle",
+          "label": "赤き空の卒業式 · Battle"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm11589002_normal",
+          "label": "強襲部隊の先駆け · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm11589002_battle",
+          "label": "強襲部隊の先駆け · Battle"
+        }
+      ]
+    },
+    {
+      "root": "asharms-l2d/l2d_arm11619002_normal",
+      "name": "マルフーシャ",
+      "members": [
+        {
+          "id": "asharms-l2d/l2d_arm11619002_normal",
+          "label": "残照に佇む戦乙女 · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm11619002_battle",
+          "label": "残照に佇む戦乙女 · Battle"
+        }
+      ]
+    },
+    {
+      "root": "asharms-l2d/l2d_arm11669001_normal",
+      "name": "E-10",
+      "members": [
+        {
+          "id": "asharms-l2d/l2d_arm11669001_normal",
+          "label": "玉泉凝脂 · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm11669001_battle",
+          "label": "玉泉凝脂 · Battle"
+        }
+      ]
+    },
+    {
+      "root": "asharms-l2d/l2d_arm11689001_normal",
+      "name": "ティーガー・マウス",
+      "members": [
+        {
+          "id": "asharms-l2d/l2d_arm11689001_normal",
+          "label": "EVOL極地戦闘服 · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm11689001_battle",
+          "label": "EVOL極地戦闘服 · Battle"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm11689002_normal",
+          "label": "ふんわりとした時間 · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm11689002_battle",
+          "label": "ふんわりとした時間 · Battle"
+        }
+      ]
+    },
+    {
+      "root": "asharms-l2d/l2d_arm11709003_normal",
+      "name": "KV-6F",
+      "members": [
+        {
+          "id": "asharms-l2d/l2d_arm11709003_normal",
+          "label": "神機合体KV-6！ · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm11709003_battle",
+          "label": "神機合体KV-6！ · Battle"
+        }
+      ]
+    },
+    {
+      "root": "asharms-l2d/l2d_arm11719002_normal",
+      "name": "スネジンカ",
+      "members": [
+        {
+          "id": "asharms-l2d/l2d_arm11719002_normal",
+          "label": "自由への導き手 · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm11719002_battle",
+          "label": "自由への導き手 · Battle"
+        }
+      ]
+    },
+    {
+      "root": "asharms-l2d/l2d_arm11809001_normal",
+      "name": "FV4004",
+      "members": [
+        {
+          "id": "asharms-l2d/l2d_arm11809001_normal",
+          "label": "宮中の秘め事 · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm11809001_battle",
+          "label": "宮中の秘め事 · Battle"
+        }
+      ]
+    },
+    {
+      "root": "asharms-l2d/l2d_arm11890201_normal",
+      "name": "ハチロクVer. TARDIS Device",
+      "members": [
+        {
+          "id": "asharms-l2d/l2d_arm11890201_normal",
+          "label": "Base · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm11890201_battle",
+          "label": "Base · Battle"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm11899001_normal",
+          "label": "聖夜の小さき貨物列車 · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm11899001_battle",
+          "label": "聖夜の小さき貨物列車 · Battle"
+        }
+      ]
+    },
+    {
+      "root": "asharms-l2d/l2d_arm20039001_normal",
+      "name": "Tu-4",
+      "members": [
+        {
+          "id": "asharms-l2d/l2d_arm20039001_normal",
+          "label": "碧波霧雨 · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm20039001_battle",
+          "label": "碧波霧雨 · Battle"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm20039003_normal",
+          "label": "純白の騎士 · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm20039003_battle",
+          "label": "純白の騎士 · Battle"
+        }
+      ]
+    },
+    {
+      "root": "asharms-l2d/l2d_arm20069002_normal",
+      "name": "Bf109E-4",
+      "members": [
+        {
+          "id": "asharms-l2d/l2d_arm20069002_normal",
+          "label": "君へのラプソディー · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm20069002_battle",
+          "label": "君へのラプソディー · Battle"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm20069004_normal",
+          "label": "黒いチューリップ · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm20069004_battle",
+          "label": "黒いチューリップ · Battle"
+        }
+      ]
+    },
+    {
+      "root": "asharms-l2d/l2d_arm20079001_normal",
+      "name": "F4U-1 コルセア",
+      "members": [
+        {
+          "id": "asharms-l2d/l2d_arm20079001_normal",
+          "label": "灼眼のセイレーン · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm20079001_battle",
+          "label": "灼眼のセイレーン · Battle"
+        }
+      ]
+    },
+    {
+      "root": "asharms-l2d/l2d_arm20089002_normal",
+      "name": "スピットファイアMK.Ⅰ",
+      "members": [
+        {
+          "id": "asharms-l2d/l2d_arm20089002_normal",
+          "label": "凱旋と栄誉 · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm20089002_battle",
+          "label": "凱旋と栄誉 · Battle"
+        }
+      ]
+    },
+    {
+      "root": "asharms-l2d/l2d_arm20149001_normal",
+      "name": "テンペストMk.Ⅱ",
+      "members": [
+        {
+          "id": "asharms-l2d/l2d_arm20149001_normal",
+          "label": "七星貫通剣 · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm20149001_battle",
+          "label": "七星貫通剣 · Battle"
+        }
+      ]
+    },
+    {
+      "root": "asharms-l2d/l2d_arm20159001_normal",
+      "name": "ランカスターMK.Ⅰ",
+      "members": [
+        {
+          "id": "asharms-l2d/l2d_arm20159001_normal",
+          "label": "紅蓮ノ魔女 · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm20159001_battle",
+          "label": "紅蓮ノ魔女 · Battle"
+        }
+      ]
+    },
+    {
+      "root": "asharms-l2d/l2d_arm20169001_normal",
+      "name": "B-25Bミッチェル",
+      "members": [
+        {
+          "id": "asharms-l2d/l2d_arm20169001_normal",
+          "label": "長旅のトナカイ · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm20169001_battle",
+          "label": "長旅のトナカイ · Battle"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm20169002_normal",
+          "label": "海風と休暇 · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm20169002_battle",
+          "label": "海風と休暇 · Battle"
+        }
+      ]
+    },
+    {
+      "root": "asharms-l2d/l2d_arm20219001_normal",
+      "name": "Ju87Bスツーカ",
+      "members": [
+        {
+          "id": "asharms-l2d/l2d_arm20219001_normal",
+          "label": "黄昏ノ仮装魔王 · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm20219001_battle",
+          "label": "黄昏ノ仮装魔王 · Battle"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm20219004_normal",
+          "label": "オーロラの女神 · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm20219004_battle",
+          "label": "オーロラの女神 · Battle"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm20219006_normal",
+          "label": "墨染めの誓い · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm20219006_battle",
+          "label": "墨染めの誓い · Battle"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm20219104_normal",
+          "label": "オーロラの女神G · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm20219104_battle",
+          "label": "オーロラの女神G · Battle"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm20219106_normal",
+          "label": "墨染めの誓い · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm20219106_battle",
+          "label": "墨染めの誓い · Battle"
+        }
+      ]
+    },
+    {
+      "root": "asharms-l2d/l2d_arm20259003_normal",
+      "name": "P-51A マスタング",
+      "members": [
+        {
+          "id": "asharms-l2d/l2d_arm20259003_normal",
+          "label": "空を勝ち取る者 · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm20259003_battle",
+          "label": "空を勝ち取る者 · Battle"
+        }
+      ]
+    },
+    {
+      "root": "asharms-l2d/l2d_arm20269003_normal",
+      "name": "Fw190A",
+      "members": [
+        {
+          "id": "asharms-l2d/l2d_arm20269003_normal",
+          "label": "快刀、桜花を断つ！ · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm20269003_battle",
+          "label": "快刀、桜花を断つ！ · Battle"
+        }
+      ]
+    },
+    {
+      "root": "asharms-l2d/l2d_arm20299001_normal",
+      "name": "B-29A スーパーフォートレス",
+      "members": [
+        {
+          "id": "asharms-l2d/l2d_arm20299001_normal",
+          "label": "蒼穹の支配者 · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm20299001_battle",
+          "label": "蒼穹の支配者 · Battle"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm20299002_normal",
+          "label": "聖夜の不落城 · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm20299002_battle",
+          "label": "聖夜の不落城 · Battle"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm20299003_normal",
+          "label": "ジークフリートの勇気 · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm20299003_battle",
+          "label": "ジークフリートの勇気 · Battle"
+        }
+      ]
+    },
+    {
+      "root": "asharms-l2d/l2d_arm20309001_normal",
+      "name": "Ho229",
+      "members": [
+        {
+          "id": "asharms-l2d/l2d_arm20309001_normal",
+          "label": "夜空の守護神 · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm20309001_battle",
+          "label": "夜空の守護神 · Battle"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm20309002_normal",
+          "label": "地下アイドル229 · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm20309002_battle",
+          "label": "地下アイドル229 · Battle"
+        }
+      ]
+    },
+    {
+      "root": "asharms-l2d/l2d_arm20319002_normal",
+      "name": "AD-1 スカイレイダー",
+      "members": [
+        {
+          "id": "asharms-l2d/l2d_arm20319002_normal",
+          "label": "トラブルメーカー · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm20319002_battle",
+          "label": "トラブルメーカー · Battle"
+        }
+      ]
+    },
+    {
+      "root": "asharms-l2d/l2d_arm20329001_normal",
+      "name": "モスキートNF Mk.Ⅰ",
+      "members": [
+        {
+          "id": "asharms-l2d/l2d_arm20329001_normal",
+          "label": "ブロッケン山を超えて · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm20329001_battle",
+          "label": "ブロッケン山を超えて · Battle"
+        }
+      ]
+    },
+    {
+      "root": "asharms-l2d/l2d_arm20369001_normal",
+      "name": "零戦二一型",
+      "members": [
+        {
+          "id": "asharms-l2d/l2d_arm20369001_normal",
+          "label": "零ノ神楽 · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm20369001_battle",
+          "label": "零ノ神楽 · Battle"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm20369002_normal",
+          "label": "清爽なる殲刀姫 · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm20369002_battle",
+          "label": "清爽なる殲刀姫 · Battle"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm20369003_normal",
+          "label": "心地よき納涼気分 · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm20369003_battle",
+          "label": "心地よき納涼気分 · Battle"
+        }
+      ]
+    },
+    {
+      "root": "asharms-l2d/l2d_arm20399002_normal",
+      "name": "P-47B サンダーボルト",
+      "members": [
+        {
+          "id": "asharms-l2d/l2d_arm20399002_normal",
+          "label": "花の守り人と収穫と · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm20399002_battle",
+          "label": "花の守り人と収穫と · Battle"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm20399003_normal",
+          "label": "日焼け対策と特別サービス · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm20399003_battle",
+          "label": "日焼け対策と特別サービス · Battle"
+        }
+      ]
+    },
+    {
+      "root": "asharms-l2d/l2d_arm20419003_normal",
+      "name": "B-24 リベレーター",
+      "members": [
+        {
+          "id": "asharms-l2d/l2d_arm20419003_normal",
+          "label": "ワールドオープン · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm20419003_battle",
+          "label": "ワールドオープン · Battle"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm20419004_normal",
+          "label": "Skin 9004 · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm20419004_battle",
+          "label": "Skin 9004 · Battle"
+        }
+      ]
+    },
+    {
+      "root": "asharms-l2d/l2d_arm20449001_normal",
+      "name": "P-61A ブラックウィドウ",
+      "members": [
+        {
+          "id": "asharms-l2d/l2d_arm20449001_normal",
+          "label": "百機夜航 · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm20449001_battle",
+          "label": "百機夜航 · Battle"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm20449002_normal",
+          "label": "雍容たる2人だけの宴 · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm20449002_battle",
+          "label": "雍容たる2人だけの宴 · Battle"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm20449003_normal",
+          "label": "さぁ、恐れることはないわよ… · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm20449003_battle",
+          "label": "さぁ、恐れることはないわよ… · Battle"
+        }
+      ]
+    },
+    {
+      "root": "asharms-l2d/l2d_arm20459001_normal",
+      "name": "He219A-0",
+      "members": [
+        {
+          "id": "asharms-l2d/l2d_arm20459001_normal",
+          "label": "聖夜に唄うウーフー · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm20459001_battle",
+          "label": "聖夜に唄うウーフー · Battle"
+        }
+      ]
+    },
+    {
+      "root": "asharms-l2d/l2d_arm20529002_normal",
+      "name": "Pe-8",
+      "members": [
+        {
+          "id": "asharms-l2d/l2d_arm20529002_normal",
+          "label": "白金工作員 · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm20529002_battle",
+          "label": "白金工作員 · Battle"
+        }
+      ]
+    },
+    {
+      "root": "asharms-l2d/l2d_arm20549001_normal",
+      "name": "P-39D エアラコブラ",
+      "members": [
+        {
+          "id": "asharms-l2d/l2d_arm20549001_normal",
+          "label": "エアラコブラ、山海を往く · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm20549001_battle",
+          "label": "エアラコブラ、山海を往く · Battle"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm20549002_normal",
+          "label": "蝶と恋と花と · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm20549002_battle",
+          "label": "蝶と恋と花と · Battle"
+        }
+      ]
+    },
+    {
+      "root": "asharms-l2d/l2d_arm20579001_normal",
+      "name": "I-220",
+      "members": [
+        {
+          "id": "asharms-l2d/l2d_arm20579001_normal",
+          "label": "夜の街に潜む希少価値 · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm20579001_battle",
+          "label": "夜の街に潜む希少価値 · Battle"
+        }
+      ]
+    },
+    {
+      "root": "asharms-l2d/l2d_arm20589001_normal",
+      "name": "F8F-1 ベアキャット",
+      "members": [
+        {
+          "id": "asharms-l2d/l2d_arm20589001_normal",
+          "label": "黒船忍法帖 · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm20589001_battle",
+          "label": "黒船忍法帖 · Battle"
+        }
+      ]
+    },
+    {
+      "root": "asharms-l2d/l2d_arm20599001_normal",
+      "name": "彗星一一型",
+      "members": [
+        {
+          "id": "asharms-l2d/l2d_arm20599001_normal",
+          "label": "スター・オフ・レースクイーン · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm20599001_battle",
+          "label": "スター・オフ・レースクイーン · Battle"
+        }
+      ]
+    },
+    {
+      "root": "asharms-l2d/l2d_arm20609001_normal",
+      "name": "雷電一一型",
+      "members": [
+        {
+          "id": "asharms-l2d/l2d_arm20609001_normal",
+          "label": "快刀乱麻を断つ！ · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm20609001_battle",
+          "label": "快刀乱麻を断つ！ · Battle"
+        }
+      ]
+    },
+    {
+      "root": "asharms-l2d/l2d_arm20689001_normal",
+      "name": "試製烈風",
+      "members": [
+        {
+          "id": "asharms-l2d/l2d_arm20689001_normal",
+          "label": "風そよぐ夢浮橋 · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm20689001_battle",
+          "label": "風そよぐ夢浮橋 · Battle"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm20689002_normal",
+          "label": "白い絶景 · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm20689002_battle",
+          "label": "白い絶景 · Battle"
+        }
+      ]
+    },
+    {
+      "root": "asharms-l2d/l2d_arm20709002_normal",
+      "name": "深山",
+      "members": [
+        {
+          "id": "asharms-l2d/l2d_arm20709002_normal",
+          "label": "夜勤の看護師 · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm20709002_battle",
+          "label": "夜勤の看護師 · Battle"
+        }
+      ]
+    },
+    {
+      "root": "asharms-l2d/l2d_arm20719001_normal",
+      "name": "Yer-2 M-105",
+      "members": [
+        {
+          "id": "asharms-l2d/l2d_arm20719001_normal",
+          "label": "雪国からの使者 · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm20719001_battle",
+          "label": "雪国からの使者 · Battle"
+        }
+      ]
+    },
+    {
+      "root": "asharms-l2d/l2d_arm20759001_normal",
+      "name": "Me262A-1a シュヴァルべ",
+      "members": [
+        {
+          "id": "asharms-l2d/l2d_arm20759001_normal",
+          "label": "闇然礼装・コンツェルト · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm20759001_battle",
+          "label": "闇然礼装・コンツェルト · Battle"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm20759006_normal",
+          "label": "波を切り裂く燕 · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm20759006_battle",
+          "label": "波を切り裂く燕 · Battle"
+        }
+      ]
+    },
+    {
+      "root": "asharms-l2d/l2d_arm20779002_normal",
+      "name": "試製震電",
+      "members": [
+        {
+          "id": "asharms-l2d/l2d_arm20779002_normal",
+          "label": "先輩と訓練のひととき · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm20779002_battle",
+          "label": "先輩と訓練のひととき · Battle"
+        }
+      ]
+    },
+    {
+      "root": "asharms-l2d/l2d_arm20789001_normal",
+      "name": "月光一一型",
+      "members": [
+        {
+          "id": "asharms-l2d/l2d_arm20789001_normal",
+          "label": "月下の踊り子 · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm20789001_battle",
+          "label": "月下の踊り子 · Battle"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm20789002_normal",
+          "label": "月下の麗姿 · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm20789002_battle",
+          "label": "月下の麗姿 · Battle"
+        }
+      ]
+    },
+    {
+      "root": "asharms-l2d/l2d_arm20799001_normal",
+      "name": "XP-55 アセンダー",
+      "members": [
+        {
+          "id": "asharms-l2d/l2d_arm20799001_normal",
+          "label": "波の頂へ！ · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm20799001_battle",
+          "label": "波の頂へ！ · Battle"
+        }
+      ]
+    },
+    {
+      "root": "asharms-l2d/l2d_arm20819002_normal",
+      "name": "ハリファックスB MK.Ⅰ",
+      "members": [
+        {
+          "id": "asharms-l2d/l2d_arm20819002_normal",
+          "label": "基本戦争法 · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm20819002_battle",
+          "label": "基本戦争法 · Battle"
+        }
+      ]
+    },
+    {
+      "root": "asharms-l2d/l2d_arm20829001_normal",
+      "name": "CW-21 デーモン",
+      "members": [
+        {
+          "id": "asharms-l2d/l2d_arm20829001_normal",
+          "label": "飛虎美食団 · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm20829001_battle",
+          "label": "飛虎美食団 · Battle"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm20829003_normal",
+          "label": "今日は無礼講だ · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm20829003_battle",
+          "label": "今日は無礼講だ · Battle"
+        }
+      ]
+    },
+    {
+      "root": "asharms-l2d/l2d_arm20869001_normal",
+      "name": "Tu-2Sh 初期型",
+      "members": [
+        {
+          "id": "asharms-l2d/l2d_arm20869001_normal",
+          "label": "氷と風の狂想曲 · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm20869001_battle",
+          "label": "氷と風の狂想曲 · Battle"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm20869003_normal",
+          "label": "ビーナスの新生 · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm20869003_battle",
+          "label": "ビーナスの新生 · Battle"
+        }
+      ]
+    },
+    {
+      "root": "asharms-l2d/l2d_arm20919001_normal",
+      "name": "B-50 スーパーフォートレス",
+      "members": [
+        {
+          "id": "asharms-l2d/l2d_arm20919001_normal",
+          "label": "計画的な放浪行動 · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm20919001_battle",
+          "label": "計画的な放浪行動 · Battle"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm20919003_normal",
+          "label": "海渡りの装備 · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm20919003_battle",
+          "label": "海渡りの装備 · Battle"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm20919006_normal",
+          "label": "嵐を乗り越える不死鳥 · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm20919006_battle",
+          "label": "嵐を乗り越える不死鳥 · Battle"
+        }
+      ]
+    },
+    {
+      "root": "asharms-l2d/l2d_arm20929002_normal",
+      "name": "Ta152H",
+      "members": [
+        {
+          "id": "asharms-l2d/l2d_arm20929002_normal",
+          "label": "危険なトラップ · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm20929002_battle",
+          "label": "危険なトラップ · Battle"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm20929003_normal",
+          "label": "天を衝く峰 · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm20929003_battle",
+          "label": "天を衝く峰 · Battle"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm20929004_normal",
+          "label": "炉火純青 · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm20929004_battle",
+          "label": "炉火純青 · Battle"
+        }
+      ]
+    },
+    {
+      "root": "asharms-l2d/l2d_arm20949001_normal",
+      "name": "スパイトフル",
+      "members": [
+        {
+          "id": "asharms-l2d/l2d_arm20949001_normal",
+          "label": "花火に照らされて · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm20949001_battle",
+          "label": "花火に照らされて · Battle"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm20949002_normal",
+          "label": "断罪レンジャー · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm20949002_battle",
+          "label": "断罪レンジャー · Battle"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm20949003_normal",
+          "label": "水墨美人 · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm20949003_battle",
+          "label": "水墨美人 · Battle"
+        }
+      ]
+    },
+    {
+      "root": "asharms-l2d/l2d_arm21009001_normal",
+      "name": "スクア Mk.Ⅰ",
+      "members": [
+        {
+          "id": "asharms-l2d/l2d_arm21009001_normal",
+          "label": "ピンスポットライトの先にあるのは · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm21009001_battle",
+          "label": "ピンスポットライトの先にあるのは · Battle"
+        }
+      ]
+    },
+    {
+      "root": "asharms-l2d/l2d_arm21019001_normal",
+      "name": "TIS(A)",
+      "members": [
+        {
+          "id": "asharms-l2d/l2d_arm21019001_normal",
+          "label": "灼熱と氷結 · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm21019001_battle",
+          "label": "灼熱と氷結 · Battle"
+        }
+      ]
+    },
+    {
+      "root": "asharms-l2d/l2d_arm21049001_normal",
+      "name": "バンパイアF Mk.Ⅰ",
+      "members": [
+        {
+          "id": "asharms-l2d/l2d_arm21049001_normal",
+          "label": "血に飢える猛毒 · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm21049001_battle",
+          "label": "血に飢える猛毒 · Battle"
+        }
+      ]
+    },
+    {
+      "root": "asharms-l2d/l2d_arm21059001_normal",
+      "name": "Me163 コメート",
+      "members": [
+        {
+          "id": "asharms-l2d/l2d_arm21059001_normal",
+          "label": "片羽の恋歌 · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm21059001_battle",
+          "label": "片羽の恋歌 · Battle"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm21059002_normal",
+          "label": "トリック・スワロー · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm21059002_battle",
+          "label": "トリック・スワロー · Battle"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm21059003_normal",
+          "label": "田舎の夏休み、妹と一緒に · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm21059003_battle",
+          "label": "田舎の夏休み、妹と一緒に · Battle"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm21059005_normal",
+          "label": "星明かりをこの胸に · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm21059005_battle",
+          "label": "星明かりをこの胸に · Battle"
+        }
+      ]
+    },
+    {
+      "root": "asharms-l2d/l2d_arm21079002_normal",
+      "name": "二式飛行艇一一型",
+      "members": [
+        {
+          "id": "asharms-l2d/l2d_arm21079002_normal",
+          "label": "沖つ波の白無垢 · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm21079002_battle",
+          "label": "沖つ波の白無垢 · Battle"
+        }
+      ]
+    },
+    {
+      "root": "asharms-l2d/l2d_arm21089001_normal",
+      "name": "フォッカー Dr.Ⅰ",
+      "members": [
+        {
+          "id": "asharms-l2d/l2d_arm21089001_normal",
+          "label": "赤死病の風 · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm21089001_battle",
+          "label": "赤死病の風 · Battle"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm21089003_normal",
+          "label": "東洋の趣 · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm21089003_battle",
+          "label": "東洋の趣 · Battle"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm21089004_normal",
+          "label": "時代を超えて立ち会う者 · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm21089004_battle",
+          "label": "時代を超えて立ち会う者 · Battle"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm21089005_normal",
+          "label": "綯交ぜる赤と黒の輝き · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm21089005_battle",
+          "label": "綯交ぜる赤と黒の輝き · Battle"
+        }
+      ]
+    },
+    {
+      "root": "asharms-l2d/l2d_arm21299001_normal",
+      "name": "キ102",
+      "members": [
+        {
+          "id": "asharms-l2d/l2d_arm21299001_normal",
+          "label": "鬼女紅葉 · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm21299001_battle",
+          "label": "鬼女紅葉 · Battle"
+        }
+      ]
+    },
+    {
+      "root": "asharms-l2d/l2d_arm21309002_normal",
+      "name": "XB-35",
+      "members": [
+        {
+          "id": "asharms-l2d/l2d_arm21309002_normal",
+          "label": "純白なる叡智 · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm21309002_battle",
+          "label": "純白なる叡智 · Battle"
+        }
+      ]
+    },
+    {
+      "root": "asharms-l2d/l2d_arm21319001_normal",
+      "name": "メシア Ver. TARDIS Device",
+      "members": [
+        {
+          "id": "asharms-l2d/l2d_arm21319001_normal",
+          "label": "神の裁き · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm21319001_battle",
+          "label": "神の裁き · Battle"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm21319003_normal",
+          "label": "聖なる光の運び手 · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm21319003_battle",
+          "label": "聖なる光の運び手 · Battle"
+        }
+      ]
+    },
+    {
+      "root": "asharms-l2d/l2d_arm21339002_normal",
+      "name": "Ta183",
+      "members": [
+        {
+          "id": "asharms-l2d/l2d_arm21339002_normal",
+          "label": "時間管理の専門家 · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm21339002_battle",
+          "label": "時間管理の専門家 · Battle"
+        }
+      ]
+    },
+    {
+      "root": "asharms-l2d/l2d_arm21349002_normal",
+      "name": "MiG-9",
+      "members": [
+        {
+          "id": "asharms-l2d/l2d_arm21349002_normal",
+          "label": "深紅の訪問客 · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm21349002_battle",
+          "label": "深紅の訪問客 · Battle"
+        }
+      ]
+    },
+    {
+      "root": "asharms-l2d/l2d_arm21379001_normal",
+      "name": "B-36B　ピースメーカー",
+      "members": [
+        {
+          "id": "asharms-l2d/l2d_arm21379001_normal",
+          "label": "煌めくプラズマ · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm21379001_battle",
+          "label": "煌めくプラズマ · Battle"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm21379002_normal",
+          "label": "「ピースちゃん」の甘～い遊び · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm21379002_battle",
+          "label": "「ピースちゃん」の甘～い遊び · Battle"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm21379005_normal",
+          "label": "平和の女神さま · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm21379005_battle",
+          "label": "平和の女神さま · Battle"
+        }
+      ]
+    },
+    {
+      "root": "asharms-l2d/l2d_arm21389001_normal",
+      "name": "XP-51G マスタング",
+      "members": [
+        {
+          "id": "asharms-l2d/l2d_arm21389001_normal",
+          "label": "凌雲の志 · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm21389001_battle",
+          "label": "凌雲の志 · Battle"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm21389002_normal",
+          "label": "アクセル全開！火花と栄光 · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm21389002_battle",
+          "label": "アクセル全開！火花と栄光 · Battle"
+        }
+      ]
+    },
+    {
+      "root": "asharms-l2d/l2d_arm21399001_normal",
+      "name": "F-82E ツインマスタング",
+      "members": [
+        {
+          "id": "asharms-l2d/l2d_arm21399001_normal",
+          "label": "あなたには黙秘権があります · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm21399001_battle",
+          "label": "あなたには黙秘権があります · Battle"
+        }
+      ]
+    },
+    {
+      "root": "asharms-l2d/l2d_arm21409001_normal",
+      "name": "F6F-3 ヘルキャット",
+      "members": [
+        {
+          "id": "asharms-l2d/l2d_arm21409001_normal",
+          "label": "荒野の「早撃ち名手」 · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm21409001_battle",
+          "label": "荒野の「早撃ち名手」 · Battle"
+        }
+      ]
+    },
+    {
+      "root": "asharms-l2d/l2d_arm21430201_normal",
+      "name": "XP-58 チェイン・ライトニング",
+      "members": [
+        {
+          "id": "asharms-l2d/l2d_arm21430201_normal",
+          "label": "Base · Normal"
+        },
+        {
+          "id": "asharms-l2d/l2d_arm21430201_battle",
+          "label": "Base · Battle"
+        }
+      ]
+    }
+  ]
+}

@@ -85,10 +85,28 @@ class spBinaryReader():
         length = self.readVarInt()
         if ( length == 0 ):
             return None
-        text = ""
+        if ( length == 1 ):
+            return ""
+        chars = list()
         for i in range( 0, length - 1 ):
-            text = text + self.readChar()
-        return text
+            b = self.readByte()
+            if ( b < 0x80 ):
+                chars.append( chr( b ) )
+            elif ( ( b & 0xE0 ) == 0xC0 ):
+                b2 = self.readByte()
+                chars.append( bytes( [b, b2] ).decode( "utf-8", errors="replace" ) )
+            elif ( ( b & 0xF0 ) == 0xE0 ):
+                b2 = self.readByte()
+                b3 = self.readByte()
+                chars.append( bytes( [b, b2, b3] ).decode( "utf-8", errors="replace" ) )
+            elif ( ( b & 0xF8 ) == 0xF0 ):
+                b2 = self.readByte()
+                b3 = self.readByte()
+                b4 = self.readByte()
+                chars.append( bytes( [b, b2, b3, b4] ).decode( "utf-8", errors="replace" ) )
+            else:
+                chars.append( chr( b ) )
+        return "".join( chars )
 
     def readColor( self, dictWithColor ):
         dictWithColor["r"] = self.readByte() / 255.0
