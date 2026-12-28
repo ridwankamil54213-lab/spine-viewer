@@ -1392,6 +1392,26 @@ const GAME_ROOTS = [
 		spineRuntime: "3.7",
 		pmaDefault: true,
 	},
+	// Restored from Google Drive backup (2026-12-25..27):
+	// Urutan penting: suffix -video / -cg / -r18 / -sd / -l2d harus sebelum nama dasar.
+	{ match: "htys-l2d", key: "htys-l2d", label: "HTYS — Live2D" },
+	{ match: "htys", key: "htys", label: "HTYS", spineRuntime: "4.2", pmaDefault: true },
+	{ match: "swordxstaff", key: "swordxstaff", label: "Sword x Staff", spineRuntime: "4.2", pmaDefault: false },
+	{ match: "monmusutdx-cg", key: "monmusutdx-cg", label: "Monster Musume TD X — CG" },
+	{ match: "monmusutdx", key: "monmusutdx", label: "Monster Musume TD X", spineRuntime: "3.8", pmaDefault: true },
+	{ match: "deeponer-video", key: "deeponer-video", label: "Deep One R — Video" },
+	{ match: "deeponer-cg", key: "deeponer-cg", label: "Deep One R — CG" },
+	{ match: "deeponer-sd", key: "deeponer-sd", label: "Deep One R — SD", spineRuntime: "3.7", pmaDefault: true },
+	{ match: "deeponer", key: "deeponer", label: "Deep One R", spineRuntime: "3.7", pmaDefault: true },
+	{ match: "goddessallin-cg", key: "goddessallin-cg", label: "Goddess All-In — CG" },
+	{ match: "goddessallin", key: "goddessallin", label: "Goddess All-In", spineRuntime: "4.1", pmaDefault: true },
+	{ match: "kingofkinks-video", key: "kingofkinks-video", label: "King of Kinks — Video" },
+	{ match: "kingofkinks-cg", key: "kingofkinks-cg", label: "King of Kinks — CG" },
+	{ match: "kingofkinks-r18", key: "kingofkinks-r18", label: "King of Kinks — R18", spineRuntime: "3.8", pmaDefault: true },
+	{ match: "kingofkinks", key: "kingofkinks", label: "King of Kinks", spineRuntime: "3.8", pmaDefault: true },
+	{ match: "misttrain-r18", key: "misttrain-r18", label: "Mist Train Girls — R18", spineRuntime: "3.8", pmaDefault: true },
+	{ match: "misttrain", key: "misttrain", label: "Mist Train Girls", spineRuntime: "3.8", pmaDefault: false },
+	{ match: "minashigo", key: "minashigo", label: "Minashigo no Shojotachi", spineRuntime: "3.7", pmaDefault: false },
 	{ match: "sexdriveisekai", key: "sexdriveisekai", label: "Sex Drive Isekai", spineRuntime: "3.8", pmaDefault: false },
 	{ match: "ai-generated", key: "ai-generated", label: "AI Generated", spineRuntime: "4.2", pmaDefault: false },
 	// Bundled sample models. They live directly under assets/ and are not from
@@ -2463,6 +2483,9 @@ function scanVideos(models) {
 	scanVideoFolder(models, "agentx-video", "Agent X — Video");
 	// Legend Clover X R18 H-scene MP4 (tools/legeclo/update.py).
 	scanVideoFolder(models, "legeclo-video", "Legend Clover X — Video");
+	// Deep One R & King of Kinks MP4 galleries (restored from GDrive backup).
+	scanVideoFolder(models, "deeponer-video", "Deep One R — Video");
+	scanVideoFolder(models, "kingofkinks-video", "King of Kinks — Video");
 }
 
 /**
