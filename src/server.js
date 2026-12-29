@@ -3183,6 +3183,7 @@ function applyPeepinghg2Scenes(models) {
 			touch: Array.isArray(scene.touch) ? scene.touch : [],
 			altLang: scene.altLang || "JA",
 			censor: scene.censor === true,
+			freeH: scene.freeH || null,
 		};
 		if (scene.audio?.tracks?.length) m.audio = scene.audio;
 		hits++;

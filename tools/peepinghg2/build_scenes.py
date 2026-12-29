@@ -693,6 +693,258 @@ def pick_touch_sfx(
     return clips[:12]
 
 
+ONO_ICON_MAP = {
+    "icon_heart_01": "♥",
+    "icon_heart_02": "💕",
+    "icon_heart_03": "♡",
+    "icon_heart_04": "💗",
+    "icon_zzz": "Zzz",
+    "icon_O": "♥",
+}
+
+
+def build_freeh_spec(
+    slug: str,
+    cfg: dict[str, Any],
+    model_anims: list[str],
+    anim_lower: dict[str, str],
+    dur_map: dict[str, float],
+    sfx_by_base: dict[str, list[str]],
+    sfx_index: dict[str, tuple[int, int, int]],
+    sfx_url: Any,
+) -> dict[str, Any] | None:
+    """Build Free H interactive spec (positions, speed stages, climax, onomatopoeia)."""
+    if not slug.startswith("HCG_"):
+        return None
+
+    fh = cfg.get("FreeHSetting") or {}
+    cl_cfg = cfg.get("ClimaxSetting") or {}
+    cl_rules = cl_cfg.get("Rules") or []
+    cl_default = cl_cfg.get("Default") or {}
+
+    def resolve_climax_for_anims(stage_anims: list[str], pos_prefix: str) -> dict[str, Any] | None:
+        stage_set = set(stage_anims)
+        chosen = None
+        for rule in cl_rules:
+            cond_anims: set[str] = set()
+            for cond in rule.get("Conditions") or []:
+                for a in cond.get("Animations") or []:
+                    m = match_anim(str(a), model_anims, anim_lower)
+                    if m:
+                        cond_anims.add(m)
+            if cond_anims & stage_set:
+                chosen = rule.get("Climax") or {}
+                break
+        cl_anim = None
+        after_anim = None
+        if chosen:
+            trks = chosen.get("ClimaxTracks") or []
+            atrks = chosen.get("AfterglowTracks") or []
+            if trks:
+                cl_anim = match_anim(str((trks[0] or {}).get("AnimationName") or ""), model_anims, anim_lower)
+            if atrks:
+                after_anim = match_anim(str((atrks[0] or {}).get("AnimationName") or ""), model_anims, anim_lower)
+        if not cl_anim:
+            trks = cl_default.get("ClimaxTracks") or []
+            atrks = cl_default.get("AfterglowTracks") or []
+            if trks:
+                cl_anim = match_anim(str((trks[0] or {}).get("AnimationName") or ""), model_anims, anim_lower)
+            if atrks:
+                after_anim = match_anim(str((atrks[0] or {}).get("AnimationName") or ""), model_anims, anim_lower)
+        if not cl_anim:
+            cands = [
+                a for a in model_anims
+                if not a.lower().startswith(SKIP_MAIN_ANIM_PREFIXES)
+                and re.search(r"cum|shoot|orgasm", a, re.I)
+                and not re.search(r"wait|after|loop", a, re.I)
+            ]
+            if pos_prefix:
+                pref = [a for a in cands if a.upper().startswith(pos_prefix + "_")]
+                if pref:
+                    cands = pref
+            if cands:
+                cl_anim = cands[0]
+        if not after_anim:
+            acands = [
+                a for a in model_anims
+                if not a.lower().startswith(SKIP_MAIN_ANIM_PREFIXES)
+                and re.search(r"cumwait|aftercum|after_cum|aftersex|after", a, re.I)
+            ]
+            if pos_prefix:
+                pref = [a for a in acands if a.upper().startswith(pos_prefix + "_")]
+                if pref:
+                    acands = pref
+            if acands:
+                after_anim = acands[0]
+        if not cl_anim:
+            return None
+        raw_dur = float(dur_map.get(cl_anim, dur_map.get(cl_anim.lower(), 4.0)) or 4.0)
+        cl_dur = round(max(2.5, min(7.0, raw_dur)), 2)
+        cl_sfx = [sfx_url(sn) for sn in pick_phase_sfx(slug, cl_anim, sfx_by_base, sfx_index)]
+        after_sfx = (
+            [sfx_url(sn) for sn in pick_phase_sfx(slug, after_anim, sfx_by_base, sfx_index)]
+            if after_anim
+            else []
+        )
+        return {
+            "anim": cl_anim,
+            "afterAnim": after_anim or "",
+            "duration": cl_dur,
+            "sfx": cl_sfx,
+            "afterSfx": after_sfx,
+        }
+
+    positions: list[dict[str, Any]] = []
+    if fh.get("EnableFreeH"):
+        for idx, pos in enumerate(fh.get("Positions") or []):
+            ts_list = pos.get("TrackSpeeds") or []
+            if not ts_list:
+                continue
+            stages: list[dict[str, Any]] = []
+            for st in ts_list[0].get("SpeedStages") or []:
+                an = match_anim(str(st.get("AnimationName") or ""), model_anims, anim_lower)
+                if not an:
+                    continue
+                rmin = float(st.get("RangeStart", 0.0))
+                rmax = float(st.get("RangeEnd", 100.0))
+                smin = float(st.get("MinSpeed", 0.8))
+                smax = float(st.get("MaxSpeed", 1.3))
+                stages.append(
+                    {
+                        "min": round(rmin, 1),
+                        "max": round(rmax, 1),
+                        "anim": an,
+                        "minSpeed": round(max(0.4, smin), 2),
+                        "maxSpeed": round(max(smin, smax), 2),
+                        "sfx": [sfx_url(sn) for sn in pick_phase_sfx(slug, an, sfx_by_base, sfx_index)],
+                    }
+                )
+            if not stages:
+                continue
+            stages.sort(key=lambda x: (x["min"], x["max"]))
+            m_pref = re.match(r"^([A-Za-z])_", stages[0]["anim"])
+            pos_prefix = m_pref.group(1).upper() if m_pref else ""
+            label = pos_prefix if pos_prefix else str(idx + 1)
+            climax = resolve_climax_for_anims([s["anim"] for s in stages], pos_prefix)
+            positions.append(
+                {
+                    "label": label,
+                    "stages": stages,
+                    "climax": climax,
+                }
+            )
+
+    # Sort A, B, C naturally (game data sometimes stores B, A, C)
+    if len(positions) > 1:
+        # Deduplicate identical labels gracefully if needed
+        seen_lbls: set[str] = set()
+        if all(p["label"] in ("A", "B", "C", "D", "E") for p in positions) and len({p["label"] for p in positions}) == len(positions):
+            positions.sort(key=lambda p: p["label"])
+        else:
+            for i, p in enumerate(positions):
+                if p["label"] in seen_lbls:
+                    p["label"] = str(i + 1)
+                seen_lbls.add(p["label"])
+
+    # Fallback synthesis for story HCGs with EnableFreeH == 0
+    if not positions:
+        clean_anims = [
+            a for a in model_anims
+            if not a.lower().startswith(SKIP_MAIN_ANIM_PREFIXES)
+            and not a.lower().endswith(SKIP_MAIN_ANIM_SUFFIXES)
+        ]
+        slow_cands = [
+            a for a in clean_anims
+            if re.search(r"slow|sex_slow|sexslow", a, re.I)
+            and not re.search(r"wait|stop|cum|after", a, re.I)
+        ]
+        fast_cands = [
+            a for a in clean_anims
+            if re.search(r"fast|sex_fast|sexfast", a, re.I)
+            and not re.search(r"wait|stop|cum|after", a, re.I)
+        ]
+        stages = []
+        if slow_cands and fast_cands:
+            sa, fa = slow_cands[0], fast_cands[0]
+            stages = [
+                {
+                    "min": 0.0,
+                    "max": 50.0,
+                    "anim": sa,
+                    "minSpeed": 0.8,
+                    "maxSpeed": 1.25,
+                    "sfx": [sfx_url(sn) for sn in pick_phase_sfx(slug, sa, sfx_by_base, sfx_index)],
+                },
+                {
+                    "min": 50.0,
+                    "max": 100.0,
+                    "anim": fa,
+                    "minSpeed": 0.9,
+                    "maxSpeed": 1.5,
+                    "sfx": [sfx_url(sn) for sn in pick_phase_sfx(slug, fa, sfx_by_base, sfx_index)],
+                },
+            ]
+        else:
+            loop_cands = [
+                a for a in clean_anims
+                if re.search(r"loop|sex|masturbate|rub|stroke|pump|lick|mouth|breast|foot", a, re.I)
+                and not re.search(r"wait|idle|cum|after|before|insert|stop", a, re.I)
+            ]
+            if loop_cands:
+                la = loop_cands[0]
+                stages = [
+                    {
+                        "min": 0.0,
+                        "max": 100.0,
+                        "anim": la,
+                        "minSpeed": 0.65,
+                        "maxSpeed": 1.65,
+                        "sfx": [sfx_url(sn) for sn in pick_phase_sfx(slug, la, sfx_by_base, sfx_index)],
+                    }
+                ]
+        if stages:
+            climax = resolve_climax_for_anims([s["anim"] for s in stages], "")
+            positions.append(
+                {
+                    "label": "1",
+                    "stages": stages,
+                    "climax": climax,
+                }
+            )
+
+    if not positions:
+        return None
+
+    # Onomatopoeia pool
+    ono_cfg = cfg.get("Onomatopoeia") or {}
+    words: list[str] = []
+    seen_words: set[str] = set()
+    raw_items: list[Any] = list(ono_cfg.get("Pool") or [])
+    for rule in ono_cfg.get("Rules") or []:
+        raw_items.extend(rule.get("Pool") or [])
+    for item in raw_items:
+        wid = str((item or {}).get("Id") or "").strip() if isinstance(item, dict) else str(item or "").strip()
+        if not wid:
+            continue
+        if wid in ONO_ICON_MAP:
+            wid = ONO_ICON_MAP[wid]
+        elif wid.lower().startswith("icon_"):
+            continue
+        if wid and wid not in seen_words:
+            seen_words.add(wid)
+            words.append(wid)
+    if not words:
+        words = ["はぁ〜", "♥", "♡"]
+
+    return {
+        "positions": positions,
+        "ono": {
+            "words": words,
+            "fastRate": round(float(ono_cfg.get("FastRateMultiplier") or 2.0), 2),
+        },
+    }
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--game-data", default=DEFAULT_GAME_DATA)
@@ -1527,8 +1779,13 @@ def main() -> int:
         raw_bgm = pick_bgm_name(slug, bgm_index)
         bgm_u = bgm_url(raw_bgm) if raw_bgm else None
 
+        # Free H interactive spec
+        freeh_spec = build_freeh_spec(
+            slug, cfg, model_anims, anim_lower, dur_map, sfx_by_base, sfx_index, sfx_url
+        )
+
         audio_tracks = voice_tracks_unique if voice_tracks_unique else list(touch_urls)
-        scenes[model_id] = {
+        scene_entry: dict[str, Any] = {
             "phases": final_phases,
             "bgm": bgm_u,
             "touch": touch_urls,
@@ -1540,6 +1797,9 @@ def main() -> int:
                 "tracks": audio_tracks,
             },
         }
+        if freeh_spec:
+            scene_entry["freeH"] = freeh_spec
+        scenes[model_id] = scene_entry
         total_phases += len(final_phases)
         total_lines_all += n_lines
         total_voiced_all += n_voiced

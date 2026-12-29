@@ -266,6 +266,7 @@
 				<p id="ct-sub-en" class="ct-sub-text"></p>
 				<p id="ct-sub-zh" class="ct-sub-zh" hidden></p>
 			</div>
+			<div id="fh-ono" class="fh-ono" aria-hidden="true" hidden></div>
 			<div id="stage-backdrop" class="stage-backdrop" data-scene="aurora"
 				aria-hidden="true" hidden>
 				<div class="starfield" aria-hidden="true">
@@ -375,6 +376,8 @@
 					</button>
 					<span id="ct-title" class="ct-tl-title">Adegan</span>
 					<span class="ct-tl-hint">Tap kanvas: lanjut</span>
+					<button id="fh-toggle" class="btn btn-toggle fh-toggle" data-on="false"
+						title="Mode Free H interaktif (kecepatan, posisi, climax, onomatopoeia)" hidden>Free H</button>
 					<button id="ct-censor" class="btn btn-toggle" data-on="true"
 						title="Tampilkan/sembunyikan sensor, mark, dan kabut">Sensor</button>
 					<button id="ct-zh" class="btn btn-toggle" data-on="false"
@@ -383,6 +386,17 @@
 						title="Ulangi adegan dari awal setelah selesai">Ulang</button>
 				</div>
 				<div id="ct-track" class="ct-tl-track" role="group" aria-label="Fase adegan"></div>
+				<div id="fh-bar" class="fh-bar" hidden>
+					<div id="fh-pos" class="fh-pos" role="group" aria-label="Posisi Free H" hidden></div>
+					<div class="fh-speed-wrap">
+						<span id="fh-speed-tag" class="fh-speed-tag">Slow · 1.0×</span>
+						<input id="fh-speed" class="fh-speed" type="range" min="0" max="100" step="1" value="35"
+							aria-label="Kecepatan Free H" />
+					</div>
+					<button id="fh-climax" class="btn fh-climax" type="button" title="Picu Climax / Cum">Climax</button>
+					<button id="fh-ono-btn" class="btn btn-toggle" data-on="true"
+						title="Tampilkan teks onomatopoeia (擬音) melayang">擬音</button>
+				</div>
 			</div>
 
 			<div id="lt-bar" class="lt-bar" hidden>

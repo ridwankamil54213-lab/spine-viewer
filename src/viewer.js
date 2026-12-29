@@ -404,6 +404,14 @@ const el = {
 	ctSubSpk: $("#ct-sub-spk"),
 	ctCensor: $("#ct-censor"),
 	ctZh: $("#ct-zh"),
+	fhToggle: $("#fh-toggle"),
+	fhBar: $("#fh-bar"),
+	fhPos: $("#fh-pos"),
+	fhSpeed: $("#fh-speed"),
+	fhSpeedTag: $("#fh-speed-tag"),
+	fhClimax: $("#fh-climax"),
+	fhOnoBtn: $("#fh-ono-btn"),
+	fhOno: $("#fh-ono"),
 	audioAutoBtn: $("#audio-auto-btn"),
 
 	scrub: $("#scrub"),
@@ -5085,6 +5093,19 @@ const CT = {
 
 let lastUserSkin = { family: null, skin: null };
 
+const FH = {
+	active: false,
+	spec: null,
+	posIdx: 0,
+	speed: 35,
+	stageAnim: "",
+	climaxing: false,
+	climaxTimer: 0,
+	onoOn: true,
+	onoTimer: 0,
+	savedRate: 1,
+};
+
 const CT_CENSOR_RE = /censor|mark|mosaic|fog|light/i;
 
 function ctUi() {
@@ -5227,11 +5248,11 @@ function ctSfxStart(urls) {
 	if (!CT.sfx) {
 		CT.sfx = new Audio();
 		CT.sfx.addEventListener("ended", () => {
-			if (!CT.playing || !CT.sfxList.length) return;
+			if (!(CT.playing || FH.active) || !CT.sfxList.length) return;
 			if (CT.sfxTimer) clearTimeout(CT.sfxTimer);
 			CT.sfxTimer = setTimeout(() => {
 				CT.sfxTimer = 0;
-				if (!CT.playing || !CT.sfxList.length) return;
+				if (!(CT.playing || FH.active) || !CT.sfxList.length) return;
 				ctSfxPlayNext();
 			}, 260);
 		});
@@ -5457,6 +5478,14 @@ function ctSelect(i, { user = false, play = CT.playing } = {}) {
  * merespons. Timer baris otomatis yang sedang jalan dibatalkan dulu.
  */
 function ctTap() {
+	if (FH.active) {
+		if (CT.touch.length) {
+			const url = CT.touch[CT.touchIdx++ % CT.touch.length];
+			if (url) playVoiceUrl(url, { auto: true });
+		}
+		fhSpawnOno(1);
+		return;
+	}
 	if (!CT.phases.length || !CT.playing && !CT.phases.length) return;
 	if (!CT.playing) {
 		ctPlay();
@@ -5507,6 +5536,7 @@ function ctFlashSub() {
 
 function ctPlay() {
 	if (!CT.phases.length) return;
+	if (FH.active) fhSetActive(false);
 	CT.playing = true;
 	const { play } = ctUi();
 	if (play) {
@@ -5606,6 +5636,7 @@ function renderCtTimeline(model) {
 		ui.root.hidden = true;
 		setLens(false, { save: false });
 		el.lensBtn.hidden = true;
+		fhRender(null);
 		if (CT.userSkin) {
 			const val = CT.userSkin === "(tanpa skin)" ? null : CT.userSkin;
 			setSkin(val);
@@ -5667,6 +5698,231 @@ function renderCtTimeline(model) {
 	};
 	// Tampilkan fase pertama sebagai pilihan awal (tanpa memutar voice).
 	ctSelect(0, { play: false });
+	fhRender(model);
+}
+
+/* --- Mode Free H interaktif (PeepingHG2) --------------------------- */
+function fhOnoStop() {
+	if (FH.onoTimer) {
+		clearTimeout(FH.onoTimer);
+		FH.onoTimer = 0;
+	}
+	if (el.fhOno) {
+		el.fhOno.innerHTML = "";
+		el.fhOno.hidden = true;
+	}
+}
+
+function fhSpawnOno(burst = 1) {
+	if (!FH.active || !FH.onoOn || !el.fhOno) return;
+	const words = FH.spec?.ono?.words;
+	if (!Array.isArray(words) || !words.length) return;
+	el.fhOno.hidden = false;
+	for (let k = 0; k < burst; k++) {
+		while (el.fhOno.children.length >= 6) {
+			el.fhOno.firstElementChild?.remove();
+		}
+		const span = document.createElement("span");
+		span.className = "fh-ono-word";
+		span.textContent = words[Math.floor(Math.random() * words.length)];
+		const left = 14 + Math.random() * 68;
+		const top = 16 + Math.random() * 42;
+		const rot = Math.round((Math.random() - 0.5) * 28);
+		span.style.left = `${left.toFixed(1)}%`;
+		span.style.top = `${top.toFixed(1)}%`;
+		span.style.setProperty("--rot", `${rot}deg`);
+		span.addEventListener("animationend", () => span.remove(), { once: true });
+		el.fhOno.appendChild(span);
+	}
+}
+
+function fhOnoSchedule() {
+	if (FH.onoTimer) {
+		clearTimeout(FH.onoTimer);
+		FH.onoTimer = 0;
+	}
+	if (!FH.active || !FH.onoOn) return;
+	const base = Math.max(420, 1250 - FH.speed * 7.5);
+	const interval = FH.climaxing ? Math.max(260, base * 0.55) : base;
+	FH.onoTimer = setTimeout(() => {
+		FH.onoTimer = 0;
+		if (!FH.active || !FH.onoOn) return;
+		fhSpawnOno(1);
+		fhOnoSchedule();
+	}, interval);
+}
+
+function fhApply() {
+	const pos = FH.spec?.positions?.[FH.posIdx];
+	if (!pos || !Array.isArray(pos.stages) || !pos.stages.length) return;
+	// Prefer higher stage on exact boundary (e.g. speed === 50).
+	let stage = pos.stages[0];
+	for (const st of pos.stages) {
+		if (FH.speed >= st.min && FH.speed <= st.max) stage = st;
+	}
+	const span = Math.max(1, stage.max - stage.min);
+	const t = Math.max(0, Math.min(1, (FH.speed - stage.min) / span));
+	const rate = Number((stage.minSpeed + t * (stage.maxSpeed - stage.minSpeed)).toFixed(2));
+	state.rate = rate;
+	if (!state.playing) setPlaying(true);
+
+	if (stage.anim !== FH.stageAnim || FH.climaxing) {
+		if (FH.climaxTimer) {
+			clearTimeout(FH.climaxTimer);
+			FH.climaxTimer = 0;
+		}
+		FH.climaxing = false;
+		if (el.fhClimax) el.fhClimax.dataset.active = "false";
+		setAnimation(stage.anim, true);
+		if (el.animSelect?.querySelector(`option[value="${CSS.escape(stage.anim)}"]`)) {
+			el.animSelect.value = stage.anim;
+		}
+		FH.stageAnim = stage.anim;
+		ctApplySkins(CT.phases[0]?.skins || []);
+		ctSfxStart(stage.sfx || []);
+	}
+	if (el.fhSpeedTag) {
+		const isFast = FH.speed >= 50 && pos.stages.length > 1;
+		el.fhSpeedTag.textContent = `${isFast ? "Fast" : "Slow"} · ${rate.toFixed(1)}×`;
+	}
+	if (el.fhClimax) {
+		el.fhClimax.hidden = !pos.climax?.anim;
+	}
+}
+
+function fhTriggerClimax() {
+	const cl = FH.spec?.positions?.[FH.posIdx]?.climax;
+	if (!FH.active || !cl?.anim) return;
+	if (FH.climaxTimer) {
+		clearTimeout(FH.climaxTimer);
+		FH.climaxTimer = 0;
+	}
+	FH.climaxing = true;
+	if (el.fhClimax) el.fhClimax.dataset.active = "true";
+	state.rate = 1;
+	if (!state.playing) setPlaying(true);
+	setAnimation(cl.anim, false);
+	if (el.animSelect?.querySelector(`option[value="${CSS.escape(cl.anim)}"]`)) {
+		el.animSelect.value = cl.anim;
+	}
+	FH.stageAnim = cl.anim;
+	ctSfxStart(cl.sfx || []);
+	fhSpawnOno(3);
+	fhOnoSchedule();
+	FH.climaxTimer = setTimeout(() => {
+		FH.climaxTimer = 0;
+		if (!FH.active || !FH.climaxing) return;
+		FH.climaxing = false;
+		if (el.fhClimax) el.fhClimax.dataset.active = "false";
+		if (cl.afterAnim) {
+			setAnimation(cl.afterAnim, true);
+			if (el.animSelect?.querySelector(`option[value="${CSS.escape(cl.afterAnim)}"]`)) {
+				el.animSelect.value = cl.afterAnim;
+			}
+			FH.stageAnim = cl.afterAnim;
+			ctSfxStart(cl.afterSfx || []);
+		}
+	}, Math.max(2000, (cl.duration || 4) * 1000));
+}
+
+function fhSetActive(on) {
+	const next = !!on && !!FH.spec?.positions?.length;
+	const wasActive = FH.active;
+	FH.active = next;
+	const ui = ctUi();
+	if (el.fhToggle) el.fhToggle.dataset.on = String(next);
+	if (el.fhBar) el.fhBar.hidden = !next;
+	if (ui.track) ui.track.hidden = next;
+
+	if (next) {
+		if (!wasActive) FH.savedRate = state.rate || 1;
+		ctPause();
+		if (CT.bgmUrl) ctBgmStart(CT.bgmUrl);
+		if (el.fhSpeed) el.fhSpeed.value = String(FH.speed);
+		fhApply();
+		if (FH.onoOn) {
+			fhSpawnOno(1);
+			fhOnoSchedule();
+		}
+	} else {
+		if (FH.climaxTimer) {
+			clearTimeout(FH.climaxTimer);
+			FH.climaxTimer = 0;
+		}
+		FH.climaxing = false;
+		FH.stageAnim = "";
+		if (el.fhClimax) el.fhClimax.dataset.active = "false";
+		fhOnoStop();
+		ctSfxStop();
+		if (wasActive) state.rate = FH.savedRate || 1;
+	}
+}
+
+function fhRender(model) {
+	fhSetActive(false);
+	FH.spec = model?.ctScene?.freeH || null;
+	FH.posIdx = 0;
+	FH.speed = 35;
+	const positions = FH.spec?.positions || [];
+	if (!positions.length) {
+		if (el.fhToggle) el.fhToggle.hidden = true;
+		if (el.fhBar) el.fhBar.hidden = true;
+		return;
+	}
+	if (el.fhToggle) {
+		el.fhToggle.hidden = false;
+		el.fhToggle.dataset.on = "false";
+		el.fhToggle.onclick = () => fhSetActive(!FH.active);
+	}
+	if (el.fhPos) {
+		el.fhPos.innerHTML = "";
+		if (positions.length > 1) {
+			el.fhPos.hidden = false;
+			positions.forEach((p, idx) => {
+				const b = document.createElement("button");
+				b.type = "button";
+				b.className = "fh-pos-btn";
+				b.textContent = p.label || String(idx + 1);
+				b.dataset.on = String(idx === 0);
+				b.addEventListener("click", () => {
+					FH.posIdx = idx;
+					[...el.fhPos.children].forEach((ch, ci) => {
+						ch.dataset.on = String(ci === idx);
+					});
+					FH.stageAnim = "";
+					fhApply();
+				});
+				el.fhPos.appendChild(b);
+			});
+		} else {
+			el.fhPos.hidden = true;
+		}
+	}
+	if (el.fhSpeed) {
+		el.fhSpeed.value = String(FH.speed);
+		el.fhSpeed.oninput = () => {
+			FH.speed = Number(el.fhSpeed.value) || 0;
+			fhApply();
+			fhOnoSchedule();
+		};
+	}
+	if (el.fhClimax) {
+		el.fhClimax.dataset.active = "false";
+		el.fhClimax.onclick = fhTriggerClimax;
+	}
+	if (el.fhOnoBtn) {
+		el.fhOnoBtn.dataset.on = String(FH.onoOn);
+		el.fhOnoBtn.onclick = () => {
+			FH.onoOn = !FH.onoOn;
+			el.fhOnoBtn.dataset.on = String(FH.onoOn);
+			if (FH.onoOn && FH.active) {
+				fhSpawnOno(1);
+				fhOnoSchedule();
+			} else {
+				fhOnoStop();
+			}
+		};
+	}
 }
 
 /* --- efek lensa ---------------------------------------------------- */
@@ -13173,6 +13429,19 @@ window.__spineStage = {
 	},
 	get ctSfx() {
 		return CT.sfx ? { src: CT.sfx.src, paused: CT.sfx.paused, volume: CT.sfx.volume } : null;
+	},
+	get freeH() {
+		return {
+			available: !!FH.spec?.positions?.length,
+			active: FH.active,
+			posIdx: FH.posIdx,
+			speed: FH.speed,
+			rate: state.rate,
+			stageAnim: FH.stageAnim,
+			climaxing: FH.climaxing,
+			onoOn: FH.onoOn,
+			onoCount: el.fhOno?.children?.length || 0,
+		};
 	},
 	get tracks() {
 		return (spine?.state?.tracks || [])

@@ -466,6 +466,98 @@ async function isCanvasNonBlank(page, box) {
 		rinVariantCheck.skin === "Pajamas" && rinVariantCheck.sel === "Pajamas",
 		JSON.stringify(rinVariantCheck));
 
+	// ---- Mode Free H interaktif (HCG_Iori_FreeFeetH) ---------------------
+	await page.evaluate(async (id) => {
+		await window.spineStage.switchVariant(id);
+	}, feetId);
+	await page.waitForFunction((id) => window.spineStage?.model?.id === id && !document.getElementById("fh-toggle")?.hidden,
+		feetId, { timeout: 90000 });
+	await page.waitForTimeout(400);
+	const savedRateBefore = await page.evaluate(() => window.__spineStage.state.rate);
+	await page.click("#fh-toggle");
+	await page.waitForTimeout(400);
+	const fhOn = await page.evaluate(() => ({
+		fh: window.__spineStage.freeH,
+		barHidden: document.getElementById("fh-bar")?.hidden,
+		posCount: document.querySelectorAll("#fh-pos .fh-pos-btn").length,
+		posLabels: [...document.querySelectorAll("#fh-pos .fh-pos-btn")].map((b) => b.textContent),
+		bgm: window.__spineStage.ctBgm,
+		sfx: window.__spineStage.ctSfx,
+	}));
+	ok("Free H aktif: bar tampil, 3 posisi A/B/C, BGM & SFX nyala",
+		fhOn.fh.active === true &&
+		fhOn.barHidden === false &&
+		fhOn.posCount === 3 &&
+		fhOn.posLabels.join(",") === "A,B,C" &&
+		fhOn.bgm?.paused === false &&
+		!!fhOn.sfx?.src?.includes("/peepinghg2-audio/sfx/"),
+		JSON.stringify({ posLabels: fhOn.posLabels, anim: fhOn.fh.stageAnim, rate: fhOn.fh.rate, sfx: path.basename(fhOn.sfx?.src || "") }));
+
+	// Geser slider Slow (25) -> Fast (85)
+	await page.evaluate(() => {
+		const el = document.getElementById("fh-speed");
+		el.value = "25";
+		el.dispatchEvent(new Event("input", { bubbles: true }));
+	});
+	await page.waitForTimeout(250);
+	const fhSlow = await page.evaluate(() => window.__spineStage.freeH);
+	await page.evaluate(() => {
+		const el = document.getElementById("fh-speed");
+		el.value = "85";
+		el.dispatchEvent(new Event("input", { bubbles: true }));
+	});
+	await page.waitForTimeout(250);
+	const fhFast = await page.evaluate(() => ({
+		fh: window.__spineStage.freeH,
+		sfx: window.__spineStage.ctSfx?.src || "",
+	}));
+	ok("Free H slider 25→85 ganti SlowLoop→FastLoop, rate naik, SFX fast",
+		/SlowLoop/i.test(fhSlow.stageAnim) &&
+		/FastLoop/i.test(fhFast.fh.stageAnim) &&
+		fhFast.fh.rate > fhSlow.rate &&
+		fhFast.sfx.includes("_fast_"),
+		JSON.stringify({ slow: fhSlow.stageAnim, slowRate: fhSlow.rate, fast: fhFast.fh.stageAnim, fastRate: fhFast.fh.rate, sfx: path.basename(fhFast.sfx) }));
+
+	// Klik posisi B
+	await page.click("#fh-pos .fh-pos-btn:nth-child(2)");
+	await page.waitForTimeout(250);
+	const fhPosB = await page.evaluate(() => window.__spineStage.freeH);
+	ok("Free H klik posisi B ganti ke anim B_*", fhPosB.stageAnim.startsWith("B_"), fhPosB.stageAnim);
+
+	// Klik Climax
+	await page.click("#fh-climax");
+	await page.waitForTimeout(300);
+	const fhClimax = await page.evaluate(() => ({
+		fh: window.__spineStage.freeH,
+		sfx: window.__spineStage.ctSfx?.src || "",
+	}));
+	ok("Free H tombol Climax memicu anim Cum, SFX shoot, & 擬音",
+		fhClimax.fh.climaxing === true &&
+		/Cum/i.test(fhClimax.fh.stageAnim) &&
+		fhClimax.sfx.includes("_shoot") &&
+		fhClimax.fh.onoCount > 0,
+		JSON.stringify({ anim: fhClimax.fh.stageAnim, ono: fhClimax.fh.onoCount, sfx: path.basename(fhClimax.sfx) }));
+
+	// Matikan Free H
+	await page.click("#fh-toggle");
+	await page.waitForTimeout(250);
+	const fhOff = await page.evaluate(() => ({
+		fh: window.__spineStage.freeH,
+		barHidden: document.getElementById("fh-bar")?.hidden,
+	}));
+	ok("Free H dimatikan: bar tersembunyi & rate pulih",
+		fhOff.fh.active === false && fhOff.barHidden === true && fhOff.fh.rate === savedRateBefore,
+		JSON.stringify({ rate: fhOff.fh.rate, expected: savedRateBefore }));
+
+	// Model non-HCG (CG_Ann_Hospital) tidak menampilkan tombol Free H
+	await page.evaluate(async (id) => {
+		await window.spineStage.switchVariant(id);
+	}, "peepinghg2/CG_Ann_Hospital");
+	await page.waitForFunction((id) => window.spineStage?.model?.id === id, "peepinghg2/CG_Ann_Hospital", { timeout: 90000 });
+	await page.waitForTimeout(300);
+	const cgFhHidden = await page.evaluate(() => document.getElementById("fh-toggle")?.hidden);
+	ok("CG_Ann_Hospital menyembunyikan tombol Free H", cgFhHidden === true);
+
 	// Iori_Portrait harus menyembunyikan dock timeline
 	await page.evaluate(async (id) => {
 		await window.spineStage.switchVariant(id);
