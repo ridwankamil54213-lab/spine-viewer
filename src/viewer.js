@@ -1946,6 +1946,7 @@ function vtxWorldPoints(att, slot) {
 }
 
 function setVtxMode(on) {
+	return;
 	VTX.on = !!on && !!spine?.skeleton;
 	if (!VTX.on) {
 		VTX.slot = null;
@@ -2140,6 +2141,7 @@ function boundsPick(clientX, clientY) {
 }
 
 function setBoundsMode(on) {
+	return;
 	BOUNDS.on = !!on && !!spine?.skeleton;
 	if (!BOUNDS.on) {
 		BOUNDS.slot = null;
@@ -2477,6 +2479,7 @@ function syncBoneTreeSelection() {
 
 /** Nyalakan/matikan mode edit bone. */
 function setBoneEdit(on) {
+	return;
 	BONES.on = !!on;
 	if (on) {
 		boneTreeCache = null;
@@ -2703,6 +2706,7 @@ function drawIk() {
 }
 
 function setIkMode(on) {
+	return;
 	IK.on = !!on && !!spine?.skeleton;
 	if (IK.on && !state.showBones) {
 		// Sama seperti editor tulang: overlay harus terlihat supaya tulang
@@ -10665,17 +10669,6 @@ el.canvasWrap?.addEventListener(
 	false,
 );
 
-// Bone editor: toggle, reset, ekspor, impor.
-el.boneEditBtn?.addEventListener("click", () => setBoneEdit(!BONES.on));
-el.bonePanel?.querySelector("#bone-reset")?.addEventListener("click", resetBonePose);
-el.bonePanel?.querySelector("#bone-export")?.addEventListener("click", exportBonePose);
-const boneImportInput = el.bonePanel?.querySelector("#bone-import-file");
-boneImportInput?.addEventListener("change", () => {
-	const f = boneImportInput.files?.[0];
-	if (f) importBonePose(f);
-	boneImportInput.value = "";
-});
-
 // Render pixel density ("Tajam"). Higher = sharper on-screen render, at the
 // cost of GPU fill rate. The PNG export is unaffected (it always targets the
 // atlas' native resolution), so this only tunes what you see live.
@@ -12083,6 +12076,11 @@ function closeTopmostModal() {
 		closeExport();
 		return true;
 	}
+	const pwModal = document.getElementById("password-modal");
+	if (pwModal && !pwModal.hidden) {
+		pwModal.hidden = true;
+		return true;
+	}
 	const link = document.getElementById("link-modal");
 	if (link && !link.hidden) {
 		document.getElementById("link-close")?.click();
@@ -12181,39 +12179,19 @@ window.addEventListener("keydown", (e) => {
 		case "e":
 		case "E":
 			e.preventDefault();
-			// E = export, Shift+E = edit tulang (sesuai README). Dulu ini dua
-			// case terpisah dengan kunci sama, jadi yang kedua tak pernah jalan.
-			if (e.shiftKey) el.boneEditBtn?.click();
-			else el.exportBtn?.click();
+			el.exportBtn?.click();
 			break;
 		case "z":
 		case "Z":
-			// Ctrl+Z = undo/redo pose tulang (hanya saat editor tulang menyala).
-			// Tanpa Ctrl, Z = teks asli ZH pada subtitle adegan.
-			if ((e.ctrlKey || e.metaKey) && BONES.on) {
-				e.preventDefault();
-				if (e.shiftKey) boneRedo();
-				else boneUndo();
-			} else if (!el.ctTimeline?.hidden) {
+			// Z = teks asli ZH pada subtitle adegan.
+			if (!e.ctrlKey && !e.metaKey && !el.ctTimeline?.hidden) {
 				e.preventDefault();
 				el.ctZh?.click();
 			}
 			break;
-		case "v":
-		case "V":
+		case "|":
 			e.preventDefault();
-			setVtxMode(!VTX.on);
-			break;
-		case "u":
-		case "U":
-			e.preventDefault();
-			setBoundsMode(!BOUNDS.on);
-			break;
-		case "j":
-		case "J":
-			// IK: pilih tulang lalu geser ujungnya.
-			e.preventDefault();
-			setIkMode(!IK.on);
+			document.getElementById("prop-rail-toggle")?.click();
 			break;
 		case "\\":
 			e.preventDefault();
@@ -12954,106 +12932,6 @@ function initToolsMenu() {
 
 initToolsMenu();
 
-/* --- Editor tulang: undo/redo, pohon, ekspor skeleton ------------------ */
-// Pustaka pose + cermin
-document.getElementById("pose-lib-save")?.addEventListener("click", () => poseLibStore());
-document.getElementById("pose-lib-select")?.addEventListener("change", (e) => {
-	const del = document.getElementById("pose-lib-delete");
-	if (del) del.disabled = !e.target.value;
-	poseLibLoad(e.target.value);
-});
-document.getElementById("pose-lib-delete")?.addEventListener("click", () => {
-	const sel = document.getElementById("pose-lib-select");
-	poseLibDelete(sel?.value || "");
-	if (sel) {
-		sel.value = "";
-		const del = document.getElementById("pose-lib-delete");
-		if (del) del.disabled = true;
-	}
-});
-document.getElementById("bone-mirror-ltr")?.addEventListener("click", () => mirrorPose("ltr"));
-document.getElementById("bone-mirror-rtl")?.addEventListener("click", () => mirrorPose("rtl"));
-
-document.getElementById("bone-undo")?.addEventListener("click", () => boneUndo());
-document.getElementById("bone-redo")?.addEventListener("click", () => boneRedo());
-document.getElementById("bone-export-skel")?.addEventListener("click", () => exportSkeleton());
-document.getElementById("bone-search")?.addEventListener("input", () => renderBoneTree());
-for (const btn of document.querySelectorAll(".bone-mode")) {
-	btn.addEventListener("click", () => setBoneMode(btn.dataset.mode));
-}
-for (const [prop, id] of Object.entries(BONE_NUM_IDS)) {
-	const inp = document.getElementById(id);
-	if (!inp) continue;
-	inp.addEventListener("change", () => applyBoneNum(prop, inp.value));
-	// Nudge panah saat kotak difokuskan. preventDefault supaya angka di kotak
-	// tidak ikut berubah dua kali (browser punya panah bawaan untuk number).
-	inp.dataset.boneProp = prop;
-	inp.addEventListener("keydown", (e) => {
-		if (e.key !== "ArrowUp" && e.key !== "ArrowDown") return;
-		// Hentikan di sini: tanpa stopPropagation, handler global di bawah
-		// ikut jalan dan menudge "rotation" juga.
-		e.preventDefault();
-		e.stopPropagation();
-		const step = (e.shiftKey ? 0.1 : 1) * (e.key === "ArrowUp" ? 1 : -1);
-		nudgeBone(prop, step);
-	});
-}
-// Panah bekerja juga saat fokus di kanvas (atau di mana pun selain kotak
-// angka tulang). Default properti = rotasi.
-window.addEventListener("keydown", (e) => {
-	if (!BONES.on || !BONES.selected) return;
-	if (e.key !== "ArrowUp" && e.key !== "ArrowDown") return;
-	if (e.ctrlKey || e.metaKey || e.altKey) return;
-	const ae = document.activeElement;
-	if (ae && ae.dataset && ae.dataset.boneProp) return; // sudah ditangani input
-	e.preventDefault();
-	const step = (e.shiftKey ? 0.1 : 1) * (e.key === "ArrowUp" ? 1 : -1);
-	nudgeBone("rotation", step);
-});
-setBoneMode("rotate");
-
-/* --- Editor vertex ---------------------------------------------------- */
-el.vtxBtn?.addEventListener("click", () => setVtxMode(!VTX.on));
-document.getElementById("vtx-reset")?.addEventListener("click", () => vtxReset());
-
-// Isi dropdown pilihan vertex setiap kali mesh berubah.
-const vtxSelEl = document.getElementById("vtx-sel");
-if (vtxSelEl) {
-	vtxSelEl.addEventListener("change", () => {
-		const i = Number(vtxSelEl.value);
-		if (Number.isFinite(i)) {
-			VTX.sel = i;
-			drawVtxOverlay();
-		}
-	});
-}
-
-/* --- Editor bounds ---------------------------------------------------- */
-el.boundsBtn?.addEventListener("click", () => setBoundsMode(!BOUNDS.on));
-for (const [prop, id] of [
-	["x", "bounds-x"],
-	["y", "bounds-y"],
-	["width", "bounds-w"],
-	["height", "bounds-h"],
-	["rotation", "bounds-rot"],
-]) {
-	const inp = document.getElementById(id);
-	if (!inp) continue;
-	inp.addEventListener("change", () => {
-		const v = Number(inp.value);
-		if (Number.isFinite(v)) boundsApply({ [prop]: v });
-	});
-}
-
-/* --- IK ---------------------------------------------------------------- */
-el.ikBtn?.addEventListener("click", () => setIkMode(!IK.on));
-document.getElementById("ik-reset")?.addEventListener("click", () => {
-	ikReset();
-	IK.tip = null;
-	IK.chain = [];
-	ikSyncUI();
-});
-
 /* --- Unpack atlas --------------------------------------------------- *
  * Crop every atlas region into its own transparent PNG and download a zip.
  * Server does the work (Pillow); we just POST the model id and save the blob.
@@ -13320,6 +13198,241 @@ initParts();
 initPermalink();
 initUnpackAtlas();
 initSysMonitor();
+
+/* ------------------------------------------------------------------ *
+ * Creative Gallery Atelier (Concept D) UI enhancements
+ * ------------------------------------------------------------------ */
+const PROP_RAIL_KEY = "spine-stage:prop-hidden";
+
+function initPropRail() {
+	const layout = document.querySelector(".layout");
+	const rail = document.getElementById("prop-rail");
+	const toggle = document.getElementById("prop-rail-toggle");
+	const closeBtn = document.getElementById("prop-rail-close");
+	if (!layout || !rail) return;
+
+	let fitTimer = 0;
+	const apply = (hidden, { persist = true } = {}) => {
+		layout.classList.toggle("prop-hidden", hidden);
+		rail.setAttribute("aria-hidden", String(hidden));
+		rail.inert = hidden;
+		if (toggle) {
+			toggle.setAttribute("aria-expanded", String(!hidden));
+			const label = hidden ? "Tampilkan panel Properti" : "Sembunyikan panel Properti";
+			toggle.setAttribute("aria-label", label);
+			toggle.setAttribute("title", `${label} (|)`);
+		}
+		if (persist) {
+			try { localStorage.setItem(PROP_RAIL_KEY, hidden ? "1" : "0"); } catch {}
+		}
+		clearTimeout(fitTimer);
+		resizeRenderer();
+		fitTimer = setTimeout(() => {
+			fitTimer = 0;
+			resizeRenderer();
+		}, 260);
+	};
+
+	let stored = null;
+	try { stored = localStorage.getItem(PROP_RAIL_KEY); } catch {}
+	const defaultHidden = stored === null
+		? window.matchMedia("(max-width: 960px)").matches
+		: stored === "1";
+	apply(defaultHidden, { persist: false });
+
+	const flip = () => apply(!layout.classList.contains("prop-hidden"));
+	toggle?.addEventListener("click", flip);
+	closeBtn?.addEventListener("click", () => apply(true));
+
+	// Ctrl+K / Cmd+K focuses global search in the topbar.
+	window.addEventListener("keydown", (e) => {
+		if ((e.ctrlKey || e.metaKey) && (e.key === "k" || e.key === "K")) {
+			e.preventDefault();
+			el.search?.focus();
+			el.search?.select();
+		}
+	});
+}
+
+function initAnimQuickList() {
+	const sel = el.animSelect;
+	const list = document.getElementById("anim-quick-list");
+	if (!sel || !list) return;
+
+	const syncActive = () => {
+		const cur = sel.value;
+		for (const b of list.querySelectorAll(".anim-qitem")) {
+			const on = b.dataset.anim === cur;
+			b.classList.toggle("is-on", on);
+			b.setAttribute("aria-selected", String(on));
+		}
+	};
+
+	const rebuild = () => {
+		list.innerHTML = "";
+		const opts = Array.from(sel.options);
+		if (!opts.length) {
+			const li = document.createElement("li");
+			li.className = "anim-qempty";
+			li.textContent = "Pilih model untuk melihat animasi";
+			list.appendChild(li);
+			return;
+		}
+		const frag = document.createDocumentFragment();
+		for (const opt of opts) {
+			const li = document.createElement("li");
+			const btn = document.createElement("button");
+			btn.type = "button";
+			btn.className = "anim-qitem" + (opt.value === sel.value ? " is-on" : "");
+			btn.dataset.anim = opt.value;
+			btn.setAttribute("role", "option");
+			btn.setAttribute("aria-selected", String(opt.value === sel.value));
+			const label = document.createElement("span");
+			label.className = "anim-qname";
+			label.textContent = opt.textContent || opt.value;
+			const ico = document.createElement("span");
+			ico.className = "anim-qplay";
+			ico.setAttribute("aria-hidden", "true");
+			ico.textContent = "▶";
+			btn.append(label, ico);
+			btn.addEventListener("click", () => {
+				sel.value = opt.value;
+				sel.dispatchEvent(new Event("change", { bubbles: true }));
+				syncActive();
+			});
+			li.appendChild(btn);
+			frag.appendChild(li);
+		}
+		list.appendChild(frag);
+	};
+
+	const mo = new MutationObserver(rebuild);
+	mo.observe(sel, { childList: true, attributes: true, attributeFilter: ["disabled"] });
+	sel.addEventListener("change", syncActive);
+	el.prevBtn?.addEventListener("click", () => setTimeout(syncActive, 0));
+	el.nextBtn?.addEventListener("click", () => setTimeout(syncActive, 0));
+	rebuild();
+}
+
+function initBgSwatches() {
+	const btns = Array.from(document.querySelectorAll("[data-bg-pick]"));
+	if (!btns.length || !el.stageBg) return;
+
+	const sync = () => {
+		const cur = el.stageBg.dataset.bg || "dark";
+		for (const b of btns) {
+			const on = b.dataset.bgPick === cur;
+			b.classList.toggle("is-on", on);
+			b.setAttribute("aria-pressed", String(on));
+		}
+	};
+
+	for (const b of btns) {
+		b.addEventListener("click", () => {
+			const name = b.dataset.bgPick;
+			setStageBg(name);
+			toast(`Latar: ${BG_LABEL[name] || name}`);
+		});
+	}
+
+	const mo = new MutationObserver(sync);
+	mo.observe(el.stageBg, { attributes: true, attributeFilter: ["data-bg"] });
+	sync();
+}
+
+function initVariantCardSync() {
+	const card = document.getElementById("prop-variant-card");
+	const tabs = document.getElementById("variant-tabs");
+	const btn = document.getElementById("variant-btn");
+	if (!card || !tabs || !btn) return;
+	const sync = () => {
+		card.hidden = tabs.hidden && btn.hidden;
+	};
+	const mo = new MutationObserver(sync);
+	mo.observe(tabs, { attributes: true, attributeFilter: ["hidden"] });
+	mo.observe(btn, { attributes: true, attributeFilter: ["hidden"] });
+	sync();
+}
+
+function initPasswordModal() {
+	const openBtn = document.getElementById("password-btn");
+	const modal = document.getElementById("password-modal");
+	const closeBtn = document.getElementById("password-close");
+	const cancelBtn = document.getElementById("pw-cancel");
+	const form = document.getElementById("password-form");
+	const curInp = document.getElementById("pw-current");
+	const newInp = document.getElementById("pw-new");
+	const cfmInp = document.getElementById("pw-confirm");
+	const status = document.getElementById("pw-status");
+	const submitBtn = document.getElementById("pw-submit");
+	if (!openBtn || !modal || !form) return;
+
+	const showStatus = (msg, kind = "error") => {
+		if (!status) return;
+		status.hidden = !msg;
+		status.textContent = msg || "";
+		status.className = `pw-status is-${kind}`;
+	};
+
+	const close = () => {
+		modal.hidden = true;
+		form.reset();
+		showStatus("");
+	};
+
+	const open = () => {
+		form.reset();
+		showStatus("");
+		modal.hidden = false;
+		setTimeout(() => curInp?.focus(), 0);
+	};
+
+	openBtn.addEventListener("click", open);
+	closeBtn?.addEventListener("click", close);
+	cancelBtn?.addEventListener("click", close);
+	modal.addEventListener("click", (e) => {
+		if (e.target?.dataset?.close) close();
+	});
+
+	form.addEventListener("submit", async (e) => {
+		e.preventDefault();
+		const currentPassword = curInp?.value || "";
+		const newPassword = newInp?.value || "";
+		const confirmPassword = cfmInp?.value || "";
+
+		if (!currentPassword) return showStatus("Password saat ini wajib diisi.");
+		if (newPassword.length < 8) return showStatus("Password baru minimal 8 karakter.");
+		if (newPassword !== confirmPassword) return showStatus("Konfirmasi password baru tidak cocok.");
+		if (newPassword === currentPassword) return showStatus("Password baru tidak boleh sama dengan password lama.");
+
+		if (submitBtn) submitBtn.disabled = true;
+		showStatus("Menyimpan…", "info");
+		try {
+			const res = await fetch("/api/auth/change-password", {
+				method: "POST",
+				headers: { "Content-Type": "application/json" },
+				body: JSON.stringify({ currentPassword, newPassword, confirmPassword }),
+			});
+			const data = await res.json().catch(() => ({}));
+			if (!res.ok) {
+				showStatus(data.error || `Gagal memperbarui password (${res.status}).`);
+				return;
+			}
+			close();
+			toast(data.message || "Password berhasil diperbarui.");
+		} catch {
+			showStatus("Tidak bisa terhubung ke server.");
+		} finally {
+			if (submitBtn) submitBtn.disabled = false;
+		}
+	});
+}
+
+initPropRail();
+initAnimQuickList();
+initBgSwatches();
+initVariantCardSync();
+initPasswordModal();
 
 // Restore the saved backdrop, if any. setStageBg() would also persist it, so
 // only call it when we actually have a stored value.

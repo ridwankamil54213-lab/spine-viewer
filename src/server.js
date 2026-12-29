@@ -3456,7 +3456,7 @@ auth.mount(app);
  * spawn ffmpeg or a downloader. A tiny in-process rate limit keeps a public
  * deployment from being trivially turned into a CPU/disk hog. It is per-IP
  * and intentionally generous: it only stops hammering, not real use. */
-const RATE_LIMITED_PREFIXES = ["/api/update", "/api/export/finish", "/api/export/cancel", "/api/models"];
+const RATE_LIMITED_PREFIXES = ["/api/update", "/api/export/finish", "/api/export/cancel", "/api/models", "/api/auth/change-password"];
 // Exporting a video POSTs ONE REQUEST PER FRAME, so /api/export/frame must not
 // share the 30/min ceiling meant to stop hammering: any export longer than ~1s
 // at 30fps tripped it with "Terlalu banyak permintaan" even though the user did

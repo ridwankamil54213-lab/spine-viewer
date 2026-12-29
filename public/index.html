@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Spine Stage — Penampil Skeleton 2D</title>
 <meta name="description" content="Penampil skeleton Spine 2D berbasis web. Aset disimpan dan disajikan dari server ini." />
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='9' r='5' fill='%23ffb02e'/%3E%3Cpath d='M16 15v9M16 24l-5 6M16 24l5 6' stroke='%23ffb02e' stroke-width='2.5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%238B5CF6'/%3E%3Cstop offset='1' stop-color='%23EC4899'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='32' height='32' rx='8' fill='url(%23g)'/%3E%3Cpath d='M16 7l8 4.5-8 4.5-8-4.5L16 7zm-8 9l8 4.5 8-4.5M8 20.5l8 4.5 8-4.5' stroke='white' stroke-width='2' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=Hanken+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
@@ -13,17 +13,33 @@
 </head>
 <body>
 
-<!-- soft accent blooms behind the stage -->
+<!-- soft ambient violet/rose blooms behind the atelier stage -->
 <div class="bloom" aria-hidden="true"></div>
 
 <header class="topbar">
-	<button id="sidebar-toggle" class="btn btn-icon btn-ghost sidebar-toggle" aria-label="Sembunyikan pustaka" aria-expanded="true" aria-controls="sidebar" title="Sembunyikan pustaka (\)">
-		<svg viewBox="0 0 24 24" class="icon"><path d="M3 4h18v2H3zm0 7h18v2H3zm0 7h18v2H3z"/></svg>
-	</button>
-	<div class="brand">
-		<h1>Spine&nbsp;Stage</h1>
-		<p class="brand-sub">Penampil skeleton 2D</p>
+	<div class="topbar-left">
+		<button id="sidebar-toggle" class="btn btn-icon btn-ghost sidebar-toggle" aria-label="Sembunyikan pustaka" aria-expanded="true" aria-controls="sidebar" title="Sembunyikan pustaka (\)">
+			<svg viewBox="0 0 24 24" class="icon"><path d="M3 4h18v2H3zm0 7h18v2H3zm0 7h18v2H3z"/></svg>
+		</button>
+		<div class="brand">
+			<span class="brand-badge" aria-hidden="true">
+				<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+					<path d="M12 3 4 7.5 12 12l8-4.5L12 3Z"/>
+					<path d="m4 12 8 4.5 8-4.5"/>
+					<path d="m4 16.5 8 4.5 8-4.5"/>
+				</svg>
+			</span>
+			<h1>Spine&nbsp;Stage</h1>
+			<span class="mono topbar-model-pill" id="title-model">—</span>
+		</div>
 	</div>
+
+	<div class="topbar-search">
+		<svg class="search-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M15.5 14h-.79l-.28-.27a6.5 6.5 0 1 0-.7.7l.27.28v.79l5 4.99L20.49 19l-4.99-5Zm-6 0A4.5 4.5 0 1 1 14 9.5 4.5 4.5 0 0 1 9.5 14Z"/></svg>
+		<input id="search" class="search" type="search" aria-label="Cari model atau game" placeholder="Cari model atau game…" autocomplete="off" />
+		<kbd class="search-kbd" aria-hidden="true">Ctrl+K</kbd>
+	</div>
+
 	<nav class="brand-meta">
 		<div class="sys-cpu-wrap">
 			<button id="sys-cpu-btn" class="sys-cpu-pill mono" type="button"
@@ -72,24 +88,45 @@
 				<div class="sys-pop-foot mono" id="sys-pop-load">Load: --</div>
 			</div>
 		</div>
-		<span class="mono" id="title-model">—</span>
-		<!-- Tautan permalink: menghasilkan URL yang mengembalikan persis
-		     tampilan ini (model, animasi, skin, waktu, zoom, panel). -->
+
+		<button id="change-log-btn" class="btn btn-icon btn-ghost"
+			aria-label="Riwayat pembaruan game" title="Riwayat pembaruan (change log)">
+			<svg viewBox="0 0 24 24" class="icon"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm0 18a8 8 0 1 1 0-16 8 8 0 0 1 0 16zm.5-13H11v6l5 3 1.5-2.5-4-2.5V7z"/></svg>
+		</button>
+		<button id="health-btn" class="btn btn-icon btn-ghost"
+			aria-label="Kesehatan updater (semua game)" title="Kesehatan updater (semua game)">
+			<svg viewBox="0 0 24 24" class="icon"><path d="M2 13h4l2.5-7 4 14 2.5-7H22v-2h-5.7l-1 3-3.3-11-3 9H2z"/></svg>
+			<span class="health-dot" id="health-dot" hidden></span>
+		</button>
 		<button id="link-btn" class="btn btn-icon btn-ghost" hidden
 			aria-label="Buat tautan model" title="Buat tautan model — bagikan tampilan ini">
 			<svg viewBox="0 0 24 24" class="icon"><path d="M3.9 12c0-1.71 1.39-3.1 3.1-3.1h3.5v1.9H7c-1.71 0-3.1 1.39-3.1 3.1s1.39 3.1 3.1 3.1h3.5V19H7a5 5 0 0 1 0-10zm5.6 1h5v-2h-5v2zm4.1-6h-3.5v1.9H13.5c1.71 0 3.1 1.39 3.1 3.1s-1.39 3.1-3.1 3.1h-3.4V19h3.5a5 5 0 0 0 0-10z"/></svg>
 		</button>
-		<button id="del-btn" class="btn btn-ghost btn-danger" hidden>Hapus model</button>
+		<button id="password-btn" class="btn btn-icon btn-ghost" type="button"
+			aria-label="Ganti password" title="Ganti password">
+			<svg viewBox="0 0 24 24" class="icon"><path d="M12.65 10A5.99 5.99 0 0 0 7 6c-3.31 0-6 2.69-6 6s2.69 6 6 6a5.99 5.99 0 0 0 5.65-4H17v4h4v-4h2v-4H12.65zM7 14c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2z"/></svg>
+		</button>
+		<a id="logout-btn" class="btn btn-icon btn-ghost" href="/logout"
+			aria-label="Keluar" title="Keluar (Logout)">
+			<svg viewBox="0 0 24 24" class="icon"><path d="M10.09 15.59 11.5 17l5-5-5-5-1.41 1.41L12.67 11H3v2h9.67l-2.58 2.59zM19 3H5a2 2 0 0 0-2 2v4h2V5h14v14H5v-4H3v4a2 2 0 0 0 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2z"/></svg>
+		</a>
+		<button id="del-btn" class="btn btn-icon btn-ghost btn-danger" hidden
+			aria-label="Hapus model" title="Hapus model">
+			<svg viewBox="0 0 24 24" class="icon"><path d="M6 19a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V7H6v12zM19 4h-3.5l-1-1h-5l-1 1H5v2h14V4z"/></svg>
+		</button>
+		<button id="prop-rail-toggle" class="btn btn-icon btn-ghost prop-rail-toggle" type="button"
+			aria-label="Sembunyikan panel Properti" aria-expanded="true" aria-controls="prop-rail"
+			title="Panel Properti (|)">
+			<svg viewBox="0 0 24 24" class="icon"><path d="M3 3h18v18H3V3zm2 2v14h9V5H5zm11 0v14h3V5h-3z"/></svg>
+		</button>
 	</nav>
 </header>
 
 <main class="layout">
 
-	<!-- ================= SIDEBAR ================= -->
+	<!-- ================= LEFT SIDEBAR: GALLERY LIBRARY ================= -->
 	<aside class="sidebar" id="sidebar">
 		<section class="panel panel-library">
-			<!-- Two views share this panel: the game picker (root) and the model
-			     grid (after a game is chosen). Only one is visible at a time. -->
 			<div class="lib-head">
 				<button id="back-btn" class="btn btn-icon btn-sm btn-back" aria-label="Kembali ke daftar game" hidden>
 					<svg viewBox="0 0 24 24" class="icon"><path d="M20 11H7.8l5.6-5.6L12 4l-8 8 8 8 1.4-1.4L7.8 13H20z"/></svg>
@@ -99,9 +136,6 @@
 					<p class="lib-sub" id="lib-sub">Pilih game</p>
 				</div>
 				<span class="pill mono" id="model-count">0</span>
-				<!-- Tombol pembaruan aset, hanya untuk game yang punya
-				     pembaru (Ark Re:Code). Notif merah muncul kalau
-				     pemeriksaan otomatis menemukan versi baru. -->
 				<button id="update-check" class="btn btn-icon btn-sm btn-update" hidden
 					aria-label="Periksa pembaruan aset" title="Periksa pembaruan aset">
 					<svg viewBox="0 0 24 24" class="icon"><path d="M17.65 6.35A8 8 0 1 0 19.73 14h-2.08A6 6 0 1 1 12 6c1.66 0 3.14.69 4.22 1.78L13 11h7V4z"/></svg>
@@ -111,23 +145,7 @@
 					aria-label="Lihat log proses pembaruan" title="Log proses pembaruan">
 					<svg viewBox="0 0 24 24" class="icon"><path d="M4 5h16v2H4zm0 6h16v2H4zm0 6h10v2H4z"/></svg>
 				</button>
-				<!-- Change log per game: tanggal + model yang baru masuk.
-				     Tidak ikut disembunyikan syncUpdater() karena riwayatnya
-				     berlaku untuk SEMUA game, bukan cuma yang punya updater. -->
-				<button id="change-log-btn" class="btn btn-icon btn-sm"
-					aria-label="Riwayat pembaruan game" title="Riwayat pembaruan (change log)">
-					<svg viewBox="0 0 24 24" class="icon"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm0 18a8 8 0 1 1 0-16 8 8 0 0 1 0 16zm.5-13H11v6l5 3 1.5-2.5-4-2.5V7z"/></svg>
-				</button>
-				<!-- Dashboard lintas-game: selalu tampil, tidak ikut disembunyikan
-				     oleh syncUpdater() seperti tombol updater per-game. -->
-				<button id="health-btn" class="btn btn-icon btn-sm"
-					aria-label="Kesehatan updater (semua game)" title="Kesehatan updater (semua game)">
-					<svg viewBox="0 0 24 24" class="icon"><path d="M2 13h4l2.5-7 4 14 2.5-7H22v-2h-5.7l-1 3-3.3-11-3 9H2z"/></svg>
-					<span class="health-dot" id="health-dot" hidden></span>
-				</button>
 			</div>
-
-			<input id="search" class="search" type="search" aria-label="Cari model" placeholder="Cari model…" autocomplete="off" />
 
 			<div class="lib-filters">
 				<button id="fav-filter" class="btn btn-sm btn-fav" type="button" aria-pressed="false"
@@ -136,8 +154,6 @@
 					<span>Favorit</span>
 					<span class="fav-count" id="fav-count">0</span>
 				</button>
-				<!-- Bentuk tampilan daftar model. Dua tombol, bukan satu
-				     tombol toggle, supaya mode aktif terlihat jelas. -->
 				<div class="view-switch" role="group" aria-label="Bentuk tampilan model">
 					<button id="view-list-btn" class="btn btn-icon btn-sm" type="button"
 						aria-pressed="false" title="Tampilan daftar (X untuk ganti)">
@@ -150,8 +166,7 @@
 				</div>
 			</div>
 
-			<!-- Filter khusus Chaos Zero Nightmare. Muncul hanya saat game
-			     czn-rigs dibuka; pilihan ego/job diisi dari data model. -->
+			<!-- Filter khusus Chaos Zero Nightmare. -->
 			<div id="czn-filters" class="czn-filters" hidden>
 				<div class="czn-tabs" role="tablist" aria-label="Jenis karakter">
 					<button class="czn-tab is-on" type="button" role="tab" data-group="all"
@@ -161,8 +176,6 @@
 					<button class="czn-tab" type="button" role="tab" data-group="partner"
 						aria-selected="false">Partner <span class="czn-tab-count" data-count="partner">0</span></button>
 				</div>
-				<!-- Filter ikon, meniru baris filter ego/job/grade di wiki e7bot.
-				     Isinya dibangun syncCznFilters() dari atribut model. -->
 				<div class="czn-icon-filters">
 					<div class="czn-icon-row" data-kind="ego" role="group" aria-label="Filter ego"></div>
 					<div class="czn-icon-row" data-kind="job" role="group" aria-label="Filter job"></div>
@@ -172,9 +185,7 @@
 				</div>
 			</div>
 
-			<!-- Filter khusus Lost Sword, meniru baris Rarity/Class/Element/
-			     Position di https://www.prydwen.gg/lost-sword/characters.
-			     Isinya dibangun syncLsFilters() dari metadata model. -->
+			<!-- Filter khusus Lost Sword. -->
 			<div id="ls-filters" class="ls-filters" hidden>
 				<div class="ls-row" data-kind="rarity" role="group" aria-label="Filter rarity"></div>
 				<div class="ls-row" data-kind="class" role="group" aria-label="Filter class"></div>
@@ -187,9 +198,7 @@
 				</div>
 			</div>
 
-			<!-- Filter khusus NIKKE, meniru Prydwen: Rarity/Class/Element/
-			     Weapon/Manufacturer/Burst. Memakai kelas CSS yang sama dengan
-			     filter Lost Sword; isinya dibangun syncNkFilters(). -->
+			<!-- Filter khusus NIKKE. -->
 			<div id="nk-filters" class="ls-filters" hidden>
 				<div class="ls-row" data-kind="rarity" role="group" aria-label="Filter rarity"></div>
 				<div class="ls-row" data-kind="class" role="group" aria-label="Filter class"></div>
@@ -204,8 +213,7 @@
 				</div>
 			</div>
 
-			<!-- Filter khusus Epic Seven, meniru https://epic7db.com/heroes:
-			     bintang / elemen / class / zodiac / status effect. -->
+			<!-- Filter khusus Epic Seven. -->
 			<div id="e7-filters" class="ls-filters" hidden>
 				<div class="ls-row" data-kind="stars" role="group" aria-label="Filter bintang"></div>
 				<div class="ls-row" data-kind="element" role="group" aria-label="Filter elemen"></div>
@@ -229,44 +237,37 @@
 			</div>
 		</section>
 
-		<section class="panel panel-drop" id="drop">
-			<div class="panel-head">
-				<h2>Tambah model</h2>
-			</div>
-			<p class="hint">Taruh berkas <span class="mono">.json</span> / <span class="mono">.skel</span>,
-				<span class="mono">.atlas</span>, dan <span class="mono">.png</span> di sini.</p>
-			<input id="folder" class="field" type="text" placeholder="Nama folder (opsional)" />
-			<button id="upload-btn" class="btn btn-ghost">Pilih berkas…</button>
-			<input id="file" type="file" multiple accept=".json,.skel,.atlas,.txt,.png,.webp,.jpg,.jpeg" hidden />
-		</section>
+		<details class="panel panel-drop-wrap">
+			<summary class="panel-drop-summary">
+				<span>Tambah model</span>
+				<span class="drop-chevron" aria-hidden="true">▾</span>
+			</summary>
+			<section class="panel-drop" id="drop">
+				<p class="hint">Taruh berkas <span class="mono">.json</span> / <span class="mono">.skel</span>,
+					<span class="mono">.atlas</span>, dan <span class="mono">.png</span> di sini.</p>
+				<input id="folder" class="field" type="text" placeholder="Nama folder (opsional)" />
+				<button id="upload-btn" class="btn btn-ghost">Pilih berkas…</button>
+				<input id="file" type="file" multiple accept=".json,.skel,.atlas,.txt,.png,.webp,.jpg,.jpeg" hidden />
+			</section>
+		</details>
 	</aside>
 
-	<!-- ================= STAGE ================= -->
+	<!-- ================= CENTER STAGE ================= -->
 	<section class="stage">
 		<div id="canvas-wrap" class="canvas-wrap">
-			<!-- Mode A/B: panggung dibagi dua, masing-masing panel kanvas
-			     sendiri supaya A dan B punya kamera (zoom/pan) terpisah. -->
 			<div id="ab-split" class="ab-split" hidden>
 				<div id="ab-pane-a" class="ab-pane"><span class="ab-tag">A</span></div>
 				<div id="ab-pane-b" class="ab-pane"><span class="ab-tag">B</span></div>
 			</div>
 			<div id="stage-bg" class="stage-bg" data-bg="dark" aria-hidden="true"></div>
-			<!-- Vignette + tepi gelap untuk efek lensa (toggle #lens-btn / M). -->
 			<div id="stage-lens" class="stage-lens" aria-hidden="true" hidden></div>
-			<!-- Subtitle adegan: teks EN + (opsional) teks asli ZH. -->
 			<div id="ct-sub" class="ct-sub" aria-live="polite" hidden>
 				<span id="ct-sub-spk" class="ct-sub-spk" hidden></span>
 				<p id="ct-sub-en" class="ct-sub-text"></p>
 				<p id="ct-sub-zh" class="ct-sub-zh" hidden></p>
 			</div>
-			<!-- Gambar latar (backdrop) opsional. Di atas warna latar, di bawah
-			     grid veil dan kanvas (z-index 0 vs kanvas 1). Di-toggle lewat
-			     #backdrop-btn / Shift+L; scene dipilih lewat #backdrop-select. -->
 			<div id="stage-backdrop" class="stage-backdrop" data-scene="aurora"
 				aria-hidden="true" hidden>
-				<!-- Bintang Aurora: kedip + "bintang jatuh" (meteor streak). Murni CSS,
-				     cuma aktif saat data-scene="aurora"; scene lain tetap statis.
-				     Posisi/ukuran/jeda lewat custom property --x/--y/--s/--d. -->
 				<div class="starfield" aria-hidden="true">
 					<i class="star" style="--x:9%;--y:13%;--s:2.4px;--d:-0.4s"></i>
 					<i class="star" style="--x:21%;--y:9%;--s:1.9px;--d:-1.7s"></i>
@@ -316,8 +317,6 @@
 
 			<div id="loading" class="loading" role="status" aria-live="polite" hidden></div>
 
-			<!-- Shown only for Spine 2.1.27 models, which are drawn by the
-			     vendored legacy viewer rather than pixi-spine. -->
 			<div id="legacy-note" class="legacy-note" hidden>
 				Spine 2.1.27 — ditampilkan dengan penampil legacy
 			</div>
@@ -332,9 +331,6 @@
 				<span id="hud-stats" class="hud-stats"></span>
 			</div>
 
-			<!-- FPS meter: live rate + the min/avg of the current sample window.
-			     Kept in the stage corner rather than the HUD so it stays put
-			     while the HUD's own text reflows between models. -->
 			<div id="fps-meter" class="fps-meter" hidden>
 				<div class="fps-main">
 					<span class="fps-value mono" id="fps-value">—</span>
@@ -349,21 +345,6 @@
 				<button id="fps-reset" class="fps-reset" type="button" title="Reset min/avg">Reset</button>
 			</div>
 
-			<!-- Shared variant picker (semua game yang punya family). <=3 varian
-			     pakai tab segmented di atas stage; >3 varian pakai popup di tepi
-			     kanan dengan thumbnail per baris + preview hover. CZN sampai 7
-			     saudara, E7 Lobby/Combat/Skill 1..5 — dropdown inline terlalu
-			     sempit. <select id="variant-select"> tetap di DOM sebagai state
-			     holder: permalink, change handler, dan keyboard membacanya. -->
-			<button id="variant-btn" class="variant-btn" type="button" hidden
-				aria-haspopup="dialog" aria-expanded="false" aria-controls="variant-popup"
-				title="Pilih varian model ini">
-				<svg viewBox="0 0 24 24" class="icon" aria-hidden="true"><path d="M12 2 2 7l10 5 10-5-10-5Zm0 2.3L19.2 7 12 9.7 4.8 7 12 4.3ZM2 12l10 5 10-5-1.6-.8L12 14.6 3.6 11.2 2 12Zm0 5 10 5 10-5-1.6-.8L12 19.6 3.6 16.2 2 17Z"/></svg>
-				<span class="variant-btn-label">Varian</span>
-				<span id="variant-count" class="variant-count">0</span>
-			</button>
-			<div id="variant-tabs" class="variant-tabs" role="group"
-				aria-label="Pilih varian model ini" hidden></div>
 			<div id="variant-preview" class="variant-preview" hidden aria-hidden="true">
 				<img id="variant-preview-img" alt="" />
 				<span id="variant-preview-label"></span>
@@ -384,9 +365,8 @@
 			</div>
 		</div>
 
-		<!-- transport -->
+		<!-- ================= FLOATING BOTTOM PLAYER DOCK ================= -->
 		<div class="transport">
-			<!-- Timeline adegan H-scene CherryTale; hanya untuk model beradegan. -->
 			<div id="ct-timeline" class="ct-timeline" hidden>
 				<div class="ct-tl-head">
 					<button id="ct-play" class="btn btn-icon ct-tl-play" aria-label="Putar adegan"
@@ -404,32 +384,34 @@
 				</div>
 				<div id="ct-track" class="ct-tl-track" role="group" aria-label="Fase adegan"></div>
 			</div>
-			<!-- Kamera LoveTalk (CG Ark Re:Code): tiap tombol = satu state
-			     transform dari AnimatorController asli. -->
+
 			<div id="lt-bar" class="lt-bar" hidden>
 				<span class="lt-title">Kamera</span>
 				<div id="lt-list" class="lt-list" role="group" aria-label="State kamera"></div>
 			</div>
+
 			<div class="transport-row">
 				<div class="tgroup tgroup-play">
-					<button id="prev-btn" class="btn btn-icon" aria-label="Animasi sebelumnya" title="Animasi sebelumnya (←)">
-						<svg viewBox="0 0 24 24" class="icon"><path d="M6 6h2v12H6zm3.5 6 8.5 6V6z"/></svg>
-					</button>
 					<button id="play-btn" class="btn btn-icon btn-play" aria-label="Mainkan" data-playing="true">
 						<svg viewBox="0 0 24 24" class="icon"></svg>
+					</button>
+					<button id="prev-btn" class="btn btn-icon" aria-label="Animasi sebelumnya" title="Animasi sebelumnya (←)">
+						<svg viewBox="0 0 24 24" class="icon"><path d="M6 6h2v12H6zm3.5 6 8.5 6V6z"/></svg>
 					</button>
 					<button id="next-btn" class="btn btn-icon" aria-label="Animasi berikutnya" title="Animasi berikutnya (→)">
 						<svg viewBox="0 0 24 24" class="icon"><path d="M16 6h2v12h-2zM6 18l8.5-6L6 6z"/></svg>
 					</button>
+					<button id="loop-btn" class="btn btn-toggle btn-loop" data-on="true" title="Ulang terus">Loop</button>
 				</div>
 
 				<div class="tgroup tgroup-scrub">
 					<div class="scrub-wrap">
 						<input id="scrub" class="scrub" type="range" min="0" max="1000" value="0" step="1" aria-label="Posisi waktu animasi" />
 					</div>
-
 					<span class="time mono"><span id="time-cur">0.00s</span> / <span id="time-dur">0.00s</span></span>
+				</div>
 
+				<div class="tgroup tgroup-media">
 					<label class="rate">
 						<span class="visually-hidden">Kecepatan putar</span>
 						<select id="rate-select" class="select select-sm">
@@ -441,25 +423,18 @@
 							<option value="2">2×</option>
 						</select>
 					</label>
-				</div>
-
-				<div class="tgroup">
-					<button id="loop-btn" class="btn btn-toggle" data-on="true" title="Ulang terus">Ulang</button>
 					<button id="audio-btn" class="btn btn-icon" hidden
 						aria-label="Putar suara karakter" title="Putar suara karakter (JP)">
 						<svg viewBox="0 0 24 24" class="icon"><path d="M3 10v4h3l4 4V6L6 10H3zm11.5 2a3.5 3.5 0 0 0-2-3.15v6.3A3.5 3.5 0 0 0 14.5 12zM12 3.2v2.06A6.98 6.98 0 0 1 12 18.74v2.06A9 9 0 0 0 12 3.2z"/></svg>
 					</button>
 					<button id="audio-auto-btn" class="btn btn-toggle" data-on="true" hidden
-						title="Suara otomatis saat model dibuka">Auto suara</button>
-				</div>
-
-
-				<div class="tgroup">
-					<button id="fullscreen-btn" class="btn btn-toggle" data-on="false" aria-label="Layar penuh" title="Layar penuh (F)">
+						title="Suara otomatis saat model dibuka">Auto</button>
+					<button id="fullscreen-btn" class="btn btn-icon btn-toggle" data-on="false" aria-label="Layar penuh" title="Layar penuh (F)">
 						<svg viewBox="0 0 24 24" class="icon"><path d="M4 4h6v2H6v4H4zm10 0h6v6h-2V6h-4zM4 14h2v4h4v2H4zm14 0h2v6h-6v-2h4z"/></svg>
 					</button>
-					<button id="export-btn" class="btn btn-toggle" data-on="false" aria-label="Ekspor live wallpaper" title="Ekspor live wallpaper (E)">
+					<button id="export-btn" class="btn btn-export btn-toggle" data-on="false" aria-label="Ekspor live wallpaper" title="Ekspor live wallpaper (E)">
 						<svg viewBox="0 0 24 24" class="icon"><path d="M12 3v10.6l3.3-3.3 1.4 1.4-5.7 5.7-5.7-5.7 1.4-1.4L10 13.6V3zM5 19h14v2H5z"/></svg>
+						<span>Ekspor</span>
 					</button>
 				</div>
 			</div>
@@ -474,8 +449,6 @@
 						<span>hanya event</span>
 					</label>
 				</div>
-
-				<!-- the track: keyframe ticks + playhead, click/drag to scrub -->
 				<div class="tl-track" id="tl-track" role="slider" tabindex="0"
 					aria-label="Garis waktu animasi" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
 					<div class="tl-ruler" id="tl-ruler"></div>
@@ -484,8 +457,6 @@
 						<div class="tl-playhead" id="tl-playhead"></div>
 					</div>
 				</div>
-
-				<!-- bone / property inspector for the selected keyframe -->
 				<div class="tl-detail">
 					<label class="field-inline">
 						<span>Tulang</span>
@@ -508,244 +479,150 @@
 			</div>
 
 			<!-- inspector: slot/attachment + model compare -->
-		<div class="inspector" id="inspector" hidden>
-			<div class="insp-head">
-				<span class="insp-title">Inspektor</span>
-				<div class="insp-tabs" role="tablist">
-					<button class="insp-tab is-on" data-tab="slots" role="tab">Slot</button>
-					<button class="insp-tab" data-tab="compare" role="tab">Bandingkan</button>
+			<div class="inspector" id="inspector" hidden>
+				<div class="insp-head">
+					<span class="insp-title">Inspektor</span>
+					<div class="insp-tabs" role="tablist">
+						<button class="insp-tab is-on" data-tab="slots" role="tab">Slot</button>
+						<button class="insp-tab" data-tab="compare" role="tab">Bandingkan</button>
+					</div>
+					<button id="inspector-close" class="btn btn-icon btn-sm" aria-label="Tutup inspektor" title="Tutup (I)">
+						<svg viewBox="0 0 24 24" class="icon"><path d="M19 6.4 17.6 5 12 10.6 6.4 5 5 6.4 10.6 12 5 17.6 6.4 19 12 13.4 17.6 19 19 17.6 13.4 12z"/></svg>
+					</button>
 				</div>
-				<button id="inspector-close" class="btn btn-icon btn-sm" aria-label="Tutup inspektor" title="Tutup (I)">
-					<svg viewBox="0 0 24 24" class="icon"><path d="M19 6.4 17.6 5 12 10.6 6.4 5 5 6.4 10.6 12 5 17.6 6.4 19 12 13.4 17.6 19 19 17.6 13.4 12z"/></svg>
+
+				<div class="insp-body" id="insp-slots">
+					<div class="insp-tools">
+						<input id="slot-search" class="field" type="search" placeholder="Cari slot…" autocomplete="off" />
+						<label class="field-inline">
+							<span>Skin</span>
+							<select id="slot-skin" class="select select-sm"></select>
+						</label>
+						<button id="slot-toggle-all" class="btn btn-icon btn-sm" type="button"
+							title="Sembunyikan / tampilkan semua bagian">◉</button>
+					</div>
+					<ul id="slot-list" class="slot-list"></ul>
+					<div class="insp-foot mono" id="slot-count">—</div>
+				</div>
+
+				<div class="insp-body" id="insp-compare" hidden>
+					<div class="insp-tools">
+						<label class="field-inline">
+							<span>Model A</span>
+							<select id="cmp-a" class="select select-sm"></select>
+						</label>
+						<label class="field-inline">
+							<span>Model B</span>
+							<select id="cmp-b" class="select select-sm"></select>
+						</label>
+						<button id="cmp-run" class="btn btn-sm">Bandingkan</button>
+					</div>
+					<div class="insp-tools">
+						<button id="ab-toggle" class="btn btn-sm" data-on="false">A/B di panggung</button>
+						<span id="ab-label" class="cmp-empty"></span>
+					</div>
+					<div class="insp-tools" id="ab-bar" hidden>
+						<label class="field-inline">
+							<span>Tata letak</span>
+							<select id="ab-layout" class="select select-sm">
+								<option value="split">Berdampingan</option>
+								<option value="overlay">Tumpang tindih</option>
+							</select>
+						</label>
+						<button id="ab-reset" class="btn btn-sm btn-ghost" title="Kembalikan model B ke posisi semula">Reset posisi</button>
+						<span id="ab-offset" class="cmp-empty"></span>
+						<label class="field-inline">
+							<span>Kunci</span>
+							<input id="ab-lock" type="checkbox" />
+						</label>
+						<label class="field-inline">
+							<span>Skala</span>
+							<select id="ab-scale" class="select select-sm">
+								<option value="fit">Samakan tinggi</option>
+								<option value="canvas">Samakan kanvas</option>
+								<option value="native">Apa adanya</option>
+							</select>
+						</label>
+						<label class="field-inline">
+							<span>Onion skin</span>
+							<select id="ab-onion" class="select select-sm">
+								<option value="0">Mati</option>
+								<option value="1">1 frame</option>
+								<option value="2">2 frame</option>
+								<option value="3">3 frame</option>
+							</select>
+						</label>
+					</div>
+					<div id="cmp-note" class="cmp-empty"></div>
+					<div id="cmp-result" class="cmp-result"></div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- ================= RIGHT RAIL: PROPERTI ================= -->
+	<aside class="prop-rail" id="prop-rail" aria-label="Properti model">
+		<div class="prop-head">
+			<button id="prop-rail-close" class="btn btn-icon btn-sm" type="button"
+				aria-label="Sembunyikan panel Properti" title="Sembunyikan Properti (|)">
+				<svg viewBox="0 0 24 24" class="icon"><path d="M10 6 8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"/></svg>
+			</button>
+			<h2>Properti</h2>
+			<div class="prop-head-actions">
+				<button id="cards-btn" class="btn btn-sm btn-ghost" type="button" title="Lihat kartu skill karakter ini (K)" hidden>Kartu</button>
+				<button id="lens-btn" class="btn btn-sm btn-toggle" type="button" data-on="false"
+					title="Nyalakan/matikan efek lensa sinematik (M)" hidden>Lensa</button>
+			</div>
+		</div>
+
+		<div class="prop-body">
+			<!-- Card 1: Varian (auto-hidden when current model has no variants) -->
+			<section class="prop-card" id="prop-variant-card" hidden>
+				<h3 class="prop-card-title">Varian</h3>
+				<div id="variant-tabs" class="variant-tabs" role="group"
+					aria-label="Pilih varian model ini" hidden></div>
+				<button id="variant-btn" class="variant-btn" type="button" hidden
+					aria-haspopup="dialog" aria-expanded="false" aria-controls="variant-popup"
+					title="Pilih varian model ini">
+					<svg viewBox="0 0 24 24" class="icon" aria-hidden="true"><path d="M12 2 2 7l10 5 10-5-10-5Zm0 2.3L19.2 7 12 9.7 4.8 7 12 4.3ZM2 12l10 5 10-5-1.6-.8L12 14.6 3.6 11.2 2 12Zm0 5 10 5 10-5-1.6-.8L12 19.6 3.6 16.2 2 17Z"/></svg>
+					<span class="variant-btn-label">Pilih varian</span>
+					<span id="variant-count" class="variant-count">0</span>
 				</button>
-			</div>
-
-			<!-- tab: slots -->
-			<div class="insp-body" id="insp-slots">
-				<div class="insp-tools">
-					<input id="slot-search" class="field" type="search" placeholder="Cari slot…" autocomplete="off" />
-					<label class="field-inline">
-						<span>Skin</span>
-						<select id="slot-skin" class="select select-sm"></select>
-					</label>
-					<button id="slot-toggle-all" class="btn btn-icon btn-sm" type="button"
-						title="Sembunyikan / tampilkan semua bagian">◉</button>
-				</div>
-				<ul id="slot-list" class="slot-list"></ul>
-				<div class="insp-foot mono" id="slot-count">—</div>
-			</div>
-
-			<!-- tab: compare -->
-			<div class="insp-body" id="insp-compare" hidden>
-				<div class="insp-tools">
-					<label class="field-inline">
-						<span>Model A</span>
-						<select id="cmp-a" class="select select-sm"></select>
-					</label>
-					<label class="field-inline">
-						<span>Model B</span>
-						<select id="cmp-b" class="select select-sm"></select>
-					</label>
-					<button id="cmp-run" class="btn btn-sm">Bandingkan</button>
-				</div>
-				<div class="insp-tools">
-					<button id="ab-toggle" class="btn btn-sm" data-on="false">A/B di panggung</button>
-					<span id="ab-label" class="cmp-empty"></span>
-				</div>
-				<div class="insp-tools" id="ab-bar" hidden>
-					<label class="field-inline">
-						<span>Tata letak</span>
-						<select id="ab-layout" class="select select-sm">
-							<option value="split">Berdampingan</option>
-							<option value="overlay">Tumpang tindih</option>
-						</select>
-					</label>
-					<button id="ab-reset" class="btn btn-sm btn-ghost" title="Kembalikan model B ke posisi semula">Reset posisi</button>
-					<span id="ab-offset" class="cmp-empty"></span>
-					<label class="field-inline">
-						<span>Kunci</span>
-						<input id="ab-lock" type="checkbox" />
-					</label>
-					<label class="field-inline">
-						<span>Skala</span>
-						<select id="ab-scale" class="select select-sm">
-							<option value="fit">Samakan tinggi</option>
-							<option value="canvas">Samakan kanvas</option>
-							<option value="native">Apa adanya</option>
-						</select>
-					</label>
-					<label class="field-inline">
-						<span>Onion skin</span>
-						<select id="ab-onion" class="select select-sm">
-							<option value="0">Mati</option>
-							<option value="1">1 frame</option>
-							<option value="2">2 frame</option>
-							<option value="3">3 frame</option>
-						</select>
-					</label>
-				</div>
-				<div id="cmp-note" class="cmp-empty"></div>
-				<div id="cmp-result" class="cmp-result"></div>
-			</div>
-		</div>
-
-		<!-- Panel vertex mesh -->
-<div id="vtx-panel" class="bounds-panel" hidden>
-	<div class="bone-row">
-		<span class="bone-label">Mesh</span>
-		<code id="vtx-name">klik mesh</code>
-		<span class="bone-label">Titik</span>
-		<code id="vtx-count">—</code>
-	</div>
-	<div class="bone-row">
-		<span class="bone-label">Vertex</span>
-		<select class="select select-sm" id="vtx-sel" disabled></select>
-		<button class="btn btn-sm" id="vtx-reset" type="button" title="Kembalikan bentuk mesh ini">Reset mesh</button>
-	</div>
-	<div class="bone-row">
-		<span class="bone-hint">Klik mesh, klik titik, lalu tarik. Ikut tertulis di Ekspor skeleton.</span>
-	</div>
-</div>
-
-<!-- Panel bounds attachment: nilai kotak bisa diketik langsung. -->
-<div id="bounds-panel" class="bounds-panel" hidden>
-	<div class="bone-row">
-		<span class="bone-label">Attachment</span>
-		<code id="bounds-name">klik model</code>
-	</div>
-	<div class="bone-row bone-nums">
-		<label class="bone-num"><span class="bone-label">X</span>
-			<input class="field field-xs mono" id="bounds-x" type="number" step="0.1"></label>
-		<label class="bone-num"><span class="bone-label">Y</span>
-			<input class="field field-xs mono" id="bounds-y" type="number" step="0.1"></label>
-		<label class="bone-num"><span class="bone-label">Lebar</span>
-			<input class="field field-xs mono" id="bounds-w" type="number" step="0.1"></label>
-		<label class="bone-num"><span class="bone-label">Tinggi</span>
-			<input class="field field-xs mono" id="bounds-h" type="number" step="0.1"></label>
-		<label class="bone-num"><span class="bone-label">Rotasi</span>
-			<input class="field field-xs mono" id="bounds-rot" type="number" step="0.1"></label>
-	</div>
-	<div class="bone-row">
-		<span class="bone-hint">Tarik sudut = ukuran · tarik tengah = pindah. Ikut tertulis di Ekspor skeleton.</span>
-	</div>
-</div>
-
-<!-- Panel IK: rantai yang sedang disunting + tombol reset. -->
-<div id="ik-panel" class="ik-panel" hidden>
-	<span class="ik-panel-title">IK</span>
-	<span class="ik-panel-chain mono" id="ik-chain">—</span>
-	<button id="ik-reset" class="btn btn-ghost btn-sm" title="Kembalikan rotasi rantai ini">Reset</button>
-</div>
-
-<div id="bone-panel" class="bone-panel" hidden>
-			<div class="bone-row">
-				<span class="bone-label">Tulang</span>
-				<code data-bone-name>—</code>
-				<span class="bone-label">Diubah</span>
-				<code data-bone-count>0</code>
-			</div>
-			<!-- Mode seret: putar / geser / skala. -->
-			<div class="bone-row">
-				<span class="bone-label">Mode</span>
-				<div class="bone-modes" role="group" aria-label="Mode seret tulang">
-					<button class="btn btn-sm bone-mode" id="bone-mode-rotate" data-mode="rotate" type="button"
-						title="Putar tulang (R)">Putar</button>
-					<button class="btn btn-sm bone-mode" id="bone-mode-move" data-mode="move" type="button"
-						title="Geser tulang (G)">Geser</button>
-					<button class="btn btn-sm bone-mode" id="bone-mode-scale" data-mode="scale" type="button"
-						title="Skala tulang (S)">Skala</button>
-				</div>
-			</div>
-			<!-- Nilai angka: bisa diketik langsung, panah untuk nudge. -->
-			<div class="bone-row bone-nums">
-				<label class="bone-num">
-					<span class="bone-label">Rotasi</span>
-					<input class="field field-xs mono" id="bone-num-rotation" type="number" step="0.1" inputmode="decimal">
+				<label class="field-inline" id="variant-wrap" hidden>
+					<span>Varian</span>
+					<select id="variant-select" class="select select-sm" title="Varian model ini"></select>
 				</label>
-				<label class="bone-num">
-					<span class="bone-label">X</span>
-					<input class="field field-xs mono" id="bone-num-x" type="number" step="0.1" inputmode="decimal">
-				</label>
-				<label class="bone-num">
-					<span class="bone-label">Y</span>
-					<input class="field field-xs mono" id="bone-num-y" type="number" step="0.1" inputmode="decimal">
-				</label>
-				<label class="bone-num">
-					<span class="bone-label">Skala</span>
-					<input class="field field-xs mono" id="bone-num-scale" type="number" step="0.01" inputmode="decimal">
-				</label>
-				<span class="bone-hint">↑↓ ±1 · Shift+↑↓ ±0.1</span>
-			</div>
-			<!-- Pustaka pose: simpan/muat pose bernama, dan cermin kiri-kanan. -->
-			<div class="bone-row bone-lib">
-				<input class="field field-xs" id="pose-lib-name" type="text" placeholder="Nama pose…"
-					autocomplete="off" spellcheck="false" style="width:120px">
-				<button class="btn btn-sm" id="pose-lib-save" type="button" title="Simpan pose sekarang">Simpan</button>
-				<select class="select select-sm" id="pose-lib-select" title="Muat pose tersimpan" disabled>
-					<option value="">Belum ada pose</option>
-				</select>
-				<button class="btn btn-sm" id="pose-lib-delete" type="button" title="Hapus pose terpilih" disabled>Hapus</button>
-			</div>
-			<div class="bone-row">
-				<span class="bone-label">Cermin</span>
-				<button class="btn btn-sm" id="bone-mirror-ltr" type="button"
-					title="Salin pose kiri ke kanan (rotasi & X dibalik)">L → R</button>
-				<button class="btn btn-sm" id="bone-mirror-rtl" type="button"
-					title="Salin pose kanan ke kiri (rotasi & X dibalik)">R → L</button>
-				<span class="bone-hint" id="bone-mirror-info">—</span>
-			</div>
-			<div class="bone-row">
-				<button class="btn btn-sm" id="bone-undo" type="button" title="Batalkan langkah terakhir (Ctrl+Z)" disabled>↶</button>
-				<button class="btn btn-sm" id="bone-redo" type="button" title="Ulangi langkah (Ctrl+Shift+Z)" disabled>↷</button>
-				<button class="btn" id="bone-reset" type="button" title="Kembalikan semua tulang ke setup pose">Reset pose</button>
-				<button class="btn" id="bone-export" type="button" title="Unduh pose sebagai JSON">Ekspor pose</button>
-				<button class="btn" id="bone-export-skel" type="button" title="Unduh skeleton JSON hasil editan (model JSON saja)">Ekspor skeleton</button>
-				<label class="btn bone-import" title="Muat pose dari JSON">
-					Muat pose
-					<input id="bone-import-file" type="file" accept="application/json,.json" hidden>
-				</label>
-			</div>
-			<!-- Pohon tulang: klik kanvas nyaris mustahil untuk tulang kecil yang
-			     bertumpuk (Rei punya 184 tulang). Cari nama lalu klik. -->
-			<div class="bone-tree-head">
-				<input id="bone-search" class="field field-sm" type="search"
-					placeholder="Cari tulang…" autocomplete="off" spellcheck="false">
-				<span class="bone-tree-count mono" id="bone-tree-count">—</span>
-			</div>
-			<ul class="bone-tree" id="bone-tree"></ul>
-		</div>
+			</section>
 
-		<div class="transport-row transport-row-2">
-				<div class="tgroup">
-					<label class="field-inline">
-						<span>Animasi</span>
-						<select id="anim-select" class="select" disabled></select>
-					</label>
-					<label class="field-inline">
-						<span>Skin</span>
-						<select id="skin-select" class="select" disabled></select>
-					</label>
-					<label class="field-inline" id="variant-wrap" hidden>
-						<span>Varian</span>
-						<select id="variant-select" class="select select-sm" title="Varian model ini (mis. Utama, Aim, Cover)"></select>
-					</label>
-					<!-- Live2D only: auto blink/breath/physics, random motion, and
-					     touch-to-react. Hidden for Spine/video/CG. -->
-					<label class="field-inline" id="l2d-extra" hidden>
-						<button id="l2d-live-btn" class="btn btn-toggle" data-on="true"
-							title="Kedip mata, napas, dan fisika rambut/baju otomatis">Hidup</button>
-						<button id="l2d-random-btn" class="btn btn-toggle" data-on="false"
-							title="Putar gerakan acak dari waktu ke waktu">Acak</button>
-						<button id="l2d-auto-btn" class="btn btn-toggle" data-on="false"
-							title="Lanjut ke gerakan berikutnya saat animasi selesai">Auto</button>
-						<button id="l2d-touch-btn" class="btn btn-toggle" data-on="true"
-							title="Klik model untuk memicu gerakan sentuhan (kepala/badan/kaki)">Sentuh</button>
-					</label>
+			<!-- Card 2: Animasi -->
+			<section class="prop-card">
+				<h3 class="prop-card-title">Animasi</h3>
+				<select id="anim-select" class="select select-sm prop-select" aria-label="Pilih animasi" disabled></select>
+				<ul id="anim-quick-list" class="anim-quick-list" role="listbox" aria-label="Daftar animasi"></ul>
+			</section>
+
+			<!-- Card 3: Skin & Live2D extras -->
+			<section class="prop-card">
+				<h3 class="prop-card-title">Skin</h3>
+				<select id="skin-select" class="select select-sm prop-select" aria-label="Pilih skin" disabled></select>
+				<div class="l2d-extra" id="l2d-extra" hidden>
+					<button id="l2d-live-btn" class="btn btn-sm btn-toggle" data-on="true"
+						title="Kedip mata, napas, dan fisika rambut/baju otomatis">Hidup</button>
+					<button id="l2d-random-btn" class="btn btn-sm btn-toggle" data-on="false"
+						title="Putar gerakan acak dari waktu ke waktu">Acak</button>
+					<button id="l2d-auto-btn" class="btn btn-sm btn-toggle" data-on="false"
+						title="Lanjut ke gerakan berikutnya saat animasi selesai">Auto</button>
+					<button id="l2d-touch-btn" class="btn btn-sm btn-toggle" data-on="true"
+						title="Klik model untuk memicu gerakan sentuhan">Sentuh</button>
 				</div>
+			</section>
 
-				<div class="spacer"></div>
+			<!-- Card 4: Tampilan & Render -->
+			<section class="prop-card">
+				<h3 class="prop-card-title">Tampilan</h3>
 
-				<div class="tgroup">
+				<div class="prop-row">
+					<span class="prop-label">Zoom</span>
 					<div class="zoom-group">
 						<button id="zoom-out" class="btn btn-icon btn-sm" aria-label="Perkecil" title="Perkecil (−)">
 							<svg viewBox="0 0 24 24" class="icon"><path d="M5 11h14v2H5z"/></svg>
@@ -756,100 +633,84 @@
 						</button>
 						<button id="zoom-reset" class="btn btn-ghost btn-sm" title="Sesuaikan ulang (0)">Pas</button>
 					</div>
-
-					<button id="flip-btn" class="btn btn-toggle" data-on="false" title="Balik horizontal">Balik</button>
-					<div class="bg-group" role="group" aria-label="Warna latar">
-						<button id="bg-btn" class="btn btn-toggle" data-on="false" title="Ganti warna latar (L)">Latar</button>
-						<select id="bg-select" class="btn btn-select" aria-label="Pilih warna latar"
-							title="Warna latar — berguna untuk memeriksa tepi dan PMA">
-							<option value="dark">Gelap</option>
-							<option value="grey">Abu-abu</option>
-							<option value="light">Terang</option>
-							<option value="checker">Papan catur</option>
-							<option value="magenta">Magenta</option>
-							<option value="green">Hijau</option>
-						</select>
-					</div>
-					<div class="bg-image-group" role="group" aria-label="Gambar latar">
-						<button id="backdrop-btn" class="btn btn-toggle" data-on="false"
-							title="Nyalakan/matikan gambar latar (Shift+L)">Backdrop</button>
-						<select id="backdrop-select" class="btn btn-select" aria-label="Pilih gambar latar"
-							title="Pilih suasana gambar latar">
-							<option value="aurora">Aurora</option>
-							<option value="studio">Studio</option>
-							<option value="night">Malam</option>
-						</select>
-					</div>
-					<!-- Kartu tetap terlihat: ini fitur tontonan, bukan alat diagnostik. -->
-					<button id="cards-btn" class="btn" type="button" title="Lihat kartu skill karakter ini (K)" hidden>Kartu</button>
-					<!-- Efek lensa sinematik (tiruan LensAberrations CherryTale). -->
-					<button id="lens-btn" class="btn btn-toggle" data-on="false"
-						title="Nyalakan/matikan efek lensa sinematik (M)" hidden>Lensa</button>
-
-					<!-- Alat lanjutan: dikumpulkan di satu menu supaya baris kontrol
-					     tidak lagi berisi 15 tombol kecil. Elemennya TIDAK dihapus,
-					     hanya dipindah — semua id dan data-on tetap sama sehingga
-					     JS dan pintasan papan-tik tetap bekerja. -->
-					<div class="tools-wrap">
-						<button id="tools-btn" class="btn btn-toggle" data-on="false"
-							aria-expanded="false" aria-controls="tools-pop"
-							title="Alat lanjutan: tampilan, inspeksi, render">Alat</button>
-						<div class="tools-pop" id="tools-pop" hidden role="group" aria-label="Alat lanjutan">
-							<div class="tools-sec">
-								<span class="tools-sec-title">Tampilan</span>
-								<div class="tools-grid">
-									<button id="grid-btn" class="btn btn-toggle" data-on="true" title="Kisi latar (G)">Kisi</button>
-									<button id="bones-btn" class="btn btn-toggle" data-on="false" title="Tampilkan tulang (B)">Tulang</button>
-									<button id="parts-btn" class="btn btn-toggle" data-on="false" title="Area bagian — klik model untuk melihat namanya (R)">Bagian</button>
-									<button id="slot-tip-btn" class="btn btn-toggle" data-on="false" title="Tampilkan nama slot di dekat kursor saat menunjuk model (Y)">Nama Slot</button>
-								</div>
-							</div>
-							<div class="tools-sec">
-								<span class="tools-sec-title">Periksa &amp; sunting</span>
-								<div class="tools-grid">
-									<button id="bone-edit-btn" class="btn btn-toggle" data-on="false" title="Edit bone — klik lalu geser untuk memutar tulang (Shift+E)">Edit Tulang</button>
-									<button id="ik-btn" class="btn btn-toggle" data-on="false" title="IK — klik tulang, lalu geser titik ujungnya (J)">IK</button>
-									<button id="bounds-btn" class="btn btn-toggle" data-on="false" title="Bounds — klik bagian model, lalu geser/ubah ukuran kotaknya (U)">Bounds</button>
-									<button id="vtx-btn" class="btn btn-toggle" data-on="false" title="Vertex — tarik titik mesh untuk mengubah bentuk (V)">Vertex</button>
-									<button id="timeline-btn" class="btn btn-toggle" data-on="false" title="Garis waktu animasi (T)">Waktu</button>
-									<button id="inspector-btn" class="btn btn-toggle" data-on="false" title="Inspektor slot &amp; perbandingan (I)">Periksa</button>
-									<button id="fps-btn" class="btn btn-toggle" data-on="false" title="Meter FPS (P)">FPS</button>
-							<button id="unpack-atlas-btn" class="btn" title="Bongkar atlas jadi PNG per region (ZIP)">Bongkar Atlas</button>
-							<button id="unpack-atlas-raw-btn" class="btn" title="Crop mentah per region — tanpa padding orig">Crop Mentah</button>
-								</div>
-							</div>
-							<div class="tools-sec">
-								<span class="tools-sec-title">Render</span>
-								<div class="tools-grid">
-									<label class="tools-field">
-										<span>PMA</span>
-										<select id="pma-select" class="select select-sm" title="Alpha pramultiplied: ikuti atlas, paksa aktif/nonaktif, atau pramultiply saat upload">
-											<option value="auto" selected>Otomatis</option>
-											<option value="on">Aktif</option>
-											<option value="off">Nonaktif</option>
-											<option value="upload">Upload PMA</option>
-										</select>
-									</label>
-									<label class="tools-field">
-										<span>Tajam</span>
-										<select id="density-select" class="select select-sm" aria-label="Kerapatan piksel render"
-											title="Kerapatan piksel render — makin tinggi makin tajam (beban GPU naik)">
-											<option value="auto">Auto</option>
-											<option value="1">1×</option>
-											<option value="1.5">1.5×</option>
-											<option value="2">2×</option>
-											<option value="3">3×</option>
-											<option value="4">4×</option>
-										</select>
-									</label>
-								</div>
-							</div>
-						</div>
-					</div>
 				</div>
-			</div>
+
+				<div class="prop-toggles">
+					<button id="flip-btn" class="btn btn-sm btn-toggle" data-on="false" title="Balik horizontal">Balik</button>
+					<button id="grid-btn" class="btn btn-sm btn-toggle" data-on="true" title="Kisi latar (G)">Kisi</button>
+					<button id="bones-btn" class="btn btn-sm btn-toggle" data-on="false" title="Tampilkan tulang (B)">Tulang</button>
+					<button id="parts-btn" class="btn btn-sm btn-toggle" data-on="false" title="Area bagian — klik model untuk melihat namanya (R)">Bagian</button>
+					<button id="slot-tip-btn" class="btn btn-sm btn-toggle" data-on="false" title="Tampilkan nama slot di kursor (Y)">Nama Slot</button>
+					<button id="fps-btn" class="btn btn-sm btn-toggle" data-on="false" title="Meter FPS (P)">FPS</button>
+				</div>
+
+				<div class="prop-row prop-row-stack">
+					<div class="prop-row-between">
+						<span class="prop-label">Warna Latar</span>
+						<button id="bg-btn" class="btn btn-xs btn-toggle" data-on="false" title="Ganti warna latar (L)">Siklus</button>
+					</div>
+					<div class="bg-swatches" role="group" aria-label="Pilih warna latar">
+						<button type="button" class="bg-swatch is-on" data-bg-pick="dark" title="Gelap" aria-label="Latar gelap"></button>
+						<button type="button" class="bg-swatch" data-bg-pick="grey" title="Abu-abu" aria-label="Latar abu-abu"></button>
+						<button type="button" class="bg-swatch" data-bg-pick="light" title="Terang" aria-label="Latar terang"></button>
+						<button type="button" class="bg-swatch" data-bg-pick="checker" title="Papan catur" aria-label="Latar papan catur"></button>
+						<button type="button" class="bg-swatch" data-bg-pick="magenta" title="Magenta" aria-label="Latar magenta"></button>
+						<button type="button" class="bg-swatch" data-bg-pick="green" title="Hijau" aria-label="Latar hijau"></button>
+					</div>
+					<select id="bg-select" class="select select-sm prop-hidden-select" aria-label="Pilih warna latar" tabindex="-1">
+						<option value="dark">Gelap</option>
+						<option value="grey">Abu-abu</option>
+						<option value="light">Terang</option>
+						<option value="checker">Papan catur</option>
+						<option value="magenta">Magenta</option>
+						<option value="green">Hijau</option>
+					</select>
+				</div>
+
+				<div class="prop-row prop-row-between">
+					<button id="backdrop-btn" class="btn btn-sm btn-toggle" data-on="false"
+						title="Nyalakan/matikan gambar latar (Shift+L)">Backdrop</button>
+					<select id="backdrop-select" class="select select-sm" aria-label="Pilih gambar latar"
+						title="Pilih suasana gambar latar">
+						<option value="aurora">Aurora</option>
+						<option value="studio">Studio</option>
+						<option value="night">Malam</option>
+					</select>
+				</div>
+
+				<div class="prop-render-grid">
+					<label class="prop-field">
+						<span>PMA</span>
+						<select id="pma-select" class="select select-sm" title="Alpha pramultiplied">
+							<option value="auto" selected>Otomatis</option>
+							<option value="on">Aktif</option>
+							<option value="off">Nonaktif</option>
+							<option value="upload">Upload PMA</option>
+						</select>
+					</label>
+					<label class="prop-field">
+						<span>Tajam</span>
+						<select id="density-select" class="select select-sm" aria-label="Kerapatan piksel render"
+							title="Kerapatan piksel render">
+							<option value="auto">Auto</option>
+							<option value="1">1×</option>
+							<option value="1.5">1.5×</option>
+							<option value="2">2×</option>
+							<option value="3">3×</option>
+							<option value="4">4×</option>
+						</select>
+					</label>
+				</div>
+			</section>
 		</div>
-	</section>
+
+		<div class="prop-foot">
+			<button id="inspector-btn" class="btn btn-sm btn-toggle" data-on="false" title="Inspektor slot & perbandingan (I)">Inspektor</button>
+			<button id="unpack-atlas-btn" class="btn btn-sm" title="Bongkar atlas jadi PNG per region (ZIP)">Bongkar Atlas</button>
+			<button id="timeline-btn" class="btn btn-sm btn-toggle" data-on="false" title="Garis waktu animasi (T)">Timeline</button>
+			<button id="unpack-atlas-raw-btn" class="btn btn-sm" title="Crop mentah per region — tanpa padding orig">Crop Mentah</button>
+		</div>
+	</aside>
 </main>
 
 <!-- ================= KARTU SKILL (Chaos Zero Nightmare) ================= -->
@@ -947,7 +808,7 @@
 	</div>
 </div>
 
-<!-- Log proses pembaruan aset: menampilkan stdout/stderr pembaru secara live. -->
+<!-- Log proses pembaruan aset -->
 <div id="update-log-modal" class="modal" hidden>
 	<div class="modal-backdrop" data-close="1"></div>
 	<div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="update-log-title">
@@ -968,7 +829,7 @@
 	</div>
 </div>
 
-<!-- Change log per game: tanggal + daftar model yang baru masuk. -->
+<!-- Change log per game -->
 <div id="change-log-modal" class="modal" hidden>
 	<div class="modal-backdrop" data-close="1"></div>
 	<div class="modal-card modal-card-lg" role="dialog" aria-modal="true" aria-labelledby="change-log-title">
@@ -991,7 +852,7 @@
 	</div>
 </div>
 
-<!-- Updater Health Dashboard: status --check seluruh pembaru dalam satu meja. -->
+<!-- Updater Health Dashboard -->
 <div id="updater-health-modal" class="modal" hidden>
 	<div class="modal-backdrop" data-close="1"></div>
 	<div class="modal-card modal-card-lg" role="dialog" aria-modal="true" aria-labelledby="health-title">
@@ -1026,8 +887,7 @@
 	</div>
 </div>
 
-<!-- Floating exit button: only visible in true fullscreen, where the normal
-     transport (which holds the fullscreen toggle) is auto-hidden. -->
+<!-- Floating exit button for true fullscreen -->
 <button id="fs-exit" class="fs-exit" hidden aria-label="Keluar layar penuh" title="Keluar layar penuh (Esc)">
 	<svg viewBox="0 0 24 24" class="icon" aria-hidden="true"><path d="M5 16h3v3h2v-5H5zm3-8H5v2h5V5H8zm6 11h2v-3h3v-2h-5zm2-11V5h-2v5h5V8z"/></svg>
 	<span>Keluar</span>
@@ -1035,7 +895,7 @@
 
 <div id="toast" class="toast" role="status" aria-live="polite"></div>
 
-<!-- Dialog tautan: URL permalink yang mengembalikan tampilan sekarang. -->
+<!-- Unpack Atlas Modal -->
 <div id="unpack-modal" class="modal" hidden>
 	<div class="modal-backdrop" data-close="1"></div>
 	<div class="modal-card modal-card-lg" role="dialog" aria-modal="true" aria-labelledby="unpack-title">
@@ -1061,6 +921,7 @@
 	</div>
 </div>
 
+<!-- Permalink Modal -->
 <div id="link-modal" class="modal" hidden>
 	<div class="modal-backdrop" data-close="1"></div>
 	<div class="modal-card modal-card-sm" role="dialog" aria-modal="true" aria-labelledby="link-title">
@@ -1086,8 +947,42 @@
 	</div>
 </div>
 
-<!-- Filter lensa: chromatic split per kanal RGB, digabung mode screen. Kanal
-     hijau tidak digeser supaya identitas warna terjaga. -->
+<!-- Change Password Modal -->
+<div id="password-modal" class="modal" hidden>
+	<div class="modal-backdrop" data-close="1"></div>
+	<div class="modal-card modal-card-sm" role="dialog" aria-modal="true" aria-labelledby="password-title">
+		<div class="modal-head">
+			<h2 id="password-title">Ganti Password</h2>
+			<button id="password-close" class="btn btn-icon btn-sm" type="button" aria-label="Tutup" title="Tutup (Esc)">
+				<svg viewBox="0 0 24 24" class="icon"><path d="M19 6.4 17.6 5 12 10.6 6.4 5 5 6.4 10.6 12 5 17.6 6.4 19 12 13.4 17.6 19 19 17.6 13.4 12z"/></svg>
+			</button>
+		</div>
+		<form id="password-form" class="pw-form" novalidate>
+			<div class="modal-body">
+				<p class="modal-hint">Perbarui password akses Spine Stage. Sesi login kamu saat ini akan tetap aktif.</p>
+				<label class="pw-field">
+					<span>Password saat ini</span>
+					<input id="pw-current" class="field" type="password" autocomplete="current-password" required placeholder="Masukkan password lama" />
+				</label>
+				<label class="pw-field">
+					<span>Password baru</span>
+					<input id="pw-new" class="field" type="password" autocomplete="new-password" minlength="8" maxlength="128" required placeholder="Minimal 8 karakter" />
+				</label>
+				<label class="pw-field">
+					<span>Konfirmasi password baru</span>
+					<input id="pw-confirm" class="field" type="password" autocomplete="new-password" minlength="8" maxlength="128" required placeholder="Ulangi password baru" />
+				</label>
+				<p id="pw-status" class="pw-status" role="alert" hidden></p>
+			</div>
+			<div class="modal-foot">
+				<button id="pw-cancel" class="btn btn-ghost" type="button">Batal</button>
+				<button id="pw-submit" class="btn btn-primary" type="submit">Simpan Password</button>
+			</div>
+		</form>
+	</div>
+</div>
+
+<!-- Filter lensa -->
 <svg class="ct-lens-defs" width="0" height="0" aria-hidden="true" focusable="false">
 	<filter id="ct-lens" x="-2%" y="-2%" width="104%" height="104%" color-interpolation-filters="sRGB">
 		<feColorMatrix in="SourceGraphic" type="matrix" result="ct-r"
@@ -1103,11 +998,6 @@
 	</filter>
 </svg>
 
-<!-- Cubism 4 core runtime. Must load BEFORE the viewer bundle: pixi-live2d-display
-     resolves `Live2DCubismCore` from the global scope and its startUpWithRetry()
-     gives up with "Failed to start up Cubism 4 framework" if it is not there yet.
-     This is the official Live2D binary, not the npm package (which ships the
-     Cubism 3 core and lacks the Memory API). -->
 <script src="/vendor/live2d.min.js"></script>
 <script src="/vendor/live2dcubismcore.min.js"></script>
 <script src="/dist/viewer.js"></script>
