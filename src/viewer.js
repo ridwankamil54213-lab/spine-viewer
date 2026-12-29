@@ -8993,6 +8993,7 @@ function setUpdateDot(on) {
 let logEpoch = 0;
 let logBuffer = [];
 let applyInFlight = false;
+let serverJobRunning = false;
 
 function updateLogSet(lines, epoch = logEpoch) {
 	if (!el.updateLogView || epoch !== logEpoch) return;
@@ -9021,10 +9022,10 @@ function updateLogStatus(text, kind) {
 function openUpdateLog(fetchStatus = true) {
 	if (!el.updateLogModal) return;
 	el.updateLogModal.hidden = false;
-	if (!fetchStatus) return;
+	if (!fetchStatus || applyInFlight) return;
 	const epoch = logEpoch;
 	fetchLog(epoch).then((st) => {
-		if (epoch === logEpoch && st?.running) startLogPolling(epoch);
+		if (epoch === logEpoch && st?.running === true) startLogPolling(epoch);
 	});
 }
 
@@ -9040,15 +9041,21 @@ async function fetchLog(epoch = logEpoch) {
 	try {
 		const st = await fetchUpdateJSON(`${updaterBase}/status`);
 		if (epoch !== logEpoch) return null;
+		// Respons error (429/502/503) tidak membawa boolean `running`; jangan
+		// pernah dianggap "selesai" atau menghentikan polling.
+		if (!st || typeof st.running !== "boolean") return null;
+		serverJobRunning = st.running;
 		updateLogSet(st.log, epoch);
-		if (st.running) {
+		if (st.running === true) {
 			updateLogStatus(`Berjalan… (${st.game || ""})`, "running");
-		} else if (st.result?.error) {
-			updateLogStatus(`Gagal: ${st.result.error}`, "fail");
-		} else if (st.result) {
-			updateLogStatus("Selesai.", "done");
-		} else if (!logBuffer.length) {
-			updateLogStatus("Belum ada proses pembaruan di sesi ini.", "");
+		} else if (!applyInFlight) {
+			if (st.result?.error) {
+				updateLogStatus(`Gagal: ${st.result.error}`, "fail");
+			} else if (st.result) {
+				updateLogStatus("Selesai.", "done");
+			} else if (!logBuffer.length) {
+				updateLogStatus("Belum ada proses pembaruan di sesi ini.", "");
+			}
 		}
 		return st;
 	} catch {
@@ -9436,12 +9443,20 @@ async function applyPendingUpdaters() {
 				healthLogPush(`  dilewati: ${start.reason || "pembaruan lain masih berjalan"}`);
 				continue;
 			}
+			const jobId = start.jobId || null;
 			for (;;) {
-				await new Promise((res) => setTimeout(res, 1200));
-				const st = await fetchUpdateJSON(`${base}/status`);
+				await new Promise((res) => setTimeout(res, 2000));
+				let st;
+				try {
+					st = await fetchUpdateJSON(`${base}/status`);
+				} catch {
+					continue;
+				}
+				if (!st || typeof st.running !== "boolean") continue;
+				if (jobId && st.jobId && st.jobId !== jobId) continue;
 				const lines = st.log || [];
 				if (lines.length) healthLogPush(`  ${lines[lines.length - 1]}`);
-				if (!st.running) {
+				if (st.running === false) {
 					healthLogPush(st.result?.error
 						? `  ✗ ${st.result.error}` : "  ✓ selesai");
 					break;
@@ -9703,7 +9718,7 @@ async function checkUpdate() {
 		// Tampilkan log pemeriksaan (server mengirimnya di field `log`) supaya
 		// pengguna bisa melihat langkah apa yang dilewati saat check.
 		// Jangan timpa log apply yang masih berjalan dengan log --check.
-		if (!applyInFlight && Array.isArray(info.log) && info.log.length) {
+		if (!applyInFlight && !serverJobRunning && !healthBusy && Array.isArray(info.log) && info.log.length) {
 			resetLogSession();
 			openUpdateLog(false);
 			updateLogSet(info.log, logEpoch);
@@ -9751,6 +9766,7 @@ async function applyUpdate() {
 	// yang sedang dikerjakan (unduh/ekstrak) alih-alih menunggu buta.
 	openUpdateLog(false);
 	resetLogSession();
+	stopLogPolling();
 	applyInFlight = true;
 	const epoch = logEpoch;
 	updateLogStatus("Memulai…", "running");
@@ -9764,19 +9780,28 @@ async function applyUpdate() {
 			applyInFlight = false;
 			return;
 		}
-		startLogPolling(epoch);
-		for (let i = 0; i < 600; i++) {
-			await new Promise((r) => setTimeout(r, 3000));
+		const jobId = started.jobId || null;
+		serverJobRunning = true;
+		const pollDeadline = Date.now() + 75 * 60 * 1000;
+		while (Date.now() < pollDeadline) {
+			await new Promise((r) => setTimeout(r, 2000));
 			let st;
 			try {
 				st = await fetchUpdateJSON(`${updaterBase}/status`);
 			} catch {
 				continue; // request gagal != job selesai
 			}
-			if (st.running) {
+			// Respons error (429/502/503) tidak punya boolean `running`; JANGAN
+			// salah dianggap selesai. Abaikan juga status sisa dari jobId lama.
+			if (!st || typeof st.running !== "boolean") continue;
+			if (jobId && st.jobId && st.jobId !== jobId) continue;
+			if (st.running === true) {
+				serverJobRunning = true;
 				updateLogSet(st.log, epoch);
+				updateLogStatus(`Berjalan… (${st.game || updaterGame || ""})`, "running");
 				continue;
 			}
+			serverJobRunning = false;
 			updateLogSet(st.log, epoch);
 			const res = st.result || {};
 			updatePending = false;
@@ -9826,6 +9851,7 @@ async function applyUpdate() {
 			return;
 		}
 		toast?.("Masih berjalan — cek lagi nanti.");
+		updateLogStatus("Masih berjalan di server — buka log lagi untuk memantau.", "running");
 	} catch (err) {
 		toast?.(`Gagal mengunduh: ${err.message}`);
 		updateLogStatus(`Gagal: ${err.message}`, "fail");

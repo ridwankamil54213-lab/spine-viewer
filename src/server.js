@@ -3512,9 +3512,14 @@ function rateLimit(req, res, next) {
 	// jadi tetap di bucket ketat bersama updater/export.
 	const isModelRead = req.method === "GET" && req.path === "/api/models" &&
 		!req.query.refresh;
+	// GET /api/update/:game/status cuma baca satu objek updateJob di memori
+	// (nol I/O, nol spawn). Kalau ikut bucket ketat 30/menit, polling tiap
+	// 2 dtk kena 429 dalam ~35 dtk sehingga UI sempat salah mengira job selesai.
+	const isUpdateStatus = req.method === "GET" &&
+		/^\/api\/update\/[^/]+\/status\/?$/.test(req.path);
 	const limited = isFrame || isUpload ||
 		RATE_LIMITED_PREFIXES.some((p) => req.path.startsWith(p));
-	if (!limited || isCheapDetail) return next();
+	if (!limited || isCheapDetail || isUpdateStatus) return next();
 	const max = isFrame ? FRAME_LIMIT_MAX : isUpload ? UPLOAD_LIMIT_MAX
 		: isModelRead ? MODEL_READ_MAX : RATE_LIMIT_MAX;
 	const now = Date.now();
@@ -5347,7 +5352,8 @@ const UPDATERS = {
 const UPDATER_ALIASES = { "stellasora-l2d": "stellasora", "girlspact-l2d": "girlspact", "reverse1999-l2d": "reverse1999", "counterside-chibi": "counterside", "asharms-l2d": "asharms" };
 const updaterKey = (g) => UPDATER_ALIASES[g] || g;
 
-let updateJob = null; // { game, running, result, log, startedAt }
+let updateJob = null; // { id, game, running, result, log, startedAt, finishedAt }
+let nextUpdateJobId = 1;
 // Di-set setelah pembaru yang menulis aset selesai. Request /api/models
 // berikutnya (dipicu refresh() klien) akan memaksa pindai sinkron. Sengaja
 // bukan request tambahan dari server supaya tidak menghabiskan kuota rate
@@ -5505,87 +5511,100 @@ app.get("/api/update/:game", async (req, res) => {
 	} catch (err) {
 		console.warn("[change-log] tidak bisa memotret indeks awal:", err.message);
 	}
-	updateJob = { game, running: true, result: null, log: [], startedAt: Date.now() };
+	const jobId = nextUpdateJobId++;
+	updateJob = { id: jobId, game, running: true, result: null, log: [], startedAt: Date.now() };
 	const pushLog = (l) => {
+		if (!updateJob || updateJob.id !== jobId) return;
 		updateJob.log.push(l);
 		if (updateJob.log.length > UPDATE_LOG_MAX) updateJob.log.shift();
 	};
-	res.json({ started: true });
-	updateJob.result = await runUpdater(game, cfg.applyArgs || ["--apply"], pushLog);
-	/* Aset baru BELUM terlihat hanya karena sudah ada di disk: scanTree()
-	 * menyimpan signature pohon selama SCAN_TREE_TTL_MS (15 dtk), dan
-	 * getModels() yang melihat signature berubah sengaja mengembalikan
-	 * `cache.models` LAMA sambil memindai ulang di latar. Kalau `running`
-	 * diturunkan sekarang, frontend langsung memanggil refresh() tetapi
-	 * menerima daftar lama — model baru baru muncul setelah beberapa
-	 * request / reload (keluhan "nunggu beberapa menit").
-	 *
-	 * Jadi: segarkan indeks DULU, baru laporkan selesai. Dipaksa sinkron
-	 * (?refresh=1 setara) supaya refresh() PERTAMA setelah apply sudah
-	 * mendapat daftar yang benar. Berlaku untuk SEMUA updater, bukan cuma
-	 * yang berflag `rescan` — semuanya menulis ke assets/.
-	 */
-	// Kontrak --apply tidak seragam: sebagian updater (arkrecode, dll) tidak
-	// mengirim field `ok` sama sekali. Yang menandakan GAGAL itu `ok:false`
-	// eksplisit atau field `error` — bukan "tidak ada ok".
-	const applyOk = !!updateJob.result &&
-		updateJob.result.ok !== false && !updateJob.result.error;
-	if (applyOk) {
-		updateJob.log.push("menyegarkan indeks model…");
-		try {
-			invalidateScan();
-			const fresh = getModels({ force: true });
-			afterIds = new Set(fresh.map((m) => m.id));
-			cznCardCache = { at: 0, data: null };
-			forceModelRescan = false;   // sudah segar, hindari pindai dobel
-		} catch (err) {
-			console.warn("[update] gagal menyegarkan indeks:", err.message);
-			forceModelRescan = true;    // fallback: request /api/models berikutnya
+	res.json({ started: true, jobId });
+	try {
+		updateJob.result = await runUpdater(game, cfg.applyArgs || ["--apply"], pushLog);
+		/* Aset baru BELUM terlihat hanya karena sudah ada di disk: scanTree()
+		 * menyimpan signature pohon selama SCAN_TREE_TTL_MS (15 dtk), dan
+		 * getModels() yang melihat signature berubah sengaja mengembalikan
+		 * `cache.models` LAMA sambil memindai ulang di latar. Kalau `running`
+		 * diturunkan sekarang, frontend langsung memanggil refresh() tetapi
+		 * menerima daftar lama — model baru baru muncul setelah beberapa
+		 * request / reload (keluhan "nunggu beberapa menit").
+		 *
+		 * Jadi: segarkan indeks DULU, baru laporkan selesai. Dipaksa sinkron
+		 * (?refresh=1 setara) supaya refresh() PERTAMA setelah apply sudah
+		 * mendapat daftar yang benar. Berlaku untuk SEMUA updater, bukan cuma
+		 * yang berflag `rescan` — semuanya menulis ke assets/.
+		 */
+		// Kontrak --apply tidak seragam: sebagian updater (arkrecode, dll) tidak
+		// mengirim field `ok` sama sekali. Yang menandakan GAGAL itu `ok:false`
+		// eksplisit atau field `error` — bukan "tidak ada ok".
+		const applyOk = !!updateJob.result &&
+			updateJob.result.ok !== false && !updateJob.result.error;
+		if (applyOk) {
+			updateJob.log.push("menyegarkan indeks model…");
+			try {
+				invalidateScan();
+				const fresh = getModels({ force: true });
+				afterIds = new Set(fresh.map((m) => m.id));
+				cznCardCache = { at: 0, data: null };
+				forceModelRescan = false;   // sudah segar, hindari pindai dobel
+			} catch (err) {
+				console.warn("[update] gagal menyegarkan indeks:", err.message);
+				forceModelRescan = true;    // fallback: request /api/models berikutnya
+			}
+		}
+		/* Unggah hasil apply ke GDrive, MASIH di job yang sama supaya panel log
+		 * menampilkan progresnya dan klien baru memanggil refresh() setelah backup
+		 * selesai. Upload sengaja tidak membatalkan apply: asetnya sudah aman di
+		 * disk lokal, kegagalan jaringan cuma perlu terlihat di log + result.
+		 */
+		if (applyOk) {
+			pushLog("mengunggah perubahan ke GDrive…");
+			try {
+				const gdrive = await uploadAfterApply(game, uploadSince, pushLog);
+				updateJob.result = { ...(updateJob.result || {}), gdrive };
+			} catch (err) {
+				pushLog(`[gdrive] gagal: ${err.message}`);
+				updateJob.result = {
+					...(updateJob.result || {}),
+					gdrive: { ok: false, error: err.message },
+				};
+			}
+		} else {
+			pushLog("[gdrive] dilewati: apply gagal, tidak ada yang diunggah.");
+		}
+		/* Catat riwayat per-game SETELAH upload (supaya status backup ikut
+		 * tersimpan di entri). Cuma apply yang sukses; apply gagal tidak boleh
+		 * meninggalkan jejak "model baru" palsu.
+		 */
+		if (applyOk) {
+			try {
+				changeLog.recordApply({
+					game, beforeIds, afterIds,
+					result: updateJob.result || {},
+					gdrive: updateJob.result?.gdrive || null,
+				});
+				pushLog("[change-log] riwayat pembaruan dicatat.");
+			} catch (err) {
+				pushLog(`[change-log] gagal mencatat: ${err.message}`);
+			}
+		}
+	} catch (err) {
+		pushLog(`[update] error tak terduga: ${err.message}`);
+		if (updateJob?.id === jobId) {
+			updateJob.result = { ...(updateJob.result || {}), error: err.message };
+		}
+	} finally {
+		if (updateJob?.id === jobId) {
+			updateJob.running = false;
+			updateJob.finishedAt = Date.now();
 		}
 	}
-	/* Unggah hasil apply ke GDrive, MASIH di job yang sama supaya panel log
-	 * menampilkan progresnya dan klien baru memanggil refresh() setelah backup
-	 * selesai. Upload sengaja tidak membatalkan apply: asetnya sudah aman di
-	 * disk lokal, kegagalan jaringan cuma perlu terlihat di log + result.
-	 */
-	if (applyOk) {
-		pushLog("mengunggah perubahan ke GDrive…");
-		try {
-			const gdrive = await uploadAfterApply(game, uploadSince, pushLog);
-			updateJob.result = { ...(updateJob.result || {}), gdrive };
-		} catch (err) {
-			pushLog(`[gdrive] gagal: ${err.message}`);
-			updateJob.result = {
-				...(updateJob.result || {}),
-				gdrive: { ok: false, error: err.message },
-			};
-		}
-	} else {
-		pushLog("[gdrive] dilewati: apply gagal, tidak ada yang diunggah.");
-	}
-	/* Catat riwayat per-game SETELAH upload (supaya status backup ikut
-	 * tersimpan di entri). Cuma apply yang sukses; apply gagal tidak boleh
-	 * meninggalkan jejak "model baru" palsu.
-	 */
-	if (applyOk) {
-		try {
-			changeLog.recordApply({
-				game, beforeIds, afterIds,
-				result: updateJob.result || {},
-				gdrive: updateJob.result?.gdrive || null,
-			});
-			pushLog("[change-log] riwayat pembaruan dicatat.");
-		} catch (err) {
-			pushLog(`[change-log] gagal mencatat: ${err.message}`);
-		}
-	}
-	updateJob.running = false;
-	updateJob.finishedAt = Date.now();
 });
 
 app.get("/api/update/:game/status", (_req, res) => {
-	if (!updateJob) return res.json({ running: false, result: null, log: [] });
+	if (!updateJob) return res.json({ jobId: null, running: false, result: null, log: [] });
 	res.json({
+		jobId: updateJob.id,
 		game: updateJob.game,
 		running: updateJob.running,
 		result: updateJob.result,
