@@ -4968,11 +4968,13 @@ function ensureVoiceEl() {
 		voiceEl.addEventListener("playing", () => {
 			el.audioBtn.dataset.playing = "true";
 			if (CT.bgm) CT.bgm.volume = 0.12;
+			if (CT.sfx) CT.sfx.volume = 0.14;
 		});
 		["pause", "ended", "error"].forEach((ev) =>
 			voiceEl.addEventListener(ev, () => {
 				el.audioBtn.dataset.playing = "false";
 				if (CT.bgm) CT.bgm.volume = 0.32;
+				if (CT.sfx) CT.sfx.volume = 0.42;
 			})
 		);
 	}
@@ -5066,10 +5068,16 @@ const CT = {
 	elapsed: 0,
 	loop: true,
 	censored: true,
+	censorable: true,
+	altLang: "ZH",
 	zh: false,
 	lineTimer: 0,
 	bgm: null,
 	bgmUrl: null,
+	sfx: null,
+	sfxList: [],
+	sfxIdx: 0,
+	sfxTimer: 0,
 	touch: [],
 	touchIdx: 0,
 };
@@ -5114,6 +5122,7 @@ function ctPaint() {
  * Trik yang sama dipakai viewer referensi; BG_Light tetap dibuang terpisah.
  */
 function ctApplyCensor() {
+	if (!CT.censorable) return;
 	const slots = spine?.skeleton?.slots;
 	if (!slots) return;
 	for (const slot of slots) {
@@ -5128,6 +5137,7 @@ function ctApplyCensor() {
 function ctStopMedia() {
 	if (CT.lineTimer) clearTimeout(CT.lineTimer);
 	CT.lineTimer = 0;
+	ctSfxStop();
 	ctStopVoice();
 	const { sub, subEn, subZh, subSpk } = ctSubEls();
 	if (sub) sub.hidden = true;
@@ -5196,6 +5206,48 @@ function ctBgmStop() {
 	CT.bgm.pause();
 }
 
+/** SFX loop adegan H (desahan/aksi sesuai fase aktif). */
+function ctSfxPlayNext() {
+	if (!CT.sfx || !CT.sfxList.length) return;
+	const url = CT.sfxList[CT.sfxIdx % CT.sfxList.length];
+	CT.sfxIdx++;
+	if (!url) return;
+	CT.sfx.src = url;
+	CT.sfx.play().catch(() => {});
+}
+
+function ctSfxStart(urls) {
+	ctSfxStop();
+	if (!Array.isArray(urls) || !urls.length) return;
+	CT.sfxList = urls.slice();
+	CT.sfxIdx = 0;
+	if (!CT.sfx) {
+		CT.sfx = new Audio();
+		CT.sfx.addEventListener("ended", () => {
+			if (!CT.playing || !CT.sfxList.length) return;
+			if (CT.sfxTimer) clearTimeout(CT.sfxTimer);
+			CT.sfxTimer = setTimeout(() => {
+				CT.sfxTimer = 0;
+				if (!CT.playing || !CT.sfxList.length) return;
+				ctSfxPlayNext();
+			}, 260);
+		});
+	}
+	CT.sfx.volume = voiceEl && !voiceEl.paused ? 0.14 : 0.42;
+	ctSfxPlayNext();
+}
+
+function ctSfxStop() {
+	if (CT.sfxTimer) {
+		clearTimeout(CT.sfxTimer);
+		CT.sfxTimer = 0;
+	}
+	CT.sfxList = [];
+	if (!CT.sfx) return;
+	CT.sfx.pause();
+	CT.sfx.currentTime = 0;
+}
+
 /**
  * Jalankan satu baris dialog pada fase aktif, lalu jadwalkan baris
  * berikutnya. Ujung baris ditentukan durasi voice-nya (atau tempo baca).
@@ -5244,8 +5296,8 @@ function ctArm(i) {
 		CT.elapsed += dt;
 		if (fill) fill.style.width = `${Math.min(100, (CT.elapsed / dur) * 100)}%`;
 		if (CT.elapsed >= dur) {
-			if (i < CT.phases.length - 1) return void ctSelect(i + 1);
-			if (CT.loop) return void ctSelect(0);
+			if (i < CT.phases.length - 1) return void ctSelect(i + 1, { user: true });
+			if (CT.loop) return void ctSelect(0, { user: true });
 			return void ctPause();
 		}
 		CT.raf = requestAnimationFrame(step);
@@ -5323,9 +5375,10 @@ function ctClearLayers() {
 function ctApplyMix(names) {
 	ctClearLayers();
 	if (!spine?.state || !names?.length) return;
+	const data = spine.spineData || spine.skeleton?.data;
 	let track = 1;
 	for (const anim of names) {
-		if (!spine.spineData?.findAnimation?.(anim)) continue;
+		if (!data?.findAnimation?.(anim)) continue;
 		try {
 			spine.state.setAnimation(track, anim, true);
 			CT_LAYERS.push(track);
@@ -5357,8 +5410,8 @@ function ctSelect(i, { user = false, play = CT.playing } = {}) {
 			el.animSelect.value = phase.anim;
 		}
 	}
-	if (user && phase?.lines?.length) ctRunLine(phase, 0);
-	else if (user && phase) ctRunLine(phase, 0);
+	if (user && play && phase?.sfx?.length) ctSfxStart(phase.sfx);
+	if (user && phase) ctRunLine(phase, 0);
 	ctPaint();
 	if (play) ctArm(CT.idx);
 }
@@ -5383,17 +5436,27 @@ function ctTap() {
 		CT.lineTimer = 0;
 	}
 	ctStopVoice();
-	if (CT.touch.length && (!phase.lines?.[CT.line]?.voice || CT.line >= (phase.lines?.length || 0))) {
-		const url = CT.touch[CT.touchIdx % CT.touch.length];
-		CT.touchIdx++;
-		if (url) playVoiceUrl(url, { auto: true });
-	}
 	if (CT.line + 1 < (phase.lines?.length || 0)) {
+		const nextLine = phase.lines[CT.line + 1];
 		ctRunLine(phase, CT.line + 1);
+		if (!nextLine?.voice && CT.touch.length) {
+			const url = CT.touch[CT.touchIdx++ % CT.touch.length];
+			if (url) playVoiceUrl(url, { auto: true });
+		}
 	} else if (CT.idx < CT.phases.length - 1) {
+		const nextPhase = CT.phases[CT.idx + 1];
 		ctSelect(CT.idx + 1, { user: true });
+		if (CT.touch.length && !nextPhase?.sfx?.length && !nextPhase?.lines?.[0]?.voice) {
+			const url = CT.touch[CT.touchIdx++ % CT.touch.length];
+			if (url) playVoiceUrl(url, { auto: true });
+		}
 	} else if (CT.loop) {
+		const nextPhase = CT.phases[0];
 		ctSelect(0, { user: true });
+		if (CT.touch.length && !nextPhase?.sfx?.length && !nextPhase?.lines?.[0]?.voice) {
+			const url = CT.touch[CT.touchIdx++ % CT.touch.length];
+			if (url) playVoiceUrl(url, { auto: true });
+		}
 	} else {
 		ctPause();
 	}
@@ -5490,9 +5553,12 @@ function renderCtTimeline(model) {
 	CT.phases = phases;
 	CT.idx = -1;
 	CT.line = 0;
+	CT.currentLine = null;
 	CT.bgmUrl = model?.ctScene?.bgm || null;
 	CT.touch = Array.isArray(model?.ctScene?.touch) ? model.ctScene.touch : [];
 	CT.touchIdx = 0;
+	CT.censorable = model?.ctScene?.censor !== false;
+	CT.altLang = model?.ctScene?.altLang || "ZH";
 	ui.track.innerHTML = "";
 	if (!phases.length) {
 		ui.root.hidden = true;
@@ -5503,8 +5569,15 @@ function renderCtTimeline(model) {
 	ui.root.hidden = false;
 	el.lensBtn.hidden = false;
 	ui.loop.dataset.on = String(CT.loop);
-	ui.censor.dataset.on = String(CT.censored);
-	ui.zh.dataset.on = String(CT.zh);
+	if (ui.censor) {
+		ui.censor.hidden = !CT.censorable;
+		ui.censor.dataset.on = String(CT.censored);
+	}
+	if (ui.zh) {
+		ui.zh.textContent = CT.altLang;
+		ui.zh.title = `Tampilkan teks asli (${CT.altLang}) di bawah subtitle`;
+		ui.zh.dataset.on = String(CT.zh);
+	}
 	for (const [i, phase] of phases.entries()) {
 		const seg = document.createElement("button");
 		seg.type = "button";
@@ -12441,7 +12514,7 @@ window.addEventListener("keydown", (e) => {
 			break;
 		case "s":
 		case "S":
-			if (el.ctTimeline?.hidden) break;
+			if (el.ctTimeline?.hidden || el.ctCensor?.hidden) break;
 			e.preventDefault();
 			el.ctCensor?.click();
 			break;
@@ -13045,6 +13118,9 @@ window.__spineStage = {
 	get ctLine() { return CT.line; },
 	get ctBgm() {
 		return CT.bgm ? { src: CT.bgm.src, paused: CT.bgm.paused, volume: CT.bgm.volume } : null;
+	},
+	get ctSfx() {
+		return CT.sfx ? { src: CT.sfx.src, paused: CT.sfx.paused, volume: CT.sfx.volume } : null;
 	},
 	get tracks() {
 		return (spine?.state?.tracks || [])

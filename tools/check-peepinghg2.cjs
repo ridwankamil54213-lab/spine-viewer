@@ -80,7 +80,13 @@ function installedChromium() {
 }
 
 async function launchBrowser() {
-	const args = ["--no-sandbox", "--use-gl=angle", "--use-angle=swiftshader-webgl", "--enable-unsafe-swiftshader"];
+	const args = [
+		"--no-sandbox",
+		"--use-gl=angle",
+		"--use-angle=swiftshader-webgl",
+		"--enable-unsafe-swiftshader",
+		"--autoplay-policy=no-user-gesture-required",
+	];
 	try {
 		return await chromium.launch({ args });
 	} catch {
@@ -203,6 +209,51 @@ async function isCanvasNonBlank(page, box) {
 		Object.keys(apiThumb).filter((k) => k.startsWith("peepinghg2/")).length >= 55 &&
 		Object.keys(apiThumb).filter((k) => k.startsWith("peepinghg2-video/")).length === 7);
 
+	// ---- scenes JSON & audio files ---------------------------------------
+	const scenesPath = path.join(ROOT, "data", "peepinghg2-scenes.json");
+	const audioRoot = path.join(ROOT, "assets", "peepinghg2-audio");
+	ok("data/peepinghg2-scenes.json ada", fs.existsSync(scenesPath));
+	const scenes = JSON.parse(fs.readFileSync(scenesPath, "utf8"));
+	const sceneKeys = Object.keys(scenes);
+	ok("scenes CG/HCG >= 58", sceneKeys.length >= 58, String(sceneKeys.length));
+
+	const audioUrls = new Set();
+	let badAudio = 0, badRef = 0, badApiScene = 0;
+	const modelById = new Map(spModels.map((m) => [m.id, m]));
+	for (const id of sceneKeys) {
+		const sc = scenes[id];
+		const m = modelById.get(id);
+		if (!m) { badRef++; continue; }
+		const animSet = new Set(m.animations || []);
+		const skinSet = new Set(m.skins || []);
+		if (!m.ctScene || m.ctScene.altLang !== "JA" || m.ctScene.censor !== false) badApiScene++;
+		if (!m.audio?.tracks?.length) {
+			if (sc.audio?.tracks?.length) badApiScene++;
+		}
+		if (sc.bgm) audioUrls.add(sc.bgm);
+		for (const u of sc.touch || []) audioUrls.add(u);
+		for (const p of sc.phases || []) {
+			if (!animSet.has(p.anim)) badRef++;
+			for (const mx of p.mix || []) if (!animSet.has(mx)) badRef++;
+			for (const sk of p.skins || []) if (!skinSet.has(sk)) badRef++;
+			for (const u of p.sfx || []) audioUrls.add(u);
+			for (const l of p.lines || []) if (l.voice) audioUrls.add(l.voice);
+		}
+	}
+	for (const u of audioUrls) {
+		if (!u.startsWith("/peepinghg2-audio/") || !u.endsWith(".opus")) { badAudio++; continue; }
+		const rel = u.slice("/peepinghg2-audio/".length);
+		const fname = path.basename(rel);
+		if (!/^[A-Za-z0-9._-]+$/.test(fname)) { badAudio++; continue; }
+		const full = path.join(audioRoot, rel);
+		if (!fs.existsSync(full) || fs.statSync(full).size < 100) badAudio++;
+	}
+	ok("semua file .opus ASCII & ada di disk", badAudio === 0, `${audioUrls.size} unik, ${badAudio} rusak`);
+	ok("semua anim/mix/skin scene valid di /api/models", badRef === 0, String(badRef));
+	ok("API ctScene (altLang=JA, censor=false) + audio terpasang", badApiScene === 0, String(badApiScene));
+	const kv = modelById.get("peepinghg2/CG_KeyVisual");
+	ok("Iori_Portrait & CG_KeyVisual tanpa ctScene", !iori?.ctScene && !kv?.ctScene);
+
 	// ---- render nyata di browser -----------------------------------------
 	const browser = await launchBrowser();
 	const ctx = await browser.newContext({ viewport: { width: 1440, height: 900 } });
@@ -214,13 +265,17 @@ async function isCanvasNonBlank(page, box) {
 	const errors = [];
 	const missing = [];
 	const videoStatuses = [];
+	const audioStatuses = [];
 	page.on("pageerror", (e) => errors.push(String(e)));
 	page.on("console", (m) => m.type() === "error" && errors.push("console: " + m.text()));
 	page.on("response", (r) => {
 		if (r.url().includes("/peepinghg2-video/") && r.url().endsWith(".mp4")) {
 			videoStatuses.push(r.status());
 		}
-		if (r.status() >= 400 && /\.(png|webp|skel|atlas|mp4)(\?|$)/.test(r.url())) {
+		if (r.url().includes("/peepinghg2-audio/") && r.url().endsWith(".opus")) {
+			audioStatuses.push(r.status());
+		}
+		if (r.status() >= 400 && /\.(png|webp|skel|atlas|mp4|opus)(\?|$)/.test(r.url())) {
 			missing.push(`${r.status()} ${r.url()}`);
 		}
 	});
@@ -268,6 +323,117 @@ async function isCanvasNonBlank(page, box) {
 		ok(`render UI ${t.label}`, st.id === t.id && st.anims > 0 && st.bones > 0 && nonBlank,
 			JSON.stringify({ ...st, nonBlank, shotBytes: fs.statSync(t.shot).size }));
 	}
+
+	// ---- Verifikasi scene timeline + audio + subtitle + mix + multi-skin ---
+	const himariId = "peepinghg2/HCG_Himari_OfficeH";
+	const himariScene = scenes[himariId];
+	await page.evaluate(async (id) => {
+		await window.spineStage.switchVariant(id);
+	}, himariId);
+	await page.waitForFunction((id) => window.spineStage?.model?.id === id && !document.getElementById("ct-timeline")?.hidden,
+		himariId, { timeout: 90000 });
+	await page.waitForTimeout(500);
+	const himariDock = await page.evaluate(() => ({
+		hidden: document.getElementById("ct-timeline")?.hidden,
+		segs: document.querySelectorAll("#ct-timeline .ct-tl-seg").length,
+		censorHidden: document.getElementById("ct-censor")?.hidden,
+		zhLabel: document.getElementById("ct-zh")?.textContent?.trim(),
+	}));
+	ok("HCG_Himari_OfficeH dock + tombol JA + tanpa sensor",
+		himariDock.hidden === false &&
+		himariDock.segs === himariScene.phases.length &&
+		himariDock.censorHidden === true &&
+		himariDock.zhLabel === "JA",
+		JSON.stringify(himariDock));
+
+	await page.click("#ct-play");
+	await page.waitForTimeout(800);
+	const himariPlay = await page.evaluate(() => ({
+		subHidden: document.getElementById("ct-sub")?.hidden,
+		spk: document.getElementById("ct-sub-spk")?.textContent,
+		en: document.getElementById("ct-sub-en")?.textContent,
+		bgm: window.__spineStage.ctBgm,
+		sfx: window.__spineStage.ctSfx,
+		line: window.__spineStage.ctLine,
+	}));
+	ok("HCG_Himari_OfficeH Play: subtitle EN + BGM + SFX aktif",
+		himariPlay.subHidden === false &&
+		(himariPlay.en?.length || 0) > 5 &&
+		himariPlay.bgm?.paused === false &&
+		!!himariPlay.sfx?.src,
+		JSON.stringify(himariPlay));
+
+	await page.click("#ct-zh");
+	await page.waitForTimeout(200);
+	const jaSub = await page.evaluate(() => ({
+		hidden: document.getElementById("ct-sub-zh")?.hidden,
+		text: document.getElementById("ct-sub-zh")?.textContent,
+	}));
+	ok("toggle JA menampilkan subtitle Jepang", jaSub.hidden === false && (jaSub.text?.length || 0) > 0, jaSub.text?.slice(0, 30));
+
+	// Tap kanvas untuk maju ke baris ber-voice & pastikan voice HTTP 200 + bermain
+	const beforeTap = await page.evaluate(() => ({ line: window.__spineStage.ctLine, en: document.getElementById("ct-sub-en")?.textContent }));
+	const cvBox = await page.locator("#canvas-wrap").boundingBox();
+	await page.mouse.click(cvBox.x + cvBox.width / 2, cvBox.y + cvBox.height / 2);
+	await page.waitForTimeout(800);
+	const afterTap = await page.evaluate(() => ({
+		line: window.__spineStage.ctLine,
+		en: document.getElementById("ct-sub-en")?.textContent,
+		voicePlaying: document.getElementById("audio-btn")?.dataset.playing,
+		voiceSrc: window.__spineStage.voiceEl?.src || "",
+	}));
+	ok("tap kanvas memajukan baris & memutar voice JP",
+		afterTap.line === beforeTap.line + 1 &&
+		afterTap.en !== beforeTap.en &&
+		afterTap.voiceSrc.includes("/peepinghg2-audio/voice/") &&
+		afterTap.voicePlaying === "true",
+		JSON.stringify({ line: afterTap.line, voicePlaying: afterTap.voicePlaying, voiceSrc: path.basename(afterTap.voiceSrc) }));
+
+	const himariVoiceUrl = himariScene.phases.flatMap((p) => p.lines).find((l) => l.voice)?.voice;
+	const himariSfxUrl = himariScene.phases.find((p) => p.sfx?.length)?.sfx[0];
+	const [vr, sr, br] = await Promise.all([
+		fetch(BASE + himariVoiceUrl, { headers: AUTH }),
+		fetch(BASE + himariSfxUrl, { headers: AUTH }),
+		fetch(BASE + himariScene.bgm, { headers: AUTH }),
+	]);
+	ok("endpoint HTTP 200 voice/sfx/bgm .opus",
+		vr.status === 200 && sr.status === 200 && br.status === 200,
+		`voice=${vr.status} sfx=${sr.status} bgm=${br.status}`);
+
+	// Multi-skin + Mix_* track pada Spine 4.2 (HCG_Iori_FreeFeetH)
+	const feetId = "peepinghg2/HCG_Iori_FreeFeetH";
+	await page.evaluate(async (id) => {
+		await window.spineStage.switchVariant(id);
+	}, feetId);
+	await page.waitForFunction((id) => window.spineStage?.model?.id === id && !document.getElementById("ct-timeline")?.hidden,
+		feetId, { timeout: 90000 });
+	await page.waitForTimeout(600);
+	const feetState = await page.evaluate(() => ({
+		skin: window.__spineStage.skin,
+		tracks: window.__spineStage.tracks,
+		segs: document.querySelectorAll("#ct-timeline .ct-tl-seg").length,
+	}));
+	ok("HCG_Iori_FreeFeetH multi-skin + Mix_* track aktif di Spine 4.2",
+		feetState.skin === "ct-phase" &&
+		feetState.tracks.length >= 2 &&
+		feetState.tracks.includes("Mix_HL_Wiggle"),
+		JSON.stringify(feetState));
+
+	// Klik segmen loop ber-SFX (A · Slow Loop) lalu Play
+	await page.click(".ct-tl-seg:nth-child(2)");
+	await page.click("#ct-play");
+	await page.waitForTimeout(600);
+	const feetSfx = await page.evaluate(() => window.__spineStage.ctSfx);
+	ok("HCG_Iori_FreeFeetH SFX loop aktif", !!feetSfx?.src?.includes("/peepinghg2-audio/sfx/"), JSON.stringify(feetSfx));
+
+	// Iori_Portrait harus menyembunyikan dock timeline
+	await page.evaluate(async (id) => {
+		await window.spineStage.switchVariant(id);
+	}, "peepinghg2/Iori_Portrait");
+	await page.waitForFunction((id) => window.spineStage?.model?.id === id, "peepinghg2/Iori_Portrait", { timeout: 90000 });
+	await page.waitForTimeout(500);
+	const portraitDockHidden = await page.evaluate(() => document.getElementById("ct-timeline")?.hidden);
+	ok("Iori_Portrait menyembunyikan dock timeline", portraitDockHidden === true);
 
 	// Video category UI check
 	await page.goto(BASE + "/", { waitUntil: "domcontentloaded" });

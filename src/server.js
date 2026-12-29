@@ -2305,6 +2305,7 @@ function scanModels() {
 	// CherryTale: timeline adegan (durasi + voice) dari bundle storyshow.
 	applyCherrytaleScenes(models);
 	applyArkrecodeScenes(models);
+	applyPeepinghg2Scenes(models);
 	applyArkrecodeLovetalk(models);
 	// Lost Sword: fold each character's unit + lobby + pet + cutscene videos
 	// into one family so the "Varian" dropdown carries them all. Videos stay in
@@ -3160,6 +3161,36 @@ function applyArkrecodeScenes(models) {
 }
 
 /**
+ * Peeping Office Worker (PeepingHG2): timeline adegan CG/HCG lengkap
+ * (fase animasi + layer Mix + skin outfit + dialog EN/JA + voice JP +
+ * SFX desahan H-scene + BGM) dari tools/peepinghg2/build_scenes.py.
+ */
+function applyPeepinghg2Scenes(models) {
+	let map;
+	try {
+		map = JSON.parse(fs.readFileSync(path.join(DATA, "peepinghg2-scenes.json"), "utf8"));
+	} catch {
+		return;
+	}
+	let hits = 0;
+	for (const m of models) {
+		if (m.game !== "peepinghg2") continue;
+		const scene = map[m.id];
+		if (!scene?.phases?.length) continue;
+		m.ctScene = {
+			phases: scene.phases,
+			bgm: scene.bgm || null,
+			touch: Array.isArray(scene.touch) ? scene.touch : [],
+			altLang: scene.altLang || "JA",
+			censor: scene.censor === true,
+		};
+		if (scene.audio?.tracks?.length) m.audio = scene.audio;
+		hits++;
+	}
+	if (hits) console.log(`  peep scene: ${hits} model punya timeline dialog/suara`);
+}
+
+/**
  * Ark Re:Code CG "LoveTalk": state kamera dari AnimatorController asli
  * (data/arkrecode-lovetalk.json, ditulis tools/extract-arkrecode-lovetalk.py).
  * Tiap state = posisi + skala node Align_Object; viewer menerapkannya ke
@@ -3744,6 +3775,7 @@ function getModels({ force = false } = {}) {
 			// cache dihapus.
 			applyCherrytaleScenes(cache.models);
 			applyArkrecodeScenes(cache.models);
+			applyPeepinghg2Scenes(cache.models);
 			applyArkrecodeLovetalk(cache.models);
 			console.log(`[cache] memakai cache ${persisted.models.length} model`);
 			return cache.models;
@@ -6477,6 +6509,15 @@ app.use(
 app.use(
 	"/peepinghg2-video",
 	express.static(path.join(ASSETS, "peepinghg2-video"), {
+		fallthrough: false,
+		maxAge: "7d",
+		immutable: true,
+	})
+);
+// Peeping Office Worker (PeepingHG2) voice JP, SFX H-scene, dan BGM (.opus).
+app.use(
+	"/peepinghg2-audio",
+	express.static(path.join(ASSETS, "peepinghg2-audio"), {
 		fallthrough: false,
 		maxAge: "7d",
 		immutable: true,
