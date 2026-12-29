@@ -148,7 +148,9 @@ def index_fmod_bank(sys_obj: Any, pyfmodex: Any, bank_path: str) -> dict[str, tu
     return out
 
 
-def encode_wav_to_opus(wav_bytes: bytes, out_path: Path, bitrate: str) -> None:
+def encode_wav_to_opus(
+    wav_bytes: bytes, out_path: Path, bitrate: str, normalize_bgm: bool = False
+) -> None:
     tmp_path = out_path.with_suffix(".opus.tmp")
     cmd = [
         "ffmpeg",
@@ -159,6 +161,10 @@ def encode_wav_to_opus(wav_bytes: bytes, out_path: Path, bitrate: str) -> None:
         "wav",
         "-i",
         "pipe:0",
+    ]
+    if normalize_bgm:
+        cmd.extend(["-af", "loudnorm=I=-15:TP=-1.5:LRA=11"])
+    cmd.extend([
         "-c:a",
         "libopus",
         "-b:a",
@@ -168,7 +174,7 @@ def encode_wav_to_opus(wav_bytes: bytes, out_path: Path, bitrate: str) -> None:
         "-f",
         "opus",
         str(tmp_path),
-    ]
+    ])
     proc = subprocess.run(cmd, input=wav_bytes, capture_output=True)
     if proc.returncode != 0:
         if tmp_path.exists():
@@ -226,6 +232,7 @@ def extract_fmod_clips(
     bitrate: str,
     label: str,
     max_workers: int = 8,
+    normalize_bgm: bool = False,
 ) -> tuple[int, int]:
     """
     Extract only wanted clip names -> destination .opus paths.
@@ -272,7 +279,7 @@ def extract_fmod_clips(
                     for sub_idx, nm, out_path in batch:
                         sub = snd.get_subsound(sub_idx)
                         wav_bytes = read_subsound_wav(sub, pyfmodex)
-                        fut = pool.submit(encode_wav_to_opus, wav_bytes, out_path, bitrate)
+                        fut = pool.submit(encode_wav_to_opus, wav_bytes, out_path, bitrate, normalize_bgm)
                         futures.append((nm, fut))
                     for nm, fut in futures:
                         try:
@@ -1567,7 +1574,7 @@ def main() -> int:
             sys_obj, pyfmodex, sfx_bank_path, sfx_index, wanted_sfx, "48k", "sfx", args.workers
         )
         be, bs = extract_fmod_clips(
-            sys_obj, pyfmodex, bgm_bank_path, bgm_index, wanted_bgm, "64k", "bgm", min(4, args.workers)
+            sys_obj, pyfmodex, bgm_bank_path, bgm_index, wanted_bgm, "64k", "bgm", min(4, args.workers), normalize_bgm=True
         )
         print(
             f"Audio extracted: voice=+{ve} ({vs} cached), sfx=+{se} ({ss} cached), bgm=+{be} ({bs} cached)",

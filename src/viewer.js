@@ -4967,13 +4967,13 @@ function ensureVoiceEl() {
 		// manual akan menandai tombol mati padahal track barunya berbunyi.
 		voiceEl.addEventListener("playing", () => {
 			el.audioBtn.dataset.playing = "true";
-			if (CT.bgm) CT.bgm.volume = 0.12;
+			if (CT.bgm) CT.bgm.volume = 0.18;
 			if (CT.sfx) CT.sfx.volume = 0.14;
 		});
 		["pause", "ended", "error"].forEach((ev) =>
 			voiceEl.addEventListener(ev, () => {
 				el.audioBtn.dataset.playing = "false";
-				if (CT.bgm) CT.bgm.volume = 0.32;
+				if (CT.bgm) CT.bgm.volume = 0.45;
 				if (CT.sfx) CT.sfx.volume = 0.42;
 			})
 		);
@@ -5071,6 +5071,7 @@ const CT = {
 	censorable: true,
 	altLang: "ZH",
 	zh: false,
+	userSkin: null,
 	lineTimer: 0,
 	bgm: null,
 	bgmUrl: null,
@@ -5081,6 +5082,8 @@ const CT = {
 	touch: [],
 	touchIdx: 0,
 };
+
+let lastUserSkin = { family: null, skin: null };
 
 const CT_CENSOR_RE = /censor|mark|mosaic|fog|light/i;
 
@@ -5191,7 +5194,7 @@ function ctBgmStart(url) {
 	if (!CT.bgm) {
 		CT.bgm = new Audio();
 		CT.bgm.loop = true;
-		CT.bgm.volume = 0.32;
+		CT.bgm.volume = 0.45;
 	}
 	if (CT.bgm.src.endsWith(url)) {
 		if (CT.bgm.paused) CT.bgm.play().catch(() => {});
@@ -5318,6 +5321,35 @@ function ctApplySkins(names) {
 	const sk = spine?.skeleton;
 	const data = spine?.spineData || sk?.data;
 	if (!sk || !data) return;
+	if (CT.userSkin) {
+		if (CT.userSkin === "default" || CT.userSkin === "(tanpa skin)") {
+			try {
+				sk.setSkin(null);
+				sk.setSlotsToSetupPose();
+				ctApplyCensor();
+			} catch {
+				/* biarkan */
+			}
+			if (el.skinSelect?.querySelector(`option[value="default"]`)) {
+				el.skinSelect.value = "default";
+			}
+			return;
+		}
+		const userFound = data.findSkin?.(CT.userSkin);
+		if (userFound) {
+			try {
+				sk.setSkin(userFound);
+				sk.setSlotsToSetupPose();
+				ctApplyCensor();
+			} catch (err) {
+				console.warn("skin user", err);
+			}
+			if (el.skinSelect?.querySelector(`option[value="${CSS.escape(CT.userSkin)}"]`)) {
+				el.skinSelect.value = CT.userSkin;
+			}
+			return;
+		}
+	}
 	const found = (names || []).map((n) => data.findSkin?.(n)).filter(Boolean);
 	if (!found.length) {
 		// Fase tanpa skin (scene yang tidak ada di tabel): lepas skin fase
@@ -5410,6 +5442,7 @@ function ctSelect(i, { user = false, play = CT.playing } = {}) {
 			el.animSelect.value = phase.anim;
 		}
 	}
+	if (user && CT.bgmUrl) ctBgmStart(CT.bgmUrl);
 	if (user && play && phase?.sfx?.length) ctSfxStart(phase.sfx);
 	if (user && phase) ctRunLine(phase, 0);
 	ctPaint();
@@ -5559,11 +5592,27 @@ function renderCtTimeline(model) {
 	CT.touchIdx = 0;
 	CT.censorable = model?.ctScene?.censor !== false;
 	CT.altLang = model?.ctScene?.altLang || "ZH";
+	const famKey = model?.family?.root || model?.id || null;
+	const skData = spine?.spineData || spine?.skeleton?.data;
+	const canReuseSkin =
+		!!lastUserSkin.skin &&
+		famKey === lastUserSkin.family &&
+		(lastUserSkin.skin === "default" ||
+			lastUserSkin.skin === "(tanpa skin)" ||
+			!!skData?.findSkin?.(lastUserSkin.skin));
+	CT.userSkin = canReuseSkin ? lastUserSkin.skin : null;
 	ui.track.innerHTML = "";
 	if (!phases.length) {
 		ui.root.hidden = true;
 		setLens(false, { save: false });
 		el.lensBtn.hidden = true;
+		if (CT.userSkin) {
+			const val = CT.userSkin === "(tanpa skin)" ? null : CT.userSkin;
+			setSkin(val);
+			if (el.skinSelect?.querySelector(`option[value="${CSS.escape(CT.userSkin)}"]`)) {
+				el.skinSelect.value = CT.userSkin;
+			}
+		}
 		return;
 	}
 	ui.root.hidden = false;
@@ -10266,7 +10315,10 @@ el.skinSelect.addEventListener("change", () => {
 		}
 		return;
 	}
-	setSkin(el.skinSelect.value);
+	const picked = el.skinSelect.value;
+	setSkin(picked);
+	CT.userSkin = picked;
+	lastUserSkin = { family: current?.family?.root || current?.id || null, skin: picked };
 });
 el.variantSelect.addEventListener("change", () => {
 	const opt = el.variantSelect.selectedOptions[0];

@@ -426,6 +426,46 @@ async function isCanvasNonBlank(page, box) {
 	const feetSfx = await page.evaluate(() => window.__spineStage.ctSfx);
 	ok("HCG_Iori_FreeFeetH SFX loop aktif", !!feetSfx?.src?.includes("/peepinghg2-audio/sfx/"), JSON.stringify(feetSfx));
 
+	// Regresi: skin yang dipilih user tidak reset saat ganti fase / varian serumpun,
+	// dan klik fase langsung menyalakan BGM tanpa perlu menekan Play.
+	const rinFreeId = "peepinghg2/HCG_Rin_FreeH";
+	await page.evaluate(async (id) => {
+		await window.spineStage.switchVariant(id);
+	}, rinFreeId);
+	await page.waitForFunction((id) => window.spineStage?.model?.id === id && !document.getElementById("ct-timeline")?.hidden,
+		rinFreeId, { timeout: 90000 });
+	await page.waitForTimeout(500);
+	await page.selectOption("#skin-select", "Pajamas");
+	await page.waitForTimeout(200);
+	await page.click(".ct-tl-seg:nth-child(2)");
+	await page.waitForTimeout(500);
+	const rinPhaseCheck = await page.evaluate(() => ({
+		skin: window.__spineStage.skin,
+		sel: document.getElementById("skin-select")?.value,
+		bgm: window.__spineStage.ctBgm,
+	}));
+	ok("HCG_Rin_FreeH skin Pajamas bertahan & BGM nyala saat klik fase",
+		rinPhaseCheck.skin === "Pajamas" &&
+		rinPhaseCheck.sel === "Pajamas" &&
+		rinPhaseCheck.bgm?.paused === false &&
+		rinPhaseCheck.bgm?.src?.includes("/peepinghg2-audio/bgm/"),
+		JSON.stringify(rinPhaseCheck));
+
+	const rinFeetId = "peepinghg2/HCG_Rin_FreeFeetH";
+	await page.evaluate(async (id) => {
+		await window.spineStage.switchVariant(id);
+	}, rinFeetId);
+	await page.waitForFunction((id) => window.spineStage?.model?.id === id && !document.getElementById("ct-timeline")?.hidden,
+		rinFeetId, { timeout: 90000 });
+	await page.waitForTimeout(500);
+	const rinVariantCheck = await page.evaluate(() => ({
+		skin: window.__spineStage.skin,
+		sel: document.getElementById("skin-select")?.value,
+	}));
+	ok("switchVariant ke HCG_Rin_FreeFeetH mempertahankan skin Pajamas",
+		rinVariantCheck.skin === "Pajamas" && rinVariantCheck.sel === "Pajamas",
+		JSON.stringify(rinVariantCheck));
+
 	// Iori_Portrait harus menyembunyikan dock timeline
 	await page.evaluate(async (id) => {
 		await window.spineStage.switchVariant(id);
