@@ -3697,9 +3697,29 @@ input:focus-visible {
 .drop-chevron { transition: transform 0.2s var(--ease); }
 .panel-drop { padding: 0 14px 14px; }
 
-/* --- Stage Vignette --- */
+/* --- Stage Vignette & Kisi (Grid) Visibility --- */
 .canvas-wrap {
-	background: radial-gradient(circle at 50% 42%, #1a1924 0%, #101016 74%);
+	background: #101016;
+}
+.stage-bg[data-bg="dark"] {
+	background: radial-gradient(circle at 50% 42%, #1b1a26 0%, #101016 74%);
+}
+.grid {
+	background-image:
+		linear-gradient(rgba(255, 255, 255, 0.09) 1px, transparent 1px),
+		linear-gradient(90deg, rgba(255, 255, 255, 0.09) 1px, transparent 1px),
+		linear-gradient(rgba(167, 139, 250, 0.16) 1px, transparent 1px),
+		linear-gradient(90deg, rgba(167, 139, 250, 0.16) 1px, transparent 1px);
+	background-size: 40px 40px, 40px 40px, 160px 160px, 160px 160px;
+	mask-image: radial-gradient(88% 84% at 50% 50%, #000 58%, transparent 100%);
+}
+.stage-bg[data-bg="light"] ~ .grid,
+.stage-bg[data-bg="checker"] ~ .grid {
+	background-image:
+		linear-gradient(rgba(15, 15, 20, 0.13) 1px, transparent 1px),
+		linear-gradient(90deg, rgba(15, 15, 20, 0.13) 1px, transparent 1px),
+		linear-gradient(rgba(139, 92, 246, 0.22) 1px, transparent 1px),
+		linear-gradient(90deg, rgba(139, 92, 246, 0.22) 1px, transparent 1px);
 }
 
 /* --- Sleek Floating-Feel Player Dock --- */

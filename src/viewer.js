@@ -1295,20 +1295,50 @@ function editableBones() {
  * Semua kode bone memakai helper ini supaya tidak menebak properti.
  */
 function boneWorld(b) {
-	const m = b.matrix;
-	if (!m) return null;
-	const x = m.tx;
-	const y = m.ty;
-	if (!Number.isFinite(x) || !Number.isFinite(y)) return null;
-	return {
-		x,
-		y,
-		angle: Math.atan2(m.c, m.a),
-		// sumbu X lokal yang sudah dinormalisasi (0..1)
-		ux: m.a,
-		uy: m.b,
-		len: b.data.length || 0,
-	};
+	if (!b) return null;
+	const len = b.data?.length || 0;
+	// @pixi-spine 3.7–4.1: affine matrix {a, b, c, d, tx, ty}
+	if (b.matrix && Number.isFinite(b.matrix.tx) && Number.isFinite(b.matrix.ty)) {
+		const m = b.matrix;
+		return {
+			x: m.tx,
+			y: m.ty,
+			angle: Math.atan2(m.b, m.a),
+			ux: m.a,
+			uy: m.b,
+			tipX: m.tx + m.a * len,
+			tipY: m.ty + m.b * len,
+			len,
+		};
+	}
+	// Official Spine 4.3: world transform lives on appliedPose / constrainedPose
+	const p = b.appliedPose || b.constrainedPose;
+	if (p && Number.isFinite(p.worldX) && Number.isFinite(p.worldY)) {
+		return {
+			x: p.worldX,
+			y: p.worldY,
+			angle: Math.atan2(p.c, p.a),
+			ux: p.a,
+			uy: p.c,
+			tipX: p.worldX + p.a * len,
+			tipY: p.worldY + p.c * len,
+			len,
+		};
+	}
+	// Official Spine 4.2: world transform directly on Bone
+	if (Number.isFinite(b.worldX) && Number.isFinite(b.worldY)) {
+		return {
+			x: b.worldX,
+			y: b.worldY,
+			angle: Math.atan2(b.c, b.a),
+			ux: b.a,
+			uy: b.c,
+			tipX: b.worldX + b.a * len,
+			tipY: b.worldY + b.c * len,
+			len,
+		};
+	}
+	return null;
 }
 
 /** Cari bone terdekat dari sebuah titik world. */
@@ -2534,16 +2564,23 @@ function drawBones() {
 	// Live2D has no bones; guard so a bones-overlay toggle cannot dereference
 	// `undefined.bones` while a Cubism model is on the stage.
 	if (!spine?.skeleton || !state.showBones) return;
-	const s = 1 / state.zoom;
-	bonesGfx.lineStyle(2 * s, 0xff8a5c, 0.95);
+	bonesGfx.visible = true;
+	bonesGfx.position.set(spine.x || 0, spine.y || 0);
+	if (bonesGfx.parent === stageRoot) {
+		stageRoot.setChildIndex(bonesGfx, stageRoot.children.length - 1);
+	}
+	const s = 1 / Math.max(state.zoom, 0.0001);
+	bonesGfx.lineStyle(2 * s, 0xc084fc, 0.95);
 	for (const b of spine.skeleton.bones) {
 		const w = boneWorld(b);
 		if (!w) continue;
-		// Bone tanpa panjang hanya digambar sebagai titik pangkal.
-		const len = w.len > 0.01 ? w.len : 0;
-		bonesGfx.moveTo(w.x, w.y);
-		if (len) bonesGfx.lineTo(w.x + Math.cos(w.angle) * len, w.y + Math.sin(w.angle) * len);
-		bonesGfx.drawCircle(w.x, w.y, 3 * s);
+		if (w.len > 0.01 && Number.isFinite(w.tipX) && Number.isFinite(w.tipY)) {
+			bonesGfx.moveTo(w.x, w.y);
+			bonesGfx.lineTo(w.tipX, w.tipY);
+		}
+		bonesGfx.beginFill(0xec4899, 0.92);
+		bonesGfx.drawCircle(w.x, w.y, 2.8 * s);
+		bonesGfx.endFill();
 	}
 	if (!BONES.on) return;
 	// Sorotan: hover tipis, terpilih tebal + titik ujung.
@@ -6971,25 +7008,155 @@ function partGraphics() {
 	return parts.gfx;
 }
 
-/** Draw the posed polygon for every named bounding-box attachment. */
+function getSlotAttachment(slot) {
+	return slot?.appliedPose?.attachment ?? slot?.getAttachment?.() ?? slot?.attachment ?? null;
+}
+
+function isSlotVisibleForOverlay(slot, slotIndex) {
+	if (!slot) return false;
+	if (slot.bone?.active === false) return false;
+	const c = spine?.slotContainers?.[slotIndex];
+	if (c && c.visible === false) return false;
+	const a = slot.appliedPose?.color?.a ?? slot.color?.a ?? 1;
+	if (a <= 0.01) return false;
+	return true;
+}
+
+function isBoundingBoxAttachment(att) {
+	if (!att) return false;
+	if (
+		(runtime37?.BoundingBoxAttachment && att instanceof runtime37.BoundingBoxAttachment) ||
+		(runtime38?.BoundingBoxAttachment && att instanceof runtime38.BoundingBoxAttachment) ||
+		(runtime40?.BoundingBoxAttachment && att instanceof runtime40.BoundingBoxAttachment) ||
+		(runtime41?.BoundingBoxAttachment && att instanceof runtime41.BoundingBoxAttachment) ||
+		(runtime42?.BoundingBoxAttachment && att instanceof runtime42.BoundingBoxAttachment) ||
+		(runtime43?.BoundingBoxAttachment && att instanceof runtime43.BoundingBoxAttachment)
+	) {
+		return true;
+	}
+	return (att.worldVerticesLength || 0) > 0 && !att.triangles && !att.uvs;
+}
+
+function computeAttachmentGeom(skeleton, slot, att, out) {
+	if (!att || typeof att.computeWorldVertices !== "function") return null;
+	const is43 = Boolean(slot?.appliedPose);
+	const n = att.worldVerticesLength || 0;
+	if (n > 0) {
+		const buf = out && out.length >= n ? out : new Float32Array(n);
+		if (is43) att.computeWorldVertices(skeleton, slot, 0, n, buf, 0, 2);
+		else att.computeWorldVertices(slot, 0, n, buf, 0, 2);
+		if (isBoundingBoxAttachment(att)) {
+			return { kind: "bbox", verts: buf, count: n, triangles: null };
+		}
+		return { kind: "mesh", verts: buf, count: n, triangles: att.triangles || null };
+	}
+	// RegionAttachment: 4 corners (8 floats)
+	if (att.offset) {
+		const buf = out && out.length >= 8 ? out : new Float32Array(8);
+		if (is43) att.computeWorldVertices(slot, att.offset, buf, 0, 2);
+		else att.computeWorldVertices(slot, buf, 0, 2);
+		return { kind: "region", verts: buf, count: 8, triangles: null };
+	}
+	return null;
+}
+
+function geomAABB(verts, count) {
+	let minX = Infinity;
+	let minY = Infinity;
+	let maxX = -Infinity;
+	let maxY = -Infinity;
+	for (let i = 0; i + 1 < count; i += 2) {
+		const x = verts[i];
+		const y = verts[i + 1];
+		if (!Number.isFinite(x) || !Number.isFinite(y)) return null;
+		if (x < minX) minX = x;
+		if (y < minY) minY = y;
+		if (x > maxX) maxX = x;
+		if (y > maxY) maxY = y;
+	}
+	if (!Number.isFinite(minX)) return null;
+	return { minX, minY, maxX, maxY };
+}
+
+function pointInPoly(px, py, verts, count) {
+	let inside = false;
+	const n = Math.floor(count / 2);
+	if (n < 3) return false;
+	for (let i = 0, j = n - 1; i < n; j = i++) {
+		const xi = verts[i * 2], yi = verts[i * 2 + 1];
+		const xj = verts[j * 2], yj = verts[j * 2 + 1];
+		const intersect = (yi > py) !== (yj > py) &&
+			px < ((xj - xi) * (py - yi)) / (yj - yi || 1e-9) + xi;
+		if (intersect) inside = !inside;
+	}
+	return inside;
+}
+
+/** Draw active BoundingBox attachments (or fallback region/mesh part boxes) across Spine 3.7–4.3. */
 function drawParts() {
 	const gfx = partGraphics();
 	gfx.clear();
 	if (!parts.on || !spine?.skeleton) {
+		parts.items = [];
 		gfx.visible = false;
 		return;
 	}
-	if (!parts.bounds) {
+	gfx.position.set(spine.x || 0, spine.y || 0);
+	if (gfx.parent === stageRoot) {
+		stageRoot.setChildIndex(gfx, stageRoot.children.length - 1);
+	}
+	const skel = spine.skeleton;
+	const order = skel.drawOrder || skel.slots || [];
+	const slots = skel.slots || [];
+	const scratch = parts.scratch || (parts.scratch = new Float32Array(4096));
+
+	const bboxItems = [];
+	const slotItems = [];
+	for (let i = 0; i < order.length; i++) {
+		const slot = order[i];
+		const slotIdx = slot?.data?.index ?? slots.indexOf(slot);
+		if (!isSlotVisibleForOverlay(slot, slotIdx)) continue;
+		const att = getSlotAttachment(slot);
+		if (!att) continue;
 		try {
-			parts.bounds = new SkeletonBounds();
+			const geom = computeAttachmentGeom(skel, slot, att, scratch);
+			if (!geom) continue;
+			const aabb = geomAABB(geom.verts, geom.count);
+			if (!aabb) continue;
+			if (geom.kind === "bbox") {
+				bboxItems.push({
+					kind: "bbox",
+					name: att.name || slot.data?.name || "",
+					poly: geom.verts.slice(0, geom.count),
+					count: geom.count,
+					aabb,
+				});
+			} else if (geom.kind === "region") {
+				slotItems.push({
+					kind: "region",
+					name: slot.data?.name || att.name || "",
+					poly: geom.verts.slice(0, geom.count),
+					count: geom.count,
+					aabb,
+				});
+			} else if (geom.kind === "mesh") {
+				slotItems.push({
+					kind: "mesh",
+					name: slot.data?.name || att.name || "",
+					verts: geom.verts.slice(0, geom.count),
+					count: geom.count,
+					triangles: geom.triangles,
+					aabb,
+				});
+			}
 		} catch {
-			return;
+			/* attachment tanpa geometri — lewati */
 		}
 	}
-	parts.bounds.update(spine.skeleton, true);
-	const polys = parts.bounds.polygons || [];
-	const boxes = parts.bounds.boundingBoxes || [];
-	if (!polys.length) {
+
+	const items = bboxItems.length ? bboxItems : slotItems;
+	parts.items = items;
+	if (!items.length) {
 		gfx.visible = false;
 		return;
 	}
@@ -6997,34 +7164,45 @@ function drawParts() {
 
 	// Stroke width in skeleton units so it stays thin at any zoom.
 	const w = 1.5 / Math.max(state.zoom, 0.0001);
-	gfx.lineStyle(w, 0x7fd1ff, 0.85);
-	for (let i = 0; i < polys.length; i++) {
-		const v = polys[i];
-		if (!v || v.length < 6) continue;
-		const name = boxes[i]?.name || boxes[i]?.data?.name || "";
-		const hot = parts.hover && parts.hover === name;
-		gfx.lineStyle(w, hot ? 0xffb02e : 0x7fd1ff, hot ? 1 : 0.65);
-		gfx.beginFill(hot ? 0xffb02e : 0x7fd1ff, hot ? 0.16 : 0.05);
-		gfx.moveTo(v[0], v[1]);
-		for (let k = 2; k < v.length; k += 2) gfx.lineTo(v[k], v[k + 1]);
-		gfx.closePath();
+	for (let i = 0; i < items.length; i++) {
+		const it = items[i];
+		const hot = Boolean(parts.hover && parts.hover === it.name);
+		const strokeCol = hot ? 0xec4899 : 0x7dd3fc;
+		const fillAlpha = hot ? 0.22 : (it.kind === "bbox" ? 0.07 : 0.03);
+		gfx.lineStyle(hot ? w * 1.6 : w, strokeCol, hot ? 1 : (it.kind === "bbox" ? 0.85 : 0.42));
+		gfx.beginFill(strokeCol, fillAlpha);
+		if (it.kind === "bbox" || it.kind === "region") {
+			const v = it.poly;
+			if (it.count >= 6) {
+				gfx.moveTo(v[0], v[1]);
+				for (let k = 2; k + 1 < it.count; k += 2) gfx.lineTo(v[k], v[k + 1]);
+				gfx.closePath();
+			}
+		} else {
+			const a = it.aabb;
+			gfx.drawRect(a.minX, a.minY, a.maxX - a.minX, a.maxY - a.minY);
+		}
 		gfx.endFill();
 	}
 }
 
 /**
- * Which named bounding box is under this stage point, or null.
- * `x`/`y` are in stage-local (skeleton) coordinates.
+ * Which named part (BoundingBox, or fallback visible slot) is under this stage point.
+ * Iterates in reverse draw order so the topmost visible part wins.
  */
 function partAt(x, y) {
-	if (!spine || !parts.bounds) return null;
-	try {
-		const hit = parts.bounds.containsPoint(x, y);
-		if (!hit) return null;
-		return hit.name || hit.data?.name || null;
-	} catch {
-		return null;
+	if (!spine || !parts.items?.length) return null;
+	for (let i = parts.items.length - 1; i >= 0; i--) {
+		const it = parts.items[i];
+		const a = it.aabb;
+		if (a && (x < a.minX || x > a.maxX || y < a.minY || y > a.maxY)) continue;
+		if (it.kind === "bbox" || it.kind === "region") {
+			if (pointInPoly(x, y, it.poly, it.count)) return it.name || null;
+		} else if (it.kind === "mesh") {
+			if (pointInAttachment(it.verts, it.count, it.triangles, x, y)) return it.name || null;
+		}
 	}
+	return null;
 }
 
 /* ------------------------------------------------------------------ *
@@ -7076,22 +7254,25 @@ function slotTooltipEl() {
 function slotAtClient(clientX, clientY) {
 	if (!spine?.skeleton) return null;
 	const stage = toStagePoint(clientX, clientY);
-	const slots = spine.skeleton.slots;
+	const skel = spine.skeleton;
+	const order = skel.drawOrder || skel.slots || [];
+	const slots = skel.slots || [];
 	const verts = SLOTTIP.scratch || (SLOTTIP.scratch = new Float32Array(4096));
 	// Slot terakhir dicari lebih dulu: slot yang digambar belakangan menutupi
 	// yang lebih awal, jadi yang terlihat pengguna adalah urutan teratas.
-	for (let i = slots.length - 1; i >= 0; i--) {
-		const slot = slots[i];
-		const att = slot?.attachment;
+	for (let i = order.length - 1; i >= 0; i--) {
+		const slot = order[i];
+		const slotIdx = slot?.data?.index ?? slots.indexOf(slot);
+		if (!isSlotVisibleForOverlay(slot, slotIdx)) continue;
+		const att = getSlotAttachment(slot);
 		if (!att) continue;
-		const c = spine.slotContainers?.[i];
-		if (c && c.visible === false) continue;
 		try {
-			const n = att.worldVerticesLength || 0;
-			if (!n || n > verts.length) continue;
-			// Runtime 4.x: computeWorldVertices(slot, start, count, out, offset, stride)
-			att.computeWorldVertices(slot, 0, n, verts, 0, 2);
-			if (pointInAttachment(verts, n, att.triangles, stage.x, stage.y)) {
+			const geom = computeAttachmentGeom(skel, slot, att, verts);
+			if (!geom || geom.kind === "bbox") continue;
+			const hit = geom.kind === "region"
+				? pointInPoly(stage.x, stage.y, geom.verts, geom.count)
+				: pointInAttachment(geom.verts, geom.count, geom.triangles, stage.x, stage.y);
+			if (hit) {
 				return { slot, attachment: att };
 			}
 		} catch {
@@ -7317,7 +7498,9 @@ function setPartsVisible(on) {
 	// Rebuilding the bounds is cheap and avoids a stale pose from a model
 	// that has since been swapped out.
 	parts.bounds = null;
+	parts.items = [];
 	drawParts();
+	if (on && !spine?.skeleton) toast("Bagian hanya tersedia untuk model Spine 3.7–4.3.");
 }
 
 function initParts() {
@@ -10618,12 +10801,18 @@ el.gridBtn.addEventListener("click", () => {
 	state.showGrid = !state.showGrid;
 	el.grid.classList.toggle("is-on", state.showGrid);
 	el.gridBtn.dataset.on = String(state.showGrid);
+	el.gridBtn.setAttribute("aria-pressed", String(state.showGrid));
+	toast(state.showGrid ? "Kisi: aktif" : "Kisi: mati");
 });
 el.bonesBtn.addEventListener("click", () => {
 	state.showBones = !state.showBones;
 	bonesGfx.visible = state.showBones;
 	el.bonesBtn.dataset.on = String(state.showBones);
+	el.bonesBtn.setAttribute("aria-pressed", String(state.showBones));
 	drawBones();
+	if (state.showBones && !spine?.skeleton) {
+		toast("Tulang hanya tersedia untuk model Spine 3.7–4.3.");
+	}
 });
 
 // FPS meter toggle.
