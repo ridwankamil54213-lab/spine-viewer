@@ -1,0 +1,4496 @@
+{
+  "AvgSpine_4001_AvgSpine": {
+    "name": "Ein — Story Portrait",
+    "character": "Ein",
+    "skin": "Story Portrait",
+    "kind": "avg",
+    "source": "kingofkinks"
+  },
+  "AvgSpine_4002_AvgSpine": {
+    "name": "Zwei — Story Portrait",
+    "character": "Zwei",
+    "skin": "Story Portrait",
+    "kind": "avg",
+    "source": "kingofkinks"
+  },
+  "AvgSpine_4003_AvgSpine": {
+    "name": "Drei — Story Portrait",
+    "character": "Drei",
+    "skin": "Story Portrait",
+    "kind": "avg",
+    "source": "kingofkinks"
+  },
+  "AvgSpine_4004_AvgSpine": {
+    "name": "Vier — Story Portrait",
+    "character": "Vier",
+    "skin": "Story Portrait",
+    "kind": "avg",
+    "source": "kingofkinks"
+  },
+  "AvgSpine_4005_AvgSpine": {
+    "name": "Epsilon — Story Portrait",
+    "character": "Epsilon",
+    "skin": "Story Portrait",
+    "kind": "avg",
+    "source": "kingofkinks"
+  },
+  "AvgSpine_4006_AvgSpine": {
+    "name": "Zeta — Story Portrait",
+    "character": "Zeta",
+    "skin": "Story Portrait",
+    "kind": "avg",
+    "source": "kingofkinks"
+  },
+  "AvgSpine_4007_AvgSpine": {
+    "name": "Eta — Story Portrait",
+    "character": "Eta",
+    "skin": "Story Portrait",
+    "kind": "avg",
+    "source": "kingofkinks"
+  },
+  "AvgSpine_4008_AvgSpine": {
+    "name": "Theta — Story Portrait",
+    "character": "Theta",
+    "skin": "Story Portrait",
+    "kind": "avg",
+    "source": "kingofkinks"
+  },
+  "AvgSpine_4009_AvgSpine": {
+    "name": "Kappa — Story Portrait",
+    "character": "Kappa",
+    "skin": "Story Portrait",
+    "kind": "avg",
+    "source": "kingofkinks"
+  },
+  "AvgSpine_4010_AvgSpine": {
+    "name": "Lota — Story Portrait",
+    "character": "Lota",
+    "skin": "Story Portrait",
+    "kind": "avg",
+    "source": "kingofkinks"
+  },
+  "AvgSpine_4011_AvgSpine": {
+    "name": "Lambda — Story Portrait",
+    "character": "Lambda",
+    "skin": "Story Portrait",
+    "kind": "avg",
+    "source": "kingofkinks"
+  },
+  "AvgSpine_4012_AvgSpine": {
+    "name": "Mi — Story Portrait",
+    "character": "Mi",
+    "skin": "Story Portrait",
+    "kind": "avg",
+    "source": "kingofkinks"
+  },
+  "AvgSpine_4013_AvgSpine": {
+    "name": "Phidin — Story Portrait",
+    "character": "Phidin",
+    "skin": "Story Portrait",
+    "kind": "avg",
+    "source": "kingofkinks"
+  },
+  "AvgSpine_4014_AvgSpine": {
+    "name": "Pithikos — Story Portrait",
+    "character": "Pithikos",
+    "skin": "Story Portrait",
+    "kind": "avg",
+    "source": "kingofkinks"
+  },
+  "AvgSpine_4015_AvgSpine": {
+    "name": "Kroko — Story Portrait",
+    "character": "Kroko",
+    "skin": "Story Portrait",
+    "kind": "avg",
+    "source": "kingofkinks"
+  },
+  "GSpirit_GSpiritBG5001": {
+    "name": "Master of Sacred sword - Arthur",
+    "character": "Master of Sacred sword - Arthur",
+    "skin": "Default",
+    "kind": "gspirit",
+    "source": "kingofkinks"
+  },
+  "GSpirit_GSpiritBG5002": {
+    "name": "Scorpion Queen ‧ Sammu",
+    "character": "Scorpion Queen ‧ Sammu",
+    "skin": "Default",
+    "kind": "gspirit",
+    "source": "kingofkinks"
+  },
+  "GSpirit_GSpiritBG5003": {
+    "name": "Oni Onmyouji - Ushiwaka",
+    "character": "Oni Onmyouji - Ushiwaka",
+    "skin": "Default",
+    "kind": "gspirit",
+    "source": "kingofkinks"
+  },
+  "GSpirit_GSpiritBG5004": {
+    "name": "Rock Devil - LüBu",
+    "character": "Rock Devil - LüBu",
+    "skin": "Default",
+    "kind": "gspirit",
+    "source": "kingofkinks"
+  },
+  "GSpirit_GSpiritBG5005": {
+    "name": "Exorcist - Durga",
+    "character": "Exorcist - Durga",
+    "skin": "Default",
+    "kind": "gspirit",
+    "source": "kingofkinks"
+  },
+  "GSpirit_GSpiritBG5006": {
+    "name": "Queen of Slaves - Mosie",
+    "character": "Queen of Slaves - Mosie",
+    "skin": "Default",
+    "kind": "gspirit",
+    "source": "kingofkinks"
+  },
+  "GSpirit_GSpiritBG5007": {
+    "name": "Imperial Regent - Nobunaga",
+    "character": "Imperial Regent - Nobunaga",
+    "skin": "Default",
+    "kind": "gspirit",
+    "source": "kingofkinks"
+  },
+  "GSpirit_GSpiritBG5008": {
+    "name": "Femme fatale - Diaochan",
+    "character": "Femme fatale - Diaochan",
+    "skin": "Default",
+    "kind": "gspirit",
+    "source": "kingofkinks"
+  },
+  "GSpirit_GSpiritBG5009": {
+    "name": "Warrior Queen - Zabeida",
+    "character": "Warrior Queen - Zabeida",
+    "skin": "Default",
+    "kind": "gspirit",
+    "source": "kingofkinks"
+  },
+  "GSpirit_GSpiritBG5010": {
+    "name": "The indomitable inventor - Alva",
+    "character": "The indomitable inventor - Alva",
+    "skin": "Default",
+    "kind": "gspirit",
+    "source": "kingofkinks"
+  },
+  "GSpirit_GSpiritBG5011": {
+    "name": "Creation Myth - Minos",
+    "character": "Creation Myth - Minos",
+    "skin": "Default",
+    "kind": "gspirit",
+    "source": "kingofkinks"
+  },
+  "GSpirit_GSpiritBG5012": {
+    "name": "Gakyo - Hokusai",
+    "character": "Gakyo - Hokusai",
+    "skin": "Default",
+    "kind": "gspirit",
+    "source": "kingofkinks"
+  },
+  "GSpirit_GSpiritBG5013": {
+    "name": "An innovator - Napoleone",
+    "character": "An innovator - Napoleone",
+    "skin": "Default",
+    "kind": "gspirit",
+    "source": "kingofkinks"
+  },
+  "GSpirit_GSpiritBG5014": {
+    "name": "Growling Tiger - SimaYi",
+    "character": "Growling Tiger - SimaYi",
+    "skin": "Default",
+    "kind": "gspirit",
+    "source": "kingofkinks"
+  },
+  "GSpirit_GSpiritBG5015": {
+    "name": "Lady-in-waiting  - Murasaki",
+    "character": "Lady-in-waiting  - Murasaki",
+    "skin": "Default",
+    "kind": "gspirit",
+    "source": "kingofkinks"
+  },
+  "GSpirit_GSpiritBG5016": {
+    "name": "Shamed Flowers - Yuhuan",
+    "character": "Shamed Flowers - Yuhuan",
+    "skin": "Default",
+    "kind": "gspirit",
+    "source": "kingofkinks"
+  },
+  "GSpirit_GSpiritBG5017": {
+    "name": "The huntress - Atalanta",
+    "character": "The huntress - Atalanta",
+    "skin": "Default",
+    "kind": "gspirit",
+    "source": "kingofkinks"
+  },
+  "GSpirit_GSpiritBG5018": {
+    "name": "Diavol - Vlad",
+    "character": "Diavol - Vlad",
+    "skin": "Default",
+    "kind": "gspirit",
+    "source": "kingofkinks"
+  },
+  "GSpirit_GSpiritBG5019": {
+    "name": "The Lady Warlord - Tomoe Gozen",
+    "character": "The Lady Warlord - Tomoe Gozen",
+    "skin": "Default",
+    "kind": "gspirit",
+    "source": "kingofkinks"
+  },
+  "GSpirit_GSpiritBG5020": {
+    "name": "Hegemon of the Realm - Zhen Luo",
+    "character": "Hegemon of the Realm - Zhen Luo",
+    "skin": "Default",
+    "kind": "gspirit",
+    "source": "kingofkinks"
+  },
+  "GSpirit_GSpiritBG5021": {
+    "name": "Flame of Vengeance - Tisiphone",
+    "character": "Flame of Vengeance - Tisiphone",
+    "skin": "Default",
+    "kind": "gspirit",
+    "source": "kingofkinks"
+  },
+  "GSpirit_GSpiritBG5022": {
+    "name": "Painter of the Dreamscape - Vanga",
+    "character": "Painter of the Dreamscape - Vanga",
+    "skin": "Default",
+    "kind": "gspirit",
+    "source": "kingofkinks"
+  },
+  "GSpirit_GSpiritBG5023": {
+    "name": "The Enduring Vassal - Ieyasu",
+    "character": "The Enduring Vassal - Ieyasu",
+    "skin": "Default",
+    "kind": "gspirit",
+    "source": "kingofkinks"
+  },
+  "GSpirit_GSpiritBG5024": {
+    "name": "The Fatal Assassin - Jing Ke",
+    "character": "The Fatal Assassin - Jing Ke",
+    "skin": "Default",
+    "kind": "gspirit",
+    "source": "kingofkinks"
+  },
+  "Gods_God2001_Lv1": {
+    "name": "Mother Goddess - Nuwa — Lv1",
+    "character": "Mother Goddess - Nuwa",
+    "skin": "Lv1",
+    "kind": "goddess",
+    "source": "kingofkinks"
+  },
+  "Gods_God2001_Lv2": {
+    "name": "Mother Goddess - Nuwa — Lv2",
+    "character": "Mother Goddess - Nuwa",
+    "skin": "Lv2",
+    "kind": "goddess",
+    "source": "kingofkinks"
+  },
+  "Gods_God2001_Lv3": {
+    "name": "Mother Goddess - Nuwa — Lv3",
+    "character": "Mother Goddess - Nuwa",
+    "skin": "Lv3",
+    "kind": "goddess",
+    "source": "kingofkinks"
+  },
+  "Gods_God2002_Lv1": {
+    "name": "Dragon Goddess - Zhuyin — Lv1",
+    "character": "Dragon Goddess - Zhuyin",
+    "skin": "Lv1",
+    "kind": "goddess",
+    "source": "kingofkinks"
+  },
+  "Gods_God2002_Lv2": {
+    "name": "Dragon Goddess - Zhuyin — Lv2",
+    "character": "Dragon Goddess - Zhuyin",
+    "skin": "Lv2",
+    "kind": "goddess",
+    "source": "kingofkinks"
+  },
+  "Gods_God2002_Lv3": {
+    "name": "Dragon Goddess - Zhuyin — Lv3",
+    "character": "Dragon Goddess - Zhuyin",
+    "skin": "Lv3",
+    "kind": "goddess",
+    "source": "kingofkinks"
+  },
+  "Gods_God2003_Lv1": {
+    "name": "War Goddess - Joan of Arc — Lv1",
+    "character": "War Goddess - Joan of Arc",
+    "skin": "Lv1",
+    "kind": "goddess",
+    "source": "kingofkinks"
+  },
+  "Gods_God2003_Lv2": {
+    "name": "War Goddess - Joan of Arc — Lv2",
+    "character": "War Goddess - Joan of Arc",
+    "skin": "Lv2",
+    "kind": "goddess",
+    "source": "kingofkinks"
+  },
+  "Gods_God2003_Lv3": {
+    "name": "War Goddess - Joan of Arc — Lv3",
+    "character": "War Goddess - Joan of Arc",
+    "skin": "Lv3",
+    "kind": "goddess",
+    "source": "kingofkinks"
+  },
+  "Gods_God2004_Lv1": {
+    "name": "Beast Goddess - Freyja — Lv1",
+    "character": "Beast Goddess - Freyja",
+    "skin": "Lv1",
+    "kind": "goddess",
+    "source": "kingofkinks"
+  },
+  "Gods_God2004_Lv2": {
+    "name": "Beast Goddess - Freyja — Lv2",
+    "character": "Beast Goddess - Freyja",
+    "skin": "Lv2",
+    "kind": "goddess",
+    "source": "kingofkinks"
+  },
+  "Gods_God2004_Lv3": {
+    "name": "Beast Goddess - Freyja — Lv3",
+    "character": "Beast Goddess - Freyja",
+    "skin": "Lv3",
+    "kind": "goddess",
+    "source": "kingofkinks"
+  },
+  "Gods_God2007_Lv1": {
+    "name": "Nide — Lv1",
+    "character": "Nide",
+    "skin": "Lv1",
+    "kind": "goddess",
+    "source": "kingofkinks"
+  },
+  "Gods_God2007_Lv2": {
+    "name": "Nide — Lv2",
+    "character": "Nide",
+    "skin": "Lv2",
+    "kind": "goddess",
+    "source": "kingofkinks"
+  },
+  "Gods_God2007_Lv3": {
+    "name": "Nide — Lv3",
+    "character": "Nide",
+    "skin": "Lv3",
+    "kind": "goddess",
+    "source": "kingofkinks"
+  },
+  "Gods_God2009_Lv1": {
+    "name": "Goddess Masako — Lv1",
+    "character": "Goddess Masako",
+    "skin": "Lv1",
+    "kind": "goddess",
+    "source": "kingofkinks"
+  },
+  "Gods_God2009_Lv2": {
+    "name": "Goddess Masako — Lv2",
+    "character": "Goddess Masako",
+    "skin": "Lv2",
+    "kind": "goddess",
+    "source": "kingofkinks"
+  },
+  "Gods_God2009_Lv3": {
+    "name": "Goddess Masako — Lv3",
+    "character": "Goddess Masako",
+    "skin": "Lv3",
+    "kind": "goddess",
+    "source": "kingofkinks"
+  },
+  "Gods_God2010_Lv1": {
+    "name": "Goddess Eimi — Lv1",
+    "character": "Goddess Eimi",
+    "skin": "Lv1",
+    "kind": "goddess",
+    "source": "kingofkinks"
+  },
+  "Gods_God2010_Lv2": {
+    "name": "Goddess Eimi — Lv2",
+    "character": "Goddess Eimi",
+    "skin": "Lv2",
+    "kind": "goddess",
+    "source": "kingofkinks"
+  },
+  "Gods_God2010_Lv3": {
+    "name": "Goddess Eimi — Lv3",
+    "character": "Goddess Eimi",
+    "skin": "Lv3",
+    "kind": "goddess",
+    "source": "kingofkinks"
+  },
+  "Gods_God2011_Lv1": {
+    "name": "Goddess of Sun Hiyori — Lv1",
+    "character": "Goddess of Sun Hiyori",
+    "skin": "Lv1",
+    "kind": "goddess",
+    "source": "kingofkinks"
+  },
+  "Gods_God2011_Lv2": {
+    "name": "Goddess of Sun Hiyori — Lv2",
+    "character": "Goddess of Sun Hiyori",
+    "skin": "Lv2",
+    "kind": "goddess",
+    "source": "kingofkinks"
+  },
+  "Gods_God2011_Lv3": {
+    "name": "Goddess of Sun Hiyori — Lv3",
+    "character": "Goddess of Sun Hiyori",
+    "skin": "Lv3",
+    "kind": "goddess",
+    "source": "kingofkinks"
+  },
+  "Gods_God2012_Lv1": {
+    "name": "Goddess of Destr. Tiamat — Lv1",
+    "character": "Goddess of Destr. Tiamat",
+    "skin": "Lv1",
+    "kind": "goddess",
+    "source": "kingofkinks"
+  },
+  "Gods_God2012_Lv2": {
+    "name": "Goddess of Destr. Tiamat — Lv2",
+    "character": "Goddess of Destr. Tiamat",
+    "skin": "Lv2",
+    "kind": "goddess",
+    "source": "kingofkinks"
+  },
+  "Gods_God2012_Lv3": {
+    "name": "Goddess of Destr. Tiamat — Lv3",
+    "character": "Goddess of Destr. Tiamat",
+    "skin": "Lv3",
+    "kind": "goddess",
+    "source": "kingofkinks"
+  },
+  "Gods_God2013_Lv1": {
+    "name": "Goddess of Harvest Tamahime — Lv1",
+    "character": "Goddess of Harvest Tamahime",
+    "skin": "Lv1",
+    "kind": "goddess",
+    "source": "kingofkinks"
+  },
+  "Gods_God2013_Lv2": {
+    "name": "Goddess of Harvest Tamahime — Lv2",
+    "character": "Goddess of Harvest Tamahime",
+    "skin": "Lv2",
+    "kind": "goddess",
+    "source": "kingofkinks"
+  },
+  "Gods_God2013_Lv3": {
+    "name": "Goddess of Harvest Tamahime — Lv3",
+    "character": "Goddess of Harvest Tamahime",
+    "skin": "Lv3",
+    "kind": "goddess",
+    "source": "kingofkinks"
+  },
+  "Gods_God2014_Lv1": {
+    "name": "Goddess of Vocality Eimi — Lv1",
+    "character": "Goddess of Vocality Eimi",
+    "skin": "Lv1",
+    "kind": "goddess",
+    "source": "kingofkinks"
+  },
+  "Gods_God2014_Lv2": {
+    "name": "Goddess of Vocality Eimi — Lv2",
+    "character": "Goddess of Vocality Eimi",
+    "skin": "Lv2",
+    "kind": "goddess",
+    "source": "kingofkinks"
+  },
+  "Gods_God2014_Lv3": {
+    "name": "Goddess of Vocality Eimi — Lv3",
+    "character": "Goddess of Vocality Eimi",
+    "skin": "Lv3",
+    "kind": "goddess",
+    "source": "kingofkinks"
+  },
+  "Gods_God2015_Lv1": {
+    "name": "Dolores — Lv1",
+    "character": "Dolores",
+    "skin": "Lv1",
+    "kind": "goddess",
+    "source": "kingofkinks"
+  },
+  "Gods_God2015_Lv2": {
+    "name": "Dolores — Lv2",
+    "character": "Dolores",
+    "skin": "Lv2",
+    "kind": "goddess",
+    "source": "kingofkinks"
+  },
+  "Gods_God2015_Lv3": {
+    "name": "Dolores — Lv3",
+    "character": "Dolores",
+    "skin": "Lv3",
+    "kind": "goddess",
+    "source": "kingofkinks"
+  },
+  "Gods_God2016_Lv1": {
+    "name": "Goddess of Fearless Phobes — Lv1",
+    "character": "Goddess of Fearless Phobes",
+    "skin": "Lv1",
+    "kind": "goddess",
+    "source": "kingofkinks"
+  },
+  "Gods_God2016_Lv2": {
+    "name": "Goddess of Fearless Phobes — Lv2",
+    "character": "Goddess of Fearless Phobes",
+    "skin": "Lv2",
+    "kind": "goddess",
+    "source": "kingofkinks"
+  },
+  "Gods_God2016_Lv3": {
+    "name": "Goddess of Fearless Phobes — Lv3",
+    "character": "Goddess of Fearless Phobes",
+    "skin": "Lv3",
+    "kind": "goddess",
+    "source": "kingofkinks"
+  },
+  "Gods_God2017_Lv1": {
+    "name": "Chronos — Lv1",
+    "character": "Chronos",
+    "skin": "Lv1",
+    "kind": "goddess",
+    "source": "kingofkinks"
+  },
+  "Gods_God2017_Lv2": {
+    "name": "Chronos — Lv2",
+    "character": "Chronos",
+    "skin": "Lv2",
+    "kind": "goddess",
+    "source": "kingofkinks"
+  },
+  "Gods_God2017_Lv3": {
+    "name": "Chronos — Lv3",
+    "character": "Chronos",
+    "skin": "Lv3",
+    "kind": "goddess",
+    "source": "kingofkinks"
+  },
+  "Gods_God2018_Lv1": {
+    "name": "Izanami — Lv1",
+    "character": "Izanami",
+    "skin": "Lv1",
+    "kind": "goddess",
+    "source": "kingofkinks"
+  },
+  "Gods_God2018_Lv2": {
+    "name": "Izanami — Lv2",
+    "character": "Izanami",
+    "skin": "Lv2",
+    "kind": "goddess",
+    "source": "kingofkinks"
+  },
+  "Gods_God2018_Lv3": {
+    "name": "Izanami — Lv3",
+    "character": "Izanami",
+    "skin": "Lv3",
+    "kind": "goddess",
+    "source": "kingofkinks"
+  },
+  "Gods_God2019_Lv1": {
+    "name": "YoungMei — Lv1",
+    "character": "YoungMei",
+    "skin": "Lv1",
+    "kind": "goddess",
+    "source": "kingofkinks"
+  },
+  "Gods_God2019_Lv2": {
+    "name": "YoungMei — Lv2",
+    "character": "YoungMei",
+    "skin": "Lv2",
+    "kind": "goddess",
+    "source": "kingofkinks"
+  },
+  "Gods_God2019_Lv3": {
+    "name": "YoungMei — Lv3",
+    "character": "YoungMei",
+    "skin": "Lv3",
+    "kind": "goddess",
+    "source": "kingofkinks"
+  },
+  "Gods_God2020_Lv1": {
+    "name": "Hermes — Lv1",
+    "character": "Hermes",
+    "skin": "Lv1",
+    "kind": "goddess",
+    "source": "kingofkinks"
+  },
+  "Gods_God2020_Lv2": {
+    "name": "Hermes — Lv2",
+    "character": "Hermes",
+    "skin": "Lv2",
+    "kind": "goddess",
+    "source": "kingofkinks"
+  },
+  "Gods_God2020_Lv3": {
+    "name": "Hermes — Lv3",
+    "character": "Hermes",
+    "skin": "Lv3",
+    "kind": "goddess",
+    "source": "kingofkinks"
+  },
+  "Gods_God2021_Lv1": {
+    "name": "Demeter — Lv1",
+    "character": "Demeter",
+    "skin": "Lv1",
+    "kind": "goddess",
+    "source": "kingofkinks"
+  },
+  "Gods_God2021_Lv2": {
+    "name": "Demeter — Lv2",
+    "character": "Demeter",
+    "skin": "Lv2",
+    "kind": "goddess",
+    "source": "kingofkinks"
+  },
+  "Gods_God2021_Lv3": {
+    "name": "Demeter — Lv3",
+    "character": "Demeter",
+    "skin": "Lv3",
+    "kind": "goddess",
+    "source": "kingofkinks"
+  },
+  "Gods_God2022_Lv1": {
+    "name": "Poseidon — Lv1",
+    "character": "Poseidon",
+    "skin": "Lv1",
+    "kind": "goddess",
+    "source": "kingofkinks"
+  },
+  "Gods_God2022_Lv2": {
+    "name": "Poseidon — Lv2",
+    "character": "Poseidon",
+    "skin": "Lv2",
+    "kind": "goddess",
+    "source": "kingofkinks"
+  },
+  "Gods_God2022_Lv3": {
+    "name": "Poseidon — Lv3",
+    "character": "Poseidon",
+    "skin": "Lv3",
+    "kind": "goddess",
+    "source": "kingofkinks"
+  },
+  "Gods_God2023_Lv1": {
+    "name": "Ananke — Lv1",
+    "character": "Ananke",
+    "skin": "Lv1",
+    "kind": "goddess",
+    "source": "kingofkinks"
+  },
+  "Gods_God2023_Lv2": {
+    "name": "Ananke — Lv2",
+    "character": "Ananke",
+    "skin": "Lv2",
+    "kind": "goddess",
+    "source": "kingofkinks"
+  },
+  "Gods_God2023_Lv3": {
+    "name": "Ananke — Lv3",
+    "character": "Ananke",
+    "skin": "Lv3",
+    "kind": "goddess",
+    "source": "kingofkinks"
+  },
+  "Gods_God2024_Lv1": {
+    "name": "Veiovis — Lv1",
+    "character": "Veiovis",
+    "skin": "Lv1",
+    "kind": "goddess",
+    "source": "kingofkinks"
+  },
+  "Gods_God2024_Lv2": {
+    "name": "Veiovis — Lv2",
+    "character": "Veiovis",
+    "skin": "Lv2",
+    "kind": "goddess",
+    "source": "kingofkinks"
+  },
+  "Gods_God2024_Lv3": {
+    "name": "Veiovis — Lv3",
+    "character": "Veiovis",
+    "skin": "Lv3",
+    "kind": "goddess",
+    "source": "kingofkinks"
+  },
+  "Gods_God2025_Lv1": {
+    "name": "Fei Luan — Lv1",
+    "character": "Fei Luan",
+    "skin": "Lv1",
+    "kind": "goddess",
+    "source": "kingofkinks"
+  },
+  "Gods_God2025_Lv2": {
+    "name": "Fei Luan — Lv2",
+    "character": "Fei Luan",
+    "skin": "Lv2",
+    "kind": "goddess",
+    "source": "kingofkinks"
+  },
+  "Gods_God2025_Lv3": {
+    "name": "Fei Luan — Lv3",
+    "character": "Fei Luan",
+    "skin": "Lv3",
+    "kind": "goddess",
+    "source": "kingofkinks"
+  },
+  "Gods_God2026_Lv1": {
+    "name": "Thor — Lv1",
+    "character": "Thor",
+    "skin": "Lv1",
+    "kind": "goddess",
+    "source": "kingofkinks"
+  },
+  "Gods_God2026_Lv2": {
+    "name": "Thor — Lv2",
+    "character": "Thor",
+    "skin": "Lv2",
+    "kind": "goddess",
+    "source": "kingofkinks"
+  },
+  "Gods_God2026_Lv3": {
+    "name": "Thor — Lv3",
+    "character": "Thor",
+    "skin": "Lv3",
+    "kind": "goddess",
+    "source": "kingofkinks"
+  },
+  "Gods_God2027_Lv1": {
+    "name": "Bastet — Lv1",
+    "character": "Bastet",
+    "skin": "Lv1",
+    "kind": "goddess",
+    "source": "kingofkinks"
+  },
+  "Gods_God2027_Lv2": {
+    "name": "Bastet — Lv2",
+    "character": "Bastet",
+    "skin": "Lv2",
+    "kind": "goddess",
+    "source": "kingofkinks"
+  },
+  "Gods_God2027_Lv3": {
+    "name": "Bastet — Lv3",
+    "character": "Bastet",
+    "skin": "Lv3",
+    "kind": "goddess",
+    "source": "kingofkinks"
+  },
+  "Gods_God2028_Lv1": {
+    "name": "Tamamo-no-Mae — Lv1",
+    "character": "Tamamo-no-Mae",
+    "skin": "Lv1",
+    "kind": "goddess",
+    "source": "kingofkinks"
+  },
+  "Gods_God2028_Lv2": {
+    "name": "Tamamo-no-Mae — Lv2",
+    "character": "Tamamo-no-Mae",
+    "skin": "Lv2",
+    "kind": "goddess",
+    "source": "kingofkinks"
+  },
+  "Gods_God2028_Lv3": {
+    "name": "Tamamo-no-Mae — Lv3",
+    "character": "Tamamo-no-Mae",
+    "skin": "Lv3",
+    "kind": "goddess",
+    "source": "kingofkinks"
+  },
+  "MultiverseEventSpine_1011_MD_DL1": {
+    "name": "Rin — Multiverse MD DL1",
+    "character": "Rin",
+    "skin": "Multiverse MD DL1",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "MultiverseEventSpine_1011_MD_DL2": {
+    "name": "Rin — Multiverse MD DL2",
+    "character": "Rin",
+    "skin": "Multiverse MD DL2",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "MultiverseEventSpine_1011_MD_DL3": {
+    "name": "Rin — Multiverse MD DL3",
+    "character": "Rin",
+    "skin": "Multiverse MD DL3",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "MultiverseEventSpine_1011_MD_DL4": {
+    "name": "Rin — Multiverse MD DL4",
+    "character": "Rin",
+    "skin": "Multiverse MD DL4",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "MultiverseEventSpine_1011_MD_DL5": {
+    "name": "Rin — Multiverse MD DL5",
+    "character": "Rin",
+    "skin": "Multiverse MD DL5",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "MultiverseEventSpine_1037_MD_DL1": {
+    "name": "Jihkuang — Multiverse MD DL1",
+    "character": "Jihkuang",
+    "skin": "Multiverse MD DL1",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "MultiverseEventSpine_1037_MD_DL2": {
+    "name": "Jihkuang — Multiverse MD DL2",
+    "character": "Jihkuang",
+    "skin": "Multiverse MD DL2",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "MultiverseEventSpine_1037_MD_DL3": {
+    "name": "Jihkuang — Multiverse MD DL3",
+    "character": "Jihkuang",
+    "skin": "Multiverse MD DL3",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "MultiverseEventSpine_1037_MD_DL4": {
+    "name": "Jihkuang — Multiverse MD DL4",
+    "character": "Jihkuang",
+    "skin": "Multiverse MD DL4",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "MultiverseEventSpine_1037_MD_DL5": {
+    "name": "Jihkuang — Multiverse MD DL5",
+    "character": "Jihkuang",
+    "skin": "Multiverse MD DL5",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "MultiverseEventSpine_1058_MD_DL1": {
+    "name": "Diana — Multiverse MD DL1",
+    "character": "Diana",
+    "skin": "Multiverse MD DL1",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "MultiverseEventSpine_1058_MD_DL2": {
+    "name": "Diana — Multiverse MD DL2",
+    "character": "Diana",
+    "skin": "Multiverse MD DL2",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "MultiverseEventSpine_1058_MD_DL3": {
+    "name": "Diana — Multiverse MD DL3",
+    "character": "Diana",
+    "skin": "Multiverse MD DL3",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "MultiverseEventSpine_1058_MD_DL4": {
+    "name": "Diana — Multiverse MD DL4",
+    "character": "Diana",
+    "skin": "Multiverse MD DL4",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "MultiverseEventSpine_1058_MD_DL5": {
+    "name": "Diana — Multiverse MD DL5",
+    "character": "Diana",
+    "skin": "Multiverse MD DL5",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "MultiverseEventSpine_1067_MD_DL1": {
+    "name": "Sibyl — Multiverse MD DL1",
+    "character": "Sibyl",
+    "skin": "Multiverse MD DL1",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "MultiverseEventSpine_1067_MD_DL2": {
+    "name": "Sibyl — Multiverse MD DL2",
+    "character": "Sibyl",
+    "skin": "Multiverse MD DL2",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "MultiverseEventSpine_1067_MD_DL3": {
+    "name": "Sibyl — Multiverse MD DL3",
+    "character": "Sibyl",
+    "skin": "Multiverse MD DL3",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "MultiverseEventSpine_1067_MD_DL4": {
+    "name": "Sibyl — Multiverse MD DL4",
+    "character": "Sibyl",
+    "skin": "Multiverse MD DL4",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "MultiverseEventSpine_1067_MD_DL5": {
+    "name": "Sibyl — Multiverse MD DL5",
+    "character": "Sibyl",
+    "skin": "Multiverse MD DL5",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "MultiverseEventSpine_1076_MD_DL1": {
+    "name": "Officer Masako — Multiverse MD DL1",
+    "character": "Officer Masako",
+    "skin": "Multiverse MD DL1",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "MultiverseEventSpine_1076_MD_DL2": {
+    "name": "Officer Masako — Multiverse MD DL2",
+    "character": "Officer Masako",
+    "skin": "Multiverse MD DL2",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "MultiverseEventSpine_1076_MD_DL3": {
+    "name": "Officer Masako — Multiverse MD DL3",
+    "character": "Officer Masako",
+    "skin": "Multiverse MD DL3",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "MultiverseEventSpine_1076_MD_DL4": {
+    "name": "Officer Masako — Multiverse MD DL4",
+    "character": "Officer Masako",
+    "skin": "Multiverse MD DL4",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "MultiverseEventSpine_1076_MD_DL5": {
+    "name": "Officer Masako — Multiverse MD DL5",
+    "character": "Officer Masako",
+    "skin": "Multiverse MD DL5",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "MultiverseEventSpine_1079_MD_DL1": {
+    "name": "Seraphina and Rebel — Multiverse MD DL1",
+    "character": "Seraphina and Rebel",
+    "skin": "Multiverse MD DL1",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "MultiverseEventSpine_1079_MD_DL2": {
+    "name": "Seraphina and Rebel — Multiverse MD DL2",
+    "character": "Seraphina and Rebel",
+    "skin": "Multiverse MD DL2",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "MultiverseEventSpine_1079_MD_DL3": {
+    "name": "Seraphina and Rebel — Multiverse MD DL3",
+    "character": "Seraphina and Rebel",
+    "skin": "Multiverse MD DL3",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "MultiverseEventSpine_1079_MD_DL4": {
+    "name": "Seraphina and Rebel — Multiverse MD DL4",
+    "character": "Seraphina and Rebel",
+    "skin": "Multiverse MD DL4",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "MultiverseEventSpine_1079_MD_DL5": {
+    "name": "Seraphina and Rebel — Multiverse MD DL5",
+    "character": "Seraphina and Rebel",
+    "skin": "Multiverse MD DL5",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "MultiverseEventSpine_1080_MD_DL1": {
+    "name": "Sword Maiden Veronica — Multiverse MD DL1",
+    "character": "Sword Maiden Veronica",
+    "skin": "Multiverse MD DL1",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "MultiverseEventSpine_1080_MD_DL2": {
+    "name": "Sword Maiden Veronica — Multiverse MD DL2",
+    "character": "Sword Maiden Veronica",
+    "skin": "Multiverse MD DL2",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "MultiverseEventSpine_1080_MD_DL3": {
+    "name": "Sword Maiden Veronica — Multiverse MD DL3",
+    "character": "Sword Maiden Veronica",
+    "skin": "Multiverse MD DL3",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "MultiverseEventSpine_1080_MD_DL4": {
+    "name": "Sword Maiden Veronica — Multiverse MD DL4",
+    "character": "Sword Maiden Veronica",
+    "skin": "Multiverse MD DL4",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "MultiverseEventSpine_1080_MD_DL5": {
+    "name": "Sword Maiden Veronica — Multiverse MD DL5",
+    "character": "Sword Maiden Veronica",
+    "skin": "Multiverse MD DL5",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "MultiverseEventSpine_1089_MD_DL1": {
+    "name": "Yafu — Multiverse MD DL1",
+    "character": "Yafu",
+    "skin": "Multiverse MD DL1",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "MultiverseEventSpine_1089_MD_DL2": {
+    "name": "Yafu — Multiverse MD DL2",
+    "character": "Yafu",
+    "skin": "Multiverse MD DL2",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "MultiverseEventSpine_1089_MD_DL3": {
+    "name": "Yafu — Multiverse MD DL3",
+    "character": "Yafu",
+    "skin": "Multiverse MD DL3",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "MultiverseEventSpine_1089_MD_DL4": {
+    "name": "Yafu — Multiverse MD DL4",
+    "character": "Yafu",
+    "skin": "Multiverse MD DL4",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "MultiverseEventSpine_1089_MD_DL5": {
+    "name": "Yafu — Multiverse MD DL5",
+    "character": "Yafu",
+    "skin": "Multiverse MD DL5",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "MultiverseEventSpine_1090_MD_DL1": {
+    "name": "Auri — Multiverse MD DL1",
+    "character": "Auri",
+    "skin": "Multiverse MD DL1",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "MultiverseEventSpine_1090_MD_DL2": {
+    "name": "Auri — Multiverse MD DL2",
+    "character": "Auri",
+    "skin": "Multiverse MD DL2",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "MultiverseEventSpine_1090_MD_DL3": {
+    "name": "Auri — Multiverse MD DL3",
+    "character": "Auri",
+    "skin": "Multiverse MD DL3",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "MultiverseEventSpine_1090_MD_DL4": {
+    "name": "Auri — Multiverse MD DL4",
+    "character": "Auri",
+    "skin": "Multiverse MD DL4",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "MultiverseEventSpine_1090_MD_DL5": {
+    "name": "Auri — Multiverse MD DL5",
+    "character": "Auri",
+    "skin": "Multiverse MD DL5",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "MultiverseEventSpine_1093_MD_DL1": {
+    "name": "Gemologist Eimi — Multiverse MD DL1",
+    "character": "Gemologist Eimi",
+    "skin": "Multiverse MD DL1",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "MultiverseEventSpine_1093_MD_DL2": {
+    "name": "Gemologist Eimi — Multiverse MD DL2",
+    "character": "Gemologist Eimi",
+    "skin": "Multiverse MD DL2",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "MultiverseEventSpine_1093_MD_DL3": {
+    "name": "Gemologist Eimi — Multiverse MD DL3",
+    "character": "Gemologist Eimi",
+    "skin": "Multiverse MD DL3",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "MultiverseEventSpine_1093_MD_DL4": {
+    "name": "Gemologist Eimi — Multiverse MD DL4",
+    "character": "Gemologist Eimi",
+    "skin": "Multiverse MD DL4",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "MultiverseEventSpine_1093_MD_DL5": {
+    "name": "Gemologist Eimi — Multiverse MD DL5",
+    "character": "Gemologist Eimi",
+    "skin": "Multiverse MD DL5",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "NewYearEventSpine_1001_5": {
+    "name": "Tekka — New Year 5",
+    "character": "Tekka",
+    "skin": "New Year 5",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "NewYearEventSpine_1004_1": {
+    "name": "Huaxi — New Year 1",
+    "character": "Huaxi",
+    "skin": "New Year 1",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "NewYearEventSpine_1010_5": {
+    "name": "Asaka — New Year 5",
+    "character": "Asaka",
+    "skin": "New Year 5",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "NewYearEventSpine_1019_5": {
+    "name": "Katherine — New Year 5",
+    "character": "Katherine",
+    "skin": "New Year 5",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "NewYearEventSpine_1051_1": {
+    "name": "Tenka — New Year 1",
+    "character": "Tenka",
+    "skin": "New Year 1",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "NewYearEventSpine_1063_1": {
+    "name": "Eimi Fukada — New Year 1",
+    "character": "Eimi Fukada",
+    "skin": "New Year 1",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "NewYearEventSpine_1065_1": {
+    "name": "Kia the Rabbit — New Year 1",
+    "character": "Kia the Rabbit",
+    "skin": "New Year 1",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "NewYearEventSpine_1073_1": {
+    "name": "Sorcerer Alma — New Year 1",
+    "character": "Sorcerer Alma",
+    "skin": "New Year 1",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "NewYearEventSpine_1075_1": {
+    "name": "Haruka — New Year 1",
+    "character": "Haruka",
+    "skin": "New Year 1",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "NewYearEventSpine_1076_1": {
+    "name": "Officer Masako — New Year 1",
+    "character": "Officer Masako",
+    "skin": "New Year 1",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "NewYearEventSpine_1077_1": {
+    "name": "Diva Aiko — New Year 1",
+    "character": "Diva Aiko",
+    "skin": "New Year 1",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "NewYearEventSpine_1078_1": {
+    "name": "Veera and Reine — New Year 1",
+    "character": "Veera and Reine",
+    "skin": "New Year 1",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "NewYearEventSpine_1078_2": {
+    "name": "Veera and Reine — New Year 2",
+    "character": "Veera and Reine",
+    "skin": "New Year 2",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "NewYearEventSpine_1079_1": {
+    "name": "Seraphina and Rebel — New Year 1",
+    "character": "Seraphina and Rebel",
+    "skin": "New Year 1",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "NewYearEventSpine_1080_1": {
+    "name": "Sword Maiden Veronica — New Year 1",
+    "character": "Sword Maiden Veronica",
+    "skin": "New Year 1",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "NewYearEventSpine_1081_1": {
+    "name": "Oni Miyuki — New Year 1",
+    "character": "Oni Miyuki",
+    "skin": "New Year 1",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "NewYearEventSpine_1082_1": {
+    "name": "Degraded Elf Juno — New Year 1",
+    "character": "Degraded Elf Juno",
+    "skin": "New Year 1",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "NewYearEventSpine_1083_1": {
+    "name": "Grand Tailor Eimi — New Year 1",
+    "character": "Grand Tailor Eimi",
+    "skin": "New Year 1",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "PetEventSpine_PetEvent1001_Lv1": {
+    "name": "Tekka — Event Lv1",
+    "character": "Tekka",
+    "skin": "Event Lv1",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "PetEventSpine_PetEvent1001_Lv2": {
+    "name": "Tekka — Event Lv2",
+    "character": "Tekka",
+    "skin": "Event Lv2",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "PetEventSpine_PetEvent1001_Lv3": {
+    "name": "Tekka — Event Lv3",
+    "character": "Tekka",
+    "skin": "Event Lv3",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "PetEventSpine_PetEvent1001_Lv4": {
+    "name": "Tekka — Event Lv4",
+    "character": "Tekka",
+    "skin": "Event Lv4",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "PetEventSpine_PetEvent1001_Lv5": {
+    "name": "Tekka — Event Lv5",
+    "character": "Tekka",
+    "skin": "Event Lv5",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "PetEventSpine_PetEvent1011_Lv1": {
+    "name": "Rin — Event Lv1",
+    "character": "Rin",
+    "skin": "Event Lv1",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "PetEventSpine_PetEvent1011_Lv2": {
+    "name": "Rin — Event Lv2",
+    "character": "Rin",
+    "skin": "Event Lv2",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "PetEventSpine_PetEvent1011_Lv3": {
+    "name": "Rin — Event Lv3",
+    "character": "Rin",
+    "skin": "Event Lv3",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "PetEventSpine_PetEvent1011_Lv4": {
+    "name": "Rin — Event Lv4",
+    "character": "Rin",
+    "skin": "Event Lv4",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "PetEventSpine_PetEvent1011_Lv5": {
+    "name": "Rin — Event Lv5",
+    "character": "Rin",
+    "skin": "Event Lv5",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "PetEventSpine_PetEvent1013_Lv1": {
+    "name": "Mihime — Event Lv1",
+    "character": "Mihime",
+    "skin": "Event Lv1",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "PetEventSpine_PetEvent1013_Lv2": {
+    "name": "Mihime — Event Lv2",
+    "character": "Mihime",
+    "skin": "Event Lv2",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "PetEventSpine_PetEvent1013_Lv3": {
+    "name": "Mihime — Event Lv3",
+    "character": "Mihime",
+    "skin": "Event Lv3",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "PetEventSpine_PetEvent1013_Lv4": {
+    "name": "Mihime — Event Lv4",
+    "character": "Mihime",
+    "skin": "Event Lv4",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "PetEventSpine_PetEvent1013_Lv5": {
+    "name": "Mihime — Event Lv5",
+    "character": "Mihime",
+    "skin": "Event Lv5",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "PetEventSpine_PetEvent1019_Lv1": {
+    "name": "Katherine — Event Lv1",
+    "character": "Katherine",
+    "skin": "Event Lv1",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "PetEventSpine_PetEvent1019_Lv2": {
+    "name": "Katherine — Event Lv2",
+    "character": "Katherine",
+    "skin": "Event Lv2",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "PetEventSpine_PetEvent1019_Lv3": {
+    "name": "Katherine — Event Lv3",
+    "character": "Katherine",
+    "skin": "Event Lv3",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "PetEventSpine_PetEvent1019_Lv4": {
+    "name": "Katherine — Event Lv4",
+    "character": "Katherine",
+    "skin": "Event Lv4",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "PetEventSpine_PetEvent1019_Lv5": {
+    "name": "Katherine — Event Lv5",
+    "character": "Katherine",
+    "skin": "Event Lv5",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "PetEventSpine_PetEvent1020_Lv1": {
+    "name": "Olivia — Event Lv1",
+    "character": "Olivia",
+    "skin": "Event Lv1",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "PetEventSpine_PetEvent1020_Lv2": {
+    "name": "Olivia — Event Lv2",
+    "character": "Olivia",
+    "skin": "Event Lv2",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "PetEventSpine_PetEvent1020_Lv3": {
+    "name": "Olivia — Event Lv3",
+    "character": "Olivia",
+    "skin": "Event Lv3",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "PetEventSpine_PetEvent1020_Lv4": {
+    "name": "Olivia — Event Lv4",
+    "character": "Olivia",
+    "skin": "Event Lv4",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "PetEventSpine_PetEvent1020_Lv5": {
+    "name": "Olivia — Event Lv5",
+    "character": "Olivia",
+    "skin": "Event Lv5",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "PetEventSpine_PetEvent1022_Lv1": {
+    "name": "Claire — Event Lv1",
+    "character": "Claire",
+    "skin": "Event Lv1",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "PetEventSpine_PetEvent1022_Lv2": {
+    "name": "Claire — Event Lv2",
+    "character": "Claire",
+    "skin": "Event Lv2",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "PetEventSpine_PetEvent1022_Lv3": {
+    "name": "Claire — Event Lv3",
+    "character": "Claire",
+    "skin": "Event Lv3",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "PetEventSpine_PetEvent1022_Lv4": {
+    "name": "Claire — Event Lv4",
+    "character": "Claire",
+    "skin": "Event Lv4",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "PetEventSpine_PetEvent1022_Lv5": {
+    "name": "Claire — Event Lv5",
+    "character": "Claire",
+    "skin": "Event Lv5",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "PetEventSpine_PetEvent1023_Lv1": {
+    "name": "Peggy — Event Lv1",
+    "character": "Peggy",
+    "skin": "Event Lv1",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "PetEventSpine_PetEvent1023_Lv2": {
+    "name": "Peggy — Event Lv2",
+    "character": "Peggy",
+    "skin": "Event Lv2",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "PetEventSpine_PetEvent1023_Lv3": {
+    "name": "Peggy — Event Lv3",
+    "character": "Peggy",
+    "skin": "Event Lv3",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "PetEventSpine_PetEvent1023_Lv4": {
+    "name": "Peggy — Event Lv4",
+    "character": "Peggy",
+    "skin": "Event Lv4",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "PetEventSpine_PetEvent1023_Lv5": {
+    "name": "Peggy — Event Lv5",
+    "character": "Peggy",
+    "skin": "Event Lv5",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "PetEventSpine_PetEvent1029_Lv1": {
+    "name": "Genesis — Event Lv1",
+    "character": "Genesis",
+    "skin": "Event Lv1",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "PetEventSpine_PetEvent1029_Lv2": {
+    "name": "Genesis — Event Lv2",
+    "character": "Genesis",
+    "skin": "Event Lv2",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "PetEventSpine_PetEvent1029_Lv3": {
+    "name": "Genesis — Event Lv3",
+    "character": "Genesis",
+    "skin": "Event Lv3",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "PetEventSpine_PetEvent1029_Lv4": {
+    "name": "Genesis — Event Lv4",
+    "character": "Genesis",
+    "skin": "Event Lv4",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "PetEventSpine_PetEvent1029_Lv5": {
+    "name": "Genesis — Event Lv5",
+    "character": "Genesis",
+    "skin": "Event Lv5",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "PetEventSpine_PetEvent1038_Lv1": {
+    "name": "Meiyueh — Event Lv1",
+    "character": "Meiyueh",
+    "skin": "Event Lv1",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "PetEventSpine_PetEvent1038_Lv2": {
+    "name": "Meiyueh — Event Lv2",
+    "character": "Meiyueh",
+    "skin": "Event Lv2",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "PetEventSpine_PetEvent1038_Lv3": {
+    "name": "Meiyueh — Event Lv3",
+    "character": "Meiyueh",
+    "skin": "Event Lv3",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "PetEventSpine_PetEvent1038_Lv4": {
+    "name": "Meiyueh — Event Lv4",
+    "character": "Meiyueh",
+    "skin": "Event Lv4",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "PetEventSpine_PetEvent1038_Lv5": {
+    "name": "Meiyueh — Event Lv5",
+    "character": "Meiyueh",
+    "skin": "Event Lv5",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "PetEventSpine_PetEvent1057_Lv1": {
+    "name": "Doreen — Event Lv1",
+    "character": "Doreen",
+    "skin": "Event Lv1",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "PetEventSpine_PetEvent1057_Lv2": {
+    "name": "Doreen — Event Lv2",
+    "character": "Doreen",
+    "skin": "Event Lv2",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "PetEventSpine_PetEvent1057_Lv3": {
+    "name": "Doreen — Event Lv3",
+    "character": "Doreen",
+    "skin": "Event Lv3",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "PetEventSpine_PetEvent1057_Lv4": {
+    "name": "Doreen — Event Lv4",
+    "character": "Doreen",
+    "skin": "Event Lv4",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "PetEventSpine_PetEvent1057_Lv5": {
+    "name": "Doreen — Event Lv5",
+    "character": "Doreen",
+    "skin": "Event Lv5",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "PetEventSpine_PetEvent1063_Lv1": {
+    "name": "Eimi Fukada — Event Lv1",
+    "character": "Eimi Fukada",
+    "skin": "Event Lv1",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "PetEventSpine_PetEvent1063_Lv2": {
+    "name": "Eimi Fukada — Event Lv2",
+    "character": "Eimi Fukada",
+    "skin": "Event Lv2",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "PetEventSpine_PetEvent1063_Lv3": {
+    "name": "Eimi Fukada — Event Lv3",
+    "character": "Eimi Fukada",
+    "skin": "Event Lv3",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "PetEventSpine_PetEvent1063_Lv4": {
+    "name": "Eimi Fukada — Event Lv4",
+    "character": "Eimi Fukada",
+    "skin": "Event Lv4",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "PetEventSpine_PetEvent1063_Lv5": {
+    "name": "Eimi Fukada — Event Lv5",
+    "character": "Eimi Fukada",
+    "skin": "Event Lv5",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "PetEventSpine_PetEvent1064_Lv1": {
+    "name": "Eimi Succubus — Event Lv1",
+    "character": "Eimi Succubus",
+    "skin": "Event Lv1",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "PetEventSpine_PetEvent1064_Lv2": {
+    "name": "Eimi Succubus — Event Lv2",
+    "character": "Eimi Succubus",
+    "skin": "Event Lv2",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "PetEventSpine_PetEvent1064_Lv3": {
+    "name": "Eimi Succubus — Event Lv3",
+    "character": "Eimi Succubus",
+    "skin": "Event Lv3",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "PetEventSpine_PetEvent1064_Lv4": {
+    "name": "Eimi Succubus — Event Lv4",
+    "character": "Eimi Succubus",
+    "skin": "Event Lv4",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "PetEventSpine_PetEvent1064_Lv5": {
+    "name": "Eimi Succubus — Event Lv5",
+    "character": "Eimi Succubus",
+    "skin": "Event Lv5",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "PetEventSpine_PetEventButton_1001": {
+    "name": "Tekka — Event Button",
+    "character": "Tekka",
+    "skin": "Event Button",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "PetEventSpine_PetEventButton_1011": {
+    "name": "Rin — Event Button",
+    "character": "Rin",
+    "skin": "Event Button",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "PetEventSpine_PetEventButton_1013": {
+    "name": "Mihime — Event Button",
+    "character": "Mihime",
+    "skin": "Event Button",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "PetEventSpine_PetEventButton_1014": {
+    "name": "Otowa — Event Button",
+    "character": "Otowa",
+    "skin": "Event Button",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "PetEventSpine_PetEventButton_1019": {
+    "name": "Katherine — Event Button",
+    "character": "Katherine",
+    "skin": "Event Button",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "PetEventSpine_PetEventButton_1020": {
+    "name": "Olivia — Event Button",
+    "character": "Olivia",
+    "skin": "Event Button",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "PetEventSpine_PetEventButton_1022": {
+    "name": "Claire — Event Button",
+    "character": "Claire",
+    "skin": "Event Button",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "PetEventSpine_PetEventButton_1023": {
+    "name": "Peggy — Event Button",
+    "character": "Peggy",
+    "skin": "Event Button",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "PetEventSpine_PetEventButton_1029": {
+    "name": "Genesis — Event Button",
+    "character": "Genesis",
+    "skin": "Event Button",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "PetEventSpine_PetEventButton_1038": {
+    "name": "Meiyueh — Event Button",
+    "character": "Meiyueh",
+    "skin": "Event Button",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "PetEventSpine_PetEventButton_1057": {
+    "name": "Doreen — Event Button",
+    "character": "Doreen",
+    "skin": "Event Button",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "PetEventSpine_PetEventButton_1063": {
+    "name": "Eimi Fukada — Event Button",
+    "character": "Eimi Fukada",
+    "skin": "Event Button",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "PetEventSpine_PetEventButton_1064": {
+    "name": "Eimi Succubus — Event Button",
+    "character": "Eimi Succubus",
+    "skin": "Event Button",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1001": {
+    "name": "Tekka",
+    "character": "Tekka",
+    "skin": "Default",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1002": {
+    "name": "Yinping",
+    "character": "Yinping",
+    "skin": "Default",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1003": {
+    "name": "Rangiku",
+    "character": "Rangiku",
+    "skin": "Default",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1004": {
+    "name": "Huaxi",
+    "character": "Huaxi",
+    "skin": "Default",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1004_S01": {
+    "name": "Huaxi — Sakusei Doctor",
+    "character": "Huaxi",
+    "skin": "Sakusei Doctor",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1005": {
+    "name": "Shitou",
+    "character": "Shitou",
+    "skin": "Default",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1006": {
+    "name": "Ruri",
+    "character": "Ruri",
+    "skin": "Default",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1007": {
+    "name": "Hsiwei",
+    "character": "Hsiwei",
+    "skin": "Default",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1008": {
+    "name": "Ling Ling",
+    "character": "Ling Ling",
+    "skin": "Default",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1009": {
+    "name": "Fenghsia",
+    "character": "Fenghsia",
+    "skin": "Default",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1010": {
+    "name": "Asaka",
+    "character": "Asaka",
+    "skin": "Default",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1010_S01": {
+    "name": "Asaka — Cattle Girl",
+    "character": "Asaka",
+    "skin": "Cattle Girl",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1011": {
+    "name": "Rin",
+    "character": "Rin",
+    "skin": "Default",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1011_S01": {
+    "name": "Rin — Gorgeous Oiran",
+    "character": "Rin",
+    "skin": "Gorgeous Oiran",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1012": {
+    "name": "Ayano",
+    "character": "Ayano",
+    "skin": "Default",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1012_S01": {
+    "name": "Ayano — Dissolute General",
+    "character": "Ayano",
+    "skin": "Dissolute General",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1013": {
+    "name": "Mihime",
+    "character": "Mihime",
+    "skin": "Default",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1013_S01": {
+    "name": "Mihime — Nostalgic Sailor",
+    "character": "Mihime",
+    "skin": "Nostalgic Sailor",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1014": {
+    "name": "Otowa",
+    "character": "Otowa",
+    "skin": "Default",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1015": {
+    "name": "Eiko",
+    "character": "Eiko",
+    "skin": "Default",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1016": {
+    "name": "Izumi",
+    "character": "Izumi",
+    "skin": "Default",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1017": {
+    "name": "Kasumi",
+    "character": "Kasumi",
+    "skin": "Default",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1018": {
+    "name": "Kyoko",
+    "character": "Kyoko",
+    "skin": "Default",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1019": {
+    "name": "Katherine",
+    "character": "Katherine",
+    "skin": "Default",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1019_S01": {
+    "name": "Katherine — Shy Bunny",
+    "character": "Katherine",
+    "skin": "Shy Bunny",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1020": {
+    "name": "Olivia",
+    "character": "Olivia",
+    "skin": "Default",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1020_S01": {
+    "name": "Olivia — Vampire Nurse",
+    "character": "Olivia",
+    "skin": "Vampire Nurse",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1021": {
+    "name": "Reese",
+    "character": "Reese",
+    "skin": "Default",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1022": {
+    "name": "Claire",
+    "character": "Claire",
+    "skin": "Default",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1022_S01": {
+    "name": "Claire — Lewd CEO",
+    "character": "Claire",
+    "skin": "Lewd CEO",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1023": {
+    "name": "Peggy",
+    "character": "Peggy",
+    "skin": "Default",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1023_S01": {
+    "name": "Peggy — Flirty Goddess",
+    "character": "Peggy",
+    "skin": "Flirty Goddess",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1024": {
+    "name": "Garter",
+    "character": "Garter",
+    "skin": "Default",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1025": {
+    "name": "Lili",
+    "character": "Lili",
+    "skin": "Default",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1026": {
+    "name": "Queen",
+    "character": "Queen",
+    "skin": "Default",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1027": {
+    "name": "Sophia",
+    "character": "Sophia",
+    "skin": "Default",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1028": {
+    "name": "Meghna",
+    "character": "Meghna",
+    "skin": "Default",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1029": {
+    "name": "Genesis",
+    "character": "Genesis",
+    "skin": "Default",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1029_S01": {
+    "name": "Genesis — Princess of Tennis",
+    "character": "Genesis",
+    "skin": "Princess of Tennis",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1030": {
+    "name": "Larla",
+    "character": "Larla",
+    "skin": "Default",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1031": {
+    "name": "Imani",
+    "character": "Imani",
+    "skin": "Default",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1032": {
+    "name": "Aamina",
+    "character": "Aamina",
+    "skin": "Default",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1033": {
+    "name": "Niyah",
+    "character": "Niyah",
+    "skin": "Default",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1034": {
+    "name": "Anisa",
+    "character": "Anisa",
+    "skin": "Default",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1035": {
+    "name": "Tanisha",
+    "character": "Tanisha",
+    "skin": "Default",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1036": {
+    "name": "Kathy",
+    "character": "Kathy",
+    "skin": "Default",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1037": {
+    "name": "Jihkuang",
+    "character": "Jihkuang",
+    "skin": "Default",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1037_S01": {
+    "name": "Jihkuang — DJ Queen",
+    "character": "Jihkuang",
+    "skin": "DJ Queen",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1038": {
+    "name": "Meiyueh",
+    "character": "Meiyueh",
+    "skin": "Default",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1038_S01": {
+    "name": "Meiyueh — Brothel Queen",
+    "character": "Meiyueh",
+    "skin": "Brothel Queen",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1039": {
+    "name": "Hsinling",
+    "character": "Hsinling",
+    "skin": "Default",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1040": {
+    "name": "Kanna",
+    "character": "Kanna",
+    "skin": "Default",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1041": {
+    "name": "Purin",
+    "character": "Purin",
+    "skin": "Default",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1042": {
+    "name": "Kia",
+    "character": "Kia",
+    "skin": "Default",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1043": {
+    "name": "Yuyen",
+    "character": "Yuyen",
+    "skin": "Default",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1044": {
+    "name": "Minami",
+    "character": "Minami",
+    "skin": "Default",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1045": {
+    "name": "Alice",
+    "character": "Alice",
+    "skin": "Default",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1046": {
+    "name": "Iven",
+    "character": "Iven",
+    "skin": "Default",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1047": {
+    "name": "Pailin",
+    "character": "Pailin",
+    "skin": "Default",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1048": {
+    "name": "Chihua",
+    "character": "Chihua",
+    "skin": "Default",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1049": {
+    "name": "Zheyueh",
+    "character": "Zheyueh",
+    "skin": "Default",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1049_S01": {
+    "name": "Zheyueh — Cheer Lolipop",
+    "character": "Zheyueh",
+    "skin": "Cheer Lolipop",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1050": {
+    "name": "Xiangchen",
+    "character": "Xiangchen",
+    "skin": "Default",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1051": {
+    "name": "Tenka",
+    "character": "Tenka",
+    "skin": "Default",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1052": {
+    "name": "Chizuru",
+    "character": "Chizuru",
+    "skin": "Default",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1053": {
+    "name": "Edith",
+    "character": "Edith",
+    "skin": "Default",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1053_S01": {
+    "name": "Edith — Kitty Maid",
+    "character": "Edith",
+    "skin": "Kitty Maid",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1054": {
+    "name": "Jasmine",
+    "character": "Jasmine",
+    "skin": "Default",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1055": {
+    "name": "Rebecca",
+    "character": "Rebecca",
+    "skin": "Default",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1056": {
+    "name": "Nidia",
+    "character": "Nidia",
+    "skin": "Default",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1057": {
+    "name": "Doreen",
+    "character": "Doreen",
+    "skin": "Default",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1057_S01": {
+    "name": "Doreen — Man-Eater Lover",
+    "character": "Doreen",
+    "skin": "Man-Eater Lover",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1058": {
+    "name": "Diana",
+    "character": "Diana",
+    "skin": "Default",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1058_S01": {
+    "name": "Diana — Secret Party．Super",
+    "character": "Diana",
+    "skin": "Secret Party．Super",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1058_S02": {
+    "name": "Diana — Love Lesson",
+    "character": "Diana",
+    "skin": "Love Lesson",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1059": {
+    "name": "Jill",
+    "character": "Jill",
+    "skin": "Default",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1060": {
+    "name": "Luna",
+    "character": "Luna",
+    "skin": "Default",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1061": {
+    "name": "Huanli",
+    "character": "Huanli",
+    "skin": "Default",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1062": {
+    "name": "Elizabeth",
+    "character": "Elizabeth",
+    "skin": "Default",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1063": {
+    "name": "Eimi Fukada",
+    "character": "Eimi Fukada",
+    "skin": "Default",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1063_S01": {
+    "name": "Eimi Fukada — Crescent Hatsumōde",
+    "character": "Eimi Fukada",
+    "skin": "Crescent Hatsumōde",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1063_S02": {
+    "name": "Eimi Fukada — Rainy Rosemallow",
+    "character": "Eimi Fukada",
+    "skin": "Rainy Rosemallow",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1064": {
+    "name": "Eimi Succubus",
+    "character": "Eimi Succubus",
+    "skin": "Default",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1065": {
+    "name": "Kia the Rabbit",
+    "character": "Kia the Rabbit",
+    "skin": "Default",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1067": {
+    "name": "Sibyl",
+    "character": "Sibyl",
+    "skin": "Default",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1068": {
+    "name": "Andromeda",
+    "character": "Andromeda",
+    "skin": "Default",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1069": {
+    "name": "Pet 1069",
+    "character": "Pet 1069",
+    "skin": "Default",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1070": {
+    "name": "Librarian Saint Eimi",
+    "character": "Librarian Saint Eimi",
+    "skin": "Default",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1072": {
+    "name": "Kikyo",
+    "character": "Kikyo",
+    "skin": "Default",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1073": {
+    "name": "Sorcerer Alma",
+    "character": "Sorcerer Alma",
+    "skin": "Default",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1074": {
+    "name": "Thea",
+    "character": "Thea",
+    "skin": "Default",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1074_S01": {
+    "name": "Thea — Fitness Lovely",
+    "character": "Thea",
+    "skin": "Fitness Lovely",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1075": {
+    "name": "Haruka",
+    "character": "Haruka",
+    "skin": "Default",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1075_S01": {
+    "name": "Haruka — Fairy of Baseball",
+    "character": "Haruka",
+    "skin": "Fairy of Baseball",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1076": {
+    "name": "Officer Masako",
+    "character": "Officer Masako",
+    "skin": "Default",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1076_S01": {
+    "name": "Officer Masako — Elegant gown",
+    "character": "Officer Masako",
+    "skin": "Elegant gown",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1077": {
+    "name": "Diva Aiko",
+    "character": "Diva Aiko",
+    "skin": "Default",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1077_S01": {
+    "name": "Diva Aiko — Tayū Aiko",
+    "character": "Diva Aiko",
+    "skin": "Tayū Aiko",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1077_S02": {
+    "name": "Diva Aiko — Summer Muses",
+    "character": "Diva Aiko",
+    "skin": "Summer Muses",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1078": {
+    "name": "Veera and Reine",
+    "character": "Veera and Reine",
+    "skin": "Default",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1078_S01": {
+    "name": "Veera and Reine — Sexy Twins Patrol",
+    "character": "Veera and Reine",
+    "skin": "Sexy Twins Patrol",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1079": {
+    "name": "Seraphina and Rebel",
+    "character": "Seraphina and Rebel",
+    "skin": "Default",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1079_S01": {
+    "name": "Seraphina and Rebel — Sexy Cat and Rabbit",
+    "character": "Seraphina and Rebel",
+    "skin": "Sexy Cat and Rabbit",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1080": {
+    "name": "Sword Maiden Veronica",
+    "character": "Sword Maiden Veronica",
+    "skin": "Default",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1080_S01": {
+    "name": "Sword Maiden Veronica — Mood Music Girl",
+    "character": "Sword Maiden Veronica",
+    "skin": "Mood Music Girl",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1081": {
+    "name": "Oni Miyuki",
+    "character": "Oni Miyuki",
+    "skin": "Default",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1081_S01": {
+    "name": "Oni Miyuki — Tempt Inspiration",
+    "character": "Oni Miyuki",
+    "skin": "Tempt Inspiration",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1082": {
+    "name": "Degraded Elf Juno",
+    "character": "Degraded Elf Juno",
+    "skin": "Default",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1082_S01": {
+    "name": "Degraded Elf Juno — Butterfly of Ring．Super",
+    "character": "Degraded Elf Juno",
+    "skin": "Butterfly of Ring．Super",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1083": {
+    "name": "Grand Tailor Eimi",
+    "character": "Grand Tailor Eimi",
+    "skin": "Default",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1084": {
+    "name": "Alch. Twins Eimi & Shasa",
+    "character": "Alch. Twins Eimi & Shasa",
+    "skin": "Default",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1085": {
+    "name": "Lida the ewe",
+    "character": "Lida the ewe",
+    "skin": "Default",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1086": {
+    "name": "Sword Master Kiriko",
+    "character": "Sword Master Kiriko",
+    "skin": "Default",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1087": {
+    "name": "Lux and Eimi",
+    "character": "Lux and Eimi",
+    "skin": "Default",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1088": {
+    "name": "Crystal",
+    "character": "Crystal",
+    "skin": "Default",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1088_S01": {
+    "name": "Crystal — Lonely Senior",
+    "character": "Crystal",
+    "skin": "Lonely Senior",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1089": {
+    "name": "Yafu",
+    "character": "Yafu",
+    "skin": "Default",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1089_S01": {
+    "name": "Yafu — The libido penalty",
+    "character": "Yafu",
+    "skin": "The libido penalty",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1089_S02": {
+    "name": "Yafu — Hole in one",
+    "character": "Yafu",
+    "skin": "Hole in one",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1090": {
+    "name": "Auri",
+    "character": "Auri",
+    "skin": "Default",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1091": {
+    "name": "Mircea",
+    "character": "Mircea",
+    "skin": "Default",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1092": {
+    "name": "Magician Girl Shasa",
+    "character": "Magician Girl Shasa",
+    "skin": "Default",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1093": {
+    "name": "Gemologist Eimi",
+    "character": "Gemologist Eimi",
+    "skin": "Default",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1094": {
+    "name": "Moying",
+    "character": "Moying",
+    "skin": "Default",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1095": {
+    "name": "Arushi",
+    "character": "Arushi",
+    "skin": "Default",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1096": {
+    "name": "The Judgement Sword Kaoru",
+    "character": "The Judgement Sword Kaoru",
+    "skin": "Default",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1096_S01": {
+    "name": "The Judgement Sword Kaoru — During Lunch Break",
+    "character": "The Judgement Sword Kaoru",
+    "skin": "During Lunch Break",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1097": {
+    "name": "Homura",
+    "character": "Homura",
+    "skin": "Default",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1097_S01": {
+    "name": "Homura — Isekai Invitation",
+    "character": "Homura",
+    "skin": "Isekai Invitation",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1098": {
+    "name": "Delna",
+    "character": "Delna",
+    "skin": "Default",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1099": {
+    "name": "Trivia",
+    "character": "Trivia",
+    "skin": "Default",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1100": {
+    "name": "Phoebe",
+    "character": "Phoebe",
+    "skin": "Default",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1101": {
+    "name": "Baiyuan",
+    "character": "Baiyuan",
+    "skin": "Default",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1102": {
+    "name": "Grace",
+    "character": "Grace",
+    "skin": "Default",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1103": {
+    "name": "Elanie",
+    "character": "Elanie",
+    "skin": "Default",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1104": {
+    "name": "Wutou",
+    "character": "Wutou",
+    "skin": "Default",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1105": {
+    "name": "Viola",
+    "character": "Viola",
+    "skin": "Default",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1106": {
+    "name": "Lilian",
+    "character": "Lilian",
+    "skin": "Default",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1107": {
+    "name": "Jinxue",
+    "character": "Jinxue",
+    "skin": "Default",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1107_S01": {
+    "name": "Jinxue — Demon's Bleeder",
+    "character": "Jinxue",
+    "skin": "Demon's Bleeder",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1108": {
+    "name": "Odelia",
+    "character": "Odelia",
+    "skin": "Default",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1108_S02": {
+    "name": "Odelia — Ninja Yojinbo",
+    "character": "Odelia",
+    "skin": "Ninja Yojinbo",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1109": {
+    "name": "Beverly",
+    "character": "Beverly",
+    "skin": "Default",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1110": {
+    "name": "Saki",
+    "character": "Saki",
+    "skin": "Default",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1110_S01": {
+    "name": "Saki — Seek to live on",
+    "character": "Saki",
+    "skin": "Seek to live on",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1111": {
+    "name": "ZhouYu",
+    "character": "ZhouYu",
+    "skin": "Default",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1112": {
+    "name": "Hana",
+    "character": "Hana",
+    "skin": "Default",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1113": {
+    "name": "CaoCao",
+    "character": "CaoCao",
+    "skin": "Default",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1114": {
+    "name": "ZhugeLiang",
+    "character": "ZhugeLiang",
+    "skin": "Default",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1115": {
+    "name": "SunCe",
+    "character": "SunCe",
+    "skin": "Default",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1116": {
+    "name": "Hedy",
+    "character": "Hedy",
+    "skin": "Default",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1117": {
+    "name": "LingXian",
+    "character": "LingXian",
+    "skin": "Default",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1118": {
+    "name": "ZhangFei",
+    "character": "ZhangFei",
+    "skin": "Default",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1119": {
+    "name": "WuZetian",
+    "character": "WuZetian",
+    "skin": "Default",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1120": {
+    "name": "Mira",
+    "character": "Mira",
+    "skin": "Default",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1121": {
+    "name": "Chihaya",
+    "character": "Chihaya",
+    "skin": "Default",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1122": {
+    "name": "Melanie",
+    "character": "Melanie",
+    "skin": "Default",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1123": {
+    "name": "ZhaoXue",
+    "character": "ZhaoXue",
+    "skin": "Default",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1124": {
+    "name": "Celia",
+    "character": "Celia",
+    "skin": "Default",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1125": {
+    "name": "XiaoQiao",
+    "character": "XiaoQiao",
+    "skin": "Default",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1126": {
+    "name": "DaQiao",
+    "character": "DaQiao",
+    "skin": "Default",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1128": {
+    "name": "Glycine",
+    "character": "Glycine",
+    "skin": "Default",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Pets_PetBG1129": {
+    "name": "Tia",
+    "character": "Tia",
+    "skin": "Default",
+    "kind": "pet",
+    "source": "kingofkinks"
+  },
+  "Secretary_4001_Ch2_FT_Lv1": {
+    "name": "Ein — Ch2 FT Lv1",
+    "character": "Ein",
+    "skin": "Ch2 FT Lv1",
+    "kind": "secretary",
+    "source": "kingofkinks"
+  },
+  "Secretary_4001_Ch2_FT_Lv2": {
+    "name": "Ein — Ch2 FT Lv2",
+    "character": "Ein",
+    "skin": "Ch2 FT Lv2",
+    "kind": "secretary",
+    "source": "kingofkinks"
+  },
+  "Secretary_4001_Ch4_Command": {
+    "name": "Ein — Ch4 Command",
+    "character": "Ein",
+    "skin": "Ch4 Command",
+    "kind": "secretary",
+    "source": "kingofkinks"
+  },
+  "Secretary_4002_Ch2_FT_Lv1": {
+    "name": "Zwei — Ch2 FT Lv1",
+    "character": "Zwei",
+    "skin": "Ch2 FT Lv1",
+    "kind": "secretary",
+    "source": "kingofkinks"
+  },
+  "Secretary_4002_Ch2_FT_Lv2": {
+    "name": "Zwei — Ch2 FT Lv2",
+    "character": "Zwei",
+    "skin": "Ch2 FT Lv2",
+    "kind": "secretary",
+    "source": "kingofkinks"
+  },
+  "Secretary_4002_Ch4_Command": {
+    "name": "Zwei — Ch4 Command",
+    "character": "Zwei",
+    "skin": "Ch4 Command",
+    "kind": "secretary",
+    "source": "kingofkinks"
+  },
+  "Secretary_4003_Ch2_FT_Lv1": {
+    "name": "Drei — Ch2 FT Lv1",
+    "character": "Drei",
+    "skin": "Ch2 FT Lv1",
+    "kind": "secretary",
+    "source": "kingofkinks"
+  },
+  "Secretary_4003_Ch2_FT_Lv2": {
+    "name": "Drei — Ch2 FT Lv2",
+    "character": "Drei",
+    "skin": "Ch2 FT Lv2",
+    "kind": "secretary",
+    "source": "kingofkinks"
+  },
+  "Secretary_4003_Ch4_Command": {
+    "name": "Drei — Ch4 Command",
+    "character": "Drei",
+    "skin": "Ch4 Command",
+    "kind": "secretary",
+    "source": "kingofkinks"
+  },
+  "Secretary_4004_Ch2_FT_Lv1": {
+    "name": "Vier — Ch2 FT Lv1",
+    "character": "Vier",
+    "skin": "Ch2 FT Lv1",
+    "kind": "secretary",
+    "source": "kingofkinks"
+  },
+  "Secretary_4004_Ch2_FT_Lv2": {
+    "name": "Vier — Ch2 FT Lv2",
+    "character": "Vier",
+    "skin": "Ch2 FT Lv2",
+    "kind": "secretary",
+    "source": "kingofkinks"
+  },
+  "Secretary_4004_Ch4_Command": {
+    "name": "Vier — Ch4 Command",
+    "character": "Vier",
+    "skin": "Ch4 Command",
+    "kind": "secretary",
+    "source": "kingofkinks"
+  },
+  "Secretary_4005_Ch2_FT_Lv1": {
+    "name": "Epsilon — Ch2 FT Lv1",
+    "character": "Epsilon",
+    "skin": "Ch2 FT Lv1",
+    "kind": "secretary",
+    "source": "kingofkinks"
+  },
+  "Secretary_4005_Ch2_FT_Lv2": {
+    "name": "Epsilon — Ch2 FT Lv2",
+    "character": "Epsilon",
+    "skin": "Ch2 FT Lv2",
+    "kind": "secretary",
+    "source": "kingofkinks"
+  },
+  "Secretary_4005_Ch4_Command": {
+    "name": "Epsilon — Ch4 Command",
+    "character": "Epsilon",
+    "skin": "Ch4 Command",
+    "kind": "secretary",
+    "source": "kingofkinks"
+  },
+  "Secretary_4006_Ch2_FT_Lv1": {
+    "name": "Zeta — Ch2 FT Lv1",
+    "character": "Zeta",
+    "skin": "Ch2 FT Lv1",
+    "kind": "secretary",
+    "source": "kingofkinks"
+  },
+  "Secretary_4006_Ch2_FT_Lv2": {
+    "name": "Zeta — Ch2 FT Lv2",
+    "character": "Zeta",
+    "skin": "Ch2 FT Lv2",
+    "kind": "secretary",
+    "source": "kingofkinks"
+  },
+  "Secretary_4006_Ch4_Command": {
+    "name": "Zeta — Ch4 Command",
+    "character": "Zeta",
+    "skin": "Ch4 Command",
+    "kind": "secretary",
+    "source": "kingofkinks"
+  },
+  "Secretary_4007_Ch2_FT_Lv1": {
+    "name": "Eta — Ch2 FT Lv1",
+    "character": "Eta",
+    "skin": "Ch2 FT Lv1",
+    "kind": "secretary",
+    "source": "kingofkinks"
+  },
+  "Secretary_4007_Ch2_FT_Lv2": {
+    "name": "Eta — Ch2 FT Lv2",
+    "character": "Eta",
+    "skin": "Ch2 FT Lv2",
+    "kind": "secretary",
+    "source": "kingofkinks"
+  },
+  "Secretary_4007_Ch4_Command": {
+    "name": "Eta — Ch4 Command",
+    "character": "Eta",
+    "skin": "Ch4 Command",
+    "kind": "secretary",
+    "source": "kingofkinks"
+  },
+  "Secretary_4008_Ch2_FT_Lv1": {
+    "name": "Theta — Ch2 FT Lv1",
+    "character": "Theta",
+    "skin": "Ch2 FT Lv1",
+    "kind": "secretary",
+    "source": "kingofkinks"
+  },
+  "Secretary_4008_Ch2_FT_Lv2": {
+    "name": "Theta — Ch2 FT Lv2",
+    "character": "Theta",
+    "skin": "Ch2 FT Lv2",
+    "kind": "secretary",
+    "source": "kingofkinks"
+  },
+  "Secretary_4008_Ch4_Command": {
+    "name": "Theta — Ch4 Command",
+    "character": "Theta",
+    "skin": "Ch4 Command",
+    "kind": "secretary",
+    "source": "kingofkinks"
+  },
+  "Secretary_4009_Ch2_FT_Lv1": {
+    "name": "Kappa — Ch2 FT Lv1",
+    "character": "Kappa",
+    "skin": "Ch2 FT Lv1",
+    "kind": "secretary",
+    "source": "kingofkinks"
+  },
+  "Secretary_4009_Ch2_FT_Lv2": {
+    "name": "Kappa — Ch2 FT Lv2",
+    "character": "Kappa",
+    "skin": "Ch2 FT Lv2",
+    "kind": "secretary",
+    "source": "kingofkinks"
+  },
+  "Secretary_4009_Ch4_Command": {
+    "name": "Kappa — Ch4 Command",
+    "character": "Kappa",
+    "skin": "Ch4 Command",
+    "kind": "secretary",
+    "source": "kingofkinks"
+  },
+  "Secretary_4010_Ch2_FT_Lv1": {
+    "name": "Lota — Ch2 FT Lv1",
+    "character": "Lota",
+    "skin": "Ch2 FT Lv1",
+    "kind": "secretary",
+    "source": "kingofkinks"
+  },
+  "Secretary_4010_Ch2_FT_Lv2": {
+    "name": "Lota — Ch2 FT Lv2",
+    "character": "Lota",
+    "skin": "Ch2 FT Lv2",
+    "kind": "secretary",
+    "source": "kingofkinks"
+  },
+  "Secretary_4010_Ch4_Command": {
+    "name": "Lota — Ch4 Command",
+    "character": "Lota",
+    "skin": "Ch4 Command",
+    "kind": "secretary",
+    "source": "kingofkinks"
+  },
+  "Secretary_4011_Ch2_FT_Lv1": {
+    "name": "Lambda — Ch2 FT Lv1",
+    "character": "Lambda",
+    "skin": "Ch2 FT Lv1",
+    "kind": "secretary",
+    "source": "kingofkinks"
+  },
+  "Secretary_4011_Ch2_FT_Lv2": {
+    "name": "Lambda — Ch2 FT Lv2",
+    "character": "Lambda",
+    "skin": "Ch2 FT Lv2",
+    "kind": "secretary",
+    "source": "kingofkinks"
+  },
+  "Secretary_4011_Ch4_Command": {
+    "name": "Lambda — Ch4 Command",
+    "character": "Lambda",
+    "skin": "Ch4 Command",
+    "kind": "secretary",
+    "source": "kingofkinks"
+  },
+  "Secretary_4012_Ch2_FT_Lv1": {
+    "name": "Mi — Ch2 FT Lv1",
+    "character": "Mi",
+    "skin": "Ch2 FT Lv1",
+    "kind": "secretary",
+    "source": "kingofkinks"
+  },
+  "Secretary_4012_Ch2_FT_Lv2": {
+    "name": "Mi — Ch2 FT Lv2",
+    "character": "Mi",
+    "skin": "Ch2 FT Lv2",
+    "kind": "secretary",
+    "source": "kingofkinks"
+  },
+  "Secretary_4012_Ch4_Command": {
+    "name": "Mi — Ch4 Command",
+    "character": "Mi",
+    "skin": "Ch4 Command",
+    "kind": "secretary",
+    "source": "kingofkinks"
+  },
+  "Secretary_4013_Ch2_FT_Lv1": {
+    "name": "Phidin — Ch2 FT Lv1",
+    "character": "Phidin",
+    "skin": "Ch2 FT Lv1",
+    "kind": "secretary",
+    "source": "kingofkinks"
+  },
+  "Secretary_4013_Ch2_FT_Lv2": {
+    "name": "Phidin — Ch2 FT Lv2",
+    "character": "Phidin",
+    "skin": "Ch2 FT Lv2",
+    "kind": "secretary",
+    "source": "kingofkinks"
+  },
+  "Secretary_4013_Ch4_Command": {
+    "name": "Phidin — Ch4 Command",
+    "character": "Phidin",
+    "skin": "Ch4 Command",
+    "kind": "secretary",
+    "source": "kingofkinks"
+  },
+  "Secretary_4014_Ch2_FT_Lv1": {
+    "name": "Pithikos — Ch2 FT Lv1",
+    "character": "Pithikos",
+    "skin": "Ch2 FT Lv1",
+    "kind": "secretary",
+    "source": "kingofkinks"
+  },
+  "Secretary_4014_Ch2_FT_Lv2": {
+    "name": "Pithikos — Ch2 FT Lv2",
+    "character": "Pithikos",
+    "skin": "Ch2 FT Lv2",
+    "kind": "secretary",
+    "source": "kingofkinks"
+  },
+  "Secretary_4014_Ch4_Command": {
+    "name": "Pithikos — Ch4 Command",
+    "character": "Pithikos",
+    "skin": "Ch4 Command",
+    "kind": "secretary",
+    "source": "kingofkinks"
+  },
+  "Secretary_4015_Ch2_FT_Lv1": {
+    "name": "Kroko — Ch2 FT Lv1",
+    "character": "Kroko",
+    "skin": "Ch2 FT Lv1",
+    "kind": "secretary",
+    "source": "kingofkinks"
+  },
+  "Secretary_4015_Ch2_FT_Lv2": {
+    "name": "Kroko — Ch2 FT Lv2",
+    "character": "Kroko",
+    "skin": "Ch2 FT Lv2",
+    "kind": "secretary",
+    "source": "kingofkinks"
+  },
+  "Secretary_4015_Ch4_Command": {
+    "name": "Kroko — Ch4 Command",
+    "character": "Kroko",
+    "skin": "Ch4 Command",
+    "kind": "secretary",
+    "source": "kingofkinks"
+  },
+  "Secretary_SecretaryBG4001": {
+    "name": "Ein",
+    "character": "Ein",
+    "skin": "Default",
+    "kind": "secretary",
+    "source": "kingofkinks"
+  },
+  "Secretary_SecretaryBG4002": {
+    "name": "Zwei",
+    "character": "Zwei",
+    "skin": "Default",
+    "kind": "secretary",
+    "source": "kingofkinks"
+  },
+  "Secretary_SecretaryBG4003": {
+    "name": "Drei",
+    "character": "Drei",
+    "skin": "Default",
+    "kind": "secretary",
+    "source": "kingofkinks"
+  },
+  "Secretary_SecretaryBG4004": {
+    "name": "Vier",
+    "character": "Vier",
+    "skin": "Default",
+    "kind": "secretary",
+    "source": "kingofkinks"
+  },
+  "Secretary_SecretaryBG4005": {
+    "name": "Epsilon",
+    "character": "Epsilon",
+    "skin": "Default",
+    "kind": "secretary",
+    "source": "kingofkinks"
+  },
+  "Secretary_SecretaryBG4006": {
+    "name": "Zeta",
+    "character": "Zeta",
+    "skin": "Default",
+    "kind": "secretary",
+    "source": "kingofkinks"
+  },
+  "Secretary_SecretaryBG4007": {
+    "name": "Eta",
+    "character": "Eta",
+    "skin": "Default",
+    "kind": "secretary",
+    "source": "kingofkinks"
+  },
+  "Secretary_SecretaryBG4008": {
+    "name": "Theta",
+    "character": "Theta",
+    "skin": "Default",
+    "kind": "secretary",
+    "source": "kingofkinks"
+  },
+  "Secretary_SecretaryBG4009": {
+    "name": "Kappa",
+    "character": "Kappa",
+    "skin": "Default",
+    "kind": "secretary",
+    "source": "kingofkinks"
+  },
+  "Secretary_SecretaryBG4010": {
+    "name": "Lota",
+    "character": "Lota",
+    "skin": "Default",
+    "kind": "secretary",
+    "source": "kingofkinks"
+  },
+  "Secretary_SecretaryBG4011": {
+    "name": "Lambda",
+    "character": "Lambda",
+    "skin": "Default",
+    "kind": "secretary",
+    "source": "kingofkinks"
+  },
+  "Secretary_SecretaryBG4012": {
+    "name": "Mi",
+    "character": "Mi",
+    "skin": "Default",
+    "kind": "secretary",
+    "source": "kingofkinks"
+  },
+  "Secretary_SecretaryBG4013": {
+    "name": "Phidin",
+    "character": "Phidin",
+    "skin": "Default",
+    "kind": "secretary",
+    "source": "kingofkinks"
+  },
+  "Secretary_SecretaryBG4014": {
+    "name": "Pithikos",
+    "character": "Pithikos",
+    "skin": "Default",
+    "kind": "secretary",
+    "source": "kingofkinks"
+  },
+  "Secretary_SecretaryBG4015": {
+    "name": "Kroko",
+    "character": "Kroko",
+    "skin": "Default",
+    "kind": "secretary",
+    "source": "kingofkinks"
+  },
+  "SexualDatingSpine_1001_AVG_Ch1": {
+    "name": "Tekka — Dating AVG Ch1",
+    "character": "Tekka",
+    "skin": "Dating AVG Ch1",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "SexualDatingSpine_1001_AVG_Ch2": {
+    "name": "Tekka — Dating AVG Ch2",
+    "character": "Tekka",
+    "skin": "Dating AVG Ch2",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "SexualDatingSpine_1001_AVG_Ch3": {
+    "name": "Tekka — Dating AVG Ch3",
+    "character": "Tekka",
+    "skin": "Dating AVG Ch3",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "SexualDatingSpine_1001_AVG_Ch4": {
+    "name": "Tekka — Dating AVG Ch4",
+    "character": "Tekka",
+    "skin": "Dating AVG Ch4",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "SexualDatingSpine_1004_AVG_Ch1": {
+    "name": "Huaxi — Dating AVG Ch1",
+    "character": "Huaxi",
+    "skin": "Dating AVG Ch1",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "SexualDatingSpine_1004_AVG_Ch2": {
+    "name": "Huaxi — Dating AVG Ch2",
+    "character": "Huaxi",
+    "skin": "Dating AVG Ch2",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "SexualDatingSpine_1004_AVG_Ch3": {
+    "name": "Huaxi — Dating AVG Ch3",
+    "character": "Huaxi",
+    "skin": "Dating AVG Ch3",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "SexualDatingSpine_1004_AVG_Ch4": {
+    "name": "Huaxi — Dating AVG Ch4",
+    "character": "Huaxi",
+    "skin": "Dating AVG Ch4",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "SexualDatingSpine_1011_AVG_Ch1": {
+    "name": "Rin — Dating AVG Ch1",
+    "character": "Rin",
+    "skin": "Dating AVG Ch1",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "SexualDatingSpine_1011_AVG_Ch2": {
+    "name": "Rin — Dating AVG Ch2",
+    "character": "Rin",
+    "skin": "Dating AVG Ch2",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "SexualDatingSpine_1011_AVG_Ch3": {
+    "name": "Rin — Dating AVG Ch3",
+    "character": "Rin",
+    "skin": "Dating AVG Ch3",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "SexualDatingSpine_1011_AVG_Ch4": {
+    "name": "Rin — Dating AVG Ch4",
+    "character": "Rin",
+    "skin": "Dating AVG Ch4",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "SexualDatingSpine_1012_AVG_Ch1": {
+    "name": "Ayano — Dating AVG Ch1",
+    "character": "Ayano",
+    "skin": "Dating AVG Ch1",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "SexualDatingSpine_1012_AVG_Ch2": {
+    "name": "Ayano — Dating AVG Ch2",
+    "character": "Ayano",
+    "skin": "Dating AVG Ch2",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "SexualDatingSpine_1012_AVG_Ch3": {
+    "name": "Ayano — Dating AVG Ch3",
+    "character": "Ayano",
+    "skin": "Dating AVG Ch3",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "SexualDatingSpine_1012_AVG_Ch4": {
+    "name": "Ayano — Dating AVG Ch4",
+    "character": "Ayano",
+    "skin": "Dating AVG Ch4",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "SexualDatingSpine_1022_AVG_Ch1": {
+    "name": "Claire — Dating AVG Ch1",
+    "character": "Claire",
+    "skin": "Dating AVG Ch1",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "SexualDatingSpine_1022_AVG_Ch2": {
+    "name": "Claire — Dating AVG Ch2",
+    "character": "Claire",
+    "skin": "Dating AVG Ch2",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "SexualDatingSpine_1022_AVG_Ch3": {
+    "name": "Claire — Dating AVG Ch3",
+    "character": "Claire",
+    "skin": "Dating AVG Ch3",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "SexualDatingSpine_1022_AVG_Ch4": {
+    "name": "Claire — Dating AVG Ch4",
+    "character": "Claire",
+    "skin": "Dating AVG Ch4",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "SexualDatingSpine_1029_AVG_Ch1": {
+    "name": "Genesis — Dating AVG Ch1",
+    "character": "Genesis",
+    "skin": "Dating AVG Ch1",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "SexualDatingSpine_1029_AVG_Ch2": {
+    "name": "Genesis — Dating AVG Ch2",
+    "character": "Genesis",
+    "skin": "Dating AVG Ch2",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "SexualDatingSpine_1029_AVG_Ch3": {
+    "name": "Genesis — Dating AVG Ch3",
+    "character": "Genesis",
+    "skin": "Dating AVG Ch3",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "SexualDatingSpine_1029_AVG_Ch4": {
+    "name": "Genesis — Dating AVG Ch4",
+    "character": "Genesis",
+    "skin": "Dating AVG Ch4",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "SexualDatingSpine_1037_AVG_Ch1": {
+    "name": "Jihkuang — Dating AVG Ch1",
+    "character": "Jihkuang",
+    "skin": "Dating AVG Ch1",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "SexualDatingSpine_1037_AVG_Ch2": {
+    "name": "Jihkuang — Dating AVG Ch2",
+    "character": "Jihkuang",
+    "skin": "Dating AVG Ch2",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "SexualDatingSpine_1037_AVG_Ch3": {
+    "name": "Jihkuang — Dating AVG Ch3",
+    "character": "Jihkuang",
+    "skin": "Dating AVG Ch3",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "SexualDatingSpine_1037_AVG_Ch4": {
+    "name": "Jihkuang — Dating AVG Ch4",
+    "character": "Jihkuang",
+    "skin": "Dating AVG Ch4",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "SexualDatingSpine_1038_AVG_Ch1": {
+    "name": "Meiyueh — Dating AVG Ch1",
+    "character": "Meiyueh",
+    "skin": "Dating AVG Ch1",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "SexualDatingSpine_1038_AVG_Ch2": {
+    "name": "Meiyueh — Dating AVG Ch2",
+    "character": "Meiyueh",
+    "skin": "Dating AVG Ch2",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "SexualDatingSpine_1038_AVG_Ch3": {
+    "name": "Meiyueh — Dating AVG Ch3",
+    "character": "Meiyueh",
+    "skin": "Dating AVG Ch3",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "SexualDatingSpine_1038_AVG_Ch4": {
+    "name": "Meiyueh — Dating AVG Ch4",
+    "character": "Meiyueh",
+    "skin": "Dating AVG Ch4",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "SexualDatingSpine_1051_AVG_Ch1": {
+    "name": "Tenka — Dating AVG Ch1",
+    "character": "Tenka",
+    "skin": "Dating AVG Ch1",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "SexualDatingSpine_1051_AVG_Ch2": {
+    "name": "Tenka — Dating AVG Ch2",
+    "character": "Tenka",
+    "skin": "Dating AVG Ch2",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "SexualDatingSpine_1051_AVG_Ch3": {
+    "name": "Tenka — Dating AVG Ch3",
+    "character": "Tenka",
+    "skin": "Dating AVG Ch3",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "SexualDatingSpine_1051_AVG_Ch4": {
+    "name": "Tenka — Dating AVG Ch4",
+    "character": "Tenka",
+    "skin": "Dating AVG Ch4",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "SexualDatingSpine_1053_AVG_Ch1": {
+    "name": "Edith — Dating AVG Ch1",
+    "character": "Edith",
+    "skin": "Dating AVG Ch1",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "SexualDatingSpine_1053_AVG_Ch2": {
+    "name": "Edith — Dating AVG Ch2",
+    "character": "Edith",
+    "skin": "Dating AVG Ch2",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "SexualDatingSpine_1053_AVG_Ch3": {
+    "name": "Edith — Dating AVG Ch3",
+    "character": "Edith",
+    "skin": "Dating AVG Ch3",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "SexualDatingSpine_1053_AVG_Ch4": {
+    "name": "Edith — Dating AVG Ch4",
+    "character": "Edith",
+    "skin": "Dating AVG Ch4",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "SexualDatingSpine_1058_AVG_Ch1": {
+    "name": "Diana — Dating AVG Ch1",
+    "character": "Diana",
+    "skin": "Dating AVG Ch1",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "SexualDatingSpine_1058_AVG_Ch2": {
+    "name": "Diana — Dating AVG Ch2",
+    "character": "Diana",
+    "skin": "Dating AVG Ch2",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "SexualDatingSpine_1058_AVG_Ch3": {
+    "name": "Diana — Dating AVG Ch3",
+    "character": "Diana",
+    "skin": "Dating AVG Ch3",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "SexualDatingSpine_1058_AVG_Ch4": {
+    "name": "Diana — Dating AVG Ch4",
+    "character": "Diana",
+    "skin": "Dating AVG Ch4",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "SexualDatingSpine_1067_AVG_Ch1": {
+    "name": "Sibyl — Dating AVG Ch1",
+    "character": "Sibyl",
+    "skin": "Dating AVG Ch1",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "SexualDatingSpine_1067_AVG_Ch2": {
+    "name": "Sibyl — Dating AVG Ch2",
+    "character": "Sibyl",
+    "skin": "Dating AVG Ch2",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "SexualDatingSpine_1067_AVG_Ch3": {
+    "name": "Sibyl — Dating AVG Ch3",
+    "character": "Sibyl",
+    "skin": "Dating AVG Ch3",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "SexualDatingSpine_1067_AVG_Ch4": {
+    "name": "Sibyl — Dating AVG Ch4",
+    "character": "Sibyl",
+    "skin": "Dating AVG Ch4",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "SexualDatingSpine_1077_AVG_Ch1": {
+    "name": "Diva Aiko — Dating AVG Ch1",
+    "character": "Diva Aiko",
+    "skin": "Dating AVG Ch1",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "SexualDatingSpine_1077_AVG_Ch2": {
+    "name": "Diva Aiko — Dating AVG Ch2",
+    "character": "Diva Aiko",
+    "skin": "Dating AVG Ch2",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "SexualDatingSpine_1077_AVG_Ch3": {
+    "name": "Diva Aiko — Dating AVG Ch3",
+    "character": "Diva Aiko",
+    "skin": "Dating AVG Ch3",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "SexualDatingSpine_1077_AVG_Ch4": {
+    "name": "Diva Aiko — Dating AVG Ch4",
+    "character": "Diva Aiko",
+    "skin": "Dating AVG Ch4",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "SexualDatingSpine_1078_AVG_Ch1": {
+    "name": "Veera and Reine — Dating AVG Ch1",
+    "character": "Veera and Reine",
+    "skin": "Dating AVG Ch1",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "SexualDatingSpine_1078_AVG_Ch2": {
+    "name": "Veera and Reine — Dating AVG Ch2",
+    "character": "Veera and Reine",
+    "skin": "Dating AVG Ch2",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "SexualDatingSpine_1078_AVG_Ch3": {
+    "name": "Veera and Reine — Dating AVG Ch3",
+    "character": "Veera and Reine",
+    "skin": "Dating AVG Ch3",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "SexualDatingSpine_1078_AVG_Ch4": {
+    "name": "Veera and Reine — Dating AVG Ch4",
+    "character": "Veera and Reine",
+    "skin": "Dating AVG Ch4",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "SexualDatingSpine_2012_AVG_Ch1": {
+    "name": "Pet 2012 — Dating AVG Ch1",
+    "character": "Pet 2012",
+    "skin": "Dating AVG Ch1",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "SexualDatingSpine_2012_AVG_Ch2": {
+    "name": "Pet 2012 — Dating AVG Ch2",
+    "character": "Pet 2012",
+    "skin": "Dating AVG Ch2",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "SexualDatingSpine_2012_AVG_Ch3": {
+    "name": "Pet 2012 — Dating AVG Ch3",
+    "character": "Pet 2012",
+    "skin": "Dating AVG Ch3",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "SexualDatingSpine_2012_AVG_Ch4": {
+    "name": "Pet 2012 — Dating AVG Ch4",
+    "character": "Pet 2012",
+    "skin": "Dating AVG Ch4",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "SexualDatingSpine_Pet1022_SexualDating": {
+    "name": "Claire — Dating SexualDating",
+    "character": "Claire",
+    "skin": "Dating SexualDating",
+    "kind": "event",
+    "source": "kingofkinks"
+  },
+  "petSignature_1001": {
+    "name": "Tekka — Signature (Cloud of Silver)",
+    "character": "Tekka",
+    "skin": "Signature (Cloud of Silver)",
+    "kind": "signature",
+    "source": "kingofkinks"
+  },
+  "petSignature_1002": {
+    "name": "Yinping — Signature (Winner)",
+    "character": "Yinping",
+    "skin": "Signature (Winner)",
+    "kind": "signature",
+    "source": "kingofkinks"
+  },
+  "petSignature_1003": {
+    "name": "Rangiku — Signature (Twilight Hunter)",
+    "character": "Rangiku",
+    "skin": "Signature (Twilight Hunter)",
+    "kind": "signature",
+    "source": "kingofkinks"
+  },
+  "petSignature_1004": {
+    "name": "Huaxi — Signature (Stardust)",
+    "character": "Huaxi",
+    "skin": "Signature (Stardust)",
+    "kind": "signature",
+    "source": "kingofkinks"
+  },
+  "petSignature_1005": {
+    "name": "Shitou — Signature (Qinhuang Furnace)",
+    "character": "Shitou",
+    "skin": "Signature (Qinhuang Furnace)",
+    "kind": "signature",
+    "source": "kingofkinks"
+  },
+  "petSignature_1010": {
+    "name": "Asaka — Signature (Weeping Akaoni)",
+    "character": "Asaka",
+    "skin": "Signature (Weeping Akaoni)",
+    "kind": "signature",
+    "source": "kingofkinks"
+  },
+  "petSignature_1011": {
+    "name": "Rin — Signature (KarasuTengu)",
+    "character": "Rin",
+    "skin": "Signature (KarasuTengu)",
+    "kind": "signature",
+    "source": "kingofkinks"
+  },
+  "petSignature_1012": {
+    "name": "Ayano — Signature (Ayakashi Muramasa)",
+    "character": "Ayano",
+    "skin": "Signature (Ayakashi Muramasa)",
+    "kind": "signature",
+    "source": "kingofkinks"
+  },
+  "petSignature_1013": {
+    "name": "Mihime — Signature (Ancient Cage Fire)",
+    "character": "Mihime",
+    "skin": "Signature (Ancient Cage Fire)",
+    "kind": "signature",
+    "source": "kingofkinks"
+  },
+  "petSignature_1014": {
+    "name": "Otowa — Signature (Jikoku-Ten)",
+    "character": "Otowa",
+    "skin": "Signature (Jikoku-Ten)",
+    "kind": "signature",
+    "source": "kingofkinks"
+  },
+  "petSignature_1019": {
+    "name": "Katherine — Signature (Serpentine Sword)",
+    "character": "Katherine",
+    "skin": "Signature (Serpentine Sword)",
+    "kind": "signature",
+    "source": "kingofkinks"
+  },
+  "petSignature_1020": {
+    "name": "Olivia — Signature (Bloody Mary)",
+    "character": "Olivia",
+    "skin": "Signature (Bloody Mary)",
+    "kind": "signature",
+    "source": "kingofkinks"
+  },
+  "petSignature_1021": {
+    "name": "Reese — Signature (Brave David)",
+    "character": "Reese",
+    "skin": "Signature (Brave David)",
+    "kind": "signature",
+    "source": "kingofkinks"
+  },
+  "petSignature_1022": {
+    "name": "Claire — Signature (Chronos)",
+    "character": "Claire",
+    "skin": "Signature (Chronos)",
+    "kind": "signature",
+    "source": "kingofkinks"
+  },
+  "petSignature_1023": {
+    "name": "Peggy — Signature (Tiangongyi)",
+    "character": "Peggy",
+    "skin": "Signature (Tiangongyi)",
+    "kind": "signature",
+    "source": "kingofkinks"
+  },
+  "petSignature_1028": {
+    "name": "Meghna — Signature (Fenrir)",
+    "character": "Meghna",
+    "skin": "Signature (Fenrir)",
+    "kind": "signature",
+    "source": "kingofkinks"
+  },
+  "petSignature_1029": {
+    "name": "Genesis — Signature (Twin Destiny)",
+    "character": "Genesis",
+    "skin": "Signature (Twin Destiny)",
+    "kind": "signature",
+    "source": "kingofkinks"
+  },
+  "petSignature_1030": {
+    "name": "Larla — Signature (Follower)",
+    "character": "Larla",
+    "skin": "Signature (Follower)",
+    "kind": "signature",
+    "source": "kingofkinks"
+  },
+  "petSignature_1031": {
+    "name": "Imani — Signature (Leviathan)",
+    "character": "Imani",
+    "skin": "Signature (Leviathan)",
+    "kind": "signature",
+    "source": "kingofkinks"
+  },
+  "petSignature_1032": {
+    "name": "Aamina — Signature (The Nuer Totem)",
+    "character": "Aamina",
+    "skin": "Signature (The Nuer Totem)",
+    "kind": "signature",
+    "source": "kingofkinks"
+  },
+  "petSignature_1037": {
+    "name": "Jihkuang — Signature (Xihe)",
+    "character": "Jihkuang",
+    "skin": "Signature (Xihe)",
+    "kind": "signature",
+    "source": "kingofkinks"
+  },
+  "petSignature_1038": {
+    "name": "Meiyueh — Signature (Black Moon)",
+    "character": "Meiyueh",
+    "skin": "Signature (Black Moon)",
+    "kind": "signature",
+    "source": "kingofkinks"
+  },
+  "petSignature_1047": {
+    "name": "Pailin — Signature (MuXiang)",
+    "character": "Pailin",
+    "skin": "Signature (MuXiang)",
+    "kind": "signature",
+    "source": "kingofkinks"
+  },
+  "petSignature_1048": {
+    "name": "Chihua — Signature (Smoker)",
+    "character": "Chihua",
+    "skin": "Signature (Smoker)",
+    "kind": "signature",
+    "source": "kingofkinks"
+  },
+  "petSignature_1049": {
+    "name": "Zheyueh — Signature (Narukami)",
+    "character": "Zheyueh",
+    "skin": "Signature (Narukami)",
+    "kind": "signature",
+    "source": "kingofkinks"
+  },
+  "petSignature_1050": {
+    "name": "Xiangchen — Signature (Cloud Charm)",
+    "character": "Xiangchen",
+    "skin": "Signature (Cloud Charm)",
+    "kind": "signature",
+    "source": "kingofkinks"
+  },
+  "petSignature_1051": {
+    "name": "Tenka — Signature (Yamato Spirit)",
+    "character": "Tenka",
+    "skin": "Signature (Yamato Spirit)",
+    "kind": "signature",
+    "source": "kingofkinks"
+  },
+  "petSignature_1052": {
+    "name": "Chizuru — Signature (Ghost Path)",
+    "character": "Chizuru",
+    "skin": "Signature (Ghost Path)",
+    "kind": "signature",
+    "source": "kingofkinks"
+  },
+  "petSignature_1053": {
+    "name": "Edith — Signature (Tesvat)",
+    "character": "Edith",
+    "skin": "Signature (Tesvat)",
+    "kind": "signature",
+    "source": "kingofkinks"
+  },
+  "petSignature_1054": {
+    "name": "Jasmine — Signature (Pandora)",
+    "character": "Jasmine",
+    "skin": "Signature (Pandora)",
+    "kind": "signature",
+    "source": "kingofkinks"
+  },
+  "petSignature_1055": {
+    "name": "Rebecca — Signature (Horus)",
+    "character": "Rebecca",
+    "skin": "Signature (Horus)",
+    "kind": "signature",
+    "source": "kingofkinks"
+  },
+  "petSignature_1056": {
+    "name": "Nidia — Signature (Salamander)",
+    "character": "Nidia",
+    "skin": "Signature (Salamander)",
+    "kind": "signature",
+    "source": "kingofkinks"
+  },
+  "petSignature_1057": {
+    "name": "Doreen — Signature (Svalin)",
+    "character": "Doreen",
+    "skin": "Signature (Svalin)",
+    "kind": "signature",
+    "source": "kingofkinks"
+  },
+  "petSignature_1058": {
+    "name": "Diana — Signature (Belial Cannon)",
+    "character": "Diana",
+    "skin": "Signature (Belial Cannon)",
+    "kind": "signature",
+    "source": "kingofkinks"
+  },
+  "petSignature_1059": {
+    "name": "Jill — Signature (Bifrost)",
+    "character": "Jill",
+    "skin": "Signature (Bifrost)",
+    "kind": "signature",
+    "source": "kingofkinks"
+  },
+  "petSignature_1060": {
+    "name": "Luna — Signature (Executor)",
+    "character": "Luna",
+    "skin": "Signature (Executor)",
+    "kind": "signature",
+    "source": "kingofkinks"
+  },
+  "petSignature_1061": {
+    "name": "Huanli — Signature (The Dying)",
+    "character": "Huanli",
+    "skin": "Signature (The Dying)",
+    "kind": "signature",
+    "source": "kingofkinks"
+  },
+  "petSignature_1062": {
+    "name": "Elizabeth — Signature (Magic Ice Chisel)",
+    "character": "Elizabeth",
+    "skin": "Signature (Magic Ice Chisel)",
+    "kind": "signature",
+    "source": "kingofkinks"
+  },
+  "petSignature_1063": {
+    "name": "Eimi Fukada — Signature (Kibana Kaiyaki)",
+    "character": "Eimi Fukada",
+    "skin": "Signature (Kibana Kaiyaki)",
+    "kind": "signature",
+    "source": "kingofkinks"
+  },
+  "petSignature_1064": {
+    "name": "Eimi Succubus — Signature (Orpheus)",
+    "character": "Eimi Succubus",
+    "skin": "Signature (Orpheus)",
+    "kind": "signature",
+    "source": "kingofkinks"
+  },
+  "petSignature_1065": {
+    "name": "Kia the Rabbit — Signature (Maya)",
+    "character": "Kia the Rabbit",
+    "skin": "Signature (Maya)",
+    "kind": "signature",
+    "source": "kingofkinks"
+  },
+  "petSignature_1067": {
+    "name": "Sibyl — Signature (Book of Thoth)",
+    "character": "Sibyl",
+    "skin": "Signature (Book of Thoth)",
+    "kind": "signature",
+    "source": "kingofkinks"
+  },
+  "petSignature_1068": {
+    "name": "Andromeda — Signature (Treading Star)",
+    "character": "Andromeda",
+    "skin": "Signature (Treading Star)",
+    "kind": "signature",
+    "source": "kingofkinks"
+  },
+  "petSignature_1069": {
+    "name": "Pet 1069 — Signature (Grace of Love)",
+    "character": "Pet 1069",
+    "skin": "Signature (Grace of Love)",
+    "kind": "signature",
+    "source": "kingofkinks"
+  },
+  "petSignature_1070": {
+    "name": "Librarian Saint Eimi — Signature (Hermolus)",
+    "character": "Librarian Saint Eimi",
+    "skin": "Signature (Hermolus)",
+    "kind": "signature",
+    "source": "kingofkinks"
+  },
+  "petSignature_1072": {
+    "name": "Kikyo — Signature (Benten)",
+    "character": "Kikyo",
+    "skin": "Signature (Benten)",
+    "kind": "signature",
+    "source": "kingofkinks"
+  },
+  "petSignature_1073": {
+    "name": "Sorcerer Alma — Signature (Kama)",
+    "character": "Sorcerer Alma",
+    "skin": "Signature (Kama)",
+    "kind": "signature",
+    "source": "kingofkinks"
+  },
+  "petSignature_1074": {
+    "name": "Thea — Signature (Sarissa)",
+    "character": "Thea",
+    "skin": "Signature (Sarissa)",
+    "kind": "signature",
+    "source": "kingofkinks"
+  },
+  "petSignature_1075": {
+    "name": "Haruka — Signature (Ukiyo-e)",
+    "character": "Haruka",
+    "skin": "Signature (Ukiyo-e)",
+    "kind": "signature",
+    "source": "kingofkinks"
+  },
+  "petSignature_1076": {
+    "name": "Officer Masako — Signature (Mephisto and Faust)",
+    "character": "Officer Masako",
+    "skin": "Signature (Mephisto and Faust)",
+    "kind": "signature",
+    "source": "kingofkinks"
+  },
+  "petSignature_1077": {
+    "name": "Diva Aiko — Signature (Muse)",
+    "character": "Diva Aiko",
+    "skin": "Signature (Muse)",
+    "kind": "signature",
+    "source": "kingofkinks"
+  },
+  "petSignature_1078": {
+    "name": "Veera and Reine — Signature (Gan Jiang and Mo Ye)",
+    "character": "Veera and Reine",
+    "skin": "Signature (Gan Jiang and Mo Ye)",
+    "kind": "signature",
+    "source": "kingofkinks"
+  },
+  "petSignature_1079": {
+    "name": "Seraphina and Rebel — Signature (Table manners)",
+    "character": "Seraphina and Rebel",
+    "skin": "Signature (Table manners)",
+    "kind": "signature",
+    "source": "kingofkinks"
+  },
+  "petSignature_1080": {
+    "name": "Sword Maiden Veronica — Signature (Flourish)",
+    "character": "Sword Maiden Veronica",
+    "skin": "Signature (Flourish)",
+    "kind": "signature",
+    "source": "kingofkinks"
+  },
+  "petSignature_1081": {
+    "name": "Oni Miyuki — Signature (Sanka)",
+    "character": "Oni Miyuki",
+    "skin": "Signature (Sanka)",
+    "kind": "signature",
+    "source": "kingofkinks"
+  },
+  "petSignature_1082": {
+    "name": "Degraded Elf Juno — Signature (Midnight)",
+    "character": "Degraded Elf Juno",
+    "skin": "Signature (Midnight)",
+    "kind": "signature",
+    "source": "kingofkinks"
+  },
+  "petSignature_1083": {
+    "name": "Grand Tailor Eimi — Signature (Crop. Satin)",
+    "character": "Grand Tailor Eimi",
+    "skin": "Signature (Crop. Satin)",
+    "kind": "signature",
+    "source": "kingofkinks"
+  },
+  "petSignature_1084": {
+    "name": "Alch. Twins Eimi & Shasa — Signature (Night Frenzy)",
+    "character": "Alch. Twins Eimi & Shasa",
+    "skin": "Signature (Night Frenzy)",
+    "kind": "signature",
+    "source": "kingofkinks"
+  },
+  "petSignature_1085": {
+    "name": "Lida the ewe — Signature (Seven emotions and seven desires incense)",
+    "character": "Lida the ewe",
+    "skin": "Signature (Seven emotions and seven desires incense)",
+    "kind": "signature",
+    "source": "kingofkinks"
+  },
+  "petSignature_1086": {
+    "name": "Sword Master Kiriko — Signature (Ketsuen・Ruri)",
+    "character": "Sword Master Kiriko",
+    "skin": "Signature (Ketsuen・Ruri)",
+    "kind": "signature",
+    "source": "kingofkinks"
+  },
+  "petSignature_1088": {
+    "name": "Crystal — Signature (Flower Shadow)",
+    "character": "Crystal",
+    "skin": "Signature (Flower Shadow)",
+    "kind": "signature",
+    "source": "kingofkinks"
+  },
+  "petSignature_1089": {
+    "name": "Yafu — Signature (PaperDoll \"XiaoRen\")",
+    "character": "Yafu",
+    "skin": "Signature (PaperDoll \"XiaoRen\")",
+    "kind": "signature",
+    "source": "kingofkinks"
+  },
+  "petSignature_1090": {
+    "name": "Auri — Signature (Saint·Prisoners)",
+    "character": "Auri",
+    "skin": "Signature (Saint·Prisoners)",
+    "kind": "signature",
+    "source": "kingofkinks"
+  },
+  "petSignature_1091": {
+    "name": "Mircea — Signature (Chaser)",
+    "character": "Mircea",
+    "skin": "Signature (Chaser)",
+    "kind": "signature",
+    "source": "kingofkinks"
+  },
+  "petSignature_1092": {
+    "name": "Magician Girl Shasa — Signature (Ray)",
+    "character": "Magician Girl Shasa",
+    "skin": "Signature (Ray)",
+    "kind": "signature",
+    "source": "kingofkinks"
+  },
+  "petSignature_1093": {
+    "name": "Gemologist Eimi — Signature (Jonash)",
+    "character": "Gemologist Eimi",
+    "skin": "Signature (Jonash)",
+    "kind": "signature",
+    "source": "kingofkinks"
+  },
+  "petSignature_1094": {
+    "name": "Moying — Signature (Luna)",
+    "character": "Moying",
+    "skin": "Signature (Luna)",
+    "kind": "signature",
+    "source": "kingofkinks"
+  },
+  "petSignature_1095": {
+    "name": "Arushi — Signature (Komomo)",
+    "character": "Arushi",
+    "skin": "Signature (Komomo)",
+    "kind": "signature",
+    "source": "kingofkinks"
+  },
+  "petSignature_1096": {
+    "name": "The Judgement Sword Kaoru — Signature (Red Moon Magic Device)",
+    "character": "The Judgement Sword Kaoru",
+    "skin": "Signature (Red Moon Magic Device)",
+    "kind": "signature",
+    "source": "kingofkinks"
+  },
+  "petSignature_1097": {
+    "name": "Homura — Signature (Kagura)",
+    "character": "Homura",
+    "skin": "Signature (Kagura)",
+    "kind": "signature",
+    "source": "kingofkinks"
+  },
+  "petSignature_1098": {
+    "name": "Delna — Signature (Gem．Star)",
+    "character": "Delna",
+    "skin": "Signature (Gem．Star)",
+    "kind": "signature",
+    "source": "kingofkinks"
+  },
+  "petSignature_1099": {
+    "name": "Trivia — Signature (Expiation)",
+    "character": "Trivia",
+    "skin": "Signature (Expiation)",
+    "kind": "signature",
+    "source": "kingofkinks"
+  },
+  "petSignature_1100": {
+    "name": "Phoebe — Signature (God's Broom)",
+    "character": "Phoebe",
+    "skin": "Signature (God's Broom)",
+    "kind": "signature",
+    "source": "kingofkinks"
+  },
+  "petSignature_1101": {
+    "name": "Baiyuan — Signature (Jagadatma)",
+    "character": "Baiyuan",
+    "skin": "Signature (Jagadatma)",
+    "kind": "signature",
+    "source": "kingofkinks"
+  },
+  "petSignature_1102": {
+    "name": "Grace — Signature (Dan)",
+    "character": "Grace",
+    "skin": "Signature (Dan)",
+    "kind": "signature",
+    "source": "kingofkinks"
+  },
+  "petSignature_1103": {
+    "name": "Elanie — Signature (Exquisite)",
+    "character": "Elanie",
+    "skin": "Signature (Exquisite)",
+    "kind": "signature",
+    "source": "kingofkinks"
+  },
+  "petSignature_1104": {
+    "name": "Wutou — Signature (Wish)",
+    "character": "Wutou",
+    "skin": "Signature (Wish)",
+    "kind": "signature",
+    "source": "kingofkinks"
+  },
+  "petSignature_1105": {
+    "name": "Viola — Signature (Sesel)",
+    "character": "Viola",
+    "skin": "Signature (Sesel)",
+    "kind": "signature",
+    "source": "kingofkinks"
+  },
+  "petSignature_1106": {
+    "name": "Lilian — Signature (Dain)",
+    "character": "Lilian",
+    "skin": "Signature (Dain)",
+    "kind": "signature",
+    "source": "kingofkinks"
+  },
+  "petSignature_1107": {
+    "name": "Jinxue — Signature (Incense Burning)",
+    "character": "Jinxue",
+    "skin": "Signature (Incense Burning)",
+    "kind": "signature",
+    "source": "kingofkinks"
+  },
+  "petSignature_1108": {
+    "name": "Odelia — Signature (Inferno)",
+    "character": "Odelia",
+    "skin": "Signature (Inferno)",
+    "kind": "signature",
+    "source": "kingofkinks"
+  },
+  "petSignature_1109": {
+    "name": "Beverly — Signature (Saint Spirit)",
+    "character": "Beverly",
+    "skin": "Signature (Saint Spirit)",
+    "kind": "signature",
+    "source": "kingofkinks"
+  },
+  "petSignature_1110": {
+    "name": "Saki — Signature (Eternal Queen)",
+    "character": "Saki",
+    "skin": "Signature (Eternal Queen)",
+    "kind": "signature",
+    "source": "kingofkinks"
+  },
+  "petSignature_1111": {
+    "name": "ZhouYu — Signature (Hidden Blade)",
+    "character": "ZhouYu",
+    "skin": "Signature (Hidden Blade)",
+    "kind": "signature",
+    "source": "kingofkinks"
+  },
+  "petSignature_1112": {
+    "name": "Hana — Signature (Tears of Lily-of-the-Valley)",
+    "character": "Hana",
+    "skin": "Signature (Tears of Lily-of-the-Valley)",
+    "kind": "signature",
+    "source": "kingofkinks"
+  },
+  "petSignature_1113": {
+    "name": "CaoCao — Signature (Heaven)",
+    "character": "CaoCao",
+    "skin": "Signature (Heaven)",
+    "kind": "signature",
+    "source": "kingofkinks"
+  },
+  "petSignature_1114": {
+    "name": "ZhugeLiang — Signature (Returning Clouds)",
+    "character": "ZhugeLiang",
+    "skin": "Signature (Returning Clouds)",
+    "kind": "signature",
+    "source": "kingofkinks"
+  },
+  "petSignature_1115": {
+    "name": "SunCe — Signature (Return to Rites)",
+    "character": "SunCe",
+    "skin": "Signature (Return to Rites)",
+    "kind": "signature",
+    "source": "kingofkinks"
+  },
+  "petSignature_1116": {
+    "name": "Hedy — Signature (Heart Lock Pendant)",
+    "character": "Hedy",
+    "skin": "Signature (Heart Lock Pendant)",
+    "kind": "signature",
+    "source": "kingofkinks"
+  },
+  "petSignature_1117": {
+    "name": "LingXian — Signature (Icy Moon)",
+    "character": "LingXian",
+    "skin": "Signature (Icy Moon)",
+    "kind": "signature",
+    "source": "kingofkinks"
+  },
+  "petSignature_1118": {
+    "name": "ZhangFei — Signature (River of Forgetfulness)",
+    "character": "ZhangFei",
+    "skin": "Signature (River of Forgetfulness)",
+    "kind": "signature",
+    "source": "kingofkinks"
+  },
+  "petSignature_1119": {
+    "name": "WuZetian — Signature (Phoenix Dance)",
+    "character": "WuZetian",
+    "skin": "Signature (Phoenix Dance)",
+    "kind": "signature",
+    "source": "kingofkinks"
+  },
+  "petSignature_1120": {
+    "name": "Mira — Signature (Heart of Kyara)",
+    "character": "Mira",
+    "skin": "Signature (Heart of Kyara)",
+    "kind": "signature",
+    "source": "kingofkinks"
+  },
+  "petSignature_1121": {
+    "name": "Chihaya — Signature (Howling Tiger)",
+    "character": "Chihaya",
+    "skin": "Signature (Howling Tiger)",
+    "kind": "signature",
+    "source": "kingofkinks"
+  },
+  "petSignature_1122": {
+    "name": "Melanie — Signature (Spider Queen's Caress)",
+    "character": "Melanie",
+    "skin": "Signature (Spider Queen's Caress)",
+    "kind": "signature",
+    "source": "kingofkinks"
+  },
+  "petSignature_1123": {
+    "name": "ZhaoXue — Signature (Woven Sins)",
+    "character": "ZhaoXue",
+    "skin": "Signature (Woven Sins)",
+    "kind": "signature",
+    "source": "kingofkinks"
+  },
+  "petSignature_1124": {
+    "name": "Celia — Signature (Saint Monice)",
+    "character": "Celia",
+    "skin": "Signature (Saint Monice)",
+    "kind": "signature",
+    "source": "kingofkinks"
+  },
+  "petSignature_1125": {
+    "name": "XiaoQiao — Signature (Butterfly Dance)",
+    "character": "XiaoQiao",
+    "skin": "Signature (Butterfly Dance)",
+    "kind": "signature",
+    "source": "kingofkinks"
+  },
+  "petSignature_1126": {
+    "name": "DaQiao — Signature (Nirvana)",
+    "character": "DaQiao",
+    "skin": "Signature (Nirvana)",
+    "kind": "signature",
+    "source": "kingofkinks"
+  },
+  "petSignature_1128": {
+    "name": "Glycine — Signature (Thorns of Desire)",
+    "character": "Glycine",
+    "skin": "Signature (Thorns of Desire)",
+    "kind": "signature",
+    "source": "kingofkinks"
+  },
+  "petSignature_1129": {
+    "name": "Tia — Signature (Rest of Kindness)",
+    "character": "Tia",
+    "skin": "Signature (Rest of Kindness)",
+    "kind": "signature",
+    "source": "kingofkinks"
+  },
+  "petSignature_1130": {
+    "name": "Stiletto — Signature (Sinful Remnant)",
+    "character": "Stiletto",
+    "skin": "Signature (Sinful Remnant)",
+    "kind": "signature",
+    "source": "kingofkinks"
+  },
+  "petSignature_AwakenIcon": {
+    "name": "petSignature AwakenIcon",
+    "character": "petSignature AwakenIcon",
+    "skin": null,
+    "kind": "other",
+    "source": "kingofkinks"
+  }
+}

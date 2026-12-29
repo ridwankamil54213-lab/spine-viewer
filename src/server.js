@@ -1405,6 +1405,8 @@ const GAME_ROOTS = [
 	{ match: "deeponer", key: "deeponer", label: "Deep One R", spineRuntime: "3.7", pmaDefault: true },
 	{ match: "goddessallin-cg", key: "goddessallin-cg", label: "Goddess All-In — CG" },
 	{ match: "goddessallin", key: "goddessallin", label: "Goddess All-In", spineRuntime: "4.1", pmaDefault: true },
+	// King of Kinks (Nutaku + Steam live CDN, tools/kingofkinks/update.py).
+	// Urutan penting: suffix -video / -cg / -r18 harus sebelum nama dasar.
 	{ match: "kingofkinks-video", key: "kingofkinks-video", label: "King of Kinks — Video" },
 	{ match: "kingofkinks-cg", key: "kingofkinks-cg", label: "King of Kinks — CG" },
 	{ match: "kingofkinks-r18", key: "kingofkinks-r18", label: "King of Kinks — R18", spineRuntime: "3.8", pmaDefault: true },
@@ -4586,6 +4588,8 @@ function attachCharacters(models) {
 		{ game: "asharms-l2d", names: "asharms-l2d-names.json", family: "asharms-l2d-family.json" },
 		{ game: "peepinghg2", names: "peepinghg2-names.json", family: "peepinghg2-family.json" },
 		{ game: "peepinghg2-video", names: "peepinghg2-video-names.json", family: null },
+		{ game: "kingofkinks", names: "kingofkinks-names.json", family: "kingofkinks-family.json" },
+		{ game: "kingofkinks-r18", names: "kingofkinks-r18-names.json", family: "kingofkinks-r18-family.json" },
 		// Cat Shinobi punya loader nama sendiri (kuncinya id lengkap, bukan
 		// leaf folder), jadi di sini cuma family/varian yang dilekatkan.
 		{ game: "catshinobi", names: null, family: "catshinobi-family.json" },
@@ -5342,6 +5346,11 @@ const UPDATERS = {
 		py: "/srv/venv-spine/bin/python",
 		rescan: true,
 	},
+	kingofkinks: {
+		script: path.join(ROOT, "tools", "kingofkinks", "update.py"),
+		py: "/srv/venv-spine/bin/python",
+		rescan: true,
+	},
 };
 
 // Stella Sora punya DUA root aset (stellasora + stellasora-l2d) tapi SATU
@@ -5349,7 +5358,7 @@ const UPDATERS = {
 // alias ini membuat tautan langsung / alat eksternal yang memakai kunci game
 // tidak lagi 404. Sengaja TIDAK dimasukkan ke UPDATERS supaya health dashboard
 // tidak menjalankan skrip yang sama dua kali.
-const UPDATER_ALIASES = { "stellasora-l2d": "stellasora", "girlspact-l2d": "girlspact", "reverse1999-l2d": "reverse1999", "counterside-chibi": "counterside", "asharms-l2d": "asharms" };
+const UPDATER_ALIASES = { "stellasora-l2d": "stellasora", "girlspact-l2d": "girlspact", "reverse1999-l2d": "reverse1999", "counterside-chibi": "counterside", "asharms-l2d": "asharms", "kingofkinks-r18": "kingofkinks", "kingofkinks-cg": "kingofkinks", "kingofkinks-video": "kingofkinks" };
 const updaterKey = (g) => UPDATER_ALIASES[g] || g;
 
 let updateJob = null; // { id, game, running, result, log, startedAt, finishedAt }
@@ -6468,6 +6477,15 @@ app.use(
 app.use(
 	"/peepinghg2-video",
 	express.static(path.join(ASSETS, "peepinghg2-video"), {
+		fallthrough: false,
+		maxAge: "7d",
+		immutable: true,
+	})
+);
+// King of Kinks MP4 videos (tools/kingofkinks/update.py).
+app.use(
+	"/kingofkinks-video",
+	express.static(path.join(ASSETS, "kingofkinks-video"), {
 		fallthrough: false,
 		maxAge: "7d",
 		immutable: true,

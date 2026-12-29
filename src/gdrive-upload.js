@@ -197,6 +197,9 @@ const STATIC_ROOTS = {
 		assets: ["asharms", "asharms-l2d"],
 		thumbs: ["asharms", "asharms-l2d"],
 	},
+	kingofkinks: {
+		assets: ["kingofkinks", "kingofkinks-r18", "kingofkinks-cg", "kingofkinks-video"],
+	},
 };
 
 function staticRoots(game) {
