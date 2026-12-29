@@ -4199,6 +4199,18 @@ input:focus-visible {
 		transform: translateX(100%);
 		pointer-events: none;
 	}
+	.canvas-wrap .variant-popup {
+		position: fixed;
+		top: calc(var(--topbar-h) + 12px);
+		left: 50%;
+		right: auto;
+		bottom: auto;
+		transform: translateX(-50%);
+		width: min(340px, calc(100vw - 24px));
+		max-height: calc(100dvh - var(--topbar-h) - 24px);
+		z-index: 60;
+		box-shadow: 0 20px 60px rgba(0, 0, 0, 0.72);
+	}
 }
 
 @media (max-width: 720px) {
