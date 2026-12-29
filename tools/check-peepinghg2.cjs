@@ -1,0 +1,300 @@
+#!/usr/bin/env node
+/**
+ * Regresi Peeping Office Worker (PeepingHG2 v1.20): paket aset Spine 4.2.36
+ * (78 model) + Video MP4 (7), metadata nama/family, thumbnail & ikon game,
+ * API /api/models & /api/thumbnails, dan render nyata di browser headless
+ * (termasuk verifikasi visual PMA "upload" dan CG_KeyVisual 8192x8192).
+ *
+ * Usage: node tools/check-peepinghg2.cjs
+ */
+const fs = require("fs");
+const path = require("path");
+const crypto = require("crypto");
+const { chromium } = require("playwright-core");
+
+const ROOT = path.resolve(__dirname, "..");
+const BASE = process.env.BASE_URL || "http://127.0.0.1:3000";
+const SPINE = path.join(ROOT, "assets", "peepinghg2");
+const VIDEO = path.join(ROOT, "assets", "peepinghg2-video");
+const THUMBS_SPINE = path.join(ROOT, "public", "thumbs", "peepinghg2");
+const THUMBS_VIDEO = path.join(ROOT, "public", "thumbs", "peepinghg2-video");
+const THUMBS_GAME = path.join(ROOT, "public", "thumbs", "_game");
+
+function authToken() {
+	try {
+		const secret = fs.readFileSync(path.join(ROOT, "data", "auth-secret"), "utf8").trim();
+		const payload = Buffer.from(JSON.stringify({ u: "admin", t: Date.now() })).toString("base64url");
+		const sig = crypto.createHmac("sha256", secret).update(payload).digest("base64url");
+		return `${payload}.${sig}`;
+	} catch {
+		return null;
+	}
+}
+
+const TOK = authToken();
+const AUTH = TOK ? { cookie: `spine_auth=${TOK}` } : {};
+const failed = [];
+const ok = (label, cond, extra = "") => {
+	if (!cond) failed.push(label);
+	console.log(`${cond ? "ok  " : "FAIL"} ${label}${extra ? "  -> " + extra : ""}`);
+};
+
+function readSkelVersion4x(p) {
+	const buf = fs.readFileSync(p).subarray(0, 128);
+	// Spine 4.x: 8-byte hash + varint length + version string
+	let pos = 8;
+	let len = 0, shift = 0;
+	while (pos < buf.length) {
+		const b = buf[pos++];
+		len |= (b & 0x7f) << shift;
+		if (!(b & 0x80)) break;
+		shift += 7;
+	}
+	if (len > 1 && len < 32 && pos + len - 1 <= buf.length) {
+		const s = buf.subarray(pos, pos + len - 1).toString("utf8");
+		if (/^4\.\d+\.\d+/.test(s)) return s;
+	}
+	const m = buf.toString("latin1").match(/(4\.\d+\.\d+(?:-[a-zA-Z0-9.]+)?)/);
+	return m ? m[1] : "";
+}
+
+function installedChromium() {
+	const roots = ["/root/.cache/ms-playwright", (process.env.HOME || "") + "/.cache/ms-playwright"];
+	for (const root of roots) {
+		try {
+			for (const dir of fs.readdirSync(root)) {
+				if (!dir.startsWith("chromium")) continue;
+				const base = `${root}/${dir}`;
+				for (const sub of fs.readdirSync(base)) {
+					if (!sub.startsWith("chrome-linux")) continue;
+					for (const bin of ["chrome", "headless_shell"]) {
+						const full = `${base}/${sub}/${bin}`;
+						if (fs.existsSync(full)) return full;
+					}
+				}
+			}
+		} catch { /* ignore */ }
+	}
+	return [process.env.CHROME_PATH, "/root/.hermes/tools/chromium-1254/chrome-linux64/chrome"]
+		.find((p) => p && fs.existsSync(p)) || null;
+}
+
+async function launchBrowser() {
+	const args = ["--no-sandbox", "--use-gl=angle", "--use-angle=swiftshader-webgl", "--enable-unsafe-swiftshader"];
+	try {
+		return await chromium.launch({ args });
+	} catch {
+		const exe = installedChromium();
+		if (!exe) throw new Error("Chromium binary not found");
+		return chromium.launch({ args, executablePath: exe });
+	}
+}
+
+async function isCanvasNonBlank(page, box) {
+	const clipB64 = (await page.screenshot({ clip: box })).toString("base64");
+	return page.evaluate(async (b64) => {
+		const img = new Image();
+		img.src = "data:image/png;base64," + b64;
+		await img.decode();
+		const cv = document.createElement("canvas");
+		cv.width = 160;
+		cv.height = 100;
+		const ctx = cv.getContext("2d");
+		ctx.drawImage(img, 0, 0, 160, 100);
+		const d = ctx.getImageData(0, 0, 160, 100).data;
+		const r0 = d[0], g0 = d[1], b0 = d[2];
+		let diff = 0;
+		for (let i = 0; i < d.length; i += 16) {
+			if (Math.abs(d[i] - r0) + Math.abs(d[i + 1] - g0) + Math.abs(d[i + 2] - b0) > 25) {
+				if (++diff > 20) return true;
+			}
+		}
+		return false;
+	}, clipB64);
+}
+
+(async () => {
+	// ---- paket aset Spine -------------------------------------------------
+	const spineDirs = fs.existsSync(SPINE)
+		? fs.readdirSync(SPINE, { withFileTypes: true }).filter((d) => d.isDirectory() && !d.name.startsWith(".")).map((d) => d.name).sort()
+		: [];
+	ok("folder Spine == 78", spineDirs.length === 78, String(spineDirs.length));
+
+	let nonAscii = 0, noPair = 0, badVer = 0, missingPage = 0;
+	const verCount = {};
+	for (const d of spineDirs) {
+		if (!/^[A-Za-z0-9._-]+$/.test(d)) nonAscii++;
+		const dir = path.join(SPINE, d);
+		const files = fs.readdirSync(dir);
+		const skels = files.filter((f) => f.endsWith(".skel"));
+		const atlases = files.filter((f) => f.endsWith(".atlas"));
+		if (skels.length !== 1 || atlases.length !== 1) {
+			noPair++;
+			continue;
+		}
+		const ver = readSkelVersion4x(path.join(dir, skels[0]));
+		verCount[ver] = (verCount[ver] || 0) + 1;
+		if (!ver.startsWith("4.2.")) badVer++;
+		const atlasText = fs.readFileSync(path.join(dir, atlases[0]), "utf8");
+		const pages = atlasText
+			.split(/\r?\n/)
+			.map((l) => l.trim())
+			.filter((l) => l && !l.includes(":") && /\.(png|jpe?g|webp)$/i.test(l));
+		if (!pages.length) missingPage++;
+		for (const pg of pages) {
+			if (!files.includes(pg)) missingPage++;
+		}
+	}
+	ok("nama folder Spine ASCII", nonAscii === 0, String(nonAscii));
+	ok("tiap folder Spine: 1 skel + 1 atlas", noPair === 0, String(noPair));
+	ok("semua skeleton Spine 4.2.x", badVer === 0, JSON.stringify(verCount));
+	ok("semua halaman atlas ada di disk", missingPage === 0, String(missingPage));
+
+	// ---- paket aset Video -------------------------------------------------
+	const videos = fs.existsSync(VIDEO) ? fs.readdirSync(VIDEO).filter((f) => f.endsWith(".mp4")).sort() : [];
+	ok("video MP4 == 7", videos.length === 7, String(videos.length));
+	let badVid = 0;
+	for (const vf of videos) {
+		if (!/^[A-Za-z0-9._-]+$/.test(vf)) badVid++;
+		const full = path.join(VIDEO, vf);
+		const st = fs.statSync(full);
+		const fd = fs.openSync(full, "r");
+		const head = Buffer.alloc(12);
+		fs.readSync(fd, head, 0, 12, 0);
+		fs.closeSync(fd);
+		if (st.size < 100000 || head.subarray(4, 8).toString("ascii") !== "ftyp") badVid++;
+	}
+	ok("semua video ASCII + header ftyp valid", badVid === 0, String(badVid));
+
+	// ---- metadata ---------------------------------------------------------
+	const names = JSON.parse(fs.readFileSync(path.join(ROOT, "data", "peepinghg2-names.json"), "utf8"));
+	const fam = JSON.parse(fs.readFileSync(path.join(ROOT, "data", "peepinghg2-family.json"), "utf8"));
+	const vnames = JSON.parse(fs.readFileSync(path.join(ROOT, "data", "peepinghg2-video-names.json"), "utf8"));
+	ok("names Spine == 78", Object.keys(names).length === 78, String(Object.keys(names).length));
+	ok("family Spine == 9", Array.isArray(fam.families) && fam.families.length === 9, String(fam.families?.length));
+	ok("names Video == 7", Object.keys(vnames).length === 7, String(Object.keys(vnames).length));
+
+	// ---- thumbnail & game icon --------------------------------------------
+	const iconMain = path.join(THUMBS_GAME, "peepinghg2.png");
+	const iconVid = path.join(THUMBS_GAME, "peepinghg2-video.png");
+	ok("ikon game ada", fs.existsSync(iconMain) && fs.existsSync(iconVid) && fs.statSync(iconMain).size > 5000);
+	const manS = JSON.parse(fs.readFileSync(path.join(THUMBS_SPINE, "_manifest.json"), "utf8"));
+	const manV = JSON.parse(fs.readFileSync(path.join(THUMBS_VIDEO, "_manifest.json"), "utf8"));
+	ok("manifest thumb Spine >= 55", Object.keys(manS).length >= 55, String(Object.keys(manS).length));
+	ok("semua file thumb Spine ada", Object.values(manS).every((f) => fs.existsSync(path.join(THUMBS_SPINE, f))));
+	ok("manifest thumb Video == 7", Object.keys(manV).length === 7, String(Object.keys(manV).length));
+	ok("semua file thumb Video ada", Object.values(manV).every((f) => fs.existsSync(path.join(THUMBS_VIDEO, f))));
+
+	// ---- API /api/models & /api/thumbnails -------------------------------
+	const models = (await fetch(`${BASE}/api/models`, { headers: AUTH }).then((r) => r.json())).models || [];
+	const spModels = models.filter((m) => m.game === "peepinghg2");
+	const vdModels = models.filter((m) => m.game === "peepinghg2-video");
+	ok("API jumlah model Spine == 78", spModels.length === 78, String(spModels.length));
+	ok("API semua model Spine runtime=4.2 pmaDefault=upload anim>0",
+		spModels.length === 78 && spModels.every((m) => m.runtime === "4.2" && m.pmaDefault === "upload" && (m.animations?.length || 0) > 0 && (m.bones || 0) > 0),
+		String(spModels.filter((m) => !(m.runtime === "4.2" && m.pmaDefault === "upload" && (m.animations?.length || 0) > 0)).length) + " bad");
+	ok("API jumlah video == 7", vdModels.length === 7 && vdModels.every((m) => m.format === "video" && !!m.name), String(vdModels.length));
+	const iori = spModels.find((m) => m.id === "peepinghg2/Iori_Portrait");
+	ok("nama + family Iori Sato terpasang",
+		iori?.name === "Iori Sato — Portrait" && (iori?.family?.members?.length || 0) === 16,
+		JSON.stringify({ name: iori?.name, fam: iori?.family?.members?.length }));
+	const apiThumb = (await fetch(`${BASE}/api/thumbnails`, { headers: AUTH }).then((r) => r.json())).thumbs || {};
+	ok("/api/thumbnails memuat >=55 Spine + 7 Video",
+		Object.keys(apiThumb).filter((k) => k.startsWith("peepinghg2/")).length >= 55 &&
+		Object.keys(apiThumb).filter((k) => k.startsWith("peepinghg2-video/")).length === 7);
+
+	// ---- render nyata di browser -----------------------------------------
+	const browser = await launchBrowser();
+	const ctx = await browser.newContext({ viewport: { width: 1440, height: 900 } });
+	if (TOK) {
+		await ctx.addCookies([{ name: "spine_auth", value: TOK, domain: "127.0.0.1", path: "/" }]);
+	}
+	const page = await ctx.newPage();
+	page.setDefaultTimeout(90000);
+	const errors = [];
+	const missing = [];
+	const videoStatuses = [];
+	page.on("pageerror", (e) => errors.push(String(e)));
+	page.on("console", (m) => m.type() === "error" && errors.push("console: " + m.text()));
+	page.on("response", (r) => {
+		if (r.url().includes("/peepinghg2-video/") && r.url().endsWith(".mp4")) {
+			videoStatuses.push(r.status());
+		}
+		if (r.status() >= 400 && /\.(png|webp|skel|atlas|mp4)(\?|$)/.test(r.url())) {
+			missing.push(`${r.status()} ${r.url()}`);
+		}
+	});
+
+	await page.goto(BASE + "/", { waitUntil: "domcontentloaded" });
+	await page.waitForSelector('#game-list .game[data-key="peepinghg2"]', { state: "visible" });
+	await page.locator('#game-list .game[data-key="peepinghg2"]').click();
+	await page.waitForSelector("#model-list [data-id^='peepinghg2/']", { state: "visible" });
+	await page.locator("#model-list [data-id^='peepinghg2/']").first().click({ timeout: 30000 });
+	await page.waitForFunction(() => !!window.spineStage?.spine && !!window.spineStage?.model?.id, null, { timeout: 90000 });
+
+	const targets = [
+		{ id: "peepinghg2/Ann_Portrait", shot: "/tmp/peepinghg2-portrait.png", label: "Ann_Portrait" },
+		{ id: "peepinghg2/CG_Ann_Hospital", shot: "/tmp/peepinghg2-cg.png", label: "CG_Ann_Hospital" },
+		{ id: "peepinghg2/HCG_Himari_BedH", shot: "/tmp/peepinghg2-hcg.png", label: "HCG_Himari_BedH" },
+		{ id: "peepinghg2/CG_KeyVisual", shot: "/tmp/peepinghg2-keyvisual.png", label: "CG_KeyVisual" },
+	];
+	for (const t of targets) {
+		await page.evaluate(async (id) => {
+			if (window.spineStage.model?.id !== id) await window.spineStage.switchVariant(id);
+		}, t.id);
+		await page.waitForFunction((id) => window.spineStage?.model?.id === id && !!window.spineStage?.spine,
+			t.id, { timeout: 90000 });
+		await page.waitForTimeout(1000);
+		const box = await page.evaluate(() => {
+			const c = Array.from(document.querySelectorAll("#canvas-wrap canvas"))
+				.sort((a, b) => b.width * b.height - a.width * a.height)[0];
+			if (!c) return null;
+			const r = c.getBoundingClientRect();
+			return { x: r.x, y: r.y, width: r.width, height: r.height };
+		});
+		const nonBlank = box ? await isCanvasNonBlank(page, box) : false;
+		const st = await page.evaluate(() => ({
+			id: window.spineStage.model.id,
+			anims: document.querySelectorAll("#anim-select option").length,
+			bones: window.spineStage.spine?.skeleton?.bones?.length || 0,
+			runtime: window.spineStage.runtime,
+			maxTex: (() => {
+				const c = document.querySelector("#canvas-wrap canvas");
+				const gl = c?.getContext("webgl2") || c?.getContext("webgl");
+				return gl ? gl.getParameter(gl.MAX_TEXTURE_SIZE) : 0;
+			})(),
+		}));
+		await page.screenshot({ path: t.shot });
+		ok(`render UI ${t.label}`, st.id === t.id && st.anims > 0 && st.bones > 0 && nonBlank,
+			JSON.stringify({ ...st, nonBlank, shotBytes: fs.statSync(t.shot).size }));
+	}
+
+	// Video category UI check
+	await page.goto(BASE + "/", { waitUntil: "domcontentloaded" });
+	await page.waitForSelector('#game-list .game[data-key="peepinghg2-video"]', { state: "visible" });
+	await page.locator('#game-list .game[data-key="peepinghg2-video"]').click();
+	const vId = "peepinghg2-video/rin_holding_cat";
+	await page.locator(`#model-list [data-id="${vId}"]`).first().click({ timeout: 30000 });
+	await page.waitForFunction((id) => window.spineStage?.model?.id === id, vId, { timeout: 30000 });
+	await page.waitForTimeout(800);
+	const vEl = await page.evaluate(() => {
+		const v = document.querySelector("video");
+		return v ? { src: v.getAttribute("src") || v.currentSrc, readyState: v.readyState } : null;
+	});
+	const vHttp = await fetch(`${BASE}/peepinghg2-video/rin_holding_cat.mp4`, {
+		headers: { ...AUTH, Range: "bytes=0-1023" },
+	});
+	ok("UI video peepinghg2-video memuat + HTTP 200/206",
+		!!vEl && (vHttp.status === 200 || vHttp.status === 206),
+		JSON.stringify({ vEl, httpStatus: vHttp.status, browserStatuses: videoStatuses }));
+
+	ok("tidak ada aset 404", missing.length === 0, missing.slice(0, 5).join(" | "));
+	ok("tidak ada JS error", errors.length === 0, errors.slice(0, 3).join(" | "));
+	await browser.close();
+
+	console.log(`\n${failed.length ? "GAGAL: " + failed.join(" | ") : "PeepingHG2 ok"}`);
+	process.exit(failed.length ? 1 : 0);
+})().catch((e) => {
+	console.error(e);
+	process.exit(1);
+});

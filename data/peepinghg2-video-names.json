@@ -1,0 +1,51 @@
+{
+  "v6_church_ventilation": {
+    "name": "Iori Sato — Church Ventilation",
+    "character": "Iori Sato",
+    "skin": "Church Ventilation",
+    "kind": "video",
+    "source": "peepinghg2"
+  },
+  "rin_holding_cat": {
+    "name": "Rin Nakano — Holding Cat",
+    "character": "Rin Nakano",
+    "skin": "Holding Cat",
+    "kind": "video",
+    "source": "peepinghg2"
+  },
+  "rin_bath_cat_photobomb": {
+    "name": "Rin Nakano — Bath (Cat Photobomb)",
+    "character": "Rin Nakano",
+    "skin": "Bath (Cat Photobomb)",
+    "kind": "video",
+    "source": "peepinghg2"
+  },
+  "rin_bath_plant_view": {
+    "name": "Rin Nakano — Bath (Plant View)",
+    "character": "Rin Nakano",
+    "skin": "Bath (Plant View)",
+    "kind": "video",
+    "source": "peepinghg2"
+  },
+  "cat_jump_window": {
+    "name": "Cat — Jump Out Window",
+    "character": "Cat",
+    "skin": "Jump Out Window",
+    "kind": "video",
+    "source": "peepinghg2"
+  },
+  "cat_dance": {
+    "name": "Cat — Dance",
+    "character": "Cat",
+    "skin": "Dance",
+    "kind": "video",
+    "source": "peepinghg2"
+  },
+  "cat_jump_window_car": {
+    "name": "Cat — Jump Window to Car",
+    "character": "Cat",
+    "skin": "Jump Window to Car",
+    "kind": "video",
+    "source": "peepinghg2"
+  }
+}

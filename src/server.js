@@ -1413,6 +1413,24 @@ const GAME_ROOTS = [
 	{ match: "misttrain", key: "misttrain", label: "Mist Train Girls", spineRuntime: "3.8", pmaDefault: false },
 	{ match: "minashigo", key: "minashigo", label: "Minashigo no Shojotachi", spineRuntime: "3.7", pmaDefault: false },
 	{ match: "sexdriveisekai", key: "sexdriveisekai", label: "Sex Drive Isekai", spineRuntime: "3.8", pmaDefault: false },
+	// Peeping Office Worker / PeepingHG2 (Horny Doge, v1.20, Unity 6000.2.7f2).
+	// 78 model Spine 4.2.36 (CG/HCG & Portrait) + 7 video MP4 dari Addressables.
+	// Tekstur straight-alpha (_StraightAlphaInput: 1.0) dengan RGB non-nol di
+	// piksel transparan, tanpa baris `pma:` di atlas -> pmaDefault: "upload"
+	// agar Spine 4.2 (spine-pixi-v7-42) mengunggah dengan ALPHA_MODES.UNPACK.
+	// Urutan penting: "-video" harus sebelum "peepinghg2".
+	{
+		match: "peepinghg2-video",
+		key: "peepinghg2-video",
+		label: "Peeping Office Worker — Video",
+	},
+	{
+		match: "peepinghg2",
+		key: "peepinghg2",
+		label: "Peeping Office Worker",
+		spineRuntime: "4.2",
+		pmaDefault: "upload",
+	},
 	{ match: "ai-generated", key: "ai-generated", label: "AI Generated", spineRuntime: "4.2", pmaDefault: false },
 	// Bundled sample models. They live directly under assets/ and are not from
 	// any game — grouping them keeps "Lainnya" from meaning "demo".
@@ -2486,6 +2504,8 @@ function scanVideos(models) {
 	// Deep One R & King of Kinks MP4 galleries (restored from GDrive backup).
 	scanVideoFolder(models, "deeponer-video", "Deep One R — Video");
 	scanVideoFolder(models, "kingofkinks-video", "King of Kinks — Video");
+	// Peeping Office Worker (PeepingHG2) cutscene & surveillance MP4.
+	scanVideoFolder(models, "peepinghg2-video", "Peeping Office Worker — Video");
 }
 
 /**
@@ -4559,6 +4579,8 @@ function attachCharacters(models) {
 		{ game: "isekaislowlife", names: "isekaislowlife-names.json", family: "isekaislowlife-family.json" },
 		{ game: "asharms", names: "asharms-names.json", family: "asharms-family.json" },
 		{ game: "asharms-l2d", names: "asharms-l2d-names.json", family: "asharms-l2d-family.json" },
+		{ game: "peepinghg2", names: "peepinghg2-names.json", family: "peepinghg2-family.json" },
+		{ game: "peepinghg2-video", names: "peepinghg2-video-names.json", family: null },
 		// Cat Shinobi punya loader nama sendiri (kuncinya id lengkap, bukan
 		// leaf folder), jadi di sini cuma family/varian yang dilekatkan.
 		{ game: "catshinobi", names: null, family: "catshinobi-family.json" },
@@ -6418,6 +6440,15 @@ app.use(
 app.use(
 	"/legeclo-video",
 	express.static(path.join(ASSETS, "legeclo-video"), {
+		fallthrough: false,
+		maxAge: "7d",
+		immutable: true,
+	})
+);
+// Peeping Office Worker (PeepingHG2) cutscene & surveillance MP4.
+app.use(
+	"/peepinghg2-video",
+	express.static(path.join(ASSETS, "peepinghg2-video"), {
 		fallthrough: false,
 		maxAge: "7d",
 		immutable: true,
