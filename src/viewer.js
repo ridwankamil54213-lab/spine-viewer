@@ -412,6 +412,36 @@ const el = {
 	fhClimax: $("#fh-climax"),
 	fhOnoBtn: $("#fh-ono-btn"),
 	fhOno: $("#fh-ono"),
+	khBar: $("#kh-bar"),
+	khPos: $("#kh-pos"),
+	khAct: $("#kh-act"),
+	khSpeed: $("#kh-speed"),
+	khSpeedTag: $("#kh-speed-tag"),
+	khPleasureFill: $("#kh-pleasure-fill"),
+	khPleasurePct: $("#kh-pleasure-pct"),
+	khOrgasm: $("#kh-orgasm"),
+	khCum: $("#kh-cum"),
+	khWardrobeBtn: $("#kh-wardrobe-btn"),
+	khSfxBtn: $("#kh-sfx-btn"),
+	khVoiceBtn: $("#kh-voice-btn"),
+	khBgmBtn: $("#kh-bgm-btn"),
+	khAutoClimax: $("#kh-auto-climax"),
+	khReset: $("#kh-reset"),
+	khDrawer: $("#kh-drawer"),
+	khCostumes: $("#kh-costumes"),
+	khLayers: $("#kh-layers"),
+	khHair: $("#kh-hair"),
+	khOppaiL: $("#kh-oppai-l"),
+	khOppaiR: $("#kh-oppai-r"),
+	khPussyTool: $("#kh-pussy-tool"),
+	khEmo: $("#kh-emo"),
+	khSweat: $("#kh-sweat"),
+	khWet: $("#kh-wet"),
+	khSemen: $("#kh-semen"),
+	khOnoBtn: $("#kh-ono-btn"),
+	khSubBtn: $("#kh-sub-btn"),
+	khKissBtn: $("#kh-kiss-btn"),
+	khSpankBtn: $("#kh-spank-btn"),
 	audioAutoBtn: $("#audio-auto-btn"),
 
 	scrub: $("#scrub"),
@@ -2877,6 +2907,8 @@ app.ticker.add(() => {
 	// per-slot kita biarkan tapi pastikan visibility-nya tetap sesuai pilihan
 	// pengguna (murah, dan hanya saat ada yang disembunyikan).
 	if (insp.hidden.size) applySlotVisibility();
+	if (KH.active) khTick(dt, track);
+	if (CT.playing && CT.eventSfx) ctTick(dt, track);
 	// Sorotan slot ikut mesh yang bergerak, jadi harus digambar ulang tiap
 	// frame — posisinya bukan nilai tetap.
 	if (SLOTHILITE.index >= 0) drawSlotHilite();
@@ -3820,6 +3852,7 @@ async function loadLive2DModel(model) {
 	renderAudio(model);
 	renderCtTimeline(model);
 	renderLoveTalk(model);
+	khDetach();
 
 	tl.anim = null;
 	if (!el.timeline.hidden) renderTimeline();
@@ -3873,6 +3906,7 @@ async function loadVideoModel(model) {
 	renderAudio(model);
 	renderCtTimeline(model);
 	renderLoveTalk(model);
+	khDetach();
 
 	vid.addEventListener("error", () => {
 		showError(new Error("Gagal memutar video (kode " + (vid.error?.code ?? "?") + ")."));
@@ -4367,6 +4401,7 @@ async function load3DModel(model) {
 	renderAudio(model);
 	renderCtTimeline(model);
 	renderLoveTalk(model);
+	khDetach();
 	el.empty.hidden = true;
 	setActive(model.id);
 	renderHud();
@@ -4553,6 +4588,8 @@ async function loadModelBody(model) {
 		// Sengaja tidak di-await: katalog 0,36 MB dan kegagalannya tidak
 		// boleh menggagalkan pemuatan model.
 		cciAttach(model).catch(() => {});
+		if (model?.khMode) khAttach(model);
+		else khDetach();
 	} catch (err) {
 		console.error(err);
 		showError(`Gagal memuat “${model.name}”: ${err.message}`);
@@ -5089,6 +5126,14 @@ const CT = {
 	sfxTimer: 0,
 	touch: [],
 	touchIdx: 0,
+	slotPool: [],
+	eventSfx: null,
+	eventSfxOn: false,
+	lastAnimName: "",
+	lastTrackTime: -0.001,
+	savedRate: 1,
+	rateOwned: false,
+	oneShots: [],
 };
 
 let lastUserSkin = { family: null, skin: null };
@@ -5105,6 +5150,1016 @@ const FH = {
 	onoTimer: 0,
 	savedRate: 1,
 };
+
+/* --- Mode H-Mode interaktif (Kaiju Princess: H1/H2/H3_Daigneux) ------- */
+const KH_ACTION_ANIM = {
+	idle: "01_Idle",
+	shallow: "02_JJ_VaginaShallow",
+	hands: "03_Hands_Vagina",
+	femoral: "04_Femoral",
+	hard: "05_JJ_VaginaHard",
+	orgasm: "06_Orgasm",
+	cum: "07_Cum",
+};
+
+const KH_OPPAI_MAP = {
+	none: "None",
+	grab: "Grab",
+	lick: "Lick",
+	egg: "Egg",
+	wand: "Stick",
+};
+
+const KH_ONO_WORDS = {
+	low: ["んっ…", "ふっ…", "ちゅ…", "くちゅ…"],
+	mid: ["あんっ…", "ぬちゅ…", "ぴちゃ…", "はぁっ…"],
+	high: ["パンッ！", "パンパン！", "ズチュッ！", "あんっ♡"],
+	climax: ["ビクッ！", "ドピュッ♡", "ビュルルッ！", "イくぅっ♡"],
+	kiss: ["ちゅっ♡", "んちゅ…", "れろ…"],
+	spank: ["パンッ！", "バチンッ！", "ひゃんっ！"],
+};
+
+const KH = {
+	active: false,
+	cfg: null,
+	modelId: "",
+	// State persisten antar posisi (Cowgirl / Missionary / Doggystyle)
+	costume: "Kaiju",
+	head: true,
+	cloth: true,
+	skirt: true,
+	bra: true,
+	panties: 1, // 1 = On, 2 = Aside, 0 = Off
+	socks: "set", // "set" | "black" | "none"
+	hair: "B",
+	oppaiL: "none",
+	oppaiR: "none",
+	pussyTool: "none", // "none" | "egg" | "wand" | "lick"
+	action: "idle",
+	speed: 100,
+	pleasure: 0,
+	hasClimaxed: false,
+	autoClimax: true,
+	emoMode: "auto", // "auto" | 1..11
+	sweat: "auto", // "auto" | 0 | 1 | 2
+	wet: "auto", // "auto" | 0 | 1 | 2
+	semen: false,
+	sfxOn: true,
+	voiceOn: true,
+	bgmOn: false,
+	onoOn: true,
+	subOn: true,
+	drawerOpen: false,
+	// Runtime ephemeral
+	climaxing: null, // null | "orgasm" | "cum"
+	climaxTimer: 0,
+	subTimer: 0,
+	onoTimer: 0,
+	lastTrackTime: 0,
+	lastAnimName: "",
+	lastAutoTier: "",
+	currentEmoIdx: 1,
+	activeSkins: [],
+	hiddenSlots: new Set(),
+	allowedSlots: new Set(),
+	keyedSlots: [],
+	voiceEl: null,
+	voiceTier: "",
+	toyEl: null,
+	toyType: "",
+	bgmEl: null,
+	savedRate: 1,
+	uiBound: false,
+};
+
+function khPick(arr) {
+	if (!Array.isArray(arr) || !arr.length) return null;
+	return arr[Math.floor(Math.random() * arr.length)];
+}
+
+function khAudioUrl(file) {
+	if (!file) return "";
+	if (file.startsWith("/")) return file;
+	return `${KH.cfg?.audioBase || "/kaijuprincess-audio"}/${file}`;
+}
+
+function khPlaySfx(file, vol = 0.6) {
+	if (!KH.active || !KH.sfxOn || !file) return;
+	try {
+		const a = new Audio(khAudioUrl(file));
+		a.volume = vol;
+		a.play().catch(() => {});
+	} catch {
+		/* abaikan autoplay error */
+	}
+}
+
+function khUpdateToyAudio() {
+	const want =
+		!KH.active || !KH.sfxOn
+			? ""
+			: KH.oppaiL === "wand" || KH.oppaiR === "wand" || KH.pussyTool === "wand"
+				? "wand"
+				: KH.oppaiL === "egg" || KH.oppaiR === "egg" || KH.pussyTool === "egg"
+					? "egg"
+					: "";
+	if (!want) {
+		if (KH.toyEl) {
+			KH.toyEl.pause();
+			KH.toyEl.currentTime = 0;
+		}
+		KH.toyType = "";
+		return;
+	}
+	if (KH.toyType === want && KH.toyEl && !KH.toyEl.paused) return;
+	const file = KH.cfg?.sfx?.[want];
+	if (!file) return;
+	if (!KH.toyEl) {
+		KH.toyEl = new Audio();
+		KH.toyEl.loop = true;
+	}
+	const url = khAudioUrl(file);
+	if (!KH.toyEl.src.endsWith(url)) KH.toyEl.src = url;
+	KH.toyEl.volume = 0.24;
+	KH.toyType = want;
+	KH.toyEl.play().catch(() => {});
+}
+
+function khUpdateVoiceAudio(forceTier = "") {
+	const tier =
+		!KH.active || !KH.voiceOn
+			? ""
+			: forceTier ||
+				(KH.climaxing
+					? "climax"
+					: KH.action === "idle" &&
+						  KH.oppaiL === "none" &&
+						  KH.oppaiR === "none" &&
+						  KH.pussyTool === "none"
+						? ""
+						: KH.pleasure >= 70 || KH.action === "hard"
+							? "high"
+							: KH.pleasure >= 35 || KH.action !== "idle"
+								? "mid"
+								: "low");
+	if (!tier) {
+		if (KH.voiceEl) {
+			KH.voiceEl.pause();
+			KH.voiceEl.currentTime = 0;
+		}
+		KH.voiceTier = "";
+		return;
+	}
+	if (KH.voiceTier === tier && KH.voiceEl && !KH.voiceEl.paused) return;
+	const file = khPick(KH.cfg?.voices?.[tier]);
+	if (!file) return;
+	if (!KH.voiceEl) {
+		KH.voiceEl = new Audio();
+		KH.voiceEl.addEventListener("ended", () => {
+			if (!KH.active || !KH.voiceOn || !KH.voiceTier) return;
+			const next = khPick(KH.cfg?.voices?.[KH.voiceTier]);
+			if (!next) return;
+			KH.voiceEl.src = khAudioUrl(next);
+			KH.voiceEl.play().catch(() => {});
+		});
+	}
+	KH.voiceTier = tier;
+	KH.voiceEl.src = khAudioUrl(file);
+	KH.voiceEl.volume = 0.58;
+	KH.voiceEl.play().catch(() => {});
+}
+
+function khUpdateBgm() {
+	if (!KH.active || !KH.bgmOn || !KH.cfg?.bgm) {
+		if (KH.bgmEl) {
+			KH.bgmEl.pause();
+		}
+		return;
+	}
+	if (!KH.bgmEl) {
+		KH.bgmEl = new Audio(KH.cfg.bgm);
+		KH.bgmEl.loop = true;
+		KH.bgmEl.volume = 0.22;
+	} else if (!KH.bgmEl.src.endsWith(KH.cfg.bgm)) {
+		KH.bgmEl.src = KH.cfg.bgm;
+	}
+	KH.bgmEl.play().catch(() => {});
+}
+
+function khStopAudio() {
+	if (KH.voiceEl) {
+		KH.voiceEl.pause();
+		KH.voiceEl.currentTime = 0;
+	}
+	KH.voiceTier = "";
+	if (KH.toyEl) {
+		KH.toyEl.pause();
+		KH.toyEl.currentTime = 0;
+	}
+	KH.toyType = "";
+	if (KH.bgmEl) KH.bgmEl.pause();
+}
+
+function khSpawnOno(kind = "low", burst = 1) {
+	if (!KH.active || !KH.onoOn || !el.fhOno) return;
+	const words = KH_ONO_WORDS[kind] || KH_ONO_WORDS.low;
+	el.fhOno.hidden = false;
+	for (let k = 0; k < burst; k++) {
+		while (el.fhOno.children.length >= 6) el.fhOno.firstElementChild?.remove();
+		const span = document.createElement("span");
+		span.className = "fh-ono-word";
+		span.textContent = words[Math.floor(Math.random() * words.length)];
+		span.style.left = `${(16 + Math.random() * 64).toFixed(1)}%`;
+		span.style.top = `${(14 + Math.random() * 44).toFixed(1)}%`;
+		span.style.setProperty("--rot", `${Math.round((Math.random() - 0.5) * 28)}deg`);
+		span.addEventListener("animationend", () => span.remove(), { once: true });
+		el.fhOno.appendChild(span);
+	}
+}
+
+function khShowSub(bucket, holdMs = 4200) {
+	if (!KH.active || !KH.subOn || !el.ctSub) return;
+	const line = khPick(KH.cfg?.dialogues?.[bucket]);
+	if (!line) return;
+	if (KH.subTimer) {
+		clearTimeout(KH.subTimer);
+		KH.subTimer = 0;
+	}
+	el.ctSub.hidden = false;
+	if (el.ctSubSpk) {
+		el.ctSubSpk.hidden = false;
+		el.ctSubSpk.textContent = "Daigneux";
+	}
+	if (el.ctSubEn) el.ctSubEn.textContent = line.en || "";
+	if (el.ctSubZh) {
+		el.ctSubZh.hidden = !line.ja;
+		el.ctSubZh.textContent = line.ja || "";
+	}
+	KH.subTimer = setTimeout(() => {
+		KH.subTimer = 0;
+		if (KH.active && el.ctSub) el.ctSub.hidden = true;
+	}, holdMs);
+}
+
+function khComputeSkins(cfg) {
+	const avail = new Set(cfg.availableSkins || []);
+	const has = (n) => n && avail.has(n);
+	const out = [];
+	const push = (n) => {
+		if (has(n) && !out.includes(n)) out.push(n);
+	};
+
+	// Base nude body
+	push("Other/Nude_Body");
+
+	const oppaiActive = KH.oppaiL !== "none" || KH.oppaiR !== "none";
+	const c = (cfg.costumes || []).find((x) => x.key === KH.costume);
+
+	if (KH.costume !== "Nude" && c) {
+		if (KH.head) push(c.head);
+		if (KH.cloth) push(c.cloth);
+		if (KH.skirt) push(c.skirt);
+		if (KH.bra && c.bra && !oppaiActive) {
+			push(c.bra);
+			push("Oppai/Oppai_Cup_Shadow");
+		} else {
+			push(`Oppai/Oppai_${KH_OPPAI_MAP[KH.oppaiL] || "None"}_L`);
+			push(`Oppai/Oppai_${KH_OPPAI_MAP[KH.oppaiR] || "None"}_R`);
+			push("Oppai/Oppai_Shadow");
+		}
+		if (KH.panties === 1) push(c.pantsu1);
+		else if (KH.panties === 2) push(c.pantsu2);
+
+		if (KH.socks === "set" && c.stocking) push(c.stocking);
+		else if (KH.socks === "black") push("Other/Stocking_B");
+		else push("Other/None_Stocking");
+	} else {
+		push(`Oppai/Oppai_${KH_OPPAI_MAP[KH.oppaiL] || "None"}_L`);
+		push(`Oppai/Oppai_${KH_OPPAI_MAP[KH.oppaiR] || "None"}_R`);
+		push("Oppai/Oppai_Shadow");
+		if (KH.socks === "black") push("Other/Stocking_B");
+		else push("Other/None_Stocking");
+	}
+
+	// Hairstyle
+	push(`Hair/Hairstyle_${KH.hair}`);
+
+	// Action & lower-body skins
+	const act = KH.climaxing || KH.action;
+	if (act === "hands") {
+		push("Man/Man_Hand_Insert_L");
+		push("Man/Man_Hand_Insert_R");
+		push("Pussy/Pussy_Lv2");
+	} else if (act === "femoral") {
+		push("Man/GG_Lv1");
+		push("Pussy/Pussy_Lv1");
+	} else if (act === "shallow" || act === "hard" || act === "orgasm" || act === "cum") {
+		push("Man/GG_Lv2");
+		push("Pussy/Pussy_Lv3");
+		if (act === "cum" && cfg.hasGGJetSkin) push("Man/GG_Jet");
+	} else {
+		push("Pussy/Pussy_Lv1");
+		if (KH.pussyTool === "lick") push("Pussy/Pussy_Lick");
+	}
+
+	if (act !== "hands") {
+		if (KH.pussyTool === "egg") {
+			push("Pussy/Pussy_Egg_L");
+			push("Pussy/Pussy_Egg_R");
+		} else if (KH.pussyTool === "wand") {
+			push("Pussy/Pussy_Stick_L");
+			push("Pussy/Pussy_Stick_R");
+		}
+	}
+
+	return out;
+}
+
+function khPickEmotion(cfg) {
+	const emos = cfg.emotions || [];
+	if (!emos.length) return null;
+	if (KH.emoMode !== "auto") {
+		return emos.find((e) => e.idx === Number(KH.emoMode)) || emos[0];
+	}
+	let want = 1;
+	if (KH.climaxing === "cum" || KH.climaxing === "orgasm") want = 10;
+	else if (KH.hasClimaxed) {
+		want = KH.pleasure >= 80 ? 10 : KH.pleasure >= 55 ? 9 : KH.pleasure >= 30 ? 8 : KH.pleasure >= 15 ? 7 : 6;
+	} else if (KH.action === "idle" && KH.oppaiL === "none" && KH.oppaiR === "none" && KH.pussyTool === "none") {
+		want = KH.pleasure >= 60 ? 5 : KH.pleasure >= 35 ? 4 : KH.pleasure >= 15 ? 3 : 1;
+	} else {
+		want = KH.pleasure >= 85 ? 9 : KH.pleasure >= 65 ? 8 : KH.pleasure >= 45 ? 7 : KH.pleasure >= 25 ? 5 : KH.pleasure >= 10 ? 4 : 3;
+	}
+	return emos.find((e) => e.idx === want) || emos[emos.length - 1];
+}
+
+function khComputeSlotMasks(cfg) {
+	const emo = khPickEmotion(cfg);
+	KH.currentEmoIdx = emo ? emo.idx : 1;
+	const allowed = new Set(emo?.slots || []);
+	const managed = new Set(cfg.managedEmotionSlots || []);
+	const fx = cfg.fxSlots || {};
+
+	for (const k of ["sweat1", "sweat2", "wet1", "wet2", "semen", "jet"]) {
+		for (const s of fx[k] || []) managed.add(s);
+	}
+
+	const sweatLv =
+		KH.sweat === "auto"
+			? KH.pleasure >= 65 || KH.hasClimaxed
+				? 2
+				: KH.pleasure >= 30
+					? 1
+					: 0
+			: Number(KH.sweat);
+	if (sweatLv >= 1) for (const s of fx.sweat1 || []) allowed.add(s);
+	if (sweatLv >= 2) for (const s of fx.sweat2 || []) allowed.add(s);
+
+	const wetLv =
+		KH.wet === "auto"
+			? KH.pleasure >= 55 || KH.action === "hard" || KH.climaxing
+				? 2
+				: KH.pleasure >= 20 || KH.action !== "idle"
+					? 1
+					: 0
+			: Number(KH.wet);
+	if (wetLv >= 1) for (const s of fx.wet1 || []) allowed.add(s);
+	if (wetLv >= 2) for (const s of fx.wet2 || []) allowed.add(s);
+
+	if (KH.semen || KH.climaxing === "cum") {
+		for (const s of fx.semen || []) allowed.add(s);
+	}
+	if (KH.climaxing === "cum" || (KH.climaxing === "orgasm" && KH.semen)) {
+		for (const s of fx.jet || []) allowed.add(s);
+	}
+
+	const hidden = new Set();
+	for (const s of managed) {
+		if (!allowed.has(s)) hidden.add(s);
+	}
+	KH.allowedSlots = allowed;
+	KH.hiddenSlots = hidden;
+}
+
+function khEnforceKeyedSlots() {
+	const sk = spine?.skeleton;
+	if (!sk) return;
+	for (const name of KH.keyedSlots) {
+		if (!KH.hiddenSlots.has(name)) continue;
+		const slot = sk.findSlot?.(name);
+		if (slot && slot.getAttachment?.() != null) slot.setAttachment(null);
+	}
+}
+
+function khApplySlotMasksImmediate() {
+	const sk = spine?.skeleton;
+	if (!sk) return;
+	const slots = sk.slots || [];
+	for (let i = 0; i < slots.length; i++) {
+		const slot = slots[i];
+		const name = slot?.data?.name;
+		if (!name) continue;
+		if (KH.hiddenSlots.has(name)) {
+			slot.setAttachment(null);
+		} else if (KH.allowedSlots.has(name)) {
+			const defName = slot.data.attachmentName;
+			if (defName) {
+				const att = sk.getAttachment(i, defName);
+				if (att) slot.setAttachment(att);
+			}
+		}
+	}
+}
+
+function khApplyVisuals() {
+	if (!KH.active || !KH.cfg || !spine?.skeleton) return;
+	const sk = spine.skeleton;
+	const data = spine.spineData || sk.data;
+	if (!data) return;
+
+	const names = khComputeSkins(KH.cfg);
+	KH.activeSkins = names;
+	const found = names.map((n) => data.findSkin?.(n)).filter(Boolean);
+	try {
+		if (found.length === 1) {
+			sk.setSkin(found[0]);
+		} else if (found.length > 1) {
+			const Ctor = found[0].constructor;
+			const combo = new Ctor("kh-combo");
+			for (const s of found) combo.addSkin(s);
+			sk.setSkin(combo);
+		} else {
+			sk.setSkin(null);
+		}
+		sk.setSlotsToSetupPose();
+	} catch (err) {
+		console.warn("khApplyVisuals skin", err);
+	}
+	khComputeSlotMasks(KH.cfg);
+	khApplySlotMasksImmediate();
+	try {
+		spine.state?.apply?.(sk);
+		khEnforceKeyedSlots();
+		sk.updateWorldTransform?.();
+	} catch {
+		/* abaikan */
+	}
+	khPaintUI();
+}
+
+function khSetAction(act, { speak = true } = {}) {
+	if (!KH.active) return;
+	if (KH.climaxTimer) {
+		clearTimeout(KH.climaxTimer);
+		KH.climaxTimer = 0;
+	}
+	KH.climaxing = null;
+	KH.action = act;
+	if (el.khOrgasm) el.khOrgasm.dataset.active = "false";
+	if (el.khCum) el.khCum.dataset.active = "false";
+
+	// Auto-geser celana dalam kalau masuk aksi penetrasi / jari
+	if ((act === "shallow" || act === "hard" || act === "hands") && KH.panties === 1) {
+		KH.panties = 2;
+	}
+
+	const anim = KH_ACTION_ANIM[act] || "01_Idle";
+	state.rate = act === "idle" ? 1 : (KH.speed || 100) / 100;
+	state.loop = true;
+	if (el.loopBtn) el.loopBtn.dataset.on = "true";
+	if (!state.playing) setPlaying(true);
+	setAnimation(anim, true);
+	if (el.animSelect?.querySelector(`option[value="${CSS.escape(anim)}"]`)) {
+		el.animSelect.value = anim;
+	}
+	KH.lastTrackTime = 0;
+	KH.lastAnimName = anim;
+	khApplyVisuals();
+	khUpdateVoiceAudio();
+	khUpdateToyAudio();
+	if (speak) khShowSub(act);
+}
+
+function khTriggerClimax(kind = "cum") {
+	if (!KH.active) return;
+	if (KH.climaxTimer) {
+		clearTimeout(KH.climaxTimer);
+		KH.climaxTimer = 0;
+	}
+	KH.climaxing = kind;
+	KH.hasClimaxed = true;
+	KH.pleasure = 100;
+	if (kind === "cum") KH.semen = true;
+	if (el.khOrgasm) el.khOrgasm.dataset.active = String(kind === "orgasm");
+	if (el.khCum) el.khCum.dataset.active = String(kind === "cum");
+
+	const anim = KH_ACTION_ANIM[kind] || "07_Cum";
+	state.rate = 1;
+	if (!state.playing) setPlaying(true);
+	setAnimation(anim, true);
+	if (el.animSelect?.querySelector(`option[value="${CSS.escape(anim)}"]`)) {
+		el.animSelect.value = anim;
+	}
+	KH.lastTrackTime = 0;
+	KH.lastAnimName = anim;
+	khApplyVisuals();
+	khUpdateVoiceAudio("climax");
+	khSpawnOno("climax", 3);
+	khShowSub(kind, 5000);
+
+	const durMs = Math.max(2400, (duration || 3.2) * 1000);
+	KH.climaxTimer = setTimeout(() => {
+		KH.climaxTimer = 0;
+		if (!KH.active) return;
+		KH.climaxing = null;
+		KH.pleasure = 35;
+		if (el.khOrgasm) el.khOrgasm.dataset.active = "false";
+		if (el.khCum) el.khCum.dataset.active = "false";
+		khSetAction("idle", { speak: false });
+		khShowSub("pause", 3600);
+	}, durMs);
+}
+
+function khTick(dt, track) {
+	if (!KH.active || !KH.cfg) return;
+	khEnforceKeyedSlots();
+
+	// 1. Frame-accurate Spine event audio triggers (Sound_01, Sound_02, Sound_03)
+	const curAnim = track?.animation;
+	if (curAnim && curAnim.name) {
+		const dur = curAnim.duration || 0;
+		const tNow = dur > 0 ? track.trackTime % dur : 0;
+		const tPrev = KH.lastAnimName === curAnim.name ? KH.lastTrackTime : -0.001;
+		const wrapped = dur > 0 && tNow < tPrev;
+
+		const evTimeline = (curAnim.timelines || []).find((tl) => tl?.events?.length);
+		if (evTimeline && state.playing && !state.scrubbing) {
+			for (const ev of evTimeline.events) {
+				const et = ev.time;
+				const crossed = wrapped
+					? et >= tPrev || et < tNow
+					: et >= tPrev && et < tNow;
+				if (crossed) {
+					const evName = ev.data?.name;
+					const pool = KH.cfg.sfx?.[evName];
+					const clip = Array.isArray(pool) ? khPick(pool) : pool;
+					if (clip) khPlaySfx(clip, evName === "Sound_03" ? 0.72 : 0.45);
+					if (evName === "Sound_01" && Math.random() < 0.45) khSpawnOno("mid", 1);
+					else if (evName === "Sound_02" && Math.random() < 0.65) khSpawnOno("high", 1);
+				}
+			}
+		}
+		KH.lastAnimName = curAnim.name;
+		KH.lastTrackTime = tNow;
+	}
+
+	// 2. Pleasure gauge buildup while playing
+	if (!state.playing || KH.climaxing) return;
+	const speedMul = (KH.speed || 100) / 100;
+	let delta = 0;
+	if (KH.action === "hard") delta = 7.5 * speedMul;
+	else if (KH.action === "shallow") delta = 4.2 * speedMul;
+	else if (KH.action === "hands") delta = 3.4 * speedMul;
+	else if (KH.action === "femoral") delta = 3.0 * speedMul;
+	else delta = -0.8;
+
+	if (KH.oppaiL === "egg" || KH.oppaiL === "wand") delta += 1.6;
+	if (KH.oppaiR === "egg" || KH.oppaiR === "wand") delta += 1.6;
+	if (KH.oppaiL === "grab" || KH.oppaiL === "lick") delta += 0.8;
+	if (KH.oppaiR === "grab" || KH.oppaiR === "lick") delta += 0.8;
+	if (KH.pussyTool === "egg" || KH.pussyTool === "wand") delta += 2.2;
+	else if (KH.pussyTool === "lick") delta += 1.8;
+
+	const prevP = KH.pleasure;
+	KH.pleasure = Math.max(0, Math.min(100, KH.pleasure + delta * dt));
+	if (el.khPleasureFill) el.khPleasureFill.style.width = `${KH.pleasure.toFixed(0)}%`;
+	if (el.khPleasurePct) el.khPleasurePct.textContent = `${Math.round(KH.pleasure)}%`;
+
+	const tierKey = `${Math.floor(KH.pleasure / 15)}|${KH.action}|${KH.hasClimaxed}`;
+	if (tierKey !== KH.lastAutoTier) {
+		KH.lastAutoTier = tierKey;
+		khComputeSlotMasks(KH.cfg);
+		khApplySlotMasksImmediate();
+		khEnforceKeyedSlots();
+		khUpdateVoiceAudio();
+	}
+
+	if (KH.autoClimax && prevP < 100 && KH.pleasure >= 100 && !KH.climaxing) {
+		khTriggerClimax("cum");
+	}
+}
+
+function khCanvasTap(e) {
+	if (!KH.active || !KH.cfg) return false;
+	const rect = el.canvasWrap.getBoundingClientRect();
+	if (!rect.width || !rect.height) return false;
+	const nx = (e.clientX - rect.left) / rect.width;
+	const ny = (e.clientY - rect.top) / rect.height;
+
+	if (ny < 0.34) {
+		// Zona Kepala: Kiss
+		khPlaySfx(khPick(KH.cfg.sfx?.kiss), 0.55);
+		KH.pleasure = Math.min(100, KH.pleasure + 8);
+		khSpawnOno("kiss", 1);
+		khShowSub("kiss", 3200);
+		khApplyVisuals();
+		khUpdateVoiceAudio();
+	} else if (ny < 0.62) {
+		// Zona Dada: cycle Oppai L/R
+		const side = nx < 0.5 ? "oppaiL" : "oppaiR";
+		const order = ["none", "grab", "lick", "egg"];
+		const next = order[(order.indexOf(KH[side]) + 1) % order.length];
+		KH[side] = next;
+		if (next !== "none") KH.bra = false;
+		KH.pleasure = Math.min(100, KH.pleasure + 10);
+		khSpawnOno("mid", 1);
+		khShowSub("breast", 3200);
+		khApplyVisuals();
+		khUpdateToyAudio();
+		khUpdateVoiceAudio();
+	} else {
+		// Zona Pinggul / Pussy
+		if (KH.action === "idle") {
+			khSetAction("shallow");
+		} else if (KH.action === "shallow") {
+			khSetAction("hard");
+		} else {
+			khPlaySfx(khPick(KH.cfg.sfx?.spank), 0.55);
+			KH.pleasure = Math.min(100, KH.pleasure + 12);
+			khSpawnOno("spank", 1);
+			khApplyVisuals();
+		}
+	}
+	if (KH.autoClimax && KH.pleasure >= 100 && !KH.climaxing) khTriggerClimax("cum");
+	return true;
+}
+
+function khBuildGroupButtons(container, items, onClick) {
+	if (!container) return;
+	container.innerHTML = "";
+	for (const it of items) {
+		const b = document.createElement("button");
+		b.type = "button";
+		b.className = "kh-pill";
+		b.textContent = it.label;
+		b.dataset.key = String(it.key);
+		if (it.disabled) b.disabled = true;
+		if (it.title) b.title = it.title;
+		b.addEventListener("click", () => onClick(it.key, b));
+		container.appendChild(b);
+	}
+}
+
+function khPaintUI() {
+	if (!KH.active || !KH.cfg) return;
+	if (el.khPos) {
+		for (const b of el.khPos.children) {
+			b.dataset.on = String(b.dataset.key === KH.modelId);
+		}
+	}
+	if (el.khAct) {
+		for (const b of el.khAct.children) {
+			b.dataset.on = String(!KH.climaxing && b.dataset.act === KH.action);
+			if (b.dataset.act === "hands") b.disabled = !KH.cfg.hasManHands;
+		}
+	}
+	if (el.khSpeed) el.khSpeed.value = String(KH.speed);
+	if (el.khSpeedTag) el.khSpeedTag.textContent = `${(KH.speed / 100).toFixed(1)}×`;
+	if (el.khPleasureFill) el.khPleasureFill.style.width = `${KH.pleasure.toFixed(0)}%`;
+	if (el.khPleasurePct) el.khPleasurePct.textContent = `${Math.round(KH.pleasure)}%`;
+	if (el.khWardrobeBtn) el.khWardrobeBtn.dataset.on = String(KH.drawerOpen);
+	if (el.khDrawer) el.khDrawer.hidden = !KH.drawerOpen;
+	if (el.khSfxBtn) el.khSfxBtn.dataset.on = String(KH.sfxOn);
+	if (el.khVoiceBtn) el.khVoiceBtn.dataset.on = String(KH.voiceOn);
+	if (el.khBgmBtn) el.khBgmBtn.dataset.on = String(KH.bgmOn);
+	if (el.khAutoClimax) el.khAutoClimax.dataset.on = String(KH.autoClimax);
+
+	if (el.khCostumes) {
+		for (const b of el.khCostumes.children) {
+			b.dataset.on = String(b.dataset.key === KH.costume);
+		}
+	}
+	if (el.khLayers) {
+		const map = {
+			head: KH.head,
+			cloth: KH.cloth,
+			skirt: KH.skirt,
+			bra: KH.bra,
+			panties: KH.panties !== 0,
+			socks: KH.socks !== "none",
+		};
+		for (const b of el.khLayers.children) {
+			const k = b.dataset.key;
+			b.dataset.on = String(!!map[k]);
+			if (k === "panties") {
+				b.textContent = KH.panties === 1 ? "Panties: On" : KH.panties === 2 ? "Panties: Aside" : "Panties: Off";
+			} else if (k === "socks") {
+				b.textContent = KH.socks === "set" ? "Socks: Set" : KH.socks === "black" ? "Socks: Black" : "Socks: Off";
+			}
+		}
+	}
+	if (el.khHair) {
+		for (const b of el.khHair.children) b.dataset.on = String(b.dataset.key === KH.hair);
+	}
+	if (el.khOppaiL) {
+		for (const b of el.khOppaiL.children) b.dataset.on = String(b.dataset.key === KH.oppaiL);
+	}
+	if (el.khOppaiR) {
+		for (const b of el.khOppaiR.children) b.dataset.on = String(b.dataset.key === KH.oppaiR);
+	}
+	if (el.khPussyTool) {
+		for (const b of el.khPussyTool.children) b.dataset.on = String(b.dataset.key === KH.pussyTool);
+	}
+	if (el.khEmo) {
+		for (const b of el.khEmo.children) {
+			b.dataset.on = String(b.dataset.key === String(KH.emoMode));
+		}
+	}
+	if (el.khSweat) {
+		el.khSweat.textContent = KH.sweat === "auto" ? "Sweat: Auto" : `Sweat: Lv${KH.sweat}`;
+		el.khSweat.dataset.on = String(KH.sweat !== 0);
+	}
+	if (el.khWet) {
+		el.khWet.textContent = KH.wet === "auto" ? "Wet: Auto" : `Wet: Lv${KH.wet}`;
+		el.khWet.dataset.on = String(KH.wet !== 0);
+	}
+	if (el.khSemen) el.khSemen.dataset.on = String(KH.semen);
+	if (el.khOnoBtn) el.khOnoBtn.dataset.on = String(KH.onoOn);
+	if (el.khSubBtn) el.khSubBtn.dataset.on = String(KH.subOn);
+}
+
+function khBindStaticUI() {
+	if (KH.uiBound) return;
+	KH.uiBound = true;
+
+	el.khAct?.addEventListener("click", (e) => {
+		const b = e.target.closest("[data-act]");
+		if (!b || b.disabled) return;
+		khSetAction(b.dataset.act);
+	});
+	el.khSpeed?.addEventListener("input", () => {
+		KH.speed = Number(el.khSpeed.value) || 100;
+		if (KH.active && !KH.climaxing && KH.action !== "idle") {
+			state.rate = KH.speed / 100;
+		}
+		khPaintUI();
+	});
+	el.khOrgasm?.addEventListener("click", () => khTriggerClimax("orgasm"));
+	el.khCum?.addEventListener("click", () => khTriggerClimax("cum"));
+	el.khWardrobeBtn?.addEventListener("click", () => {
+		KH.drawerOpen = !KH.drawerOpen;
+		khPaintUI();
+	});
+	el.khSfxBtn?.addEventListener("click", () => {
+		KH.sfxOn = !KH.sfxOn;
+		khUpdateToyAudio();
+		khPaintUI();
+	});
+	el.khVoiceBtn?.addEventListener("click", () => {
+		KH.voiceOn = !KH.voiceOn;
+		khUpdateVoiceAudio();
+		khPaintUI();
+	});
+	el.khBgmBtn?.addEventListener("click", () => {
+		KH.bgmOn = !KH.bgmOn;
+		khUpdateBgm();
+		khPaintUI();
+	});
+	el.khAutoClimax?.addEventListener("click", () => {
+		KH.autoClimax = !KH.autoClimax;
+		khPaintUI();
+	});
+	el.khReset?.addEventListener("click", () => {
+		KH.costume = "Kaiju";
+		KH.head = true;
+		KH.cloth = true;
+		KH.skirt = true;
+		KH.bra = true;
+		KH.panties = 1;
+		KH.socks = "set";
+		KH.hair = "B";
+		KH.oppaiL = "none";
+		KH.oppaiR = "none";
+		KH.pussyTool = "none";
+		KH.pleasure = 0;
+		KH.hasClimaxed = false;
+		KH.emoMode = "auto";
+		KH.sweat = "auto";
+		KH.wet = "auto";
+		KH.semen = false;
+		KH.speed = 100;
+		khSetAction("idle", { speak: false });
+		khUpdateToyAudio();
+		khUpdateVoiceAudio();
+	});
+	el.khSweat?.addEventListener("click", () => {
+		const seq = ["auto", 0, 1, 2];
+		KH.sweat = seq[(seq.indexOf(KH.sweat) + 1) % seq.length];
+		khApplyVisuals();
+	});
+	el.khWet?.addEventListener("click", () => {
+		const seq = ["auto", 0, 1, 2];
+		KH.wet = seq[(seq.indexOf(KH.wet) + 1) % seq.length];
+		khApplyVisuals();
+	});
+	el.khSemen?.addEventListener("click", () => {
+		KH.semen = !KH.semen;
+		khApplyVisuals();
+	});
+	el.khOnoBtn?.addEventListener("click", () => {
+		KH.onoOn = !KH.onoOn;
+		if (!KH.onoOn && el.fhOno) {
+			el.fhOno.innerHTML = "";
+			el.fhOno.hidden = true;
+		}
+		khPaintUI();
+	});
+	el.khSubBtn?.addEventListener("click", () => {
+		KH.subOn = !KH.subOn;
+		if (!KH.subOn && el.ctSub) el.ctSub.hidden = true;
+		khPaintUI();
+	});
+	el.khKissBtn?.addEventListener("click", () => {
+		if (!KH.active) return;
+		khPlaySfx(khPick(KH.cfg?.sfx?.kiss), 0.58);
+		KH.pleasure = Math.min(100, KH.pleasure + 10);
+		khSpawnOno("kiss", 1);
+		khShowSub("kiss", 3400);
+		khApplyVisuals();
+		if (KH.autoClimax && KH.pleasure >= 100 && !KH.climaxing) khTriggerClimax("cum");
+	});
+	el.khSpankBtn?.addEventListener("click", () => {
+		if (!KH.active) return;
+		khPlaySfx(khPick(KH.cfg?.sfx?.spank), 0.6);
+		KH.pleasure = Math.min(100, KH.pleasure + 12);
+		khSpawnOno("spank", 1);
+		khApplyVisuals();
+		if (KH.autoClimax && KH.pleasure >= 100 && !KH.climaxing) khTriggerClimax("cum");
+	});
+}
+
+function khDetach() {
+	if (KH.climaxTimer) {
+		clearTimeout(KH.climaxTimer);
+		KH.climaxTimer = 0;
+	}
+	if (KH.subTimer) {
+		clearTimeout(KH.subTimer);
+		KH.subTimer = 0;
+	}
+	const wasActive = KH.active;
+	KH.active = false;
+	KH.climaxing = null;
+	KH.cfg = null;
+	KH.modelId = "";
+	KH.hiddenSlots.clear();
+	KH.allowedSlots.clear();
+	KH.lastAnimName = "";
+	KH.lastAutoTier = "";
+	khStopAudio();
+	if (el.khBar) el.khBar.hidden = true;
+	if (wasActive) {
+		state.rate = KH.savedRate || 1;
+		if (el.ctSub && !CT.phases.length) el.ctSub.hidden = true;
+		if (el.fhOno && !FH.active) {
+			el.fhOno.innerHTML = "";
+			el.fhOno.hidden = true;
+		}
+	}
+}
+
+function khAttach(model) {
+	khDetach();
+	const cfg = model?.khMode;
+	if (!cfg) return;
+	khBindStaticUI();
+
+	KH.active = true;
+	KH.cfg = cfg;
+	KH.modelId = model.id;
+	KH.savedRate = state.rate || 1;
+	KH.lastAnimName = "";
+	KH.lastTrackTime = 0;
+	KH.lastAutoTier = "";
+	KH.keyedSlots = ["Pant", "GG_Water_Lv2", "GG_Jet"].filter((s) =>
+		(cfg.availableSlots || []).includes(s)
+	);
+
+	// Position switcher (Cowgirl / Missionary / Doggystyle)
+	khBuildGroupButtons(
+		el.khPos,
+		(cfg.positions || []).map((p) => ({ key: p.id, label: p.label })),
+		(id) => {
+			if (!id || id === KH.modelId) return;
+			const target = models.find((m) => m.id === id);
+			if (target) loadModel(target);
+		}
+	);
+
+	// Costumes
+	const cItems = [
+		...(cfg.costumes || []).map((c) => ({ key: c.key, label: c.label })),
+		{ key: "Nude", label: "Nude" },
+	];
+	khBuildGroupButtons(el.khCostumes, cItems, (key) => {
+		KH.costume = key;
+		if (key !== "Nude") {
+			KH.head = true;
+			KH.cloth = true;
+			KH.skirt = true;
+			KH.bra = true;
+		}
+		khApplyVisuals();
+	});
+
+	// Layer toggles
+	khBuildGroupButtons(
+		el.khLayers,
+		[
+			{ key: "head", label: "Head" },
+			{ key: "cloth", label: "Cloth" },
+			{ key: "skirt", label: "Skirt" },
+			{ key: "bra", label: "Bra" },
+			{ key: "panties", label: "Panties" },
+			{ key: "socks", label: "Socks" },
+		],
+		(key) => {
+			if (key === "panties") KH.panties = KH.panties === 1 ? 2 : KH.panties === 2 ? 0 : 1;
+			else if (key === "socks") KH.socks = KH.socks === "set" ? "black" : KH.socks === "black" ? "none" : "set";
+			else KH[key] = !KH[key];
+			khApplyVisuals();
+		}
+	);
+
+	// Hairstyles
+	khBuildGroupButtons(
+		el.khHair,
+		(cfg.hairstyles || []).map((h) => ({ key: h.key, label: h.label })),
+		(key) => {
+			KH.hair = key;
+			khApplyVisuals();
+		}
+	);
+
+	// Oppai L / R
+	const oppaiItems = [
+		{ key: "none", label: "Off" },
+		{ key: "grab", label: "Grab" },
+		{ key: "lick", label: "Lick" },
+		{ key: "egg", label: "Egg" },
+		{ key: "wand", label: "Wand" },
+	];
+	khBuildGroupButtons(el.khOppaiL, oppaiItems, (key) => {
+		KH.oppaiL = key;
+		if (key !== "none") KH.bra = false;
+		khApplyVisuals();
+		khUpdateToyAudio();
+		khUpdateVoiceAudio();
+	});
+	khBuildGroupButtons(el.khOppaiR, oppaiItems, (key) => {
+		KH.oppaiR = key;
+		if (key !== "none") KH.bra = false;
+		khApplyVisuals();
+		khUpdateToyAudio();
+		khUpdateVoiceAudio();
+	});
+
+	// Pussy tool
+	khBuildGroupButtons(
+		el.khPussyTool,
+		[
+			{ key: "none", label: "Off" },
+			{ key: "egg", label: "Egg", disabled: !cfg.hasPussyToys },
+			{ key: "wand", label: "Wand", disabled: !cfg.hasPussyToys },
+			{ key: "lick", label: "Lick", disabled: !cfg.hasPussyLick },
+		],
+		(key) => {
+			KH.pussyTool = key;
+			if (key !== "none" && KH.panties === 1) KH.panties = 2;
+			khApplyVisuals();
+			khUpdateToyAudio();
+			khUpdateVoiceAudio();
+		}
+	);
+
+	// Emotions (Auto + 1..11)
+	const emoItems = [
+		{ key: "auto", label: "Auto" },
+		...(cfg.emotions || []).map((e) => ({
+			key: String(e.idx),
+			label: `${e.idx}`,
+			title: e.label,
+		})),
+	];
+	khBuildGroupButtons(el.khEmo, emoItems, (key) => {
+		KH.emoMode = key === "auto" ? "auto" : Number(key);
+		khApplyVisuals();
+	});
+
+	if (el.khBar) el.khBar.hidden = false;
+	khSetAction(KH.action || "idle", { speak: false });
+	khUpdateBgm();
+}
 
 const CT_CENSOR_RE = /censor|mark|mosaic|fog|light/i;
 
@@ -5138,6 +6193,7 @@ function ctPaint() {
 		const fill = seg.firstElementChild;
 		if (!fill) continue;
 		if (!on) fill.style.width = i < CT.idx ? "100%" : "0%";
+		if (on && CT.playing) seg.scrollIntoView({ block: "nearest", inline: "nearest" });
 	}
 }
 
@@ -5157,11 +6213,101 @@ function ctApplyCensor() {
 	}
 }
 
+function ctStopOneShots() {
+	while (CT.oneShots.length) {
+		const a = CT.oneShots.pop();
+		try {
+			a.pause();
+			a.src = "";
+		} catch {
+			/* biarkan */
+		}
+	}
+}
+
+function ctPlayOneShot(urls, vol = 0.62) {
+	const list = Array.isArray(urls) ? urls : urls ? [urls] : [];
+	for (const url of list) {
+		if (!url) continue;
+		const a = new Audio(url);
+		a.volume = vol;
+		CT.oneShots.push(a);
+		const drop = () => {
+			const idx = CT.oneShots.indexOf(a);
+			if (idx >= 0) CT.oneShots.splice(idx, 1);
+		};
+		a.addEventListener("ended", drop, { once: true });
+		a.addEventListener("error", drop, { once: true });
+		a.play().catch(drop);
+	}
+}
+
+function ctApplySlots(showSlots) {
+	if (!CT.slotPool.length || !spine?.skeleton) return;
+	const sk = spine.skeleton;
+	const onSet = new Set(showSlots || []);
+	for (const name of CT.slotPool) {
+		const idx = sk.findSlotIndex?.(name) ?? -1;
+		if (idx < 0) continue;
+		const slot = sk.slots[idx];
+		if (!slot) continue;
+		if (onSet.has(name)) {
+			const attName = slot.data?.attachmentName;
+			slot.setAttachment(attName ? sk.getAttachment(idx, attName) : null);
+			if (slot.color) slot.color.a = 1;
+		} else {
+			slot.setAttachment(null);
+		}
+	}
+}
+
+function ctVisualFx(obj) {
+	const wrap = el.canvasWrap;
+	if (!wrap) return;
+	if (obj?.flash) {
+		wrap.classList.remove("is-ct-flash");
+		void wrap.offsetWidth;
+		wrap.classList.add("is-ct-flash");
+		setTimeout(() => wrap.classList.remove("is-ct-flash"), 320);
+	}
+	if (obj?.shake) {
+		wrap.classList.remove("is-ct-shake");
+		void wrap.offsetWidth;
+		wrap.classList.add("is-ct-shake");
+		setTimeout(() => wrap.classList.remove("is-ct-shake"), 420);
+	}
+}
+
+function ctTick(_dt, track) {
+	if (!CT.playing || !CT.eventSfx || !CT.eventSfxOn || !state.playing || state.scrubbing) return;
+	const curAnim = track?.animation;
+	if (!curAnim?.name) return;
+	const dur = curAnim.duration || 0;
+	const tNow = dur > 0 ? track.trackTime % dur : 0;
+	const tPrev = CT.lastAnimName === curAnim.name ? CT.lastTrackTime : -0.001;
+	const wrapped = dur > 0 && tNow < tPrev;
+	const evTimeline = (curAnim.timelines || []).find((tl) => tl?.events?.length);
+	if (evTimeline) {
+		for (const ev of evTimeline.events) {
+			const et = ev.time;
+			const crossed = wrapped ? et >= tPrev || et < tNow : et >= tPrev && et < tNow;
+			if (!crossed) continue;
+			const pool = CT.eventSfx[ev.data?.name];
+			if (!Array.isArray(pool) || !pool.length) continue;
+			const clip = pool[Math.floor(Math.random() * pool.length)];
+			if (clip) ctPlayOneShot(clip, voiceEl && !voiceEl.paused ? 0.24 : 0.48);
+		}
+	}
+	CT.lastAnimName = curAnim.name;
+	CT.lastTrackTime = tNow;
+}
+
 /** Hentikan semua media fase: timer baris, SFX loop, voice, subtitle. */
 function ctStopMedia() {
 	if (CT.lineTimer) clearTimeout(CT.lineTimer);
 	CT.lineTimer = 0;
 	ctSfxStop();
+	ctStopOneShots();
 	ctStopVoice();
 	const { sub, subEn, subZh, subSpk } = ctSubEls();
 	if (sub) sub.hidden = true;
@@ -5281,6 +6427,10 @@ function ctRunLine(phase, index) {
 	if (!line) return;
 	CT.line = index;
 	CT.currentLine = line;
+	if (Array.isArray(line.showSlots)) ctApplySlots(line.showSlots);
+	if (typeof line.eventSfx === "boolean") CT.eventSfxOn = line.eventSfx;
+	if (line.sfx?.length) ctPlayOneShot(line.sfx, 0.65);
+	if (line.flash || line.shake) ctVisualFx(line);
 	ctSubtitle(line);
 	if (line.voice) playVoiceUrl(line.voice, { auto: true });
 	const delay = Math.max(1.2, line.seconds || 2.2) * 1000;
@@ -5295,6 +6445,10 @@ function ctPause() {
 	CT.elapsed = 0;
 	if (CT.raf) cancelAnimationFrame(CT.raf);
 	CT.raf = 0;
+	if (CT.rateOwned) {
+		state.rate = CT.savedRate || 1;
+		CT.rateOwned = false;
+	}
 	ctStopMedia();
 	ctBgmStop();
 	const { play } = ctUi();
@@ -5463,8 +6617,24 @@ function ctSelect(i, { user = false, play = CT.playing } = {}) {
 			el.animSelect.value = phase.anim;
 		}
 	}
+	if (phase) ctApplySlots(phase.showSlots);
+	if (typeof phase?.speed === "number" && phase.speed > 0 && (play || user)) {
+		if (!CT.rateOwned) {
+			CT.savedRate = state.rate || 1;
+			CT.rateOwned = true;
+		}
+		state.rate = phase.speed;
+	} else if (CT.rateOwned && !phase?.speed) {
+		state.rate = CT.savedRate || 1;
+		CT.rateOwned = false;
+	}
+	CT.eventSfxOn = phase?.eventSfx !== false;
+	CT.lastAnimName = "";
+	CT.lastTrackTime = -0.001;
 	if (user && CT.bgmUrl) ctBgmStart(CT.bgmUrl);
 	if (user && play && phase?.sfx?.length) ctSfxStart(phase.sfx);
+	if (user && play && phase?.enterSfx?.length) ctPlayOneShot(phase.enterSfx, 0.68);
+	if (user && play && (phase?.flash || phase?.shake)) ctVisualFx(phase);
 	if (user && phase) ctRunLine(phase, 0);
 	ctPaint();
 	if (play) ctArm(CT.idx);
@@ -5499,8 +6669,18 @@ function ctTap() {
 	}
 	ctStopVoice();
 	if (CT.line + 1 < (phase.lines?.length || 0)) {
-		const nextLine = phase.lines[CT.line + 1];
-		ctRunLine(phase, CT.line + 1);
+		const nextIdx = CT.line + 1;
+		const nextLine = phase.lines[nextIdx];
+		CT.elapsed = phase.lines
+			.slice(0, nextIdx)
+			.reduce((sum, l) => sum + Math.max(1.2, l?.seconds || 2.2) * 1000, 0);
+		const seg = ctUi().track?.children[CT.idx];
+		const fill = seg?.firstElementChild;
+		if (fill) {
+			const dur = Math.max(0.2, phase?.seconds || 2) * 1000;
+			fill.style.width = `${Math.min(100, (CT.elapsed / dur) * 100)}%`;
+		}
+		ctRunLine(phase, nextIdx);
 		if (!nextLine?.voice && CT.touch.length) {
 			const url = CT.touch[CT.touchIdx++ % CT.touch.length];
 			if (url) playVoiceUrl(url, { auto: true });
@@ -5622,6 +6802,11 @@ function renderCtTimeline(model) {
 	CT.touchIdx = 0;
 	CT.censorable = model?.ctScene?.censor !== false;
 	CT.altLang = model?.ctScene?.altLang || "ZH";
+	CT.slotPool = Array.isArray(model?.ctScene?.slotPool) ? model.ctScene.slotPool : [];
+	CT.eventSfx = model?.ctScene?.eventSfx || null;
+	CT.eventSfxOn = false;
+	CT.lastAnimName = "";
+	CT.lastTrackTime = -0.001;
 	const famKey = model?.family?.root || model?.id || null;
 	const skData = spine?.spineData || spine?.skeleton?.data;
 	const canReuseSkin =
@@ -5966,10 +7151,12 @@ el.canvasWrap.addEventListener("pointercancel", () => {
 el.canvasWrap.addEventListener("pointerup", (e) => {
 	const down = ctTapDown;
 	ctTapDown = null;
-	if (!down || !CT.phases.length) return;
-	if (BONES.on || VTX.on || BOUNDS.on || AB.on) return;
+	if (!down) return;
+	if (BONES.on || VTX.on || BOUNDS.on || AB.on || parts.on) return;
 	const dist = Math.hypot(e.clientX - down.x, e.clientY - down.y);
 	if (dist > 8 || performance.now() - down.t > 400) return;
+	if (KH.active && khCanvasTap(e)) return;
+	if (!CT.phases.length) return;
 	ctTap();
 });
 
@@ -13441,6 +14628,20 @@ window.__spineStage = {
 			climaxing: FH.climaxing,
 			onoOn: FH.onoOn,
 			onoCount: el.fhOno?.children?.length || 0,
+		};
+	},
+	get kaijuH() {
+		return {
+			active: KH.active,
+			modelId: KH.modelId,
+			action: KH.action,
+			costume: KH.costume,
+			pleasure: Math.round(KH.pleasure),
+			emotion: KH.currentEmoIdx,
+			climaxing: KH.climaxing,
+			speed: KH.speed,
+			activeSkins: [...KH.activeSkins],
+			hiddenSlotCount: KH.hiddenSlots.size,
 		};
 	},
 	get tracks() {

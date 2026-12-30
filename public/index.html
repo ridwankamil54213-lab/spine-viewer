@@ -404,6 +404,81 @@
 				<div id="lt-list" class="lt-list" role="group" aria-label="State kamera"></div>
 			</div>
 
+			<div id="kh-bar" class="kh-bar" hidden>
+				<div class="kh-row kh-row-main">
+					<div id="kh-pos" class="kh-group" role="group" aria-label="Posisi H-Mode"></div>
+					<span class="kh-sep" aria-hidden="true"></span>
+					<div id="kh-act" class="kh-group" role="group" aria-label="Aksi H-Mode">
+						<button type="button" class="kh-pill" data-act="idle">Idle</button>
+						<button type="button" class="kh-pill" data-act="shallow">Shallow</button>
+						<button type="button" class="kh-pill" data-act="hands">Fingers</button>
+						<button type="button" class="kh-pill" data-act="femoral">Thighjob</button>
+						<button type="button" class="kh-pill" data-act="hard">Hard</button>
+					</div>
+					<div class="kh-speed-wrap">
+						<span id="kh-speed-tag" class="kh-speed-tag">1.0×</span>
+						<input id="kh-speed" class="kh-speed" type="range" min="40" max="240" step="5" value="100"
+							aria-label="Kecepatan animasi H-Mode" />
+					</div>
+					<div id="kh-pleasure-wrap" class="kh-pleasure" title="Pleasure Gauge">
+						<div class="kh-pleasure-track"><div id="kh-pleasure-fill" class="kh-pleasure-fill"></div></div>
+						<span id="kh-pleasure-pct" class="kh-pleasure-pct">0%</span>
+					</div>
+					<div class="kh-group">
+						<button id="kh-orgasm" type="button" class="btn kh-climax">Orgasm</button>
+						<button id="kh-cum" type="button" class="btn kh-climax kh-cum">Cum</button>
+					</div>
+					<div class="kh-group kh-toggles">
+						<button id="kh-wardrobe-btn" type="button" class="btn btn-toggle" data-on="false" title="Buka lemari kostum, mainan, dan ekspresi">Wardrobe</button>
+						<button id="kh-sfx-btn" type="button" class="btn btn-toggle" data-on="true" title="SFX gesekan / vibrator / cium">SFX</button>
+						<button id="kh-voice-btn" type="button" class="btn btn-toggle" data-on="true" title="Voice JP">Voice</button>
+						<button id="kh-bgm-btn" type="button" class="btn btn-toggle" data-on="false" title="BGM H-Mode">BGM</button>
+						<button id="kh-auto-climax" type="button" class="btn btn-toggle" data-on="true" title="Otomatis climax saat pleasure 100%">Auto</button>
+						<button id="kh-reset" type="button" class="btn btn-toggle" title="Reset kostum & state H-Mode">Reset</button>
+					</div>
+				</div>
+				<div id="kh-drawer" class="kh-drawer" hidden>
+					<div class="kh-drow">
+						<span class="kh-label">Kostum</span>
+						<div id="kh-costumes" class="kh-group"></div>
+					</div>
+					<div class="kh-drow">
+						<span class="kh-label">Layer</span>
+						<div id="kh-layers" class="kh-group"></div>
+						<span class="kh-sep" aria-hidden="true"></span>
+						<span class="kh-label">Rambut</span>
+						<div id="kh-hair" class="kh-group"></div>
+					</div>
+					<div class="kh-drow">
+						<span class="kh-label">Oppai L</span>
+						<div id="kh-oppai-l" class="kh-group"></div>
+						<span class="kh-sep" aria-hidden="true"></span>
+						<span class="kh-label">Oppai R</span>
+						<div id="kh-oppai-r" class="kh-group"></div>
+						<span class="kh-sep" aria-hidden="true"></span>
+						<span class="kh-label">Pussy</span>
+						<div id="kh-pussy-tool" class="kh-group"></div>
+					</div>
+					<div class="kh-drow">
+						<span class="kh-label">Ekspresi</span>
+						<div id="kh-emo" class="kh-group"></div>
+					</div>
+					<div class="kh-drow">
+						<span class="kh-label">FX</span>
+						<div class="kh-group">
+							<button id="kh-sweat" type="button" class="kh-pill">Sweat: Auto</button>
+							<button id="kh-wet" type="button" class="kh-pill">Wet: Auto</button>
+							<button id="kh-semen" type="button" class="kh-pill" data-on="false">Semen</button>
+							<button id="kh-ono-btn" type="button" class="kh-pill" data-on="true">擬音</button>
+							<button id="kh-sub-btn" type="button" class="kh-pill" data-on="true">Sub</button>
+							<span class="kh-sep" aria-hidden="true"></span>
+							<button id="kh-kiss-btn" type="button" class="kh-pill kh-act-btn">Kiss</button>
+							<button id="kh-spank-btn" type="button" class="kh-pill kh-act-btn">Spank</button>
+						</div>
+					</div>
+				</div>
+			</div>
+
 			<div class="transport-row">
 				<div class="tgroup tgroup-play">
 					<button id="play-btn" class="btn btn-icon btn-play" aria-label="Mainkan" data-playing="true">

@@ -1,0 +1,296 @@
+{
+  "L_Daigneux": {
+    "name": "Daigneux — Standing Portrait",
+    "character": "Daigneux",
+    "skin": "Standing Portrait",
+    "kind": "portrait",
+    "source": "kaijuprincess"
+  },
+  "M_Daigneux": {
+    "name": "Daigneux — Main Interactive",
+    "character": "Daigneux",
+    "skin": "Main Interactive",
+    "kind": "interactive",
+    "source": "kaijuprincess"
+  },
+  "Daigneux_Serve": {
+    "name": "Daigneux — Servant Mode",
+    "character": "Daigneux",
+    "skin": "Servant Mode",
+    "kind": "serve",
+    "source": "kaijuprincess"
+  },
+  "Footjob": {
+    "name": "Daigneux — Footjob Serve",
+    "character": "Daigneux",
+    "skin": "Footjob Serve",
+    "kind": "serve",
+    "source": "kaijuprincess"
+  },
+  "Daigneux_s": {
+    "name": "Daigneux — Chibi SD",
+    "character": "Daigneux",
+    "skin": "Chibi SD",
+    "kind": "sd",
+    "source": "kaijuprincess"
+  },
+  "H1_Daigneux": {
+    "name": "Daigneux — H-Mode: Cowgirl",
+    "character": "Daigneux",
+    "skin": "H-Mode: Cowgirl",
+    "kind": "hmode",
+    "source": "kaijuprincess"
+  },
+  "H2_Daigneux": {
+    "name": "Daigneux — H-Mode: Missionary",
+    "character": "Daigneux",
+    "skin": "H-Mode: Missionary",
+    "kind": "hmode",
+    "source": "kaijuprincess"
+  },
+  "H3_Daigneux": {
+    "name": "Daigneux — H-Mode: Doggystyle",
+    "character": "Daigneux",
+    "skin": "H-Mode: Doggystyle",
+    "kind": "hmode",
+    "source": "kaijuprincess"
+  },
+  "B_Cut": {
+    "name": "Daigneux — H-Mode Cut-in (Missionary)",
+    "character": "Daigneux",
+    "skin": "H-Mode Cut-in (Missionary)",
+    "kind": "hmode",
+    "source": "kaijuprincess"
+  },
+  "B_Cut_B": {
+    "name": "Daigneux — H-Mode Cut-in (Doggystyle)",
+    "character": "Daigneux",
+    "skin": "H-Mode Cut-in (Doggystyle)",
+    "kind": "hmode",
+    "source": "kaijuprincess"
+  },
+  "Kiss_Cut": {
+    "name": "Daigneux — H-Mode Cut-in (Kiss)",
+    "character": "Daigneux",
+    "skin": "H-Mode Cut-in (Kiss)",
+    "kind": "hmode",
+    "source": "kaijuprincess"
+  },
+  "Paizuri": {
+    "name": "Daigneux — H-Mode Cut-in (Paizuri)",
+    "character": "Daigneux",
+    "skin": "H-Mode Cut-in (Paizuri)",
+    "kind": "hmode",
+    "source": "kaijuprincess"
+  },
+  "U_Uterus": {
+    "name": "Daigneux — H-Mode X-Ray",
+    "character": "Daigneux",
+    "skin": "H-Mode X-Ray",
+    "kind": "hmode",
+    "source": "kaijuprincess"
+  },
+  "Daigneux_Ninja_HCG": {
+    "name": "Daigneux — Ninja (HCG)",
+    "character": "Daigneux",
+    "skin": "Ninja (HCG)",
+    "kind": "hcg",
+    "source": "kaijuprincess"
+  },
+  "HCG_Daigneux_Army": {
+    "name": "Daigneux — Army (HCG)",
+    "character": "Daigneux",
+    "skin": "Army (HCG)",
+    "kind": "hcg",
+    "source": "kaijuprincess"
+  },
+  "Daigneux_Elf_HCG": {
+    "name": "Daigneux — Elf (HCG)",
+    "character": "Daigneux",
+    "skin": "Elf (HCG)",
+    "kind": "hcg",
+    "source": "kaijuprincess"
+  },
+  "HCG_Daigneux_Cheongsam": {
+    "name": "Daigneux — Cheongsam (HCG)",
+    "character": "Daigneux",
+    "skin": "Cheongsam (HCG)",
+    "kind": "hcg",
+    "source": "kaijuprincess"
+  },
+  "HCG_Daigneux_Orc": {
+    "name": "Daigneux — Orc (HCG)",
+    "character": "Daigneux",
+    "skin": "Orc (HCG)",
+    "kind": "hcg",
+    "source": "kaijuprincess"
+  },
+  "Daigneux_Sub_HCG": {
+    "name": "Daigneux — Succubus (HCG)",
+    "character": "Daigneux",
+    "skin": "Succubus (HCG)",
+    "kind": "hcg",
+    "source": "kaijuprincess"
+  },
+  "Hana": {
+    "name": "Hana — Portrait",
+    "character": "Hana",
+    "skin": "Portrait",
+    "kind": "portrait",
+    "source": "kaijuprincess"
+  },
+  "HCG_Hana": {
+    "name": "Hana — HCG",
+    "character": "Hana",
+    "skin": "HCG",
+    "kind": "hcg",
+    "source": "kaijuprincess"
+  },
+  "HelenaC": {
+    "name": "Helena — Portrait",
+    "character": "Helena",
+    "skin": "Portrait",
+    "kind": "portrait",
+    "source": "kaijuprincess"
+  },
+  "Helena_HCG": {
+    "name": "Helena — HCG",
+    "character": "Helena",
+    "skin": "HCG",
+    "kind": "hcg",
+    "source": "kaijuprincess"
+  },
+  "ManakaC": {
+    "name": "Monaka — Portrait",
+    "character": "Monaka",
+    "skin": "Portrait",
+    "kind": "portrait",
+    "source": "kaijuprincess"
+  },
+  "Monaka_HCG": {
+    "name": "Monaka — HCG",
+    "character": "Monaka",
+    "skin": "HCG",
+    "kind": "hcg",
+    "source": "kaijuprincess"
+  },
+  "Aries_C": {
+    "name": "Iris — Portrait",
+    "character": "Iris",
+    "skin": "Portrait",
+    "kind": "portrait",
+    "source": "kaijuprincess"
+  },
+  "Iris_HCG_01": {
+    "name": "Iris — HCG",
+    "character": "Iris",
+    "skin": "HCG",
+    "kind": "hcg",
+    "source": "kaijuprincess"
+  },
+  "Mico": {
+    "name": "Miko — Portrait",
+    "character": "Miko",
+    "skin": "Portrait",
+    "kind": "portrait",
+    "source": "kaijuprincess"
+  },
+  "Miko_HCG": {
+    "name": "Miko — HCG",
+    "character": "Miko",
+    "skin": "HCG",
+    "kind": "hcg",
+    "source": "kaijuprincess"
+  },
+  "Flora": {
+    "name": "Flora — Portrait",
+    "character": "Flora",
+    "skin": "Portrait",
+    "kind": "portrait",
+    "source": "kaijuprincess"
+  },
+  "Flora_SpineEXP": {
+    "name": "Flora — HCG",
+    "character": "Flora",
+    "skin": "HCG",
+    "kind": "hcg",
+    "source": "kaijuprincess"
+  },
+  "ManC": {
+    "name": "Detective Servant — Portrait",
+    "character": "Detective Servant",
+    "skin": "Portrait",
+    "kind": "portrait",
+    "source": "kaijuprincess"
+  },
+  "Man_s": {
+    "name": "Detective Servant — Chibi SD",
+    "character": "Detective Servant",
+    "skin": "Chibi SD",
+    "kind": "sd",
+    "source": "kaijuprincess"
+  },
+  "Monster_s_Create": {
+    "name": "Monster — Create SD",
+    "character": "Monster",
+    "skin": "Create SD",
+    "kind": "sd",
+    "source": "kaijuprincess"
+  },
+  "Monster_s": {
+    "name": "Monster — Field SD",
+    "character": "Monster",
+    "skin": "Field SD",
+    "kind": "sd",
+    "source": "kaijuprincess"
+  },
+  "Trader_s_ESP": {
+    "name": "Shop Trader — SD",
+    "character": "Shop Trader",
+    "skin": "SD",
+    "kind": "sd",
+    "source": "kaijuprincess"
+  },
+  "Army_s": {
+    "name": "Army — SD",
+    "character": "Army",
+    "skin": "SD",
+    "kind": "sd",
+    "source": "kaijuprincess"
+  },
+  "Elf_s": {
+    "name": "Elf — SD",
+    "character": "Elf",
+    "skin": "SD",
+    "kind": "sd",
+    "source": "kaijuprincess"
+  },
+  "Ninja_s": {
+    "name": "Ninja — SD",
+    "character": "Ninja",
+    "skin": "SD",
+    "kind": "sd",
+    "source": "kaijuprincess"
+  },
+  "Orc_s": {
+    "name": "Orc — SD",
+    "character": "Orc",
+    "skin": "SD",
+    "kind": "sd",
+    "source": "kaijuprincess"
+  },
+  "Spear_s": {
+    "name": "Spearman — SD",
+    "character": "Spearman",
+    "skin": "SD",
+    "kind": "sd",
+    "source": "kaijuprincess"
+  },
+  "Succubus_s": {
+    "name": "Succubus — SD",
+    "character": "Succubus",
+    "skin": "SD",
+    "kind": "sd",
+    "source": "kaijuprincess"
+  }
+}

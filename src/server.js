@@ -92,7 +92,15 @@ function probeSkelBinary(file, atlasFile) {
 	// the runtime most likely to parse it. 4.3 leads the list for the same
 	// reason 4.2 does: it is a superset-era format, and anything it cannot
 	// read is older, not newer.
-	const order = [key, "4.3", "4.2", "4.1", "4.0", "3.8"];
+	const order = version
+		? (version.major === 3
+			? ["3.8"]
+			: version.major === 4 && version.minor >= 3
+				? ["4.3"]
+				: version.major === 4 && version.minor === 2
+					? ["4.2"]
+					: [...new Set([key, "4.1", "4.0"])])
+		: ["4.3", "4.2", "4.1", "4.0", "3.8"];
 
 	let data = null;
 	let lastErr = null;
@@ -327,6 +335,21 @@ function inspectSkeletonUncached(file, atlasFile) {
 				skins: [],
 				// Flag rather than fail: the client switches renderers on this.
 				needsLegacyViewer: true,
+			};
+		}
+		// Spine 3.0-3.6 binaries (e.g. edensgrenze 3.6.38/3.6.53) cannot be read
+		// by 3.8/4.x SkeletonBinary; probing them with 4.x reads garbage varint
+		// lengths and triggers V8 NumberDictionary OOM during cold scan.
+		if (v && v.major === 3 && v.minor < 7) {
+			return {
+				spine: v.raw,
+				runtime: null,
+				width: null,
+				height: null,
+				bones: null,
+				slots: null,
+				animations: [],
+				skins: [],
 			};
 		}
 		return probeSkelBinary(file, atlasFile);
@@ -1433,6 +1456,16 @@ const GAME_ROOTS = [
 		spineRuntime: "4.2",
 		pmaDefault: "upload",
 	},
+	// The Arrogant Kaiju Princess and The Detective Servant (Unity 2019.4.13f1).
+	// 42 model Spine 4.1.17 JSON (Portrait, H-Mode, HCG, SD) dengan tekstur PMA
+	// (_StraightAlphaInput: 0.0, atlas pma: true).
+	{
+		match: "kaijuprincess",
+		key: "kaijuprincess",
+		label: "Kaiju Princess (Detective Servant)",
+		spineRuntime: "4.1",
+		pmaDefault: true,
+	},
 	{ match: "ai-generated", key: "ai-generated", label: "AI Generated", spineRuntime: "4.2", pmaDefault: false },
 	// Bundled sample models. They live directly under assets/ and are not from
 	// any game — grouping them keeps "Lainnya" from meaning "demo".
@@ -2306,6 +2339,8 @@ function scanModels() {
 	applyCherrytaleScenes(models);
 	applyArkrecodeScenes(models);
 	applyPeepinghg2Scenes(models);
+	applyKaijuHMode(models);
+	applyKaijuHcgScenes(models);
 	applyArkrecodeLovetalk(models);
 	// Lost Sword: fold each character's unit + lobby + pet + cutscene videos
 	// into one family so the "Varian" dropdown carries them all. Videos stay in
@@ -3192,6 +3227,72 @@ function applyPeepinghg2Scenes(models) {
 }
 
 /**
+ * The Arrogant Kaiju Princess and The Detective Servant: data H-Mode interaktif
+ * (kostum/undress modular, 11 ekspresi wajah, FX, 43 SFX/voice/BGM, dialog EN/JA)
+ * dari tools/kaijuprincess/build_hmode.py.
+ */
+function applyKaijuHMode(models) {
+	let data;
+	try {
+		data = JSON.parse(fs.readFileSync(path.join(DATA, "kaijuprincess-hmode.json"), "utf8"));
+	} catch {
+		return;
+	}
+	const modelMap = data?.models || {};
+	let hits = 0;
+	for (const m of models) {
+		if (m.game !== "kaijuprincess") continue;
+		const cfg = modelMap[m.id];
+		if (!cfg) continue;
+		m.khMode = {
+			audioBase: data.audioBase || "/kaijuprincess-audio",
+			bgm: data.bgm || null,
+			sfx: data.sfx || {},
+			voices: data.voices || {},
+			positions: data.positions || [],
+			dialogues: data.dialogues || {},
+			...cfg,
+		};
+		hits++;
+	}
+	if (hits) console.log(`  kaiju H   : ${hits} model punya H-Mode interaktif`);
+}
+
+/**
+ * The Arrogant Kaiju Princess and The Detective Servant: timeline adegan HCG
+ * (12 HCG + Footjob: fase animasi + kecepatan asli + ekspresi/blush dinamis
+ * + dialog EN/JA + voice JP + SFX event/klimeks + BGM)
+ * dari tools/kaijuprincess/build_hcg_scenes.py.
+ */
+function applyKaijuHcgScenes(models) {
+	let map;
+	try {
+		map = JSON.parse(fs.readFileSync(path.join(DATA, "kaijuprincess-scenes.json"), "utf8"));
+	} catch {
+		return;
+	}
+	let hits = 0;
+	for (const m of models) {
+		if (m.game !== "kaijuprincess") continue;
+		const scene = map[m.id];
+		if (!scene?.phases?.length) continue;
+		m.ctScene = {
+			phases: scene.phases,
+			bgm: scene.bgm || null,
+			touch: Array.isArray(scene.touch) ? scene.touch : [],
+			altLang: scene.altLang || "JA",
+			censor: scene.censor === true,
+			freeH: null,
+			slotPool: Array.isArray(scene.slotPool) ? scene.slotPool : [],
+			eventSfx: scene.eventSfx || null,
+		};
+		if (scene.audio?.tracks?.length) m.audio = scene.audio;
+		hits++;
+	}
+	if (hits) console.log(`  kaiju HCG : ${hits} model punya timeline dialog/suara`);
+}
+
+/**
  * Ark Re:Code CG "LoveTalk": state kamera dari AnimatorController asli
  * (data/arkrecode-lovetalk.json, ditulis tools/extract-arkrecode-lovetalk.py).
  * Tiap state = posisi + skala node Align_Object; viewer menerapkannya ke
@@ -3777,6 +3878,8 @@ function getModels({ force = false } = {}) {
 			applyCherrytaleScenes(cache.models);
 			applyArkrecodeScenes(cache.models);
 			applyPeepinghg2Scenes(cache.models);
+			applyKaijuHMode(cache.models);
+			applyKaijuHcgScenes(cache.models);
 			applyArkrecodeLovetalk(cache.models);
 			console.log(`[cache] memakai cache ${persisted.models.length} model`);
 			return cache.models;
@@ -4621,6 +4724,7 @@ function attachCharacters(models) {
 		{ game: "asharms-l2d", names: "asharms-l2d-names.json", family: "asharms-l2d-family.json" },
 		{ game: "peepinghg2", names: "peepinghg2-names.json", family: "peepinghg2-family.json" },
 		{ game: "peepinghg2-video", names: "peepinghg2-video-names.json", family: null },
+		{ game: "kaijuprincess", names: "kaijuprincess-names.json", family: "kaijuprincess-family.json" },
 		{ game: "kingofkinks", names: "kingofkinks-names.json", family: "kingofkinks-family.json" },
 		{ game: "kingofkinks-r18", names: "kingofkinks-r18-names.json", family: "kingofkinks-r18-family.json" },
 		// Cat Shinobi punya loader nama sendiri (kuncinya id lengkap, bukan
@@ -6519,6 +6623,15 @@ app.use(
 app.use(
 	"/peepinghg2-audio",
 	express.static(path.join(ASSETS, "peepinghg2-audio"), {
+		fallthrough: false,
+		maxAge: "7d",
+		immutable: true,
+	})
+);
+// Kaiju Princess (Detective Servant) H-Mode SFX, voice JP, dan BGM (.mp3).
+app.use(
+	"/kaijuprincess-audio",
+	express.static(path.join(ASSETS, "kaijuprincess-audio"), {
 		fallthrough: false,
 		maxAge: "7d",
 		immutable: true,

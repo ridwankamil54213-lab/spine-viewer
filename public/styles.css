@@ -3271,6 +3271,29 @@ input:focus-visible {
 }
 .ct-sub.is-tap { animation: ct-tap-flash 0.28s ease-out; }
 
+/* Efek kilat putih & goyang layar saat klimaks adegan HCG. */
+@keyframes ct-white-flash {
+	0% { opacity: 0.72; }
+	100% { opacity: 0; }
+}
+#canvas-wrap.is-ct-flash::after {
+	content: "";
+	position: absolute;
+	inset: 0;
+	z-index: 4;
+	background: #ffffff;
+	pointer-events: none;
+	animation: ct-white-flash 0.3s ease-out forwards;
+}
+@keyframes ct-screen-shake {
+	0%, 100% { transform: translate3d(0, 0, 0); }
+	15% { transform: translate3d(-5px, 3px, 0); }
+	35% { transform: translate3d(5px, -3px, 0); }
+	55% { transform: translate3d(-3px, -2px, 0); }
+	75% { transform: translate3d(3px, 2px, 0); }
+}
+#canvas-wrap.is-ct-shake { animation: ct-screen-shake 0.4s ease-out; }
+
 /* ---- Server CPU / RAM monitor pill & popover ---- */
 .sys-cpu-wrap {
 	position: relative;
@@ -4360,4 +4383,158 @@ input:focus-visible {
 	.fh-pos { order: 2; }
 	.fh-climax { order: 3; margin-left: auto; }
 	#fh-ono-btn { order: 4; }
+}
+
+/* --- Mode H-Mode interaktif (Kaiju Princess) --------------------------- */
+.kh-bar {
+	display: flex;
+	flex-direction: column;
+	gap: 6px;
+	padding: 8px 10px;
+	margin-bottom: 6px;
+	border: 1px solid color-mix(in srgb, #ec4899 35%, var(--line));
+	border-radius: 10px;
+	background: color-mix(in srgb, var(--ink-850) 92%, #2b0f26);
+}
+.kh-bar[hidden] { display: none; }
+.kh-row {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	flex-wrap: wrap;
+}
+.kh-group {
+	display: inline-flex;
+	align-items: center;
+	gap: 4px;
+	flex-wrap: wrap;
+}
+.kh-sep {
+	width: 1px;
+	height: 18px;
+	background: var(--line);
+	margin: 0 2px;
+}
+.kh-pill {
+	height: 25px;
+	padding: 0 8px;
+	border: 1px solid var(--line);
+	border-radius: 6px;
+	background: var(--ink-850);
+	color: var(--fg-mute);
+	font: 600 11px/1 var(--font-body, system-ui);
+	cursor: pointer;
+	white-space: nowrap;
+}
+.kh-pill:hover {
+	color: var(--fg);
+	border-color: color-mix(in srgb, #ec4899 50%, var(--line));
+}
+.kh-pill[data-on="true"] {
+	border-color: #ec4899;
+	color: #fff;
+	background: color-mix(in srgb, #ec4899 30%, var(--ink-800));
+}
+.kh-pill:disabled {
+	opacity: 0.35;
+	cursor: not-allowed;
+}
+.kh-act-btn {
+	border-color: color-mix(in srgb, #a855f7 45%, var(--line));
+	color: #e9d5ff;
+}
+.kh-speed-wrap {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	min-width: 120px;
+	flex: 0 1 150px;
+}
+.kh-speed-tag {
+	width: 34px;
+	font: 600 11px/1 var(--font-mono, ui-monospace, monospace);
+	font-variant-numeric: tabular-nums;
+	color: #f9a8d4;
+	text-align: right;
+}
+.kh-speed {
+	flex: 1 1 auto;
+	min-width: 72px;
+	accent-color: #ec4899;
+	cursor: pointer;
+}
+.kh-pleasure {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	min-width: 118px;
+}
+.kh-pleasure-track {
+	width: 82px;
+	height: 8px;
+	border-radius: 999px;
+	background: rgba(255, 255, 255, 0.1);
+	overflow: hidden;
+	border: 1px solid rgba(236, 72, 153, 0.32);
+}
+.kh-pleasure-fill {
+	width: 0%;
+	height: 100%;
+	background: linear-gradient(90deg, #f472b6, #ec4899, #a855f7);
+	transition: width 120ms linear;
+}
+.kh-pleasure-pct {
+	width: 32px;
+	font: 700 11px/1 var(--font-mono, ui-monospace, monospace);
+	font-variant-numeric: tabular-nums;
+	color: #fbcfe8;
+}
+.kh-climax {
+	height: 26px;
+	padding: 0 10px;
+	border: 1px solid rgba(255, 255, 255, 0.2);
+	border-radius: 999px;
+	background: linear-gradient(135deg, #ec4899, #a855f7);
+	color: #fff;
+	font: 700 11px/1 var(--font-body, system-ui);
+	cursor: pointer;
+	box-shadow: 0 2px 8px rgba(236, 72, 153, 0.28);
+}
+.kh-climax.kh-cum {
+	background: linear-gradient(135deg, #f43f5e, #ec4899);
+}
+.kh-climax[data-active="true"] {
+	animation: fh-climax-pulse 0.7s ease-in-out infinite alternate;
+}
+.kh-toggles { margin-left: auto; }
+.kh-bar .btn-toggle {
+	height: 25px;
+	padding: 0 8px;
+	font-size: 11px;
+}
+.kh-drawer {
+	display: flex;
+	flex-direction: column;
+	gap: 6px;
+	padding-top: 8px;
+	border-top: 1px solid var(--line-soft, var(--line));
+}
+.kh-drawer[hidden] { display: none; }
+.kh-drow {
+	display: flex;
+	align-items: center;
+	gap: 6px;
+	flex-wrap: wrap;
+}
+.kh-label {
+	min-width: 56px;
+	font: 700 10px/1 var(--font-body, system-ui);
+	text-transform: uppercase;
+	letter-spacing: 0.05em;
+	color: #f9a8d4;
+}
+@media (max-width: 720px) {
+	.kh-toggles { margin-left: 0; }
+	.kh-sep { display: none; }
+	.kh-speed-wrap { flex: 1 1 100%; }
 }
