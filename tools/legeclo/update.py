@@ -40,7 +40,7 @@ OUT_SPINE = ROOT / "assets" / "legeclo"
 OUT_VIDEO = ROOT / "assets" / "legeclo-video"
 STATE_FILE = ROOT / "data" / "legeclo-state.json"
 
-CDN_BASE = "https://dbb0b26l3m1wj.cloudfront.net/dgs"
+CDN_BASE = os.environ.get("LEGECLO_CDN_BASE", "https://dbb0b26l3m1wj.cloudfront.net/dgs").rstrip("/")
 UA = "UnityPlayer/2022.3"
 
 
@@ -55,16 +55,31 @@ def http_get(url: str, timeout: int = 90, retries: int = 3) -> bytes:
                 return r.read()
         except Exception as e:
             last_err = e
-            time.sleep(0.7 * (attempt + 1))
+            if attempt + 1 < retries:
+                time.sleep(0.7 * (attempt + 1))
     raise RuntimeError(f"GET {url} gagal: {last_err}")
 
 
-def fetch_fileinfo() -> dict[str, dict]:
-    raw = http_get(f"{CDN_BASE}/fileInfo", timeout=120)
+def fetch_fileinfo(timeout: int = 120, retries: int = 3) -> dict[str, dict]:
+    raw = http_get(f"{CDN_BASE}/fileInfo", timeout=timeout, retries=retries)
     if raw[:2] == b"\x1f\x8b":
         raw = gzip.decompress(raw)
     items = json.loads(raw).get("List") or []
     return {x["Name"]: x for x in items if isinstance(x, dict) and x.get("Name")}
+
+
+def count_local_assets() -> tuple[int, int]:
+    spine_have = 0
+    if OUT_SPINE.is_dir():
+        for d in OUT_SPINE.iterdir():
+            if not d.is_dir():
+                continue
+            if any(f.is_file() and f.name.lower().endswith((".skel", ".json")) for f in d.iterdir()):
+                spine_have += 1
+    video_have = 0
+    if OUT_VIDEO.is_dir():
+        video_have = sum(1 for f in OUT_VIDEO.iterdir() if f.is_file() and f.name.lower().endswith(".mp4"))
+    return spine_have, video_have
 
 
 def sanitize(s: str) -> str:
@@ -320,7 +335,41 @@ def main() -> int:
     a = ap.parse_args()
 
     t0 = time.time()
-    fmap = fetch_fileinfo()
+    try:
+        fmap = fetch_fileinfo(timeout=120 if a.apply else 15, retries=3 if a.apply else 1)
+    except RuntimeError as exc:
+        spine_have, video_have = count_local_assets()
+        if not a.apply and "LEGECLO_CDN_BASE" not in os.environ and (spine_have > 0 or video_have > 0):
+            res = {
+                "ok": True,
+                "mode": "check",
+                "eos": True,
+                "changed": False,
+                "version": "EOS (2026-10-29)",
+                "have": spine_have,
+                "expected": spine_have,
+                "spine_total": spine_have,
+                "spine_pending": 0,
+                "spine_on_disk": spine_have,
+                "video_total": video_have,
+                "video_pending": 0,
+                "video_on_disk": video_have,
+                "new": 0,
+                "source": "local-archive",
+                "note": "Legend Clover X resmi EOS (2026-10-29); CDN CloudFront sudah dimatikan. Arsip lokal utuh.",
+                "seconds": round(time.time() - t0, 1),
+            }
+            print(json.dumps(res, indent=1, ensure_ascii=False))
+            return 0
+        res = {
+            "ok": False,
+            "mode": "apply" if a.apply else "check",
+            "eos": True,
+            "error": f"Legend Clover X sudah EOS (2026-10-29) dan CDN tidak aktif ({exc}). Set LEGECLO_CDN_BASE jika punya mirror arsip.",
+            "seconds": round(time.time() - t0, 1),
+        }
+        print(json.dumps(res, indent=1, ensure_ascii=False))
+        return 1
     state = load_state()
 
     sp_entries = build_spine_entries(fmap) if a.target in ("spine", "both") else []

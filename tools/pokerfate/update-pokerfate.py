@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Updater aset Spine PokerFate: kontrak --check / --apply untuk panel UI.
 
-Sumber: CDN resource game (dari pokerfate_downloader.py, live2dhub.com):
-    https://bh-cn.oss-cn-shanghai.aliyuncs.com/res/1.0.0_version.json
+Sumber: CDN resource game (AWS CloudFront/S3 resmi; fallback override via POKERFATE_CDN):
+    https://aws.poker-fate.com/res/1.0.0_version.json
       -> android.url + android.res  (mis. Android / 1.7.1)
     .../res/<url>/<res>/0filelist.txt   baris "<path>,<size>"
     .../res/<url>/<res>/<path>          bundle Unity (Android: UnityFS polos;
@@ -48,7 +48,7 @@ ROOT = os.path.abspath(os.path.join(HERE, "..", ".."))
 sys.path.insert(0, HERE)
 from decrypt import decrypt_bytes, looks_valid  # noqa: E402
 
-CDN = "https://bh-cn.oss-cn-shanghai.aliyuncs.com/res"
+CDN = os.environ.get("POKERFATE_CDN", "https://aws.poker-fate.com/res").rstrip("/")
 VERSION_URL = CDN + "/1.0.0_version.json"
 PLATFORM = os.environ.get("POKERFATE_PLATFORM", "android")
 ASSETS = os.environ.get("POKERFATE_OUT", os.path.join(ROOT, "assets", "pokerfate"))
@@ -167,13 +167,13 @@ def apk_read(entry: tuple) -> bytes:
 
 def remote() -> dict:
     """Versi + daftar bundle rolespine LIVE. Gagal = exception (tanpa fallback)."""
-    ver = json.loads(http_get(VERSION_URL, tries=3, timeout=30))
+    ver = json.loads(http_get(VERSION_URL, tries=2, timeout=15))
     p = ver.get(PLATFORM) or {}
     if not p.get("url") or not p.get("res"):
         raise RuntimeError(f"version.json tanpa platform {PLATFORM}")
     base = f"{CDN}/{p['url']}/{p['res']}/"
     bundles = {}
-    for line in http_get(base + "0filelist.txt", tries=3, timeout=60).decode(
+    for line in http_get(base + "0filelist.txt", tries=2, timeout=20).decode(
             "utf-8", "replace").splitlines():
         parts = line.strip().split(",")
         if len(parts) >= 2 and "rolespine" in parts[0].lower() and parts[1].isdigit():

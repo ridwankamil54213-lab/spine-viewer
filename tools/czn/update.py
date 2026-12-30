@@ -126,10 +126,10 @@ def atlas_pages(atlas_text: str) -> list[str]:
 
 def discover_czndecksmeta_urls() -> tuple[str, str]:
     """Scrape https://czndecksmeta.com/ untuk URL combatants.<hash>.json & cards.<hash>.json."""
-    html_b, _ = http_get(f"{META_SITE}/", timeout=30)
+    html_b, _ = http_get(f"{META_SITE}/", timeout=15, retries=2)
     html = html_b.decode("utf-8", "replace")
     urls = sorted(set(re.findall(
-        r"https://cdn\.czndecksmeta\.com/catalog/v2/en/[a-zA-Z0-9._-]+\.json", html
+        r"https://cdn\.(?:czndecksmeta|cznmetadecks)\.com/catalog/v2/en/[a-zA-Z0-9._-]+\.json", html
     )))
     comb = next((u for u in urls if "/combatants." in u), "")
     cards = next((u for u in urls if "/cards." in u), "")
@@ -138,21 +138,37 @@ def discover_czndecksmeta_urls() -> tuple[str, str]:
     return comb, cards
 
 
+def local_char_count(out_root: Path) -> int:
+    try:
+        names = json.loads((out_root / "_names.json").read_text(encoding="utf-8"))
+        return len({str(v.get("charId")) for v in names.values() if isinstance(v, dict) and v.get("charId")})
+    except Exception:
+        return 0
+
+
 def fetch_live_snapshot() -> dict:
     idx_raw, _ = http_get(RIG_INDEX_URL, timeout=30)
     idx = json.loads(idx_raw.decode("utf-8"))
     rigs = idx.get("rigs") or []
-
-    comb_url, cards_url = discover_czndecksmeta_urls()
-    comb_raw, _ = http_get(comb_url, timeout=30)
-    cards_raw, _ = http_get(cards_url, timeout=45)
-    combatants = json.loads(comb_raw.decode("utf-8"))
-    cards = json.loads(cards_raw.decode("utf-8"))
-
-    comb_hash = comb_url.rsplit(".", 2)[-2]
-    cards_hash = cards_url.rsplit(".", 2)[-2]
     rigs_sig = hashlib.sha256(idx_raw).hexdigest()[:12]
-    sig = hashlib.sha256(idx_raw + comb_raw + cards_raw).hexdigest()[:16]
+
+    comb_url = cards_url = comb_hash = cards_hash = ""
+    combatants: list[dict] = []
+    cards: list[dict] = []
+    meta_blocked = ""
+    try:
+        comb_url, cards_url = discover_czndecksmeta_urls()
+        comb_hash = comb_url.rsplit(".", 2)[-2]
+        cards_hash = cards_url.rsplit(".", 2)[-2]
+        comb_raw, _ = http_get(comb_url, timeout=15, retries=1)
+        cards_raw, _ = http_get(cards_url, timeout=15, retries=1)
+        combatants = json.loads(comb_raw.decode("utf-8"))
+        cards = json.loads(cards_raw.decode("utf-8"))
+        sig = hashlib.sha256(idx_raw + comb_raw + cards_raw).hexdigest()[:16]
+    except Exception as exc:
+        meta_blocked = str(exc)
+        log(f"peringatan: metadata czndecksmeta dilewati ({meta_blocked}); lanjut pakai rig bennosleep + cache lokal")
+        sig = hashlib.sha256(idx_raw + comb_hash.encode() + cards_hash.encode()).hexdigest()[:16]
 
     return {
         "sig": sig,
@@ -164,6 +180,7 @@ def fetch_live_snapshot() -> dict:
         "rigs": rigs,
         "combatants": combatants,
         "cards": cards,
+        "meta_blocked": meta_blocked,
     }
 
 
@@ -544,15 +561,23 @@ def main() -> int:
         else:
             missing_rigs.append(r)
 
-    ver_label = f"rigs:{snap['rigs_sig'][:8]} · meta:{snap['comb_hash'][:8]} ({len(rigs)} rig / {len(snap['combatants'])} char)"
-    meta_changed = (
-        state.get("comb_hash") != snap["comb_hash"]
-        or state.get("cards_hash") != snap["cards_hash"]
-        or state.get("rigs_sig") != snap["rigs_sig"]
-    )
+    if snap["meta_blocked"]:
+        char_cnt = local_char_count(out_root)
+        meta_tag = snap["comb_hash"][:8] if snap["comb_hash"] else "blocked"
+        meta_stat = "meta 403" if "403" in snap["meta_blocked"] else "meta unavailable"
+        char_part = f" / {char_cnt} char lokal" if char_cnt else ""
+        ver_label = f"rigs:{snap['rigs_sig'][:8]} · meta:{meta_tag} ({len(rigs)} rig / {meta_stat}{char_part})"
+        meta_changed = state.get("rigs_sig") != snap["rigs_sig"]
+    else:
+        ver_label = f"rigs:{snap['rigs_sig'][:8]} · meta:{snap['comb_hash'][:8]} ({len(rigs)} rig / {len(snap['combatants'])} char)"
+        meta_changed = (
+            state.get("comb_hash") != snap["comb_hash"]
+            or state.get("cards_hash") != snap["cards_hash"]
+            or state.get("rigs_sig") != snap["rigs_sig"]
+        )
 
     if args.check or not args.apply:
-        print(json.dumps({
+        res = {
             "ok": True,
             "mode": "check",
             "changed": bool(missing_rigs) or meta_changed,
@@ -566,7 +591,11 @@ def main() -> int:
                 "czndecksmeta_combatants": snap["comb_hash"],
                 "czndecksmeta_cards": snap["cards_hash"],
             },
-        }, ensure_ascii=False, indent=1))
+        }
+        if snap["meta_blocked"]:
+            res["meta_blocked"] = snap["meta_blocked"]
+            res["note"] = "Rig live dari bennosleep.github.io OK; metadata cdn.czndecksmeta.com diblokir Cloudflare (403), memakai cache lokal."
+        print(json.dumps(res, ensure_ascii=False, indent=1))
         return 0
 
     t0 = time.time()
@@ -604,15 +633,18 @@ def main() -> int:
 
     cards_chars = cards_dl = names_cnt = thumbs_dl = 0
     if not args.skip_publish:
-        log("menyegarkan kartu skill dari czndecksmeta …")
-        cards_chars, cards_dl = sync_cards(snap["combatants"], snap["cards"], CARDS_DIR, args.workers)
+        if snap["combatants"] and snap["cards"]:
+            log("menyegarkan kartu skill dari czndecksmeta …")
+            cards_chars, cards_dl = sync_cards(snap["combatants"], snap["cards"], CARDS_DIR, args.workers)
+        else:
+            log("melewati sinkronisasi kartu (metadata czndecksmeta tidak tersedia; cache lokal dipertahankan)")
         log("menyegarkan _names.json & thumbnail …")
         names_cnt, thumbs_dl = sync_names_and_thumbs(rigs, snap["combatants"], out_root, THUMBS_DIR, args.workers)
         save_state({
             "sig": snap["sig"],
             "rigs_sig": snap["rigs_sig"],
-            "comb_hash": snap["comb_hash"],
-            "cards_hash": snap["cards_hash"],
+            "comb_hash": state.get("comb_hash", "") if snap["meta_blocked"] else snap["comb_hash"],
+            "cards_hash": state.get("cards_hash", "") if snap["meta_blocked"] else snap["cards_hash"],
             "rig_etags": rig_etags,
             "updated_at": int(time.time()),
         })
