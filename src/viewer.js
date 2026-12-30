@@ -6427,6 +6427,7 @@ function ctRunLine(phase, index) {
 	if (!line) return;
 	CT.line = index;
 	CT.currentLine = line;
+	if (Array.isArray(line.skins) && line.skins.length) ctApplySkins(line.skins);
 	if (Array.isArray(line.showSlots)) ctApplySlots(line.showSlots);
 	if (typeof line.eventSfx === "boolean") CT.eventSfxOn = line.eventSfx;
 	if (line.sfx?.length) ctPlayOneShot(line.sfx, 0.65);
@@ -6500,7 +6501,8 @@ function ctApplySkins(names) {
 		if (CT.userSkin === "default" || CT.userSkin === "(tanpa skin)") {
 			try {
 				sk.setSkin(null);
-				sk.setSlotsToSetupPose();
+				if (sk.setSlotsToSetupPose) sk.setSlotsToSetupPose();
+				else sk.setupPoseSlots?.();
 				ctApplyCensor();
 			} catch {
 				/* biarkan */
@@ -6514,7 +6516,8 @@ function ctApplySkins(names) {
 		if (userFound) {
 			try {
 				sk.setSkin(userFound);
-				sk.setSlotsToSetupPose();
+				if (sk.setSlotsToSetupPose) sk.setSlotsToSetupPose();
+				else sk.setupPoseSlots?.();
 				ctApplyCensor();
 			} catch (err) {
 				console.warn("skin user", err);
@@ -6532,7 +6535,8 @@ function ctApplySkins(names) {
 		if (sk.skin) {
 			try {
 				sk.setSkin(null);
-				sk.setSlotsToSetupPose();
+				if (sk.setSlotsToSetupPose) sk.setSlotsToSetupPose();
+				else sk.setupPoseSlots?.();
 				ctApplyCensor();
 			} catch {
 				/* biarkan */
@@ -6549,9 +6553,14 @@ function ctApplySkins(names) {
 			for (const skn of found) combo.addSkin(skn);
 			sk.setSkin(combo);
 		}
-		sk.setSlotsToSetupPose();
+		if (sk.setSlotsToSetupPose) sk.setSlotsToSetupPose();
+		else sk.setupPoseSlots?.();
 		// Slot BG_Light hanya dipakai UI gim lain; di sini menutupi CG.
-		sk.findSlot?.("BG_Light")?.setAttachment?.(null);
+		const bgLight = sk.findSlot?.("BG_Light");
+		if (bgLight) {
+			if (bgLight.setAttachment) bgLight.setAttachment(null);
+			else if (bgLight.pose) bgLight.pose.attachment = null;
+		}
 		ctApplyCensor();
 	} catch (err) {
 		console.warn("skin fase", err);

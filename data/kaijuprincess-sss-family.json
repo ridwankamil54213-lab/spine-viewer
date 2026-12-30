@@ -1,0 +1,324 @@
+{
+  "families": [
+    {
+      "root": "kaijuprincess-sss/PC000_Portrait",
+      "members": [
+        {
+          "id": "kaijuprincess-sss/PC000_Portrait",
+          "label": "Portrait"
+        },
+        {
+          "id": "kaijuprincess-sss/G00",
+          "label": "Key Visual"
+        },
+        {
+          "id": "kaijuprincess-sss/PC000_Broken",
+          "label": "Broken Armor (R18)"
+        },
+        {
+          "id": "kaijuprincess-sss/PC000_HCG_A",
+          "label": "HCG 1 (R18)"
+        },
+        {
+          "id": "kaijuprincess-sss/PC000_HCG_B",
+          "label": "HCG 2 (R18)"
+        },
+        {
+          "id": "kaijuprincess-sss/PC000",
+          "label": "SD Sprite"
+        },
+        {
+          "id": "kaijuprincess-sss/PC000-A",
+          "label": "Summon A"
+        },
+        {
+          "id": "kaijuprincess-sss/PC000-B",
+          "label": "Summon B"
+        },
+        {
+          "id": "kaijuprincess-sss/PC000-C",
+          "label": "Summon C"
+        },
+        {
+          "id": "kaijuprincess-sss/PC000-D",
+          "label": "Summon D"
+        }
+      ]
+    },
+    {
+      "root": "kaijuprincess-sss/PC001_Portrait",
+      "members": [
+        {
+          "id": "kaijuprincess-sss/PC001_Portrait",
+          "label": "Portrait"
+        },
+        {
+          "id": "kaijuprincess-sss/G01",
+          "label": "Key Visual"
+        },
+        {
+          "id": "kaijuprincess-sss/PC001_Broken",
+          "label": "Broken Armor (R18)"
+        },
+        {
+          "id": "kaijuprincess-sss/PC001_HCG_A",
+          "label": "HCG 1 (R18)"
+        },
+        {
+          "id": "kaijuprincess-sss/PC001_HCG_B",
+          "label": "HCG 2 (R18)"
+        },
+        {
+          "id": "kaijuprincess-sss/PC001",
+          "label": "SD Sprite"
+        },
+        {
+          "id": "kaijuprincess-sss/PC001-A",
+          "label": "Summon A"
+        }
+      ]
+    },
+    {
+      "root": "kaijuprincess-sss/PC002_Portrait",
+      "members": [
+        {
+          "id": "kaijuprincess-sss/PC002_Portrait",
+          "label": "Portrait"
+        },
+        {
+          "id": "kaijuprincess-sss/G02",
+          "label": "Key Visual"
+        },
+        {
+          "id": "kaijuprincess-sss/PC002_Broken",
+          "label": "Broken Armor (R18)"
+        },
+        {
+          "id": "kaijuprincess-sss/PC002_HCG_A",
+          "label": "HCG 1 (R18)"
+        },
+        {
+          "id": "kaijuprincess-sss/PC002_HCG_B",
+          "label": "HCG 2 (R18)"
+        },
+        {
+          "id": "kaijuprincess-sss/PC002",
+          "label": "SD Sprite"
+        },
+        {
+          "id": "kaijuprincess-sss/PC002-A",
+          "label": "Summon A"
+        }
+      ]
+    },
+    {
+      "root": "kaijuprincess-sss/PC003_Portrait",
+      "members": [
+        {
+          "id": "kaijuprincess-sss/PC003_Portrait",
+          "label": "Portrait"
+        },
+        {
+          "id": "kaijuprincess-sss/G03",
+          "label": "Key Visual"
+        },
+        {
+          "id": "kaijuprincess-sss/PC003_Broken",
+          "label": "Broken Armor (R18)"
+        },
+        {
+          "id": "kaijuprincess-sss/PC003_HCG_A",
+          "label": "HCG 1 (R18)"
+        },
+        {
+          "id": "kaijuprincess-sss/PC003",
+          "label": "SD Sprite"
+        }
+      ]
+    },
+    {
+      "root": "kaijuprincess-sss/PC004_Portrait",
+      "members": [
+        {
+          "id": "kaijuprincess-sss/PC004_Portrait",
+          "label": "Portrait"
+        },
+        {
+          "id": "kaijuprincess-sss/G04",
+          "label": "Key Visual"
+        },
+        {
+          "id": "kaijuprincess-sss/PC004_Broken",
+          "label": "Broken Armor (R18)"
+        },
+        {
+          "id": "kaijuprincess-sss/PC004_HCG_A",
+          "label": "HCG 1 (R18)"
+        },
+        {
+          "id": "kaijuprincess-sss/PC004",
+          "label": "SD Sprite"
+        },
+        {
+          "id": "kaijuprincess-sss/PC004-A",
+          "label": "Summon A"
+        },
+        {
+          "id": "kaijuprincess-sss/PC004-B_pic",
+          "label": "Special Art"
+        }
+      ]
+    },
+    {
+      "root": "kaijuprincess-sss/PC005_Portrait",
+      "members": [
+        {
+          "id": "kaijuprincess-sss/PC005_Portrait",
+          "label": "Portrait"
+        },
+        {
+          "id": "kaijuprincess-sss/G05",
+          "label": "Key Visual"
+        },
+        {
+          "id": "kaijuprincess-sss/PC005_Broken",
+          "label": "Broken Armor (R18)"
+        },
+        {
+          "id": "kaijuprincess-sss/PC005_HCG_A",
+          "label": "HCG 1 (R18)"
+        },
+        {
+          "id": "kaijuprincess-sss/PC005",
+          "label": "SD Sprite"
+        }
+      ]
+    },
+    {
+      "root": "kaijuprincess-sss/PC006_Portrait",
+      "members": [
+        {
+          "id": "kaijuprincess-sss/PC006_Portrait",
+          "label": "Portrait"
+        },
+        {
+          "id": "kaijuprincess-sss/G06",
+          "label": "Key Visual"
+        },
+        {
+          "id": "kaijuprincess-sss/PC006_Broken",
+          "label": "Broken Armor (R18)"
+        },
+        {
+          "id": "kaijuprincess-sss/PC006_HCG_A",
+          "label": "HCG 1 (R18)"
+        },
+        {
+          "id": "kaijuprincess-sss/PC006",
+          "label": "SD Sprite"
+        }
+      ]
+    },
+    {
+      "root": "kaijuprincess-sss/MS000",
+      "members": [
+        {
+          "id": "kaijuprincess-sss/MS000",
+          "label": "#00"
+        },
+        {
+          "id": "kaijuprincess-sss/MS001",
+          "label": "#01"
+        },
+        {
+          "id": "kaijuprincess-sss/MS002",
+          "label": "#02"
+        },
+        {
+          "id": "kaijuprincess-sss/MS003",
+          "label": "#03"
+        },
+        {
+          "id": "kaijuprincess-sss/MS004",
+          "label": "#04"
+        },
+        {
+          "id": "kaijuprincess-sss/MS005",
+          "label": "#05"
+        },
+        {
+          "id": "kaijuprincess-sss/MS006",
+          "label": "#06"
+        },
+        {
+          "id": "kaijuprincess-sss/MS007",
+          "label": "#07"
+        },
+        {
+          "id": "kaijuprincess-sss/MS008",
+          "label": "#08"
+        },
+        {
+          "id": "kaijuprincess-sss/MS009",
+          "label": "#09"
+        },
+        {
+          "id": "kaijuprincess-sss/MS010",
+          "label": "#10"
+        },
+        {
+          "id": "kaijuprincess-sss/MS011",
+          "label": "#11"
+        },
+        {
+          "id": "kaijuprincess-sss/MS012",
+          "label": "#12"
+        },
+        {
+          "id": "kaijuprincess-sss/MS013",
+          "label": "#13"
+        },
+        {
+          "id": "kaijuprincess-sss/MS014",
+          "label": "#14"
+        },
+        {
+          "id": "kaijuprincess-sss/MS015",
+          "label": "#15"
+        },
+        {
+          "id": "kaijuprincess-sss/MS016",
+          "label": "#16"
+        },
+        {
+          "id": "kaijuprincess-sss/MS017",
+          "label": "#17"
+        },
+        {
+          "id": "kaijuprincess-sss/MS018",
+          "label": "#18"
+        },
+        {
+          "id": "kaijuprincess-sss/MS019",
+          "label": "#19"
+        },
+        {
+          "id": "kaijuprincess-sss/MS020",
+          "label": "#20"
+        },
+        {
+          "id": "kaijuprincess-sss/MS021",
+          "label": "#21"
+        },
+        {
+          "id": "kaijuprincess-sss/MS022",
+          "label": "#22"
+        },
+        {
+          "id": "kaijuprincess-sss/MS023",
+          "label": "#23"
+        }
+      ]
+    }
+  ]
+}

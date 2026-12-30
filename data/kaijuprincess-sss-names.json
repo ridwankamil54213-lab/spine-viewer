@@ -1,0 +1,548 @@
+{
+  "PC000_Portrait": {
+    "name": "Xao — Portrait",
+    "character": "Xao",
+    "skin": "Portrait",
+    "kind": "portrait",
+    "source": "kaijuprincess-sss"
+  },
+  "G00": {
+    "name": "Xao — Key Visual",
+    "character": "Xao",
+    "skin": "Key Visual",
+    "kind": "kv",
+    "source": "kaijuprincess-sss"
+  },
+  "PC000_Broken": {
+    "name": "Xao — Broken Armor (R18)",
+    "character": "Xao",
+    "skin": "Broken Armor (R18)",
+    "kind": "broken",
+    "source": "kaijuprincess-sss"
+  },
+  "PC000_HCG_A": {
+    "name": "Xao — HCG 1 (R18)",
+    "character": "Xao",
+    "skin": "HCG 1 (R18)",
+    "kind": "hcg",
+    "source": "kaijuprincess-sss"
+  },
+  "PC000_HCG_B": {
+    "name": "Xao — HCG 2 (R18)",
+    "character": "Xao",
+    "skin": "HCG 2 (R18)",
+    "kind": "hcg",
+    "source": "kaijuprincess-sss"
+  },
+  "PC000": {
+    "name": "Xao — SD Sprite",
+    "character": "Xao",
+    "skin": "SD Sprite",
+    "kind": "sd",
+    "source": "kaijuprincess-sss"
+  },
+  "PC000-A": {
+    "name": "Xao — Summon A",
+    "character": "Xao",
+    "skin": "Summon A",
+    "kind": "summon",
+    "source": "kaijuprincess-sss"
+  },
+  "PC000-B": {
+    "name": "Xao — Summon B",
+    "character": "Xao",
+    "skin": "Summon B",
+    "kind": "summon",
+    "source": "kaijuprincess-sss"
+  },
+  "PC000-C": {
+    "name": "Xao — Summon C",
+    "character": "Xao",
+    "skin": "Summon C",
+    "kind": "summon",
+    "source": "kaijuprincess-sss"
+  },
+  "PC000-D": {
+    "name": "Xao — Summon D",
+    "character": "Xao",
+    "skin": "Summon D",
+    "kind": "summon",
+    "source": "kaijuprincess-sss"
+  },
+  "PC001_Portrait": {
+    "name": "Daigneux — Portrait",
+    "character": "Daigneux",
+    "skin": "Portrait",
+    "kind": "portrait",
+    "source": "kaijuprincess-sss"
+  },
+  "G01": {
+    "name": "Daigneux — Key Visual",
+    "character": "Daigneux",
+    "skin": "Key Visual",
+    "kind": "kv",
+    "source": "kaijuprincess-sss"
+  },
+  "PC001_Broken": {
+    "name": "Daigneux — Broken Armor (R18)",
+    "character": "Daigneux",
+    "skin": "Broken Armor (R18)",
+    "kind": "broken",
+    "source": "kaijuprincess-sss"
+  },
+  "PC001_HCG_A": {
+    "name": "Daigneux — HCG 1 (R18)",
+    "character": "Daigneux",
+    "skin": "HCG 1 (R18)",
+    "kind": "hcg",
+    "source": "kaijuprincess-sss"
+  },
+  "PC001_HCG_B": {
+    "name": "Daigneux — HCG 2 (R18)",
+    "character": "Daigneux",
+    "skin": "HCG 2 (R18)",
+    "kind": "hcg",
+    "source": "kaijuprincess-sss"
+  },
+  "PC001": {
+    "name": "Daigneux — SD Sprite",
+    "character": "Daigneux",
+    "skin": "SD Sprite",
+    "kind": "sd",
+    "source": "kaijuprincess-sss"
+  },
+  "PC001-A": {
+    "name": "Daigneux — Summon A",
+    "character": "Daigneux",
+    "skin": "Summon A",
+    "kind": "summon",
+    "source": "kaijuprincess-sss"
+  },
+  "PC002_Portrait": {
+    "name": "Poochi Q — Portrait",
+    "character": "Poochi Q",
+    "skin": "Portrait",
+    "kind": "portrait",
+    "source": "kaijuprincess-sss"
+  },
+  "G02": {
+    "name": "Poochi Q — Key Visual",
+    "character": "Poochi Q",
+    "skin": "Key Visual",
+    "kind": "kv",
+    "source": "kaijuprincess-sss"
+  },
+  "PC002_Broken": {
+    "name": "Poochi Q — Broken Armor (R18)",
+    "character": "Poochi Q",
+    "skin": "Broken Armor (R18)",
+    "kind": "broken",
+    "source": "kaijuprincess-sss"
+  },
+  "PC002_HCG_A": {
+    "name": "Poochi Q — HCG 1 (R18)",
+    "character": "Poochi Q",
+    "skin": "HCG 1 (R18)",
+    "kind": "hcg",
+    "source": "kaijuprincess-sss"
+  },
+  "PC002_HCG_B": {
+    "name": "Poochi Q — HCG 2 (R18)",
+    "character": "Poochi Q",
+    "skin": "HCG 2 (R18)",
+    "kind": "hcg",
+    "source": "kaijuprincess-sss"
+  },
+  "PC002": {
+    "name": "Poochi Q — SD Sprite",
+    "character": "Poochi Q",
+    "skin": "SD Sprite",
+    "kind": "sd",
+    "source": "kaijuprincess-sss"
+  },
+  "PC002-A": {
+    "name": "Poochi Q — Summon A",
+    "character": "Poochi Q",
+    "skin": "Summon A",
+    "kind": "summon",
+    "source": "kaijuprincess-sss"
+  },
+  "PC003_Portrait": {
+    "name": "Type-V — Portrait",
+    "character": "Type-V",
+    "skin": "Portrait",
+    "kind": "portrait",
+    "source": "kaijuprincess-sss"
+  },
+  "G03": {
+    "name": "Type-V — Key Visual",
+    "character": "Type-V",
+    "skin": "Key Visual",
+    "kind": "kv",
+    "source": "kaijuprincess-sss"
+  },
+  "PC003_Broken": {
+    "name": "Type-V — Broken Armor (R18)",
+    "character": "Type-V",
+    "skin": "Broken Armor (R18)",
+    "kind": "broken",
+    "source": "kaijuprincess-sss"
+  },
+  "PC003_HCG_A": {
+    "name": "Type-V — HCG 1 (R18)",
+    "character": "Type-V",
+    "skin": "HCG 1 (R18)",
+    "kind": "hcg",
+    "source": "kaijuprincess-sss"
+  },
+  "PC003": {
+    "name": "Type-V — SD Sprite",
+    "character": "Type-V",
+    "skin": "SD Sprite",
+    "kind": "sd",
+    "source": "kaijuprincess-sss"
+  },
+  "PC004_Portrait": {
+    "name": "Nyan — Portrait",
+    "character": "Nyan",
+    "skin": "Portrait",
+    "kind": "portrait",
+    "source": "kaijuprincess-sss"
+  },
+  "G04": {
+    "name": "Nyan — Key Visual",
+    "character": "Nyan",
+    "skin": "Key Visual",
+    "kind": "kv",
+    "source": "kaijuprincess-sss"
+  },
+  "PC004_Broken": {
+    "name": "Nyan — Broken Armor (R18)",
+    "character": "Nyan",
+    "skin": "Broken Armor (R18)",
+    "kind": "broken",
+    "source": "kaijuprincess-sss"
+  },
+  "PC004_HCG_A": {
+    "name": "Nyan — HCG 1 (R18)",
+    "character": "Nyan",
+    "skin": "HCG 1 (R18)",
+    "kind": "hcg",
+    "source": "kaijuprincess-sss"
+  },
+  "PC004": {
+    "name": "Nyan — SD Sprite",
+    "character": "Nyan",
+    "skin": "SD Sprite",
+    "kind": "sd",
+    "source": "kaijuprincess-sss"
+  },
+  "PC004-A": {
+    "name": "Nyan — Summon A",
+    "character": "Nyan",
+    "skin": "Summon A",
+    "kind": "summon",
+    "source": "kaijuprincess-sss"
+  },
+  "PC004-B_pic": {
+    "name": "Nyan — Special Art",
+    "character": "Nyan",
+    "skin": "Special Art",
+    "kind": "summon",
+    "source": "kaijuprincess-sss"
+  },
+  "PC005_Portrait": {
+    "name": "Yagi — Portrait",
+    "character": "Yagi",
+    "skin": "Portrait",
+    "kind": "portrait",
+    "source": "kaijuprincess-sss"
+  },
+  "G05": {
+    "name": "Yagi — Key Visual",
+    "character": "Yagi",
+    "skin": "Key Visual",
+    "kind": "kv",
+    "source": "kaijuprincess-sss"
+  },
+  "PC005_Broken": {
+    "name": "Yagi — Broken Armor (R18)",
+    "character": "Yagi",
+    "skin": "Broken Armor (R18)",
+    "kind": "broken",
+    "source": "kaijuprincess-sss"
+  },
+  "PC005_HCG_A": {
+    "name": "Yagi — HCG 1 (R18)",
+    "character": "Yagi",
+    "skin": "HCG 1 (R18)",
+    "kind": "hcg",
+    "source": "kaijuprincess-sss"
+  },
+  "PC005": {
+    "name": "Yagi — SD Sprite",
+    "character": "Yagi",
+    "skin": "SD Sprite",
+    "kind": "sd",
+    "source": "kaijuprincess-sss"
+  },
+  "PC006_Portrait": {
+    "name": "Helena — Portrait",
+    "character": "Helena",
+    "skin": "Portrait",
+    "kind": "portrait",
+    "source": "kaijuprincess-sss"
+  },
+  "G06": {
+    "name": "Helena — Key Visual",
+    "character": "Helena",
+    "skin": "Key Visual",
+    "kind": "kv",
+    "source": "kaijuprincess-sss"
+  },
+  "PC006_Broken": {
+    "name": "Helena — Broken Armor (R18)",
+    "character": "Helena",
+    "skin": "Broken Armor (R18)",
+    "kind": "broken",
+    "source": "kaijuprincess-sss"
+  },
+  "PC006_HCG_A": {
+    "name": "Helena — HCG 1 (R18)",
+    "character": "Helena",
+    "skin": "HCG 1 (R18)",
+    "kind": "hcg",
+    "source": "kaijuprincess-sss"
+  },
+  "PC006": {
+    "name": "Helena — SD Sprite",
+    "character": "Helena",
+    "skin": "SD Sprite",
+    "kind": "sd",
+    "source": "kaijuprincess-sss"
+  },
+  "MS000": {
+    "name": "Monster #00",
+    "character": "Monsters",
+    "skin": "Monster #00",
+    "kind": "enemy",
+    "source": "kaijuprincess-sss"
+  },
+  "MS001": {
+    "name": "Monster #01",
+    "character": "Monsters",
+    "skin": "Monster #01",
+    "kind": "enemy",
+    "source": "kaijuprincess-sss"
+  },
+  "MS002": {
+    "name": "Monster #02",
+    "character": "Monsters",
+    "skin": "Monster #02",
+    "kind": "enemy",
+    "source": "kaijuprincess-sss"
+  },
+  "MS003": {
+    "name": "Monster #03",
+    "character": "Monsters",
+    "skin": "Monster #03",
+    "kind": "enemy",
+    "source": "kaijuprincess-sss"
+  },
+  "MS004": {
+    "name": "Monster #04",
+    "character": "Monsters",
+    "skin": "Monster #04",
+    "kind": "enemy",
+    "source": "kaijuprincess-sss"
+  },
+  "MS005": {
+    "name": "Monster #05",
+    "character": "Monsters",
+    "skin": "Monster #05",
+    "kind": "enemy",
+    "source": "kaijuprincess-sss"
+  },
+  "MS006": {
+    "name": "Monster #06",
+    "character": "Monsters",
+    "skin": "Monster #06",
+    "kind": "enemy",
+    "source": "kaijuprincess-sss"
+  },
+  "MS007": {
+    "name": "Monster #07",
+    "character": "Monsters",
+    "skin": "Monster #07",
+    "kind": "enemy",
+    "source": "kaijuprincess-sss"
+  },
+  "MS008": {
+    "name": "Monster #08",
+    "character": "Monsters",
+    "skin": "Monster #08",
+    "kind": "enemy",
+    "source": "kaijuprincess-sss"
+  },
+  "MS009": {
+    "name": "Monster #09",
+    "character": "Monsters",
+    "skin": "Monster #09",
+    "kind": "enemy",
+    "source": "kaijuprincess-sss"
+  },
+  "MS010": {
+    "name": "Monster #10",
+    "character": "Monsters",
+    "skin": "Monster #10",
+    "kind": "enemy",
+    "source": "kaijuprincess-sss"
+  },
+  "MS011": {
+    "name": "Monster #11",
+    "character": "Monsters",
+    "skin": "Monster #11",
+    "kind": "enemy",
+    "source": "kaijuprincess-sss"
+  },
+  "MS012": {
+    "name": "Monster #12",
+    "character": "Monsters",
+    "skin": "Monster #12",
+    "kind": "enemy",
+    "source": "kaijuprincess-sss"
+  },
+  "MS013": {
+    "name": "Monster #13",
+    "character": "Monsters",
+    "skin": "Monster #13",
+    "kind": "enemy",
+    "source": "kaijuprincess-sss"
+  },
+  "MS014": {
+    "name": "Monster #14",
+    "character": "Monsters",
+    "skin": "Monster #14",
+    "kind": "enemy",
+    "source": "kaijuprincess-sss"
+  },
+  "MS015": {
+    "name": "Monster #15",
+    "character": "Monsters",
+    "skin": "Monster #15",
+    "kind": "enemy",
+    "source": "kaijuprincess-sss"
+  },
+  "MS016": {
+    "name": "Monster #16",
+    "character": "Monsters",
+    "skin": "Monster #16",
+    "kind": "enemy",
+    "source": "kaijuprincess-sss"
+  },
+  "MS017": {
+    "name": "Monster #17",
+    "character": "Monsters",
+    "skin": "Monster #17",
+    "kind": "enemy",
+    "source": "kaijuprincess-sss"
+  },
+  "MS018": {
+    "name": "Monster #18",
+    "character": "Monsters",
+    "skin": "Monster #18",
+    "kind": "enemy",
+    "source": "kaijuprincess-sss"
+  },
+  "MS019": {
+    "name": "Monster #19",
+    "character": "Monsters",
+    "skin": "Monster #19",
+    "kind": "enemy",
+    "source": "kaijuprincess-sss"
+  },
+  "MS020": {
+    "name": "Monster #20",
+    "character": "Monsters",
+    "skin": "Monster #20",
+    "kind": "enemy",
+    "source": "kaijuprincess-sss"
+  },
+  "MS021": {
+    "name": "Monster #21",
+    "character": "Monsters",
+    "skin": "Monster #21",
+    "kind": "enemy",
+    "source": "kaijuprincess-sss"
+  },
+  "MS022": {
+    "name": "Monster #22",
+    "character": "Monsters",
+    "skin": "Monster #22",
+    "kind": "enemy",
+    "source": "kaijuprincess-sss"
+  },
+  "MS023": {
+    "name": "Monster #23",
+    "character": "Monsters",
+    "skin": "Monster #23",
+    "kind": "enemy",
+    "source": "kaijuprincess-sss"
+  },
+  "MyClone": {
+    "name": "My Clone",
+    "character": "Boss / Special",
+    "skin": "My Clone",
+    "kind": "special",
+    "source": "kaijuprincess-sss"
+  },
+  "CatDrones": {
+    "name": "Cat Drones",
+    "character": "Companion / Drone",
+    "skin": "Cat Drones",
+    "kind": "special",
+    "source": "kaijuprincess-sss"
+  },
+  "CatShop": {
+    "name": "Cat Shop",
+    "character": "NPC / Shop",
+    "skin": "Cat Shop",
+    "kind": "special",
+    "source": "kaijuprincess-sss"
+  },
+  "IceCreamMS": {
+    "name": "Ice Cream Monster",
+    "character": "Boss / Special",
+    "skin": "Ice Cream Monster",
+    "kind": "special",
+    "source": "kaijuprincess-sss"
+  },
+  "MSFactory_MS": {
+    "name": "Monster Factory Boss",
+    "character": "Boss / Special",
+    "skin": "Monster Factory Boss",
+    "kind": "special",
+    "source": "kaijuprincess-sss"
+  },
+  "Warship": {
+    "name": "Warship",
+    "character": "Boss / Vehicle",
+    "skin": "Warship",
+    "kind": "special",
+    "source": "kaijuprincess-sss"
+  },
+  "WolfHead": {
+    "name": "Wolf Head",
+    "character": "Boss / Special",
+    "skin": "Wolf Head",
+    "kind": "special",
+    "source": "kaijuprincess-sss"
+  },
+  "KV_BG": {
+    "name": "Key Visual Background",
+    "character": "Key Visual",
+    "skin": "Key Visual Background",
+    "kind": "bg",
+    "source": "kaijuprincess-sss"
+  }
+}

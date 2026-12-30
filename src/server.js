@@ -1456,6 +1456,16 @@ const GAME_ROOTS = [
 		spineRuntime: "4.2",
 		pmaDefault: "upload",
 	},
+	// Kaiju Princess: Super Survivor Showdown (Unity 6000.3 IL2CPP + Addressables).
+	// 78 model Spine 4.3.23 straight-alpha (_StraightAlphaInput: 1.0).
+	// Urutan penting: "kaijuprincess-sss" HARUS sebelum "kaijuprincess".
+	{
+		match: "kaijuprincess-sss",
+		key: "kaijuprincess-sss",
+		label: "Kaiju Princess: Super Survivor Showdown",
+		spineRuntime: "4.3",
+		pmaDefault: false,
+	},
 	// The Arrogant Kaiju Princess and The Detective Servant (Unity 2019.4.13f1).
 	// 42 model Spine 4.1.17 JSON (Portrait, H-Mode, HCG, SD) dengan tekstur PMA
 	// (_StraightAlphaInput: 0.0, atlas pma: true).
@@ -2341,6 +2351,7 @@ function scanModels() {
 	applyPeepinghg2Scenes(models);
 	applyKaijuHMode(models);
 	applyKaijuHcgScenes(models);
+	applyKaijuSssScenes(models);
 	applyArkrecodeLovetalk(models);
 	// Lost Sword: fold each character's unit + lobby + pet + cutscene videos
 	// into one family so the "Varian" dropdown carries them all. Videos stay in
@@ -3293,6 +3304,37 @@ function applyKaijuHcgScenes(models) {
 }
 
 /**
+ * Kaiju Princess: Super Survivor Showdown (KPSSS): timeline adegan R18 HCG
+ * (10 HCG: fase animasi + skin kombinasi dinamis + dialog EN/JA + voice JP
+ * + H-SFX + BGM) dari tools/kaijuprincess-sss/build_scenes.py.
+ */
+function applyKaijuSssScenes(models) {
+	let map;
+	try {
+		map = JSON.parse(fs.readFileSync(path.join(DATA, "kaijuprincess-sss-scenes.json"), "utf8"));
+	} catch {
+		return;
+	}
+	let hits = 0;
+	for (const m of models) {
+		if (m.game !== "kaijuprincess-sss") continue;
+		const scene = map[m.id];
+		if (!scene?.phases?.length) continue;
+		m.ctScene = {
+			phases: scene.phases,
+			bgm: scene.bgm || null,
+			touch: Array.isArray(scene.touch) ? scene.touch : [],
+			altLang: scene.altLang || "JA",
+			censor: scene.censor === true,
+			freeH: null,
+		};
+		if (scene.audio?.tracks?.length) m.audio = scene.audio;
+		hits++;
+	}
+	if (hits) console.log(`  kpsss HCG : ${hits} model punya timeline dialog/suara`);
+}
+
+/**
  * Ark Re:Code CG "LoveTalk": state kamera dari AnimatorController asli
  * (data/arkrecode-lovetalk.json, ditulis tools/extract-arkrecode-lovetalk.py).
  * Tiap state = posisi + skala node Align_Object; viewer menerapkannya ke
@@ -3880,6 +3922,7 @@ function getModels({ force = false } = {}) {
 			applyPeepinghg2Scenes(cache.models);
 			applyKaijuHMode(cache.models);
 			applyKaijuHcgScenes(cache.models);
+			applyKaijuSssScenes(cache.models);
 			applyArkrecodeLovetalk(cache.models);
 			console.log(`[cache] memakai cache ${persisted.models.length} model`);
 			return cache.models;
@@ -4724,6 +4767,7 @@ function attachCharacters(models) {
 		{ game: "asharms-l2d", names: "asharms-l2d-names.json", family: "asharms-l2d-family.json" },
 		{ game: "peepinghg2", names: "peepinghg2-names.json", family: "peepinghg2-family.json" },
 		{ game: "peepinghg2-video", names: "peepinghg2-video-names.json", family: null },
+		{ game: "kaijuprincess-sss", names: "kaijuprincess-sss-names.json", family: "kaijuprincess-sss-family.json" },
 		{ game: "kaijuprincess", names: "kaijuprincess-names.json", family: "kaijuprincess-family.json" },
 		{ game: "kingofkinks", names: "kingofkinks-names.json", family: "kingofkinks-family.json" },
 		{ game: "kingofkinks-r18", names: "kingofkinks-r18-names.json", family: "kingofkinks-r18-family.json" },
@@ -6632,6 +6676,15 @@ app.use(
 app.use(
 	"/kaijuprincess-audio",
 	express.static(path.join(ASSETS, "kaijuprincess-audio"), {
+		fallthrough: false,
+		maxAge: "7d",
+		immutable: true,
+	})
+);
+// Kaiju Princess: Super Survivor Showdown HCG voices, H-SFX, dan BGM (.mp3).
+app.use(
+	"/kaijuprincess-sss-audio",
+	express.static(path.join(ASSETS, "kaijuprincess-sss-audio"), {
 		fallthrough: false,
 		maxAge: "7d",
 		immutable: true,
