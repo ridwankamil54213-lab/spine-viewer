@@ -56,7 +56,10 @@ STATE_FILE = os.path.join(CACHE, "state.json")
 CD_CACHE_FILE = os.path.join(CACHE, "cd-cache.json")
 
 HOTUPDATE_URL = "https://jp-web.neorigin.com/hotupdate/version?pf=android&zipVersion=100&resVer=1002&appVer=2.1"
-CONVERTER = "/opt/spine-converter/spine-converter-1.1.0-linux-x64/bin/spine-converter"
+CONVERTER = os.environ.get(
+    "SPINE_CONVERTER",
+    "/opt/spine-converter/spine-converter-1.1.0-linux-x64/bin/spine-converter",
+)
 DES_KEY = b"zenggege"
 UA = {"User-Agent": "UnityPlayer/2022.3.62f2"}
 
@@ -864,6 +867,9 @@ def cmd_apply(workers: int, limit: int, skip_thumbs: bool, skip_meta: bool, forc
 
     if limit > 0:
         pending = pending[:limit]
+
+    if pending and not os.path.isfile(CONVERTER):
+        raise RuntimeError(f"spine-converter tidak ditemukan di {CONVERTER}")
 
     log(f"target={len(targets)} model, sudah terkini={already_have}, antrean unduh/konversi={len(pending)}")
 
