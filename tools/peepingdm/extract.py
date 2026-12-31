@@ -20,7 +20,7 @@ from typing import Any
 
 sys.modules["UnityPy.UnityPyBoost"] = None
 import UnityPy
-from PIL import Image
+from PIL import Image, ImageOps
 
 DEFAULT_DATA_DIR = (
     "/srv/spine-assets/peepingdm/extracted/"
@@ -29,6 +29,7 @@ DEFAULT_DATA_DIR = (
 DEFAULT_REPO_ROOT = "/root/spine-viewer"
 
 STEAM_ICON_URLS = [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2273420/8d10b25dc3b5f75598e47087c2dda935d0f2c7f5/header.jpg?t=1769048992",
     "https://shared.fastly.steamstatic.com/community_assets/images/apps/2273420/3a96430e39407fc287d35b25558548376feee4b2.ico",
     "https://shared.fastly.steamstatic.com/community_assets/images/apps/2273420/d8e7d5712cf3d2aaed378bccd4f118ed73231ec5.jpg",
 ]
@@ -230,7 +231,9 @@ def fetch_steam_icon(dest_png: Path) -> None:
             else:
                 img = img.convert("RGBA")
             if img.size != (256, 256):
-                img = img.resize((256, 256), Image.Resampling.LANCZOS)
+                img = ImageOps.fit(
+                    img, (256, 256), method=Image.Resampling.LANCZOS, centering=(0.46, 0.5)
+                )
             img.save(dest_png, "PNG")
             print(f"Saved game icon {dest_png} ({dest_png.stat().st_size} bytes) from {url}")
             return
