@@ -2882,6 +2882,11 @@ app.ticker.add(() => {
 				setPlaying(false);
 			}
 		}
+		const tracks = spine.state.tracks;
+		for (let ti = 1; ti < tracks.length; ti++) {
+			const ot = tracks[ti];
+			if (ot) ot.trackTime += dt;
+		}
 		clock.syncTo(track.trackTime);
 	}
 
@@ -7375,6 +7380,11 @@ function mtDispose() {
 	mtStopBgm();
 	MT.voiceEl?.pause();
 	MT.sfxEl?.pause();
+	if (MT.active && spine?.state?.clearTrack) {
+		for (const ti of [1, 2, 3]) {
+			try { spine.state.clearTrack(ti); } catch { /* abaikan */ }
+		}
+	}
 	mtDestroyOverlay("shadowSprite");
 	mtDestroyOverlay("insideSpine");
 	mtDestroyOverlay("flowSpine");
@@ -7575,12 +7585,33 @@ function mtApplySkin(skinName) {
 	mtPaintBar();
 }
 
+function mtApplyFrontOverlays() {
+	if (!MT.active || MT.cfg?.kind !== "front" || !spine?.state) return;
+	if (!state.playing) setPlaying(true);
+	if (!MT.revertTimer && MT.cfg.idleAnim && spine.state.tracks?.[0]?.animation?.name !== MT.cfg.idleAnim) {
+		mtPlayAnim(MT.cfg.idleAnim, true);
+	}
+	const expr = MT.cfg.expressions?.[MT.exprIdx] || MT.cfg.expressions?.[0];
+	try {
+		if (expr?.anim && expr.anim !== MT.cfg.idleAnim) {
+			spine.state.setAnimation(1, expr.anim, true);
+		} else {
+			spine.state.clearTrack?.(1);
+		}
+		if (MT.talk && expr?.talkAnim) {
+			spine.state.setAnimation(2, expr.talkAnim, true);
+		} else {
+			spine.state.clearTrack?.(2);
+		}
+		spine.skeleton?.setToSetupPose?.();
+		spine.update?.(0);
+	} catch { /* abaikan */ }
+}
+
 function mtReturnToBase() {
 	if (!MT.active || !MT.cfg) return;
 	if (MT.cfg.kind === "front") {
-		const expr = MT.cfg.expressions?.[MT.exprIdx] || MT.cfg.expressions?.[0];
-		const target = (MT.talk && expr?.talkAnim) || expr?.anim || MT.cfg.idleAnim;
-		if (target) mtPlayAnim(target, true);
+		mtApplyFrontOverlays();
 	} else if (MT.cfg.kind === "back") {
 		if (MT.plugState === "in" && MT.cfg.plug?.inIdle) mtPlayAnim(MT.cfg.plug.inIdle, true);
 		else if (MT.plugState === "open" && MT.cfg.plug?.openIdle) mtPlayAnim(MT.cfg.plug.openIdle, true);
@@ -7669,10 +7700,6 @@ function mtCanvasTap(e) {
 }
 
 function mtTick(dt) {
-	if (MT.renderIdx >= 0 && state.playing && spine?.state?.tracks?.[3]) {
-		spine.state.tracks[3].trackTime += dt;
-		try { spine.update(0); } catch { /* abaikan */ }
-	}
 	if (MT.insideSpine?.state) {
 		let target = MT.insideMode;
 		if (target === "sync") {
@@ -7814,15 +7841,13 @@ function mtPaintBar() {
 			const eBtns = cfg.expressions.map((ex, idx) =>
 				mtBtn(ex.label, { on: MT.exprIdx === idx, click: () => {
 					MT.exprIdx = idx;
-					mtClearRevert();
-					mtReturnToBase();
+					mtApplyFrontOverlays();
 					mtPaintBar();
 				}})
 			);
 			eBtns.push(mtBtn("Talk", { on: MT.talk, click: () => {
 				MT.talk = !MT.talk;
-				mtClearRevert();
-				mtReturnToBase();
+				mtApplyFrontOverlays();
 				mtPaintBar();
 			}}));
 			bar.appendChild(mtGroup("Ekspresi", eBtns));
