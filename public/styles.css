@@ -4627,3 +4627,17 @@ input:focus-visible {
 	position: relative;
 	z-index: 1;
 }
+.ls-bar {
+	border-color: color-mix(in srgb, #f59e0b 40%, var(--line));
+	background: color-mix(in srgb, var(--ink-850) 92%, #291c0a);
+}
+.ls-bar .mt-label {
+	color: #fcd34d;
+}
+.ls-bar .mt-pill:hover {
+	border-color: color-mix(in srgb, #f59e0b 60%, var(--line));
+}
+.ls-bar .mt-pill[data-on="true"] {
+	border-color: #f59e0b;
+	background: color-mix(in srgb, #f59e0b 28%, var(--ink-800));
+}

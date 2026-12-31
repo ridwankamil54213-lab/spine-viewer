@@ -414,6 +414,7 @@ const el = {
 	fhOno: $("#fh-ono"),
 	mtBar: $("#mt-bar"),
 	skBar: $("#sk-bar"),
+	lsBar: $("#ls-bar"),
 	khBar: $("#kh-bar"),
 	khPos: $("#kh-pos"),
 	khAct: $("#kh-act"),
@@ -770,6 +771,7 @@ function poseAt(inst, animName, t) {
 function destroyCurrent({ removeFromStage = true } = {}) {
 	mtDispose();
 	skDispose();
+	lsDispose();
 	const s = spine;
 	const d = live2dDispose;
 	// Clear both referents FIRST so a re-entrant teardown is a no-op.
@@ -2919,6 +2921,7 @@ app.ticker.add(() => {
 	if (KH.active) khTick(dt, track);
 	if (MT.active) mtTick(dt);
 	if (SK.active) skTick(dt);
+	if (LS.active) lsTick(dt);
 	if (CT.playing && CT.eventSfx) ctTick(dt, track);
 	// Sorotan slot ikut mesh yang bergerak, jadi harus digambar ulang tiap
 	// frame — posisinya bukan nilai tetap.
@@ -3865,6 +3868,7 @@ async function loadLive2DModel(model) {
 	renderLoveTalk(model);
 	khDetach();
 	skRender(model);
+	lsRender(model);
 
 	tl.anim = null;
 	if (!el.timeline.hidden) renderTimeline();
@@ -3920,6 +3924,7 @@ async function loadVideoModel(model) {
 	renderLoveTalk(model);
 	khDetach();
 	skRender(model);
+	lsRender(model);
 
 	vid.addEventListener("error", () => {
 		showError(new Error("Gagal memutar video (kode " + (vid.error?.code ?? "?") + ")."));
@@ -4416,6 +4421,7 @@ async function load3DModel(model) {
 	renderLoveTalk(model);
 	khDetach();
 	skRender(model);
+	lsRender(model);
 	el.empty.hidden = true;
 	setActive(model.id);
 	renderHud();
@@ -4566,6 +4572,7 @@ async function loadModelBody(model) {
 		renderLoveTalk(model);
 		mtRender(model);
 		skRender(model);
+	lsRender(model);
 
 		// Rebuild the timeline for the new skeleton. It may already be visible
 		// from a previous model (or opened before anything was loaded), in
@@ -7271,6 +7278,7 @@ el.canvasWrap.addEventListener("pointerup", (e) => {
 	if (KH.active && khCanvasTap(e)) return;
 	if (MT.active && mtCanvasTap(e)) return;
 	if (SK.active && skCanvasTap(e)) return;
+	if (LS.active && lsCanvasTap(e)) return;
 	if (!CT.phases.length) return;
 	ctTap();
 });
@@ -8287,6 +8295,7 @@ function skPaintBar() {
 
 function skRender(model) {
 	skDispose();
+	lsDispose();
 	const cfg = model?.skMode;
 	if (!cfg) return;
 	SK.active = true;
@@ -8299,6 +8308,418 @@ function skRender(model) {
 	if (cfg.preferBg === "video" && cfg.bgVideoUrl) skApplyBg("video");
 	else if (cfg.preferBg === "spine" && cfg.bgSpineId) skApplyBg("spine");
 	else skPaintBar();
+}
+
+/* --- Lost Sword: Memorial Room, Dual-Layer Lobby, Standing/Chibi/Pet + KR/EN Voice --- */
+const LS = {
+	active: false,
+	cfg: null,
+	model: null,
+	seq: 0,
+	lang: "kr", // kr | en
+	memSkin: "Skin1",
+	memFace: "Face1",
+	memNct: false,
+	memMix: "",
+	stanceAnim: "Idle_Stand",
+	bgOn: true,
+	bgSpine: null,
+	bgLoading: false,
+	voiceEl: null,
+	voiceIdx: 0,
+	tapIdx: 0,
+	revertTimer: 0,
+};
+
+function lsClearRevert() {
+	if (LS.revertTimer) {
+		clearTimeout(LS.revertTimer);
+		LS.revertTimer = 0;
+	}
+}
+
+function lsPickVoiceBucket(cat = "any") {
+	const vs = LS.cfg?.voices || {};
+	const langObj = vs[LS.lang] || vs.kr || vs.en;
+	if (!langObj) return [];
+	if (LS.cfg?.kind === "memorial") {
+		if (cat === "episode" && langObj.episode?.length) return langObj.episode;
+		if (cat === "body" && langObj.body?.length) return langObj.body;
+		return langObj.touch?.length ? langObj.touch : (langObj.episode?.length ? langObj.episode : (langObj.body || []));
+	}
+	if (cat === "touch1" && langObj.touch1?.length) return langObj.touch1;
+	if (cat === "touch2" && langObj.touch2?.length) return langObj.touch2;
+	if (cat === "touch" && langObj.touch?.length) return langObj.touch;
+	return langObj.all || [];
+}
+
+function lsPlayVoice(cat = "any") {
+	const arr = lsPickVoiceBucket(cat);
+	if (!arr.length) return;
+	const url = cat === "any" ? arr[LS.voiceIdx++ % arr.length] : arr[Math.floor(Math.random() * arr.length)];
+	if (!url) return;
+	if (!LS.voiceEl) {
+		LS.voiceEl = new Audio();
+		LS.voiceEl.volume = 0.85;
+	}
+	LS.voiceEl.src = url;
+	LS.voiceEl.play().catch(() => {});
+}
+
+function lsDestroyBgSpine() {
+	const bg = LS.bgSpine;
+	LS.bgSpine = null;
+	if (!bg) return;
+	try { stageRoot.removeChild(bg); } catch { /* abaikan */ }
+	try { bg.destroy?.(true); } catch { /* abaikan */ }
+}
+
+function lsDispose() {
+	LS.seq++;
+	lsClearRevert();
+	LS.voiceEl?.pause();
+	lsDestroyBgSpine();
+	LS.active = false;
+	LS.cfg = null;
+	LS.model = null;
+	LS.bgLoading = false;
+	LS.memMix = "";
+	if (el.lsBar) {
+		el.lsBar.hidden = true;
+		el.lsBar.innerHTML = "";
+	}
+}
+
+async function lsEnsureBgSpine() {
+	if (!LS.bgOn || !LS.cfg?.bgSpineId || LS.bgSpine || LS.bgLoading) return;
+	const m = models.find((x) => x.id === LS.cfg.bgSpineId);
+	if (!m) return;
+	const token = LS.seq;
+	LS.bgLoading = true;
+	lsPaintBar();
+	try {
+		await ensureModelDetail(m);
+		const parsed = await loadSkeletonDataFor(m);
+		if (token !== LS.seq || !LS.bgOn || !spine) return;
+		// Apply PMA for Lost Sword atlases (all pma:true)
+		for (const page of parsed.atlas?.pages || []) {
+			const bt = page?.baseTexture || page?.texture?.texture?.baseTexture;
+			if (bt && bt.alphaMode !== ALPHA_MODES.PMA) {
+				bt.alphaMode = ALPHA_MODES.PMA;
+				bt.update();
+			}
+		}
+		const bg = makeSpine(parsed.runtime, parsed.data);
+		bg.autoUpdate = false;
+		const mainTr = spine.state?.tracks?.[0];
+		const mainAn = mainTr?.animation?.name || "Idle_Stand";
+		const hasMain = (parsed.data.animations || []).some((a) => a.name === mainAn);
+		const pick = hasMain ? mainAn : ((parsed.data.animations || [])[0]?.name || "");
+		if (pick) {
+			bg.state.setAnimation(0, pick, mainTr ? !!mainTr.loop : true);
+			if (mainTr && bg.state.tracks?.[0]) bg.state.tracks[0].trackTime = mainTr.trackTime || 0;
+		}
+		bg.update?.(0);
+		LS.bgSpine = bg;
+		stageRoot.addChildAt(bg, 0);
+	} catch (err) {
+		console.warn("LS Lobby BG load failed", err);
+		if (token === LS.seq) LS.bgOn = false;
+	} finally {
+		if (token === LS.seq) {
+			LS.bgLoading = false;
+			lsPaintBar();
+		}
+	}
+}
+
+function lsHasAnim(name) {
+	if (!name || !spine) return false;
+	try {
+		return !!(spine.spineData || spine.skeleton?.data)?.findAnimation?.(name);
+	} catch {
+		return false;
+	}
+}
+
+function lsSetSpineAnim(name, loop = true) {
+	if (!name || !spine?.state) return 0;
+	setAnimation(name, true);
+	const tr = spine.state.tracks?.[0];
+	if (tr) tr.loop = !!loop;
+	if (el.animSelect?.querySelector(`option[value="${CSS.escape(name)}"]`)) {
+		el.animSelect.value = name;
+	}
+	try {
+		return (spine.spineData || spine.skeleton?.data)?.findAnimation?.(name)?.duration || 0;
+	} catch {
+		return 0;
+	}
+}
+
+function lsApplyMemorialIdle() {
+	if (!LS.active || LS.cfg?.kind !== "memorial" || !spine?.state) return;
+	lsClearRevert();
+	if (!state.playing) setPlaying(true);
+	const cand = `Idle_${LS.memFace}_${LS.memSkin}`;
+	const fallback = `Idle_Face1_${LS.memSkin}`;
+	const pick = lsHasAnim(cand) ? cand : (lsHasAnim(fallback) ? fallback : `Idle_Face1_Skin1`);
+	if (lsHasAnim(pick)) lsSetSpineAnim(pick, true);
+}
+
+function lsPlayMemorialAnim(baseId, { voiceCat = "touch" } = {}) {
+	if (!LS.active || LS.cfg?.kind !== "memorial" || !spine?.state) return;
+	const cands = [];
+	if (baseId === "Carrot" && LS.memNct) cands.push(`Carrot_${LS.memSkin}_Nct`);
+	cands.push(`${baseId}_${LS.memSkin}`, baseId, `${baseId}_Skin1`);
+	const anim = cands.find((a) => lsHasAnim(a));
+	if (!anim) return;
+	lsClearRevert();
+	if (!state.playing) setPlaying(true);
+	const dur = lsSetSpineAnim(anim, false);
+	lsPlayVoice(voiceCat);
+	const ms = Math.max(500, Math.min(12000, Math.round((dur || 2.5) * 1000) - 40));
+	LS.revertTimer = setTimeout(() => {
+		LS.revertTimer = 0;
+		lsApplyMemorialIdle();
+	}, ms);
+}
+
+function lsApplyMemorialMix(animName) {
+	if (!spine?.state) return;
+	try {
+		if (!animName || LS.memMix === animName) {
+			LS.memMix = "";
+			spine.state.clearTrack?.(1);
+			spine.skeleton?.setToSetupPose?.();
+			spine.update?.(0);
+		} else {
+			LS.memMix = animName;
+			spine.state.setAnimation(1, animName, true);
+		}
+	} catch { /* abaikan */ }
+	lsPaintBar();
+}
+
+function lsPlayAction(act) {
+	if (!LS.active || !LS.cfg || !act || !spine?.state) return;
+	lsClearRevert();
+	if (!state.playing) setPlaying(true);
+	if (act.loop) {
+		LS.stanceAnim = act.anim;
+		lsSetSpineAnim(act.anim, true);
+		lsPaintBar();
+		return;
+	}
+	const dur = lsSetSpineAnim(act.anim, false);
+	const vcat = act.anim === "Touch1" ? "touch1" : (act.anim === "Touch2" ? "touch2" : "any");
+	lsPlayVoice(vcat);
+	const ms = Math.max(450, Math.min(12000, Math.round((dur || 2.0) * 1000) - 40));
+	LS.revertTimer = setTimeout(() => {
+		LS.revertTimer = 0;
+		if (!LS.active || !spine?.state || !LS.stanceAnim) return;
+		lsSetSpineAnim(LS.stanceAnim, true);
+	}, ms);
+}
+
+function lsCanvasTap(e) {
+	if (!LS.active || !LS.cfg) return false;
+	const rect = el.canvasWrap.getBoundingClientRect();
+	const ry = (e.clientY - rect.top) / Math.max(1, rect.height);
+	if (LS.cfg.kind === "memorial") {
+		if (ry < 0.28) {
+			const hasK = LS.cfg.kisses?.length;
+			if (hasK && Math.random() < 0.4) {
+				const k = LS.cfg.kisses[LS.tapIdx++ % LS.cfg.kisses.length];
+				lsPlayMemorialAnim(k.id, { voiceCat: "touch" });
+			} else {
+				lsPlayMemorialAnim(lsHasAnim(`Head1_${LS.memSkin}`) ? "Head1" : "Head2", { voiceCat: "touch" });
+			}
+			return true;
+		}
+		if (ry < 0.52) {
+			const bzones = (LS.cfg.zones || []).filter((z) => /Breast|Neck/.test(z.id));
+			if (bzones.length) {
+				lsPlayMemorialAnim(bzones[LS.tapIdx++ % bzones.length].id, { voiceCat: "body" });
+				return true;
+			}
+		}
+		const lz = (LS.cfg.zones || []).filter((z) => /Butt|Leg|Foot|Carrot/.test(z.id));
+		if (lz.length) {
+			lsPlayMemorialAnim(lz[LS.tapIdx++ % lz.length].id, { voiceCat: "touch" });
+			return true;
+		}
+		return false;
+	}
+	const touches = (LS.cfg.actions || []).filter((a) => !a.loop && /Touch|Attack|Skill|Ultimate/i.test(a.anim));
+	if (touches.length) {
+		lsPlayAction(touches[LS.tapIdx++ % touches.length]);
+		return true;
+	}
+	if (lsPickVoiceBucket("any").length) {
+		lsPlayVoice("any");
+		return true;
+	}
+	return false;
+}
+
+function lsTick() {
+	if (!LS.bgSpine?.state || !spine?.state) return;
+	const mainTr = spine.state.tracks?.[0];
+	const bgTr = LS.bgSpine.state.tracks?.[0];
+	if (mainTr) {
+		const mName = mainTr.animation?.name || "";
+		if (mName && bgTr?.animation?.name !== mName) {
+			const ok = (LS.bgSpine.spineData || LS.bgSpine.skeleton?.data)?.findAnimation?.(mName);
+			if (ok) {
+				try { LS.bgSpine.state.setAnimation(0, mName, !!mainTr.loop); } catch { /* abaikan */ }
+			}
+		}
+		const curBgTr = LS.bgSpine.state.tracks?.[0];
+		if (curBgTr) {
+			curBgTr.loop = !!mainTr.loop;
+			curBgTr.trackTime = mainTr.trackTime || 0;
+		}
+	}
+	try { LS.bgSpine.update?.(0); } catch { /* abaikan */ }
+}
+
+function lsPaintBar() {
+	const bar = el.lsBar;
+	if (!bar) return;
+	if (!LS.active || !LS.cfg) {
+		bar.hidden = true;
+		bar.innerHTML = "";
+		return;
+	}
+	bar.hidden = false;
+	bar.innerHTML = "";
+	const cfg = LS.cfg;
+
+	if (cfg.kind === "memorial") {
+		const topBtns = [];
+		for (const sk of cfg.skins || []) {
+			topBtns.push(mtBtn(sk, {
+				on: LS.memSkin === sk,
+				click: () => { LS.memSkin = sk; lsApplyMemorialIdle(); lsPaintBar(); },
+			}));
+		}
+		for (const fc of cfg.faces || []) {
+			topBtns.push(mtBtn(fc, {
+				on: LS.memFace === fc,
+				click: () => { LS.memFace = fc; lsApplyMemorialIdle(); lsPaintBar(); },
+			}));
+		}
+		if (cfg.hasNct) {
+			topBtns.push(mtBtn("Nct", {
+				on: LS.memNct,
+				title: "Versi Carrot Uncensored (_Nct)",
+				click: () => { LS.memNct = !LS.memNct; lsPaintBar(); },
+			}));
+		}
+		bar.appendChild(mtGroup("Mode", topBtns));
+
+		if (cfg.zones?.length) {
+			bar.appendChild(mtSep());
+			bar.appendChild(mtGroup("Touch", cfg.zones.map((z) =>
+				mtBtn(z.label, {
+					cls: "mt-act",
+					click: () => lsPlayMemorialAnim(z.id, { voiceCat: /Breast|Butt|Neck/.test(z.id) ? "body" : "touch" }),
+				})
+			)));
+		}
+		if (cfg.kisses?.length) {
+			bar.appendChild(mtSep());
+			bar.appendChild(mtGroup("Kiss", cfg.kisses.map((k) =>
+				mtBtn(k.label, { cls: "mt-act", click: () => lsPlayMemorialAnim(k.id, { voiceCat: "touch" }) })
+			)));
+		}
+		if (cfg.mixAnims?.length) {
+			bar.appendChild(mtSep());
+			bar.appendChild(mtGroup("Mix", cfg.mixAnims.map((mx) =>
+				mtBtn(mx.replace(/^Mix_/, ""), { on: LS.memMix === mx, click: () => lsApplyMemorialMix(mx) })
+			)));
+		}
+	} else {
+		if (cfg.bgSpineId) {
+			bar.appendChild(mtGroup("Lobby", [
+				mtBtn(LS.bgLoading ? "BG…" : "BG Layer", {
+					on: LS.bgOn,
+					disabled: LS.bgLoading,
+					click: () => {
+						LS.bgOn = !LS.bgOn;
+						if (LS.bgOn) lsEnsureBgSpine();
+						else lsDestroyBgSpine();
+						lsPaintBar();
+					},
+				}),
+			]));
+		}
+		if (cfg.actions?.length) {
+			if (bar.children.length) bar.appendChild(mtSep());
+			bar.appendChild(mtGroup("Aksi", cfg.actions.map((act) =>
+				mtBtn(act.label, {
+					on: act.loop && LS.stanceAnim === act.anim,
+					cls: act.loop ? "" : "mt-act",
+					click: () => lsPlayAction(act),
+				})
+			)));
+		}
+		if (cfg.skins?.length > 1) {
+			if (bar.children.length) bar.appendChild(mtSep());
+			bar.appendChild(mtGroup("Skin", cfg.skins.map((sn) =>
+				mtBtn(sn, {
+					click: () => {
+						setSkin(sn);
+						if (el.skinSelect?.querySelector(`option[value="${CSS.escape(sn)}"]`)) el.skinSelect.value = sn;
+					},
+				})
+			)));
+		}
+	}
+
+	const hasKr = !!(cfg.voices?.kr && Object.values(cfg.voices.kr).some((a) => a?.length));
+	const hasEn = !!(cfg.voices?.en && Object.values(cfg.voices.en).some((a) => a?.length));
+	if (hasKr || hasEn) {
+		if (bar.children.length) bar.appendChild(mtSep());
+		const vBtns = [];
+		if (hasKr && hasEn) {
+			vBtns.push(mtBtn("KR", { on: LS.lang === "kr", click: () => { LS.lang = "kr"; lsPaintBar(); } }));
+			vBtns.push(mtBtn("EN", { on: LS.lang === "en", click: () => { LS.lang = "en"; lsPaintBar(); } }));
+		}
+		vBtns.push(mtBtn("Voice", { cls: "mt-act", click: () => lsPlayVoice("any") }));
+		if (cfg.kind === "memorial" && lsPickVoiceBucket("episode").length) {
+			vBtns.push(mtBtn("Episode", { cls: "mt-act", click: () => lsPlayVoice("episode") }));
+		}
+		bar.appendChild(mtGroup("Audio", vBtns));
+	}
+}
+
+function lsRender(model) {
+	lsDispose();
+	const cfg = model?.lsMode;
+	if (!cfg) return;
+	LS.active = true;
+	LS.cfg = cfg;
+	LS.model = model;
+	LS.memSkin = cfg.skins?.[0] || "Skin1";
+	LS.memFace = cfg.faces?.[0] || "Face1";
+	LS.memNct = false;
+	LS.memMix = "";
+	LS.voiceIdx = 0;
+	LS.tapIdx = 0;
+	LS.bgOn = !!cfg.bgSpineId;
+	const hasKr = !!(cfg.voices?.kr && Object.values(cfg.voices.kr).some((a) => a?.length));
+	const hasEn = !!(cfg.voices?.en && Object.values(cfg.voices.en).some((a) => a?.length));
+	LS.lang = hasKr ? "kr" : (hasEn ? "en" : "kr");
+	const standPref = (cfg.actions || []).find((a) => a.loop && /Idle_Stand|^Idle$/i.test(a.anim)) || (cfg.actions || []).find((a) => a.loop);
+	LS.stanceAnim = standPref?.anim || "Idle_Stand";
+	if (cfg.kind === "memorial") {
+		lsApplyMemorialIdle();
+	} else if (cfg.bgSpineId) {
+		lsEnsureBgSpine();
+	}
+	lsPaintBar();
 }
 
 

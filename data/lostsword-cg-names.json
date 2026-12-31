@@ -1,0 +1,750 @@
+{
+ "MemorialCG_Kei": {
+  "name": "Kei (Memorial CG)",
+  "kind": "memorial-cg"
+ },
+ "MemorialCG_Crassa": {
+  "name": "Crassa (Memorial CG)",
+  "kind": "memorial-cg"
+ },
+ "MemorialCG_Eva": {
+  "name": "Eva (Memorial CG)",
+  "kind": "memorial-cg"
+ },
+ "MemorialCG_Karishara": {
+  "name": "Karishara (Memorial CG)",
+  "kind": "memorial-cg"
+ },
+ "MemorialCG_Galahad": {
+  "name": "Galahad (Memorial CG)",
+  "kind": "memorial-cg"
+ },
+ "wake_up_1": {
+  "name": "Wake Up",
+  "kind": "story-cg"
+ },
+ "Z77_40_1": {
+  "name": "Z77 40",
+  "kind": "story-cg"
+ },
+ "Z54_01": {
+  "name": "Z54",
+  "kind": "story-cg"
+ },
+ "Event_Christmas25": {
+  "name": "Event Christmas25",
+  "kind": "story-cg"
+ },
+ "Z86_40_3": {
+  "name": "Z86 40",
+  "kind": "story-cg"
+ },
+ "bg_campsite_shadow": {
+  "name": "Bg Campsite Shadow",
+  "kind": "story-cg"
+ },
+ "bg_town2_night": {
+  "name": "Bg Town2 Night",
+  "kind": "story-cg"
+ },
+ "Inn": {
+  "name": "Inn",
+  "kind": "story-cg"
+ },
+ "Z58_01": {
+  "name": "Z58",
+  "kind": "story-cg"
+ },
+ "bg_town2_fire": {
+  "name": "Bg Town2 Fire",
+  "kind": "story-cg"
+ },
+ "Z60_10": {
+  "name": "Z60",
+  "kind": "story-cg"
+ },
+ "Event_Witch_02": {
+  "name": "Event Witch",
+  "kind": "story-cg"
+ },
+ "Z71_40": {
+  "name": "Z71",
+  "kind": "story-cg"
+ },
+ "EventGalapst": {
+  "name": "Eventgalapst",
+  "kind": "story-cg"
+ },
+ "Z56_20": {
+  "name": "Z56",
+  "kind": "story-cg"
+ },
+ "bg_forest_green2": {
+  "name": "Bg Forest Green2",
+  "kind": "story-cg"
+ },
+ "MemorialKei": {
+  "name": "Memorialkei",
+  "kind": "story-cg"
+ },
+ "Z67_30": {
+  "name": "Z67",
+  "kind": "story-cg"
+ },
+ "bg_avalon_2": {
+  "name": "Bg Avalon",
+  "kind": "story-cg"
+ },
+ "Event_Gala": {
+  "name": "Event Gala",
+  "kind": "story-cg"
+ },
+ "EventBeast": {
+  "name": "Eventbeast",
+  "kind": "story-cg"
+ },
+ "EventInvi": {
+  "name": "Eventinvi",
+  "kind": "story-cg"
+ },
+ "Z86_40_2": {
+  "name": "Z86 40",
+  "kind": "story-cg"
+ },
+ "bg_castle_night": {
+  "name": "Bg Castle Night",
+  "kind": "story-cg"
+ },
+ "Z48_20_1": {
+  "name": "Z48 20",
+  "kind": "story-cg"
+ },
+ "Z35_10_2": {
+  "name": "Z35 10",
+  "kind": "story-cg"
+ },
+ "Z73_30_1": {
+  "name": "Z73 30",
+  "kind": "story-cg"
+ },
+ "bg_fireworks_2": {
+  "name": "Bg Fireworks",
+  "kind": "story-cg"
+ },
+ "Z35_10_3": {
+  "name": "Z35 10",
+  "kind": "story-cg"
+ },
+ "Z47_20": {
+  "name": "Z47",
+  "kind": "story-cg"
+ },
+ "EventMorgan": {
+  "name": "Eventmorgan",
+  "kind": "story-cg"
+ },
+ "bg_forest_green3": {
+  "name": "Bg Forest Green3",
+  "kind": "story-cg"
+ },
+ "Z65_01": {
+  "name": "Z65",
+  "kind": "story-cg"
+ },
+ "bg_anessa": {
+  "name": "Bg Anessa",
+  "kind": "story-cg"
+ },
+ "Z77_40_2": {
+  "name": "Z77 40",
+  "kind": "story-cg"
+ },
+ "6_bath2": {
+  "name": "6 Bath2",
+  "kind": "story-cg"
+ },
+ "Z35_10_1": {
+  "name": "Z35 10",
+  "kind": "story-cg"
+ },
+ "prologue_02": {
+  "name": "Prologue",
+  "kind": "story-cg"
+ },
+ "Z82_20_2": {
+  "name": "Z82 20",
+  "kind": "story-cg"
+ },
+ "bg_town": {
+  "name": "Bg Town",
+  "kind": "story-cg"
+ },
+ "Event_Ria": {
+  "name": "Event Ria",
+  "kind": "story-cg"
+ },
+ "wake_up_2": {
+  "name": "Wake Up",
+  "kind": "story-cg"
+ },
+ "Z43_01": {
+  "name": "Z43",
+  "kind": "story-cg"
+ },
+ "EventPrincessAndKnight_2": {
+  "name": "Eventprincessandknight",
+  "kind": "story-cg"
+ },
+ "Z47_10": {
+  "name": "Z47",
+  "kind": "story-cg"
+ },
+ "75_40_2": {
+  "name": "75 40",
+  "kind": "story-cg"
+ },
+ "Z67_40_1": {
+  "name": "Z67 40",
+  "kind": "story-cg"
+ },
+ "Z67_25_1": {
+  "name": "Z67 25",
+  "kind": "story-cg"
+ },
+ "Z57_01": {
+  "name": "Z57",
+  "kind": "story-cg"
+ },
+ "bg_cabin-night": {
+  "name": "Bg Cabin Night",
+  "kind": "story-cg"
+ },
+ "3_cav9_02": {
+  "name": "3 Cav9",
+  "kind": "story-cg"
+ },
+ "Z87_01_2": {
+  "name": "Z87 01",
+  "kind": "story-cg"
+ },
+ "bg_stable": {
+  "name": "Bg Stable",
+  "kind": "story-cg"
+ },
+ "Z29_25_1": {
+  "name": "Z29 25",
+  "kind": "story-cg"
+ },
+ "3_cav9_06": {
+  "name": "3 Cav9",
+  "kind": "story-cg"
+ },
+ "Z83_40_2": {
+  "name": "Z83 40",
+  "kind": "story-cg"
+ },
+ "EventDark": {
+  "name": "Eventdark",
+  "kind": "story-cg"
+ },
+ "Z30_10_1": {
+  "name": "Z30 10",
+  "kind": "story-cg"
+ },
+ "Z67_25_3": {
+  "name": "Z67 25",
+  "kind": "story-cg"
+ },
+ "bg_town_night": {
+  "name": "Bg Town Night",
+  "kind": "story-cg"
+ },
+ "bg_forest_green_night": {
+  "name": "Bg Forest Green Night",
+  "kind": "story-cg"
+ },
+ "EventChoco2": {
+  "name": "Eventchoco2",
+  "kind": "story-cg"
+ },
+ "3_cav9_01_en": {
+  "name": "3 Cav9 01 En",
+  "kind": "story-cg"
+ },
+ "76_30_1": {
+  "name": "76 30",
+  "kind": "story-cg"
+ },
+ "Z67_35": {
+  "name": "Z67",
+  "kind": "story-cg"
+ },
+ "bg_forest_green": {
+  "name": "Bg Forest Green",
+  "kind": "story-cg"
+ },
+ "Z85_40": {
+  "name": "Z85",
+  "kind": "story-cg"
+ },
+ "Z70_20_2": {
+  "name": "Z70 20",
+  "kind": "story-cg"
+ },
+ "bg_city": {
+  "name": "Bg City",
+  "kind": "story-cg"
+ },
+ "bg_lake_night": {
+  "name": "Bg Lake Night",
+  "kind": "story-cg"
+ },
+ "EventSummer": {
+  "name": "Eventsummer",
+  "kind": "story-cg"
+ },
+ "6_bath": {
+  "name": "6 Bath",
+  "kind": "story-cg"
+ },
+ "EventLaby": {
+  "name": "Eventlaby",
+  "kind": "story-cg"
+ },
+ "bg_castle": {
+  "name": "Bg Castle",
+  "kind": "story-cg"
+ },
+ "Z76_31_1": {
+  "name": "Z76 31",
+  "kind": "story-cg"
+ },
+ "Episode_AnessaBunny": {
+  "name": "Episode Anessabunny",
+  "kind": "story-cg"
+ },
+ "EventPrincessAndKnight_1": {
+  "name": "Eventprincessandknight",
+  "kind": "story-cg"
+ },
+ "Z81_30_2": {
+  "name": "Z81 30",
+  "kind": "story-cg"
+ },
+ "bg_island": {
+  "name": "Bg Island",
+  "kind": "story-cg"
+ },
+ "Z46_20_2": {
+  "name": "Z46 20",
+  "kind": "story-cg"
+ },
+ "Z66_40": {
+  "name": "Z66",
+  "kind": "story-cg"
+ },
+ "bg_treasure": {
+  "name": "Bg Treasure",
+  "kind": "story-cg"
+ },
+ "Z79_40_1": {
+  "name": "Z79 40",
+  "kind": "story-cg"
+ },
+ "Event_Witch_01": {
+  "name": "Event Witch",
+  "kind": "story-cg"
+ },
+ "Z27_01_1": {
+  "name": "Z27 01",
+  "kind": "story-cg"
+ },
+ "bg_lake": {
+  "name": "Bg Lake",
+  "kind": "story-cg"
+ },
+ "Z48_20_2": {
+  "name": "Z48 20",
+  "kind": "story-cg"
+ },
+ "EventMegami": {
+  "name": "Eventmegami",
+  "kind": "story-cg"
+ },
+ "bg_fireworks_1": {
+  "name": "Bg Fireworks",
+  "kind": "story-cg"
+ },
+ "3_cav9_07": {
+  "name": "3 Cav9",
+  "kind": "story-cg"
+ },
+ "bg_elaiagarden": {
+  "name": "Bg Elaiagarden",
+  "kind": "story-cg"
+ },
+ "Z83_01_2": {
+  "name": "Z83 01",
+  "kind": "story-cg"
+ },
+ "bg_vivien": {
+  "name": "Bg Vivien",
+  "kind": "story-cg"
+ },
+ "Z03_18_1": {
+  "name": "Z03 18",
+  "kind": "story-cg"
+ },
+ "Z64_40_2": {
+  "name": "Z64 40",
+  "kind": "story-cg"
+ },
+ "75_40_3": {
+  "name": "75 40",
+  "kind": "story-cg"
+ },
+ "Z55_01": {
+  "name": "Z55",
+  "kind": "story-cg"
+ },
+ "Z86_40_1": {
+  "name": "Z86 40",
+  "kind": "story-cg"
+ },
+ "Z83_01_1": {
+  "name": "Z83 01",
+  "kind": "story-cg"
+ },
+ "bg_sea": {
+  "name": "Bg Sea",
+  "kind": "story-cg"
+ },
+ "bg_daytime": {
+  "name": "Bg Daytime",
+  "kind": "story-cg"
+ },
+ "Z82_20_1": {
+  "name": "Z82 20",
+  "kind": "story-cg"
+ },
+ "Z76_31_2": {
+  "name": "Z76 31",
+  "kind": "story-cg"
+ },
+ "bg_campsite": {
+  "name": "Bg Campsite",
+  "kind": "story-cg"
+ },
+ "Inn_story_08": {
+  "name": "Inn Story",
+  "kind": "story-cg"
+ },
+ "Z21_15_1": {
+  "name": "Z21 15",
+  "kind": "story-cg"
+ },
+ "Z74_30": {
+  "name": "Z74",
+  "kind": "story-cg"
+ },
+ "bg_beach": {
+  "name": "Bg Beach",
+  "kind": "story-cg"
+ },
+ "Z64_40_1": {
+  "name": "Z64 40",
+  "kind": "story-cg"
+ },
+ "Z84_40": {
+  "name": "Z84",
+  "kind": "story-cg"
+ },
+ "Z78_40": {
+  "name": "Z78",
+  "kind": "story-cg"
+ },
+ "EventEternal": {
+  "name": "Eventeternal",
+  "kind": "story-cg"
+ },
+ "Z53_10_1": {
+  "name": "Z53 10",
+  "kind": "story-cg"
+ },
+ "Z46_20_1": {
+  "name": "Z46 20",
+  "kind": "story-cg"
+ },
+ "EventSenran": {
+  "name": "Eventsenran",
+  "kind": "story-cg"
+ },
+ "bg_Evamemorial": {
+  "name": "Bg Evamemorial",
+  "kind": "story-cg"
+ },
+ "Z80_01_1": {
+  "name": "Z80 01",
+  "kind": "story-cg"
+ },
+ "Z80_01_2": {
+  "name": "Z80 01",
+  "kind": "story-cg"
+ },
+ "Z10_30": {
+  "name": "Z10",
+  "kind": "story-cg"
+ },
+ "bg_statue": {
+  "name": "Bg Statue",
+  "kind": "story-cg"
+ },
+ "EventQuiet": {
+  "name": "Eventquiet",
+  "kind": "story-cg"
+ },
+ "3_cav9_04": {
+  "name": "3 Cav9",
+  "kind": "story-cg"
+ },
+ "3_cav9_Eli": {
+  "name": "3 Cav9 Eli",
+  "kind": "story-cg"
+ },
+ "bg_beach_sunset": {
+  "name": "Bg Beach Sunset",
+  "kind": "story-cg"
+ },
+ "Z79_40_2": {
+  "name": "Z79 40",
+  "kind": "story-cg"
+ },
+ "Z83_40": {
+  "name": "Z83",
+  "kind": "story-cg"
+ },
+ "EventChoco": {
+  "name": "Eventchoco",
+  "kind": "story-cg"
+ },
+ "bg_doctor": {
+  "name": "Bg Doctor",
+  "kind": "story-cg"
+ },
+ "bg_town2": {
+  "name": "Bg Town2",
+  "kind": "story-cg"
+ },
+ "Z53_10_2": {
+  "name": "Z53 10",
+  "kind": "story-cg"
+ },
+ "bg_cave": {
+  "name": "Bg Cave",
+  "kind": "story-cg"
+ },
+ "Z41_01_1": {
+  "name": "Z41 01",
+  "kind": "story-cg"
+ },
+ "Z67_40_4": {
+  "name": "Z67 40",
+  "kind": "story-cg"
+ },
+ "Z57_20": {
+  "name": "Z57",
+  "kind": "story-cg"
+ },
+ "Z69_40": {
+  "name": "Z69",
+  "kind": "story-cg"
+ },
+ "3_cav9_03": {
+  "name": "3 Cav9",
+  "kind": "story-cg"
+ },
+ "Inn2": {
+  "name": "Inn2",
+  "kind": "story-cg"
+ },
+ "Z30_20_1": {
+  "name": "Z30 20",
+  "kind": "story-cg"
+ },
+ "Z73_30_2": {
+  "name": "Z73 30",
+  "kind": "story-cg"
+ },
+ "bg_grass": {
+  "name": "Bg Grass",
+  "kind": "story-cg"
+ },
+ "bg_office": {
+  "name": "Bg Office",
+  "kind": "story-cg"
+ },
+ "Z87_01_1": {
+  "name": "Z87 01",
+  "kind": "story-cg"
+ },
+ "bg_maid": {
+  "name": "Bg Maid",
+  "kind": "story-cg"
+ },
+ "Z57_01_2": {
+  "name": "Z57 01",
+  "kind": "story-cg"
+ },
+ "Z67_40_3": {
+  "name": "Z67 40",
+  "kind": "story-cg"
+ },
+ "Z67_40_2": {
+  "name": "Z67 40",
+  "kind": "story-cg"
+ },
+ "Z72_20": {
+  "name": "Z72",
+  "kind": "story-cg"
+ },
+ "Z48_20_3": {
+  "name": "Z48 20",
+  "kind": "story-cg"
+ },
+ "Z81_20": {
+  "name": "Z81",
+  "kind": "story-cg"
+ },
+ "bg_winter": {
+  "name": "Bg Winter",
+  "kind": "story-cg"
+ },
+ "Z41_01_2": {
+  "name": "Z41 01",
+  "kind": "story-cg"
+ },
+ "76_25": {
+  "name": "76",
+  "kind": "story-cg"
+ },
+ "bg_town2_darknight": {
+  "name": "Bg Town2 Darknight",
+  "kind": "story-cg"
+ },
+ "Z15_01_1": {
+  "name": "Z15 01",
+  "kind": "story-cg"
+ },
+ "Episode_GalahadBunny": {
+  "name": "Episode Galahadbunny",
+  "kind": "story-cg"
+ },
+ "Z52_20": {
+  "name": "Z52",
+  "kind": "story-cg"
+ },
+ "Z42_01": {
+  "name": "Z42",
+  "kind": "story-cg"
+ },
+ "3_cav9_05": {
+  "name": "3 Cav9",
+  "kind": "story-cg"
+ },
+ "Z79_40_3": {
+  "name": "Z79 40",
+  "kind": "story-cg"
+ },
+ "bg_cabin-day": {
+  "name": "Bg Cabin Day",
+  "kind": "story-cg"
+ },
+ "Z57_40": {
+  "name": "Z57",
+  "kind": "story-cg"
+ },
+ "Z71_20": {
+  "name": "Z71",
+  "kind": "story-cg"
+ },
+ "Z87_40": {
+  "name": "Z87",
+  "kind": "story-cg"
+ },
+ "75_40_1": {
+  "name": "75 40",
+  "kind": "story-cg"
+ },
+ "Event_Lancelot": {
+  "name": "Event Lancelot",
+  "kind": "story-cg"
+ },
+ "76_40": {
+  "name": "76",
+  "kind": "story-cg"
+ },
+ "bg_night": {
+  "name": "Bg Night",
+  "kind": "story-cg"
+ },
+ "Z30_20_2": {
+  "name": "Z30 20",
+  "kind": "story-cg"
+ },
+ "Z13_01_1": {
+  "name": "Z13 01",
+  "kind": "story-cg"
+ },
+ "Z67_20": {
+  "name": "Z67",
+  "kind": "story-cg"
+ },
+ "EventEternal2": {
+  "name": "Eventeternal2",
+  "kind": "story-cg"
+ },
+ "Z76_31_3": {
+  "name": "Z76 31",
+  "kind": "story-cg"
+ },
+ "Z7_secret1": {
+  "name": "Z7 Secret1",
+  "kind": "story-cg"
+ },
+ "Z67_25_2": {
+  "name": "Z67 25",
+  "kind": "story-cg"
+ },
+ "Z70_20_1": {
+  "name": "Z70 20",
+  "kind": "story-cg"
+ },
+ "Event_Uriza": {
+  "name": "Event Uriza",
+  "kind": "story-cg"
+ },
+ "76_30_2": {
+  "name": "76 30",
+  "kind": "story-cg"
+ },
+ "Z19_15_1": {
+  "name": "Z19 15",
+  "kind": "story-cg"
+ },
+ "Z66_39": {
+  "name": "Z66",
+  "kind": "story-cg"
+ },
+ "Z81_30_1": {
+  "name": "Z81 30",
+  "kind": "story-cg"
+ },
+ "Z40_20_1": {
+  "name": "Z40 20",
+  "kind": "story-cg"
+ },
+ "Inn_story": {
+  "name": "Inn Story",
+  "kind": "story-cg"
+ }
+}

@@ -1,0 +1,178 @@
+{
+ "lostsword/standing/Caira": {
+  "name": "Caira",
+  "kind": "Standing"
+ },
+ "lostsword/standing/Cantebury": {
+  "name": "Cantebury",
+  "kind": "Standing"
+ },
+ "lostsword/standing/Claris_Enemy": {
+  "name": "Claris (Enemy)",
+  "kind": "Story"
+ },
+ "lostsword/standing/Edward": {
+  "name": "Edward",
+  "kind": "Standing"
+ },
+ "lostsword/standing/Harman": {
+  "name": "Harman",
+  "kind": "Standing"
+ },
+ "lostsword/standing/Mark": {
+  "name": "Mark",
+  "kind": "Standing"
+ },
+ "lostsword/standing/Npc_Arshara_01": {
+  "name": "Arshara (NPC)",
+  "kind": "NPC"
+ },
+ "lostsword/standing/Npc_Bedivere_02": {
+  "name": "Bedivere (NPC)",
+  "kind": "NPC"
+ },
+ "lostsword/standing/Npc_Crassa_01": {
+  "name": "Crassa (NPC)",
+  "kind": "NPC"
+ },
+ "lostsword/standing/Npc_Doctor": {
+  "name": "Doctor (NPC)",
+  "kind": "NPC"
+ },
+ "lostsword/standing/Npc_Elizabeth_01": {
+  "name": "Elizabeth (NPC)",
+  "kind": "NPC"
+ },
+ "lostsword/standing/Npc_EthanMom": {
+  "name": "Ethanmom (NPC)",
+  "kind": "NPC"
+ },
+ "lostsword/standing/Npc_Shadow_01": {
+  "name": "Shadow (NPC)",
+  "kind": "NPC"
+ },
+ "lostsword/standing/Npc_Shuri_01": {
+  "name": "Shuri (NPC)",
+  "kind": "NPC"
+ },
+ "lostsword/standing/Reon": {
+  "name": "Reon",
+  "kind": "Standing"
+ },
+ "lostsword/standing/Scarecrow": {
+  "name": "Scarecrow",
+  "kind": "Standing"
+ },
+ "lostsword/standing/Simon": {
+  "name": "Simon",
+  "kind": "Standing"
+ },
+ "lostsword/standing/SwordMan": {
+  "name": "Swordman",
+  "kind": "Standing"
+ },
+ "lostsword/standing/Talin": {
+  "name": "Talin",
+  "kind": "Standing"
+ },
+ "lostsword/pet/Pet_Athena_01": {
+  "name": "Athena (Pet)",
+  "kind": "Pet"
+ },
+ "lostsword/pet/Pet_Cat_01": {
+  "name": "Cat (Pet)",
+  "kind": "Pet"
+ },
+ "lostsword/pet/Pet_Chicken_01": {
+  "name": "Chicken (Pet)",
+  "kind": "Pet"
+ },
+ "lostsword/pet/Pet_Griffon_01": {
+  "name": "Griffon (Pet)",
+  "kind": "Pet"
+ },
+ "lostsword/pet/Pet_Lilia_01": {
+  "name": "Lilia (Pet)",
+  "kind": "Pet"
+ },
+ "lostsword/pet/Pet_Owl_01": {
+  "name": "Owl (Pet)",
+  "kind": "Pet"
+ },
+ "lostsword/pet/Pet_Phoenix_01": {
+  "name": "Phoenix (Pet)",
+  "kind": "Pet"
+ },
+ "lostsword/pet/Pet_Pomeranian_01": {
+  "name": "Pomeranian (Pet)",
+  "kind": "Pet"
+ },
+ "lostsword/pet/Pet_Retriever_01": {
+  "name": "Retriever (Pet)",
+  "kind": "Pet"
+ },
+ "lostsword/pet/Pet_White_01": {
+  "name": "White (Pet)",
+  "kind": "Pet"
+ },
+ "lostsword/pet/Ps_GoldSlime_01": {
+  "name": "Goldslime (Special Pet)",
+  "kind": "Pet"
+ },
+ "lostsword/pet/Ps_Griffon_01": {
+  "name": "Griffon (Special Pet)",
+  "kind": "Pet"
+ },
+ "lostsword/pet/Ps_LDSlime_01": {
+  "name": "Ldslime (Special Pet)",
+  "kind": "Pet"
+ },
+ "lostsword/pet/Ps_Lilia_01": {
+  "name": "Lilia (Special Pet)",
+  "kind": "Pet"
+ },
+ "lostsword/pet/Ps_Medusa_01": {
+  "name": "Medusa (Special Pet)",
+  "kind": "Pet"
+ },
+ "lostsword/pet/Ps_Morgana_01": {
+  "name": "Morgana (Special Pet)",
+  "kind": "Pet"
+ },
+ "lostsword/pet/Ps_Siri_01": {
+  "name": "Siri (Special Pet)",
+  "kind": "Pet"
+ },
+ "lostsword/pet/Ps_Watcher_01": {
+  "name": "Watcher (Special Pet)",
+  "kind": "Pet"
+ },
+ "lostsword-video/extra-videos/Eb_ElizabethTT_01": {
+  "name": "Elizabethtt (Cutscene)",
+  "kind": "video"
+ },
+ "lostsword-video/extra-videos/Pc_Cain_01": {
+  "name": "Cain (Cutscene)",
+  "kind": "video"
+ },
+ "lostsword-video/extra-videos/Pc_Lancelot_01_Additional": {
+  "name": "Lancelot 01 Additional (Cutscene)",
+  "kind": "video"
+ },
+ "lostsword-video/extra-videos/Pc_Vortigern_01": {
+  "name": "Vortigern (Cutscene)",
+  "kind": "video"
+ },
+ "lostsword-video/extra-videos/Prologue": {
+  "name": "Prologue (Cutscene)",
+  "kind": "video"
+ },
+ "lostsword-video/extra-videos/Summon_1": {
+  "name": "Summon (Cutscene)",
+  "kind": "video"
+ },
+ "lostsword-video/extra-videos/Summon_3": {
+  "name": "Summon (Cutscene)",
+  "kind": "video"
+ }
+}

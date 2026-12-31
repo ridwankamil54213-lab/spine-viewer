@@ -1,0 +1,130 @@
+{
+ "merges": {
+  "lostsword/standing/Caira": [
+   {
+    "id": "lostsword/chibi/Caira",
+    "label": "Battle Mode"
+   }
+  ],
+  "lostsword/standing/Pc_Claris_01": [
+   {
+    "id": "lostsword/standing/Claris_Enemy",
+    "label": "Story / Enemy"
+   }
+  ],
+  "lostsword/standing/Bedivere": [
+   {
+    "id": "lostsword/standing/Npc_Bedivere_02",
+    "label": "NPC"
+   }
+  ],
+  "lostsword/standing/Crassa": [
+   {
+    "id": "lostsword/standing/Npc_Crassa_01",
+    "label": "NPC"
+   }
+  ],
+  "lostsword/standing/Elizabeth": [
+   {
+    "id": "lostsword/standing/Npc_Elizabeth_01",
+    "label": "NPC"
+   },
+   {
+    "id": "lostsword-video/extra-videos/Eb_ElizabethTT_01",
+    "label": "Cutscene (EB)"
+   }
+  ],
+  "lostsword/standing/Tiamat": [
+   {
+    "id": "lostsword/standing/Raid_Tiamat",
+    "label": "Raid Boss"
+   }
+  ],
+  "lostsword/standing/Tina_v3": [
+   {
+    "id": "lostsword/standing/Tina_v2",
+    "label": "v2"
+   }
+  ],
+  "lostsword/standing/Morgana": [
+   {
+    "id": "lostsword/pet/Ps_Morgana_01",
+    "label": "Pet (Special)"
+   }
+  ],
+  "lostsword/standing/Lancelot": [
+   {
+    "id": "lostsword-video/extra-videos/Pc_Lancelot_01_Additional",
+    "label": "Cutscene (Extra)"
+   }
+  ],
+  "lostsword/standing/Vortigern": [
+   {
+    "id": "lostsword-video/extra-videos/Pc_Vortigern_01",
+    "label": "Cutscene"
+   }
+  ]
+ },
+ "newFamilies": [
+  {
+   "name": "Shuri",
+   "root": "lostsword/standing/Pc_Shuri_01",
+   "members": [
+    {
+     "id": "lostsword/standing/Pc_Shuri_01",
+     "label": "Utama"
+    },
+    {
+     "id": "lostsword/standing/Pc_Shuri_01_v2",
+     "label": "v2"
+    },
+    {
+     "id": "lostsword/standing/Npc_Shuri_01",
+     "label": "NPC"
+    }
+   ]
+  },
+  {
+   "name": "Medusa",
+   "root": "lostsword/chibi/Medusa",
+   "members": [
+    {
+     "id": "lostsword/chibi/Medusa",
+     "label": "Battle Mode"
+    },
+    {
+     "id": "lostsword/pet/Ps_Medusa_01",
+     "label": "Pet (Special)"
+    }
+   ]
+  },
+  {
+   "name": "Griffon",
+   "root": "lostsword/pet/Pet_Griffon_01",
+   "members": [
+    {
+     "id": "lostsword/pet/Pet_Griffon_01",
+     "label": "Pet"
+    },
+    {
+     "id": "lostsword/pet/Ps_Griffon_01",
+     "label": "Pet (Special)"
+    }
+   ]
+  },
+  {
+   "name": "Lilia",
+   "root": "lostsword/pet/Pet_Lilia_01",
+   "members": [
+    {
+     "id": "lostsword/pet/Pet_Lilia_01",
+     "label": "Pet"
+    },
+    {
+     "id": "lostsword/pet/Ps_Lilia_01",
+     "label": "Pet (Special)"
+    }
+   ]
+  }
+ ]
+}

@@ -409,6 +409,7 @@ const dirBytesCache = new Map();
 const GAME_ROOTS = [
 	{ match: "nikke", key: "nikke", label: "Nikke: Goddess of Victory" },
 	{ match: "lostsword-video", key: "lostsword-video", label: "Lost Sword — Video", hiddenGame: true },
+	{ match: "lostsword-cg", key: "lostsword-cg", label: "Lost Sword — CG" },
 	{ match: "lostsword", key: "lostsword", label: "Lost Sword" },
 	{ match: "talesofangels", key: "talesofangels", label: "Tales of Angels" },
 	{ match: "crosscore", key: "crosscore", label: "CrossCore" },
@@ -2400,6 +2401,7 @@ function scanModels() {
 	const out = attachLostSwordFamilies(
 		applyNikkiNames(attachCharacters(attachNikkiFamilies(attachFamilies(sorted)))),
 		lsVideos);
+	applyLostSwordPolish(out);
 	// Prydwen: rarity/kelas/elemen/posisi untuk filter Lost Sword.
 	attachPrydwenMeta(out);
 	// Prydwen: rarity/class/element/weapon/manufacturer/burst untuk NIKKE.
@@ -3386,6 +3388,74 @@ function applyShoujoukaisenInteractive(models) {
 }
 
 /**
+ * Lost Sword v1.632.1 polish: nama model/video tambahan dari XAPK,
+ * penggabungan family tambahan + unpaired, serta data mode interaktif
+ * (Memorial Room, Dual-Layer Lobby, Standing Touch, KR/EN voice).
+ */
+function applyLostSwordPolish(models) {
+	const readJson = (f, fb) => {
+		try { return JSON.parse(fs.readFileSync(path.join(DATA, f), "utf8")); }
+		catch { return fb; }
+	};
+	const extraNames = readJson("lostsword-extra-names.json", {});
+	const extraFam = readJson("lostsword-extra-families.json", { merges: {}, newFamilies: [] });
+	const inter = readJson("lostsword-interactive.json", {});
+	const byId = new Map(models.map((m) => [m.id, m]));
+
+	for (const [id, rec] of Object.entries(extraNames)) {
+		const m = byId.get(id);
+		if (!m || !rec) continue;
+		if (rec.name) m.name = rec.name;
+	}
+
+	// Merge extra members into existing families cleanly
+	for (const [rootId, adds] of Object.entries(extraFam.merges || {})) {
+		const root = byId.get(rootId);
+		if (!root) continue;
+		const existing = root.family?.members ? [...root.family.members] : [{ id: rootId, label: "Utama" }];
+		const seen = new Set(existing.map((x) => x.id));
+		let changed = false;
+		for (const a of adds || []) {
+			if (!a || !byId.has(a.id) || seen.has(a.id)) continue;
+			existing.push({ id: a.id, label: a.label || "Varian" });
+			seen.add(a.id);
+			changed = true;
+		}
+		if (changed && existing.length >= 2) {
+			for (const mem of existing) {
+				const mm = byId.get(mem.id);
+				if (mm) mm.family = { root: rootId, label: mem.label, members: existing };
+			}
+		}
+	}
+
+	// New families for previously unpaired groups
+	for (const nf of extraFam.newFamilies || []) {
+		const present = (nf.members || []).filter((x) => x && byId.has(x.id));
+		if (present.length < 2) continue;
+		const rootId = present.some((x) => x.id === nf.root) ? nf.root : present[0].id;
+		const members = present.map((x) => ({ id: x.id, label: x.label || "Varian" }));
+		for (const mem of members) {
+			const mm = byId.get(mem.id);
+			if (mm) mm.family = { root: rootId, label: mem.label, members };
+		}
+		const root = byId.get(rootId);
+		if (root && nf.name) root.name = nf.name;
+	}
+
+	let hits = 0;
+	for (const m of models) {
+		if (m.game !== "lostsword") continue;
+		const ls = inter[m.id];
+		if (ls) {
+			m.lsMode = ls;
+			hits++;
+		}
+	}
+	if (hits) console.log(`  ls polish : ${hits} rig interaktif (Memorial/Lobby/Standing/Chibi/Pet)`);
+}
+
+/**
  * The Arrogant Kaiju Princess and The Detective Servant: data H-Mode interaktif
  * (kostum/undress modular, 11 ekspresi wajah, FX, 43 SFX/voice/BGM, dialog EN/JA)
  * dari tools/kaijuprincess/build_hmode.py.
@@ -4138,6 +4208,7 @@ function getModels({ force = false } = {}) {
 			applyPeepingdmScenes(cache.models);
 			applyMitaoInteractive(cache.models);
 			applyShoujoukaisenInteractive(cache.models);
+			applyLostSwordPolish(cache.models);
 			applyKaijuHMode(cache.models);
 			applyKaijuHcgScenes(cache.models);
 			applyKaijuSssScenes(cache.models);
@@ -4991,6 +5062,7 @@ function attachCharacters(models) {
 		{ game: "mitao-utopia-cg", names: "mitao-utopia-cg-names.json", family: null },
 		{ game: "shoujoukaisen", names: "shoujoukaisen-names.json", family: "shoujoukaisen-family.json" },
 		{ game: "shoujoukaisen-l2d", names: "shoujoukaisen-l2d-names.json", family: null },
+		{ game: "lostsword-cg", names: "lostsword-cg-names.json", family: null },
 		{ game: "kaijuprincess-sss", names: "kaijuprincess-sss-names.json", family: "kaijuprincess-sss-family.json" },
 		{ game: "kaijuprincess2", names: "kaijuprincess2-names.json", family: "kaijuprincess2-family.json" },
 		{ game: "kaijuprincess", names: "kaijuprincess-names.json", family: "kaijuprincess-family.json" },
@@ -6937,6 +7009,15 @@ app.use(
 app.use(
 	"/shoujoukaisen-video",
 	express.static(path.join(ASSETS, "shoujoukaisen-video"), {
+		fallthrough: false,
+		maxAge: "7d",
+		immutable: true,
+	})
+);
+// Lost Sword KR/EN character, Touch, dan Memorial Room voice (.opus).
+app.use(
+	"/lostsword-audio",
+	express.static(path.join(ASSETS, "lostsword-audio"), {
 		fallthrough: false,
 		maxAge: "7d",
 		immutable: true,
