@@ -1,0 +1,367 @@
+{
+  "families": [
+    {
+      "root": "kaijuprincess2/KPQ_Main",
+      "members": [
+        {
+          "id": "kaijuprincess2/KPQ_Main",
+          "label": "Main Lobby"
+        },
+        {
+          "id": "kaijuprincess2/KPQ_Stand",
+          "label": "Standing"
+        },
+        {
+          "id": "kaijuprincess2/KPQ_HMode_Cowgirl",
+          "label": "Cowgirl (H-Mode)"
+        },
+        {
+          "id": "kaijuprincess2/KPQ_HMode_DoggyStyle",
+          "label": "Doggystyle (H-Mode)"
+        },
+        {
+          "id": "kaijuprincess2/KPQ_HMode_Normal",
+          "label": "Missionary (H-Mode)"
+        },
+        {
+          "id": "kaijuprincess2/KPQ_HCG_Blowjob",
+          "label": "Blowjob (HCG)"
+        },
+        {
+          "id": "kaijuprincess2/HCG_Demon_Spine",
+          "label": "Devil (HCG)"
+        },
+        {
+          "id": "kaijuprincess2/HCG_Magical",
+          "label": "Magical Girl (HCG)"
+        },
+        {
+          "id": "kaijuprincess2/KPQ_HCG_Nun",
+          "label": "Nun (HCG)"
+        },
+        {
+          "id": "kaijuprincess2/HCG_Swimsuit_Spine",
+          "label": "Swimsuit (HCG)"
+        },
+        {
+          "id": "kaijuprincess2/HCG_Wedding",
+          "label": "Wedding (HCG)"
+        },
+        {
+          "id": "kaijuprincess2/HMode_Spread_Ass",
+          "label": "Spread: Ass"
+        },
+        {
+          "id": "kaijuprincess2/HMode_Spread_Oppai",
+          "label": "Spread: Chest"
+        },
+        {
+          "id": "kaijuprincess2/HMode_Spread_Face",
+          "label": "Spread: Face"
+        },
+        {
+          "id": "kaijuprincess2/HMode_Spread_Foot",
+          "label": "Spread: Footjob"
+        },
+        {
+          "id": "kaijuprincess2/HMode_Spread_Pussy",
+          "label": "Spread: Pussy"
+        },
+        {
+          "id": "kaijuprincess2/BossShow_Q1",
+          "label": "Boss Cut-in"
+        },
+        {
+          "id": "kaijuprincess2/Q_Cooking",
+          "label": "Chibi Cooking"
+        },
+        {
+          "id": "kaijuprincess2/Q_eat",
+          "label": "Chibi Eat"
+        },
+        {
+          "id": "kaijuprincess2/Q_Front",
+          "label": "Chibi Front"
+        },
+        {
+          "id": "kaijuprincess2/KPQ_Cook",
+          "label": "Cooking"
+        },
+        {
+          "id": "kaijuprincess2/eat_5",
+          "label": "Eat Effect"
+        },
+        {
+          "id": "kaijuprincess2/Q_explore",
+          "label": "Explore"
+        },
+        {
+          "id": "kaijuprincess2/Q_explore_n",
+          "label": "Explore (Alt)"
+        },
+        {
+          "id": "kaijuprincess2/KPQ_TakeCare",
+          "label": "Take Care"
+        }
+      ]
+    },
+    {
+      "root": "kaijuprincess2/Type-V_Stand_Lv1",
+      "members": [
+        {
+          "id": "kaijuprincess2/Type-V_Stand_Lv1",
+          "label": "Standing Lv.1"
+        },
+        {
+          "id": "kaijuprincess2/Type-V_Stand_Lv2",
+          "label": "Standing Lv.2"
+        },
+        {
+          "id": "kaijuprincess2/Type-V_Stand_Lv3",
+          "label": "Standing Lv.3"
+        },
+        {
+          "id": "kaijuprincess2/Type-V_HCG_1",
+          "label": "HCG 1"
+        },
+        {
+          "id": "kaijuprincess2/TypeV-HCG2",
+          "label": "HCG 2"
+        },
+        {
+          "id": "kaijuprincess2/TypeV-HCG3",
+          "label": "HCG 3"
+        }
+      ]
+    },
+    {
+      "root": "kaijuprincess2/Yagi_Stand",
+      "members": [
+        {
+          "id": "kaijuprincess2/Yagi_Stand",
+          "label": "Standing"
+        },
+        {
+          "id": "kaijuprincess2/Aki-1_HCG_Spine",
+          "label": "HCG 1"
+        },
+        {
+          "id": "kaijuprincess2/Aki-2_HCG",
+          "label": "HCG 2"
+        }
+      ]
+    },
+    {
+      "root": "kaijuprincess2/Georgie_Stand",
+      "members": [
+        {
+          "id": "kaijuprincess2/Georgie_Stand",
+          "label": "Standing"
+        },
+        {
+          "id": "kaijuprincess2/Georgy_spine",
+          "label": "HCG"
+        }
+      ]
+    },
+    {
+      "root": "kaijuprincess2/Nyan_Stand",
+      "members": [
+        {
+          "id": "kaijuprincess2/Nyan_Stand",
+          "label": "Standing"
+        },
+        {
+          "id": "kaijuprincess2/Neko_HCG",
+          "label": "HCG"
+        },
+        {
+          "id": "kaijuprincess2/Shop_Neko",
+          "label": "Shop"
+        }
+      ]
+    },
+    {
+      "root": "kaijuprincess2/BossShow_008",
+      "members": [
+        {
+          "id": "kaijuprincess2/BossShow_008",
+          "label": "Cut-in 008"
+        },
+        {
+          "id": "kaijuprincess2/BossShow_012",
+          "label": "Cut-in 012"
+        },
+        {
+          "id": "kaijuprincess2/BossShow_016",
+          "label": "Cut-in 016"
+        },
+        {
+          "id": "kaijuprincess2/BossShow_020",
+          "label": "Cut-in 020"
+        },
+        {
+          "id": "kaijuprincess2/BossShow_024",
+          "label": "Cut-in 024"
+        },
+        {
+          "id": "kaijuprincess2/BossShow_028",
+          "label": "Cut-in 028"
+        },
+        {
+          "id": "kaijuprincess2/BossShow_033",
+          "label": "Cut-in 033"
+        }
+      ]
+    },
+    {
+      "root": "kaijuprincess2/Monster_000",
+      "members": [
+        {
+          "id": "kaijuprincess2/Monster_000",
+          "label": "Monster 000"
+        },
+        {
+          "id": "kaijuprincess2/Monster_001",
+          "label": "Monster 001"
+        },
+        {
+          "id": "kaijuprincess2/Monster_002",
+          "label": "Monster 002"
+        },
+        {
+          "id": "kaijuprincess2/Monster_003",
+          "label": "Monster 003"
+        },
+        {
+          "id": "kaijuprincess2/Monster_004",
+          "label": "Monster 004"
+        },
+        {
+          "id": "kaijuprincess2/Monster_005",
+          "label": "Monster 005"
+        },
+        {
+          "id": "kaijuprincess2/Monster_006",
+          "label": "Monster 006"
+        },
+        {
+          "id": "kaijuprincess2/Monster_007",
+          "label": "Monster 007"
+        },
+        {
+          "id": "kaijuprincess2/Monster_008",
+          "label": "Monster 008"
+        },
+        {
+          "id": "kaijuprincess2/Monster_009",
+          "label": "Monster 009"
+        },
+        {
+          "id": "kaijuprincess2/Monster_012",
+          "label": "Monster 012"
+        },
+        {
+          "id": "kaijuprincess2/Monster_013",
+          "label": "Monster 013"
+        },
+        {
+          "id": "kaijuprincess2/Monster_014",
+          "label": "Monster 014"
+        },
+        {
+          "id": "kaijuprincess2/Monster_015",
+          "label": "Monster 015"
+        },
+        {
+          "id": "kaijuprincess2/Monster_016",
+          "label": "Monster 016"
+        },
+        {
+          "id": "kaijuprincess2/Monster_017",
+          "label": "Monster 017"
+        },
+        {
+          "id": "kaijuprincess2/Monster_018",
+          "label": "Monster 018"
+        },
+        {
+          "id": "kaijuprincess2/Monster_019",
+          "label": "Monster 019"
+        },
+        {
+          "id": "kaijuprincess2/Monster_020",
+          "label": "Monster 020"
+        },
+        {
+          "id": "kaijuprincess2/Monster_021",
+          "label": "Monster 021"
+        },
+        {
+          "id": "kaijuprincess2/Monster_022",
+          "label": "Monster 022"
+        },
+        {
+          "id": "kaijuprincess2/Monster_023",
+          "label": "Monster 023"
+        },
+        {
+          "id": "kaijuprincess2/Monster_024",
+          "label": "Monster 024"
+        },
+        {
+          "id": "kaijuprincess2/Monster_025",
+          "label": "Monster 025"
+        },
+        {
+          "id": "kaijuprincess2/Monster_026",
+          "label": "Monster 026"
+        },
+        {
+          "id": "kaijuprincess2/Monster_028",
+          "label": "Monster 028"
+        },
+        {
+          "id": "kaijuprincess2/Monster_029",
+          "label": "Monster 029"
+        },
+        {
+          "id": "kaijuprincess2/Monster_030",
+          "label": "Monster 030"
+        },
+        {
+          "id": "kaijuprincess2/Monster_031",
+          "label": "Monster 031"
+        },
+        {
+          "id": "kaijuprincess2/Monster_032",
+          "label": "Monster 032"
+        },
+        {
+          "id": "kaijuprincess2/Monster_033",
+          "label": "Monster 033"
+        },
+        {
+          "id": "kaijuprincess2/Monster_034",
+          "label": "Monster 034"
+        },
+        {
+          "id": "kaijuprincess2/Monster_035",
+          "label": "Monster 035"
+        },
+        {
+          "id": "kaijuprincess2/Monster_036",
+          "label": "Monster 036"
+        },
+        {
+          "id": "kaijuprincess2/Monster_037",
+          "label": "Monster 037"
+        },
+        {
+          "id": "kaijuprincess2/Monster_038",
+          "label": "Monster 038"
+        }
+      ]
+    }
+  ]
+}

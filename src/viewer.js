@@ -5388,7 +5388,7 @@ function khShowSub(bucket, holdMs = 4200) {
 	el.ctSub.hidden = false;
 	if (el.ctSubSpk) {
 		el.ctSubSpk.hidden = false;
-		el.ctSubSpk.textContent = "Daigneux";
+		el.ctSubSpk.textContent = KH.cfg?.speaker || "Daigneux";
 	}
 	if (el.ctSubEn) el.ctSubEn.textContent = line.en || "";
 	if (el.ctSubZh) {
@@ -5409,11 +5409,81 @@ function khComputeSkins(cfg) {
 		if (has(n) && !out.includes(n)) out.push(n);
 	};
 
-	// Base nude body
-	push("Other/Nude_Body");
-
 	const oppaiActive = KH.oppaiL !== "none" || KH.oppaiR !== "none";
 	const c = (cfg.costumes || []).find((x) => x.key === KH.costume);
+	const act = KH.climaxing || KH.action;
+
+	if (cfg.skinScheme === "kp2") {
+		const hObj = (cfg.hairstyles || []).find((h) => h.key === KH.hair) || cfg.hairstyles?.[0];
+		if (hObj) {
+			for (const s of hObj.skins || []) push(s);
+			if (KH.head && c?.head) {
+				for (const s of hObj.hatSkins || []) push(s);
+			}
+		}
+		if (KH.costume !== "Nude" && c) {
+			if (KH.head) push(c.head);
+			if (KH.cloth) push(c.cloth);
+			else push("Other/None_Arm");
+			if (KH.skirt) push(c.skirt);
+			if (KH.bra && c.bra && !oppaiActive) {
+				push(c.bra);
+				push(c.braInside);
+			} else {
+				push("Other/None_Oppai");
+				push("Other/None_Oppai_Inside");
+			}
+			if (KH.panties === 1) {
+				push(c.pantyOn);
+				push(c.pantyOnInside);
+			} else if (KH.panties === 2) {
+				push(c.pantyOff || c.pantyOffLv2);
+				push(c.pantyOffInside);
+			}
+			if (KH.socks === "set") {
+				push(c.stockingLv1);
+				push(c.stockingLv2);
+			} else {
+				push("Other/None_Stocking_Lv1");
+				push("Other/None_Stocking_Lv2");
+			}
+		} else {
+			push("Other/None_Arm");
+			push("Other/None_Oppai");
+			push("Other/None_Oppai_Inside");
+			push("Other/None_Stocking_Lv1");
+			push("Other/None_Stocking_Lv2");
+		}
+		if (oppaiActive) {
+			const pickTool = [KH.oppaiL, KH.oppaiR];
+			if (pickTool.includes("wand")) push("Oppai/Oppai_Vibrator");
+			else if (pickTool.includes("egg")) push("Oppai/Oppai_Egg");
+			else if (pickTool.includes("lick")) push("Oppai/Oppai_Lick");
+			else push("Oppai/Oppai_TouchBreast");
+		}
+		if (act === "hands") {
+			push("Man/Man_Hand_Insert");
+			push("Man/Man_Hand_Pussy_Insert");
+			push("Pussy/Pussy_Hand_Insert");
+			push("Pussy/Pussy_Lv2");
+		} else if (act === "femoral") {
+			push("Man/Man_JJ_Standby");
+			push("Man/Man_JJ_Standby_Up");
+			push("Pussy/Pussy_Lv2");
+		} else if (act === "shallow" || act === "hard" || act === "orgasm" || act === "cum") {
+			push("Man/Man_JJ_Vagina");
+			push("Pussy/Pussy_Lv2");
+		} else {
+			if (KH.pussyTool === "egg") push("Pussy/Pussy_Egg");
+			else if (KH.pussyTool === "wand") push("Pussy/Pussy_Vibrator");
+			else if (KH.pussyTool === "lick") push("Pussy/Pussy_Lick");
+			else push("Man/Man_JJ_Standby");
+		}
+		return out;
+	}
+
+	// Base nude body
+	push("Other/Nude_Body");
 
 	if (KH.costume !== "Nude" && c) {
 		if (KH.head) push(c.head);
@@ -5445,7 +5515,6 @@ function khComputeSkins(cfg) {
 	push(`Hair/Hairstyle_${KH.hair}`);
 
 	// Action & lower-body skins
-	const act = KH.climaxing || KH.action;
 	if (act === "hands") {
 		push("Man/Man_Hand_Insert_L");
 		push("Man/Man_Hand_Insert_R");
@@ -5623,7 +5692,7 @@ function khSetAction(act, { speak = true } = {}) {
 		KH.panties = 2;
 	}
 
-	const anim = KH_ACTION_ANIM[act] || "01_Idle";
+	const anim = KH.cfg?.actionAnims?.[act] || KH_ACTION_ANIM[act] || "01_Idle";
 	state.rate = act === "idle" ? 1 : (KH.speed || 100) / 100;
 	state.loop = true;
 	if (el.loopBtn) el.loopBtn.dataset.on = "true";
@@ -5653,7 +5722,7 @@ function khTriggerClimax(kind = "cum") {
 	if (el.khOrgasm) el.khOrgasm.dataset.active = String(kind === "orgasm");
 	if (el.khCum) el.khCum.dataset.active = String(kind === "cum");
 
-	const anim = KH_ACTION_ANIM[kind] || "07_Cum";
+	const anim = KH.cfg?.actionAnims?.[kind] || KH_ACTION_ANIM[kind] || "07_Cum";
 	state.rate = 1;
 	if (!state.playing) setPlaying(true);
 	setAnimation(anim, true);
@@ -5704,8 +5773,8 @@ function khTick(dt, track) {
 					const pool = KH.cfg.sfx?.[evName];
 					const clip = Array.isArray(pool) ? khPick(pool) : pool;
 					if (clip) khPlaySfx(clip, evName === "Sound_03" ? 0.72 : 0.45);
-					if (evName === "Sound_01" && Math.random() < 0.45) khSpawnOno("mid", 1);
-					else if (evName === "Sound_02" && Math.random() < 0.65) khSpawnOno("high", 1);
+					if ((evName === "Sound_01" || evName === "JJNormal_Sound" || evName === "Hand_Ass_Sound") && Math.random() < 0.45) khSpawnOno("mid", 1);
+					else if ((evName === "Sound_02" || evName === "JJHard_Sound") && Math.random() < 0.65) khSpawnOno("high", 1);
 				}
 			}
 		}
@@ -6041,9 +6110,15 @@ function khAttach(model) {
 	KH.lastAnimName = "";
 	KH.lastTrackTime = 0;
 	KH.lastAutoTier = "";
-	KH.keyedSlots = ["Pant", "GG_Water_Lv2", "GG_Jet"].filter((s) =>
+	KH.keyedSlots = (cfg.keyedSlots || ["Pant", "GG_Water_Lv2", "GG_Jet"]).filter((s) =>
 		(cfg.availableSlots || []).includes(s)
 	);
+	if (cfg.hairstyles?.length && !cfg.hairstyles.some((h) => h.key === KH.hair)) {
+		KH.hair = cfg.hairstyles[0].key;
+	}
+	if (KH.costume !== "Nude" && cfg.costumes?.length && !cfg.costumes.some((c) => c.key === KH.costume)) {
+		KH.costume = cfg.costumes[0].key;
+	}
 
 	// Position switcher (Cowgirl / Missionary / Doggystyle)
 	khBuildGroupButtons(

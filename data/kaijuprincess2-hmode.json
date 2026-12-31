@@ -1,0 +1,2582 @@
+{
+  "audioBase": "/kaijuprincess2-audio",
+  "speaker": "Poochi Q",
+  "skinScheme": "kp2",
+  "bgm": "/kaijuprincess2-audio/bgm42.mp3",
+  "sfx": {
+    "JJNormal_Sound": [
+      "se70.mp3",
+      "se71.mp3",
+      "se72.mp3",
+      "se73.mp3"
+    ],
+    "se70": [
+      "se70.mp3",
+      "se71.mp3",
+      "se72.mp3",
+      "se73.mp3"
+    ],
+    "JJHard_Sound": [
+      "se74.mp3",
+      "se75.mp3",
+      "se76.mp3",
+      "se78.mp3",
+      "se79.mp3"
+    ],
+    "se74": [
+      "se74.mp3",
+      "se75.mp3",
+      "se76.mp3",
+      "se78.mp3",
+      "se79.mp3"
+    ],
+    "Hand_Ass_Sound": [
+      "se91.mp3",
+      "se92.mp3",
+      "se93.mp3"
+    ],
+    "Sound_03": [
+      "se94.mp3",
+      "se95.mp3",
+      "se96.mp3"
+    ],
+    "Water_Start": [
+      "se82.mp3",
+      "se83.mp3"
+    ],
+    "Cum_Start": [
+      "se82.mp3",
+      "se83.mp3",
+      "se84.mp3",
+      "se85.mp3"
+    ],
+    "Orgasm_Start": [
+      "se84.mp3",
+      "se85.mp3"
+    ],
+    "egg": "se107.mp3",
+    "wand": "se80.mp3",
+    "kiss": [
+      "se911_ja.mp3",
+      "se912_ja.mp3",
+      "se913_ja.mp3"
+    ],
+    "spank": [
+      "se261.mp3",
+      "se267.mp3",
+      "se268.mp3"
+    ]
+  },
+  "voices": {
+    "low": [
+      "se910_ja.mp3",
+      "se902_ja.mp3",
+      "se992_ja.mp3",
+      "se995_ja.mp3",
+      "se901_ja.mp3"
+    ],
+    "mid": [
+      "se903_ja.mp3",
+      "se993_ja.mp3",
+      "se996_ja.mp3",
+      "se914_ja.mp3",
+      "se915_ja.mp3"
+    ],
+    "high": [
+      "se904_ja.mp3",
+      "se994_ja.mp3",
+      "se997_ja.mp3",
+      "se916_ja.mp3",
+      "se917_ja.mp3",
+      "se918_ja.mp3"
+    ],
+    "climax": [
+      "se905_ja.mp3",
+      "se906_ja.mp3",
+      "se907_ja.mp3",
+      "se908_ja.mp3",
+      "se909_ja.mp3"
+    ]
+  },
+  "positions": [
+    {
+      "id": "kaijuprincess2/KPQ_HMode_Normal",
+      "folder": "KPQ_HMode_Normal",
+      "key": "Normal",
+      "label": "Missionary"
+    },
+    {
+      "id": "kaijuprincess2/KPQ_HMode_Cowgirl",
+      "folder": "KPQ_HMode_Cowgirl",
+      "key": "Cowgirl",
+      "label": "Cowgirl"
+    },
+    {
+      "id": "kaijuprincess2/KPQ_HMode_DoggyStyle",
+      "folder": "KPQ_HMode_DoggyStyle",
+      "key": "DoggyStyle",
+      "label": "Doggystyle"
+    }
+  ],
+  "dialogues": {
+    "idle": [
+      {
+        "en": "\"Why aren't you touching me, Mr. Chef? C'mon, touch me!\" Poochi Q's gaze is locked on my hand, her tail wagging side to side.",
+        "ja": "「してくれないんですか～？料理人さん、早くなでなでしてください～！」\\n待ち切れないポチQが手のひらを視線で追いながら、しっぽをブンブンと振りまわす。"
+      },
+      {
+        "en": "\"Are you gonna touch me? Hmmm?? C'mon, hurry up!!\" Poochi Q sits in wait, making a pitiful little whining sound.",
+        "ja": "「じ～っ…なでなで？なでなでしますか？」\\n「早くぅ…くぅ～ん…」\\n待ちぼうけをくらったポチQが、切なげな鳴き声を発している。"
+      },
+      {
+        "en": "\"Why aren't you touching me!? Mr. Chef, c'mon and touch me already!\"",
+        "ja": "「あれ…動いてない？」\\n「料理人さん！手が動いていません！もっとなでなでしてください～！」"
+      },
+      {
+        "en": "\"Are you really not going to give me touchies?\" Poochi Q keeps urging me on, begging me to touch her.",
+        "ja": "「あう…してくれないんですか？…本当に？う～…もっとなでなでしてくださいよ～！」\\n待ちきれない顔で催促するポチQ。まるでなでなでこそが至上の快楽であるかのように。"
+      },
+      {
+        "en": "\"Wahhhhh, Mr. Chefffff~ Touch meeeee~\" *Sniff sniff*~ Poochi Q whimpers as if I've taken away her food.",
+        "ja": "「あうう…りょ～りに～んさ～ん！」\\n「なでなでしてくださ～い…早くぅ…くぅ～ん……」\\n撫でる手の動きが止まると、ポチQはまるで食べ物を取り上げられたかのような悲しみの声を出した。"
+      },
+      {
+        "en": "\"Touch me, please!\" Looking directly at your hand, Poochi Q eagerly anticipates more touchies. It's like some kind of reward.",
+        "ja": "「早く、早く～！なでなでしてください～！」\\nポチQの目線が手のひらに釘付けになり、さらなる触れ合いを求めてくる。\\n彼女にとって『なでなで』はかなりのご褒美のようだ。"
+      },
+      {
+        "en": "\"Ah, did I do something wrong?\" Originally enjoying being touched, Poochi Q suddenly looks ashamed, like she's been punished or something.",
+        "ja": "「あぅ～…あたし…何か悪いことをしましたか～？」\\nなでなでを満喫していたポチQが、罰を受けた子供のような切ない表情をする。"
+      },
+      {
+        "en": "*Stare~* Poochi Q stares at your still hand, waiting for it to start moving again.",
+        "ja": "「じ～っ…」\\nポチQの目線は突然動きが止まった手のひらに釘付けだ。おもちゃが動き出すのを待つペットのように。"
+      },
+      {
+        "en": "\"What's wrong, Mr. Chef? Is your hand sore or something? I wish it could move without you, Mr. Chef...\"",
+        "ja": "「料理人さん、腕がお疲れなんですか～？」\\n「あ、それならあたしが自分で動かせばいい話ですね。」"
+      },
+      {
+        "en": "\"Why did you stop moving, Mr. Chef? It's just, like... it just started to feel good...\"",
+        "ja": "「料理人さん…あの、なんでやめちゃうんですか…？」\\n「ち、違いますよ！ただちょっと…気になっただけです…だって、なんだか…気持ちよくなってきたので……」"
+      },
+      {
+        "en": "\"Do I have to keep 'staying'? Or can I move now?\" Poochi Q wriggles around, urging you to make a move.",
+        "ja": "「料理人さん～ん…料理人さ～ん…むうぅ～…『待て』はまだ終わらないんですかぁ…？」\\n焦らされたポチQは体をもじもじさせながら、次の命令の催促をしている。"
+      },
+      {
+        "en": "\"Wait, didn't you just start touching me? Why'd you stop!?\" You suddenly stop touching, leaving her wanting more.",
+        "ja": "「うぅ～…まだ、なでなでし始めたばかりじゃないですか～？やめないでください～…」\\n「あうぅ～……」\\n唐突になでるのをやめると、ポチQは欲求不満を隠さない。"
+      }
+    ],
+    "kiss": [
+      {
+        "en": "Do you want a kiss? Don't be shy, come get one~ You don't have to play games around me, hehe~",
+        "ja": "「キスしたいんですか～？恥ずかしがらなくてもいいんですよっ！はい、どうぞ！うふふ～」\\nポチQの無邪気さに、いやらしい雰囲気は吹き飛んだ。"
+      },
+      {
+        "en": "How are my lips? Soft, right? Hehe~",
+        "ja": "「あたしの唇どうですか～？柔らかいですか？ねぇねぇ？」"
+      },
+      {
+        "en": "Don't worry, if you kiss me, I'll kiss you back~",
+        "ja": "「キスがしたいなら、あたしも全力でお応えしますよ～！えへへへ♪」"
+      },
+      {
+        "en": "Kissing me like this... it's like you're forcing it on me~♡",
+        "ja": "「この体勢でキスすると…料理人さんがあたしの唇を奪ったみたいに見えますね♡」"
+      },
+      {
+        "en": "Mmgh... It's kind of awkward kissing me in this position... I'll get distracted! I want to see your face when you kiss me!",
+        "ja": "「むむ…この体勢でキスは…なんか変です～…」\\n「集中できません～！料理人さんの顔を見ながらチューしたいです！」"
+      },
+      {
+        "en": "\"Mmfh, mngh... ah! I put my guard down for a second and totally spaced out!\" Poochi Q got completely lost in my kiss.",
+        "ja": "「んっ…んちゅ、ふぁ…ぁ…っ！…はっ、集中しすぎちゃいました！」\\nポチQはキスが見せた夢見心地から我に返った。"
+      },
+      {
+        "en": "Mm... mngh... Heh~ I like kissing more and more! And I love sharing your spit, Mr. Chef~",
+        "ja": "「ちゅ、んちゅ…んん…っ…キス…好きになっちゃいましたぁ…」\\n「料理人さんと…唾液の交換です…うふふ。」"
+      },
+      {
+        "en": "\"Mr. Chef, gimme a smoochie~♡ Mmmgh~ I can feel all of your love like this~♡\"",
+        "ja": "「料理人さん！チューしましょ～♡…ちゅっ♡」\\n「えへへ…料理人さんの溢れるの愛を感じます～♡」"
+      },
+      {
+        "en": "\"Mmmngh, if you kiss me like this... mmf, mngh... I'll totally forget to breathe!! Hehe~\"",
+        "ja": "「こうしてキスしてると…ん～…あむ…んっ…んむ…」\\n「はぁ…なんだか…息をするのも忘れちゃいそうですね…えへへへ…」"
+      },
+      {
+        "en": "\"Mngh... Mr. Chef...♡ Huh? What do you mean I look like a beast in heat when we're making out?\"",
+        "ja": "「あぁ、ん…料理人さぁん…♡」\\n「…えっ？キスした時のあたしの顔が…発情期の獣みたいに蕩けてる…ですかぁ？」"
+      },
+      {
+        "en": "\"Mmmgh... Don't stop...♡ Give me more~\"",
+        "ja": "「んちゅ…んっ…ま、まだだめです…♡」\\n「もっとぉ…んんっ……♡」"
+      },
+      {
+        "en": "\"Mmf, mmgh, mm...\" I want to pull away, but Poochi Q has my tongue wrapped up like prey in a hunter's trap.",
+        "ja": "「ちゅっ…んん…もっとぉ…んちゅぅ…」\\nポチQの舌が、まるで獲物を捕らえた蛇のようにまとわりついて離さない。"
+      }
+    ],
+    "breast": [
+      {
+        "en": "\"Mm, hehe~ Mr. Chef, that tickles~\" I tickle Poochi Q until she starts to laugh uncontrollably, her body squirming.",
+        "ja": "「んっ…ふふ…あはは…料理人さん…く、くすぐったいですよぉ～」\\nポチQはけらけら笑いながら体をくねらせている。"
+      },
+      {
+        "en": "\"What are you doing, Mr. Chef? I'm not gonna lactate, no matter how long you lick me.\"",
+        "ja": "「何しているんですか～？料理人さん？」\\n「そうやって舐めても、ミルクは出ませんよ？」"
+      },
+      {
+        "en": "\"Hehe~ You're like my little baby, Mr. Chef~♡\" Sometimes Poochi Q's breasts feel so ticklish she starts to laugh.",
+        "ja": "「あははっ…ふふ、料理人さん…まるであたしの赤ちゃんみたいですね～♪」\\n胸をくすぐられているように感じたポチQは、楽しそうに笑う。"
+      },
+      {
+        "en": "\"Mngh, you're making my breasts feel... kind of strange... Heh~ I don't mean I hate it! Please, use them however you want!\"",
+        "ja": "「んんっ…乳首をちゅーちゅー吸われてます…なんか…変な感じですね。」\\n「ん～別に嫌いじゃないですよ～！遠慮せずに楽しんでくださいね～！」"
+      },
+      {
+        "en": "\"Oogh, my boobs are usually hanging down, but now you're pulling them up! Hehe, that looks kind of fun!\"",
+        "ja": "「おっぱいが引っ張られて伸びちゃいそうです。」\\n「あははっ…なんか面白いですね～♪」"
+      },
+      {
+        "en": "\"Hah... haha... that tickles... mngh, ahh~!♡\" Poochi Q, who hasn't been loving this, is surprised by a sudden feeling of pleasure.",
+        "ja": "「ふっ…ふふっ…く、くすぐったいですよぉ…んあっ…はぁ～♡」\\nこの行為をじゃれ合いだと思っていたポチQは、突然の快感に戸惑っている。"
+      },
+      {
+        "en": "\"Mmngh, when you lick me there it's like... little bursts of electricity~♡\" Poochi Q moans from a sudden shock of pleasure, her cheeks going a bright red.",
+        "ja": "「今、料理人さんが舐めた所…あっ…なんか…電気が走ったような…んっ…♡」\\n乳首からの突然の快感に喘ぎ声を漏らしてしまったポチQは、頬を少し赤らめた。"
+      },
+      {
+        "en": "\"Mmngh, oomngh, mngh, Mr. Chef~♡\" I go from licking Poochi Q's nipples to softly biting them, giving her a whole new mix of feelings.",
+        "ja": "「んっ…ふふっ…あぁん…♡料理人さん、これ…っ♡」\\n乳首を吸ったあと軽く甘噛みをする。ポチQの楽しそうな笑い声に、官能的な感情が混ざる。"
+      },
+      {
+        "en": "\"Ammngh, mngh... if you keep licking me, I'm gonna feel even weirder~♡\" The pleasure that started in Poochi Q's nipples is slowly spreading throughout her body.",
+        "ja": "「あはっ…んっ…乳首をずっと舐められてると…なんか…変な感じがしてきましたぁ…♡」\\n開発された乳首から伝わる快感が、甘い電流のように胸から全身を伝い巡る。"
+      },
+      {
+        "en": "Mngh, what is this... mngh, Mr. Chef, if something really starts leaking out of my breasts, then it's your fault!",
+        "ja": "「んんっ…この体勢でもするんですかぁ…料理人さん、もしおっぱいから本当に何か出てきたら…料理人さんのせいですよぉ…♡」"
+      },
+      {
+        "en": "Aamngh, mngh, ungh... you're making my nipples so sensitive, Mr. Chef~!♡",
+        "ja": "「ああっ…んっ…んん…そこばっかり…あんっ…乳首は敏感なんですぅ…♡」"
+      },
+      {
+        "en": "My tongue dances on top of her pretty pink nipples, as they glisten in the light with saliva. Her nipples are as hard as they can be, sending waves of pleasure throughout her body with every touch.",
+        "ja": "下を器用に使い、膨らみの先端にあるピンク色のつぼみを弄り回すと、唾液まみれの蕾が光沢を帯び始める。\\n発情した乳首は固く膨れ上がり、少し触られるだけで強烈な快感を覚えるようになった。"
+      }
+    ],
+    "shallow": [
+      {
+        "en": "You push your cock inside {flag=Flag_AVG_Heroine_Name3}'s pussy. Her tight hole obviously isn't used to this new visitor.",
+        "ja": "肉棒を膣穴に押し込む。まだ未開発で緊張した膣穴は、肉棒の出入りに強張っている。"
+      },
+      {
+        "en": "It's hard to push inside of {flag=Flag_AVG_Heroine_Name3}'s tight hole, and she doesn't seem to be enjoying it.",
+        "ja": "未開発の健気な膣穴は、ぎこちない動きで肉棒を受け入れる。まだ十分な快感は得られないようだ。"
+      },
+      {
+        "en": "Look, look, my puss puss is gonna eat your dick up!",
+        "ja": "「見てください！おちんぽがあたしに食べられちゃってますよぉ～♪」"
+      },
+      {
+        "en": "\"You're fusing together with me, Mr. Chef! Or what do you guys say... two hearts becoming one?\"",
+        "ja": "「料理人さんとあたしが1つになりました…♪」\\n「地球人の言葉だと…一心同体？」"
+      },
+      {
+        "en": "Ah, you're going too deep in this position, Mr. Chef. It kinda hurts a little...",
+        "ja": "「わあ…この姿勢だと、もっと奥まで入っていきますねぇ…んっ…ちょっとキツいですぅ…」"
+      },
+      {
+        "en": "After trying for a while, Poochi Q's pussy can more easily take your cock.",
+        "ja": "肉棒が閉じた膣襞こじ開けて侵入する。ある程度開発が進んだことで、膣内は肉棒のピストンにも耐えられるようになっていた。"
+      },
+      {
+        "en": "*Spluush~ Spluush~* Used to your dick, Poochi Q's pussy makes wet, squishy sounds.",
+        "ja": "じゅぶ、ずぶんっ…肉棒を膣に挿入する。肉棒の侵入にある程度慣れてきた膣穴は熱く火照り、粘り気のある愛液が分泌されている。"
+      },
+      {
+        "en": "\"Mmngh~ When I'm on top, I can control how fast I want things to go~\" Poochi Q lowers herself onto my cock at her own speed.",
+        "ja": "「んんっ…ふぁあ…あたしが動けば…自分で気持ちいい角度に調整できますねぇ…うふふ…♪」\\nポチQは両脚を広げ、肉棒を自らの奥まで受け入れる。"
+      },
+      {
+        "en": "\"Mmmngh, it's kind of nice when you're pressing down on me like this~\" I slip inside of Poochi Q in the missionary position.\\n",
+        "ja": "「んっ、ああっ…こうして…抑えつけられて、抱きしめられると…えへへ、なんだか…少し幸せな気持ちです～……」\\n正常位の姿勢で肉棒を膣に抽挿する。"
+      },
+      {
+        "en": "Mmmngh~ You're fucking me like an animal... I love it~!",
+        "ja": "「んっ…あんっ…はぁ…っ…んぁ…っ…獣の交尾みたいな姿勢…あたしが一番好きな体位です…っ…♡」"
+      },
+      {
+        "en": "Your huge cock goes in and out of Poochi Q's hole as it drips like a juicy peach.",
+        "ja": "猛々しい肉棒が挿入された膣穴からは、まるで瑞々しい果実の如く、透明な愛液が滾々と溢れ出している。"
+      },
+      {
+        "en": "You dig deeper inside of Poochi Q's pussy as it twitches and tightens.",
+        "ja": "肉棒が膣を突き上げる。ピストンする度に、ポチQの身体だけでなく膣内の濡れた襞々まで喜びに震えているようだ。"
+      }
+    ],
+    "hands": [
+      {
+        "en": "Mr. Chef's fingers are inside me♪ It doesn't feel like anything, though, so you can be rougher!",
+        "ja": "「あっ…料理人さんの指が入ってきましたぁ…♪」\\n「あたしは丈夫ですから～もっと乱暴にしても大丈夫ですよぉ、えへん！」"
+      },
+      {
+        "en": "\"Hmm~ So, mating is for reproduction and pleasure, right? So... why use your fingers?\" Pocchi Q's curiosity exceeds the pleasure her body can provide.",
+        "ja": "「えーと…交尾は子孫を残すためだけじゃなく…快楽を得るためにも行われるんですよね～？」\\n「だとしたら、指も気持ちよくなれるものなんですか？」\\nポチQの好奇心が快感に勝っているようだ。"
+      },
+      {
+        "en": "Wah! Are you trying to get the 1-up on me, Mr. Chef? Cute, but I won't roll over that easily♪",
+        "ja": "「わわっ！あはは、ビックリしちゃいました。」\\n「今のは料理人さんの反撃ですか～？えへへ、可愛い♡簡単に主導権は渡しませんよぉ♪」"
+      },
+      {
+        "en": "My little hole is soft, right? You can be rougher with me, Mr. Chef. I still don't really understand this part, so you've gotta go harder!",
+        "ja": "「おまんこ柔らかいですよね～？もっと遠慮なくいじってもいいですよぉ。」\\n「今のあたしはまだ性的快感についてよく分かりませんから～…もっとあたしを開発してくださいね！」"
+      },
+      {
+        "en": "Hehe... I'm kinda worried my pussy will make weird sounds if you keep touching it like this.",
+        "ja": "「ん、ふぅん…あたしのおまんこ、見えてますかぁ…？」\\n「ふはっ…そうやって指でかき回されると…んっ…変な声が出ないように…気をつけないとですねぇ。」"
+      },
+      {
+        "en": "\"Hmm~ hehe, this actually feels a little good... maybe better than I expected♪\" Pocchi Q gets a blush of excitement on her cheeks.",
+        "ja": "「んん…ふぁ…あうっ…んっ…」\\n「こんなに気持ちいいなんて…あっ…思ったより…ヤバいかもしれません…ね…♪」\\nいつも通り明るい口調のポチQだが、その紅潮した頬は興奮を隠しきれていなかい。"
+      },
+      {
+        "en": "\"Hmm, ah Chef's fingers, going in and out of me... Mngh, my pussy just tightened up and felt... kind of a shock!? Is it really that sensitive!?\"",
+        "ja": "「んっ、指が…あたしのおまんこに…出たり入ったり…してます…あっ…そこは…ひゃぁん…っ…」\\n「はぁ…うっ…今の…おまんこ…びりっ…て…まるで…感電でもしたみたいな…そこがあたしの…性感帯…なんでしょうか…？」"
+      },
+      {
+        "en": "You continue fingering Poochi Q's pussy as it tightens and quivers, her body beginning to stiffen. \"The more you touch me down there the more tingly I get!\"",
+        "ja": "膣内を指で擦る度に、柔らかな肉壁が反応して収縮を繰り返す。ポチQの身体もそれに応じてビクビクと震えた。\\n「なんか…奥の所…触られると…ぁは…っ…お腹の奥が…じんじんしちゃいます…っ…♡」"
+      },
+      {
+        "en": "\"Mngh, amngh... Oh, what was that sound just now!?\" Poochi Q's pussy starts to get wet, secreting juices the more you finger her.",
+        "ja": "「あはぁ…あんっ…！…はうぅ、そうやって…中で動かされたら…っ…あっ…また…変な声が出ちゃいますよぉ…あんっ…！」\\n指を出し入れすると、熱い愛液が膣口から溢れ出した。"
+      },
+      {
+        "en": "\"I guess touching my pussy makes sticky stuff come out, huh?\" Poochi Q's pulsating pussy seems to be enjoying this.",
+        "ja": "「んん…気持ちいいところ…触れられると…ねばねばしたのが…どんどん溢れてきちゃいます…ああん…っ…」\\n快感を貪るように膣肉が収縮し、指をきゅうきゅうと締め付ける。"
+      },
+      {
+        "en": "You finger Poochi Q's soft hole as more and more juices squirt out all over your hand.",
+        "ja": "愛液に濡れて滑らかになった指で膣襞を擦る。\\n泡立った大量の愛液がかき出され、太腿を伝い落ちた。"
+      },
+      {
+        "en": "Spluush~ Spluuush~. \"Hmm~ hehe, ah, if you dig deeper... mngh, my little hole will... mnngh, omngh, it's too good~♡\" Poochi Q's pussy gets tighter and tighter as you finger her.",
+        "ja": "くちゅっ…ずちゅ…ぬちゅ。\\n「んっ…ふぁあ…んっ…あはぁ…そんなに…掻き回されたら…んっ…はぁ…おまんこが…ひぅっ…元に…戻らなくなっ…ちゃぅ…♡」\\n膣肉が強く収縮し、腟内で動き回る指に絡みついて抑えつける。"
+      }
+    ],
+    "femoral": [
+      {
+        "en": "For lubrication? That's alright, my body is super strong. You can just stick it right in.",
+        "ja": "「潤滑の為…ですか？大丈夫ですよ～！あたしは頑丈ですから、そのまま挿れても問題ありませんよ！」"
+      },
+      {
+        "en": "\"Is this... foreplay? Ahaha, I don't really get it, but... hehe~ It's nice to be serviced, I guess~!\"",
+        "ja": "「これは…前戯って言うんですか？」\\n「えへへ、よく分かりませんけど…ふふ、何だかお世話されてる感じがして、楽しいですね～♪」"
+      },
+      {
+        "en": "\"Oomngh~ I feel kind of weird down there, now... But if Mr. Chef wants to do it, then I'm sure it's for a good reason!\"",
+        "ja": "「ん～…？そこを舐められると、ちょっと変な感じがします…」\\n「でも料理人さんがわざわざしてくれるって事は、何か意味があるんですよね！」"
+      },
+      {
+        "en": "\"Ah... You're getting your spit all over my spot down there, Mr. Chef... I don't mean it's uncomfortable, it's just...\" Poochi Q doesn't really know how to express how this is making her feel.",
+        "ja": "「あ…あそこが料理人さんの唾液まみれで、べとべとしてます……」\\n「べ、別に気持ち悪いってわけじゃありませんけど…むぅ…」\\n言いたいことを言えなそうに、ポチQは目を泳がせている。"
+      },
+      {
+        "en": "\"M... Mr. Chef... If you keep doing this, I... I think something might, mngh, come out...\" I keep licking Poochi Q's clit until her cheeks turn bright red.",
+        "ja": "「も、もういいですから…料理人さん！このままだと…何か…漏れてきちゃいそうな…感じがしますぅ…」\\nポチQは秘所を舐められ続ける内に欲情に駆られ、頬を赤く染めている。"
+      },
+      {
+        "en": "I lick her pussy from top to bottom, not missing a spot. The stimulation from my tongue makes her wetter than ever, glistening with juices.",
+        "ja": "恥丘から陰部、ハマグリのようによく締まった割れ目の隙間を満遍なく舐めまわす。\\n舌の刺激を受けた膣口から愛液が滲み、淫靡なツヤを帯び始める。"
+      },
+      {
+        "en": "\"Mmmngh, ah, if you lick me there... mmngh~!!♡\" I lick her clit and it stands at attention, her whole body shaking from the pleasure.",
+        "ja": "「んっ…ふぅぁ…あっ♡そこは…んうぅっ…！」\\n舌先で刺激されたクリトリスが膨らんで勃起し、ポチQの身体も快感に震える。"
+      },
+      {
+        "en": "\"Mmngh, ungh, Mr. Chef... you're licking me so much, I feel... mngh... numb... Is this pleasure?\" Her pussy is feeling so good that it's even making her asshole twitch.",
+        "ja": "「んふぅ…うぅ…あぁ…料理人さんがっ…んん、舌で…舐めた場所が…ピリピリしますぅ…♡」\\n「これが…快感…ですか？」\\n彼女の締まったお尻が、おまんこをなめられた快感でピクピクと震えている。"
+      },
+      {
+        "en": "\"Aamgh, mmm, Mr. Chef... my pussy... feels so good~♡\" Her pussy is soaking wet. As I lick, my saliva gets immediately replaced by her own dripping juices.",
+        "ja": "「んっ…あぁ…はぁん…んっ…料理人さん…おまんこ…気持ちいいですぅ…♡」\\n腟は溢れた愛液に塗れ、唾液と混じり合う。"
+      },
+      {
+        "en": "*Slurp Slurp* With my tongue buried in her pussy, Poochi Q's clit comes out of its shell to say hi. Her juices drip with a strong womanly scent.",
+        "ja": "舐り、吸い、舌先で突く。\\n恥丘に顔を埋めながら膣を執拗に舐り回すと、濡れた秘裂が来客を出迎えるように淫靡に開く。\\n発情した雌の匂いが鼻孔をくすぐる。"
+      },
+      {
+        "en": "Mmngh, aamngh, mmngh...♡ *Poochi Q's body shudders and jumps every time my tongue passes over her clit*",
+        "ja": "「ん…んぅっ…ああ…はぁ…んっ…♡」\\n舌が膣襞に触れ、充血したクリトリスを弄るたびに、ポチQの体が快楽に震える。"
+      },
+      {
+        "en": "*My tongue massages Poochi Q's clit with the slurpy, squishy sound of juices. Her hips arch forward as she's overcome with pleasure*",
+        "ja": "舌で膣を舐め回し、愛液をかき混ぜると、ぬちゅぬちゅと淫靡な水音が響く。\\n肉体の強烈な快感に、ポチQは身体を仰け反らせて震えている。"
+      }
+    ],
+    "hard": [
+      {
+        "en": "You stick your cock deeper inside, hitting against Poochi Q's womb.",
+        "ja": "肉棒がさらに奥まで突き進み、子宮口を刺激し始める……。"
+      },
+      {
+        "en": "You keep fucking Poochi Q as deep as you can go, basically pile-driving her with each thrust.",
+        "ja": "強く締め付ける肉壁をこじ開けるように、さらに奥へと突き進む。深部まで出入りする様子は杭を打ちつけるかのようだ。"
+      },
+      {
+        "en": "Waammngh, my pussy is totally gobbling up your cock, Mr. Chef~!",
+        "ja": "「あぁ…ああんっ…料理人さんのおちんちん…根元まで食べちゃいましたぁ…っ…！」"
+      },
+      {
+        "en": "It's actually not that easy to take you so deep... but I can handle it!",
+        "ja": "「ここまで奥に…入ってくると…ちょっと辛いですねぇ…でも我慢できますよぉ…！」"
+      },
+      {
+        "en": "Gmmngh, you're hitting me in places that are usually... never touched~",
+        "ja": "「んっ…あぁ…普段触れない場所まで、犯されてますぅ……」"
+      },
+      {
+        "en": "Poochi Q's pussy gobbles up my cock until it's all the way in, the head bumping against her womb. She's feeling even better the rougher I go.",
+        "ja": "肉棒が根元まで呑み込まれ、先端がお腹の奥を奥をトントンと叩く。\\n普通のセックスと違う快感がじんわりと下腹部から拡がっていく。"
+      },
+      {
+        "en": "My thick cock shoves deep inside of Poochi Q's pussy, opening up places she's unable to go with her own hand. Now that I've trained up her pussy enough, this brings her great pleasure.",
+        "ja": "太い肉棒が容赦なく膣の一番奥を突き上げ、オナニーでは絶対に触れない場所を刺激する。\\n自分でも知らない性感帯を開発され、新鮮な快感が生み出される。"
+      },
+      {
+        "en": "\"Mngh, my pussy's so good now I can take your whole cock, Mr. Chef~! Mmngh, if you go any more I'll go totally limp~\"",
+        "ja": "「あは…あたしのおまんこ…今なら料理人さんのおちんちん…全部呑み込めちゃいますね…♡」\\n「あふっ…んぅ…あはぁ…もっと深く…あうぅ…腰が抜けたらどうしましょぅ…♡」"
+      },
+      {
+        "en": "\"Ammngh~ You're getting to know my body even more, Mr. Chef, it's amazing~! Even if you go this deep, I still feel so good!\"",
+        "ja": "「んっ…ふぅ…ああっ…あたし、料理人さんとの…身体の相性…バッチリですよねぇ…♡」\\n「ここまで深くっ…入れられても…んんっ…ああぁ…っ…こんなに…気持ちいいんですから…♡」"
+      },
+      {
+        "en": "\"Mmngh~ You can be even rougher with me, it's okay~ I love it~ Mmngh, I love when you hit me deep inside!\"",
+        "ja": "「あはっ…あんっ…んっ…♡…はぁん…料理人さんっ…あんっ…もっと…激しくぅ…♡」\\n「好きっ…んっ…あはっ…ひゃうっ…一番奥のところ…っ…トントンされて…最高ですぅ…あはぁっ…♡」"
+      },
+      {
+        "en": "Poochi Q's pussy eats up my dick, squishy juices squirting out at the seams. The feeling of being fucked so deep emanates throughout her body.",
+        "ja": "濡れた蜜壺が肉棒を根元まで呑み込み、結合部から愛液が溢れ出る。\\n身体の奥まで犯される深く甘い快感が、脊椎を突き上けて身体の隅々まで広がっていく。"
+      },
+      {
+        "en": "*Spluush~ Spluuush~* Poochi Q's body feels numb from all the deep sex, as her pussy is still hungry for more, not willing to let you pull your cock out yet.",
+        "ja": "じゅぶっ…ずぶっ…ぐぽんっ…\\n突き上げられる度に強烈な快感が電流のように全身を駆け巡る。セックスの甘い快感を知った秘裂が肉棒に吸い付いて離さない。"
+      }
+    ],
+    "orgasm": [
+      {
+        "en": "\"Mm, ahh... hngh... Don't stop...\"",
+        "ja": "「んっ、あぁ…んふっ…止めないで……」"
+      },
+      {
+        "en": "\"Haahh, ah... hngh... It's taking over... all my senses. I can't... think of anything else...\"",
+        "ja": "「んふっ、あ…あん…なんか…思考が下半身に支配されてて、何も…考えられない……」"
+      },
+      {
+        "en": "I stop for a moment and Xao gyrates her hips to seek more pleasure.",
+        "ja": "セックス中にわざと動きを止めた。ガオは自ら腰を振り出してより多くの快楽を求めた。"
+      }
+    ],
+    "cum": [
+      {
+        "en": "\"Some of the spunk from your cock got on me... You need to help me clean up later.\"",
+        "ja": "「ちんぽの先っぽにねばねばした汁がついちゃった…後できれいに洗ってくれよ。」"
+      },
+      {
+        "en": "\"Is this some way of marking me as yours? Pleasure? No, it just kind of tickles.\"",
+        "ja": "「これは何かのマーキングなのか？ 快感？ いや、ただくすぐったいだけだ。」"
+      },
+      {
+        "en": "I rub my rod against the ample fullness of her chest.\\nXao watches in silence, unable to understand the meaning behind this action.",
+        "ja": "俺はガオの豊満な胸を肉棒でこすりつけている。\\nガオは黙って見ていたが、この行動の意味が理解できなかったようだ。"
+      }
+    ],
+    "pause": [
+      {
+        "en": "\"Already finished...?\"",
+        "ja": "「もう終わったの…？」"
+      },
+      {
+        "en": "\"Sexual intercourse is the act of joining genitals, but... I can't obtain any pleasure from it.\"",
+        "ja": "「セックスは性器を結合させる行為。でも…アタシはそこから喜びを得ることができない。」"
+      },
+      {
+        "en": "I stop mid-thrust. Xao doesn't seem to be getting any pleasure from this.",
+        "ja": "挿入の途中で止まった。ガオは十分な快感を得なかったようだ。"
+      },
+      {
+        "en": "\"Ooh... Ahh... Why don't you keep going...?\"",
+        "ja": "「ふん…ん…なんで続けないの…？」"
+      },
+      {
+        "en": "\"Mm, Hngh... It feels kind of nice. I don't hate this... Keep doing it.\"",
+        "ja": "「んっ、ふん…ちょっと気持ちいい。アタシ、嫌じゃないかも…続けて。」"
+      },
+      {
+        "en": "I stop deliberately. I see Xao panting in a sultry, coquettish way.",
+        "ja": "わざと止めた。ガオは息を切らしながら、色っぽく甘い息づかいをしていた。"
+      }
+    ]
+  },
+  "models": {
+    "kaijuprincess2/KPQ_HMode_Normal": {
+      "positionKey": "Normal",
+      "actionAnims": {
+        "idle": "Act_Idle",
+        "hands": "Act_HandVagina",
+        "femoral": "Act_Caress",
+        "shallow": "Act_JJIdle",
+        "hard": "Act_JJHard",
+        "orgasm": "Act_Orgasm",
+        "cum": "Act_Cum"
+      },
+      "costumes": [
+        {
+          "key": "Kaiju",
+          "label": "Kaiju",
+          "head": "Kaiju/Kaiju_Head",
+          "cloth": "Kaiju/Kaiju_Clothe",
+          "clothLv2": "",
+          "skirt": "Kaiju/Kaiju_Skirt",
+          "skirtLv2": "",
+          "bra": "Kaiju/Kaiju_Bra",
+          "braInside": "",
+          "pantyOn": "Kaiju/Kaiju_Panty_ON",
+          "pantyOnInside": "",
+          "pantyOff": "Kaiju/Kaiju_Panty_OFF",
+          "pantyOffLv2": "",
+          "pantyOffInside": "",
+          "stockingLv1": "Kaiju/Kaiju_Stocking_Lv1",
+          "stockingLv2": "Kaiju/Kaiju_Stocking_Lv2"
+        },
+        {
+          "key": "Nun",
+          "label": "Nun",
+          "head": "Nun/Nun_Head",
+          "cloth": "Nun/Nun_Clothe",
+          "clothLv2": "",
+          "skirt": "Nun/Nun_Skirt",
+          "skirtLv2": "",
+          "bra": "Nun/Nun_Bra",
+          "braInside": "",
+          "pantyOn": "Nun/Nun_Panty_ON",
+          "pantyOnInside": "",
+          "pantyOff": "Nun/Nun_Panty_OFF",
+          "pantyOffLv2": "",
+          "pantyOffInside": "",
+          "stockingLv1": "Nun/Nun_Stocking_Lv1",
+          "stockingLv2": "Nun/Nun_Stocking_Lv2"
+        },
+        {
+          "key": "Devil",
+          "label": "Devil",
+          "head": "Devil/Devil_Head",
+          "cloth": "Devil/Devil_Clothe",
+          "clothLv2": "",
+          "skirt": "Devil/Devil_Skirt",
+          "skirtLv2": "",
+          "bra": "Devil/Devil_Bra",
+          "braInside": "Devil/Devil_Bra_Inside",
+          "pantyOn": "Devil/Devil_Panty_ON",
+          "pantyOnInside": "",
+          "pantyOff": "Devil/Devil_Panty_OFF",
+          "pantyOffLv2": "",
+          "pantyOffInside": "",
+          "stockingLv1": "Devil/Devil_Stocking_Lv1",
+          "stockingLv2": "Devil/Devil_Stocking_Lv2"
+        },
+        {
+          "key": "Wedding",
+          "label": "Wedding",
+          "head": "Wedding/Wedding_Head",
+          "cloth": "Wedding/Wedding_Clothe",
+          "clothLv2": "",
+          "skirt": "Wedding/Wedding_Skirt",
+          "skirtLv2": "",
+          "bra": "Wedding/Wedding_Bra",
+          "braInside": "Wedding/Wedding_Bra_Inside",
+          "pantyOn": "Wedding/Wedding_Panty_ON",
+          "pantyOnInside": "",
+          "pantyOff": "Wedding/Wedding_Panty_OFF",
+          "pantyOffLv2": "",
+          "pantyOffInside": "",
+          "stockingLv1": "Wedding/Wedding_Stocking_Lv1",
+          "stockingLv2": "Wedding/Wedding_Stocking_Lv2"
+        },
+        {
+          "key": "Swimwear",
+          "label": "Swimwear",
+          "head": "Swimwear/Swimwear_Head",
+          "cloth": "Swimwear/Swimwear_Clothe",
+          "clothLv2": "",
+          "skirt": "Swimwear/Swimwear_Skirt",
+          "skirtLv2": "",
+          "bra": "Swimwear/Swimwear_Bra",
+          "braInside": "",
+          "pantyOn": "Swimwear/Swimwear_Panty_ON",
+          "pantyOnInside": "",
+          "pantyOff": "Swimwear/Swimwear_Panty_OFF",
+          "pantyOffLv2": "",
+          "pantyOffInside": "",
+          "stockingLv1": "Swimwear/Swimwear_Stocking_Lv1",
+          "stockingLv2": "Swimwear/Swimwear_Stocking_Lv2"
+        },
+        {
+          "key": "Magical",
+          "label": "Magical",
+          "head": "Magical/Magical_Head",
+          "cloth": "Magical/Magical_Clothe",
+          "clothLv2": "",
+          "skirt": "Magical/Magical_Skirt",
+          "skirtLv2": "",
+          "bra": "Magical/Magical_Bra",
+          "braInside": "",
+          "pantyOn": "Magical/Magical_Panty_ON",
+          "pantyOnInside": "",
+          "pantyOff": "Magical/Magical_Panty_OFF",
+          "pantyOffLv2": "",
+          "pantyOffInside": "",
+          "stockingLv1": "Magical/Magical_Stocking_Lv1",
+          "stockingLv2": "Magical/Magical_Stocking_Lv2"
+        }
+      ],
+      "hairstyles": [
+        {
+          "key": "Long",
+          "label": "Long",
+          "skins": [
+            "HairStyle/Hair_B_Long"
+          ],
+          "hatSkins": [
+            "HairStyle/Hair_B_Hat"
+          ]
+        },
+        {
+          "key": "Short",
+          "label": "Short",
+          "skins": [
+            "HairStyle/Hair_B_Short",
+            "HairStyle/Hair_H_Short"
+          ],
+          "hatSkins": [
+            "HairStyle/Hair_B_Hat"
+          ]
+        }
+      ],
+      "emotions": [
+        {
+          "idx": 1,
+          "label": "Smile",
+          "slots": [
+            "Face_Smile"
+          ]
+        },
+        {
+          "idx": 2,
+          "label": "Curious",
+          "slots": [
+            "Face_Curious"
+          ]
+        },
+        {
+          "idx": 3,
+          "label": "Shock",
+          "slots": [
+            "Face_Shock"
+          ]
+        },
+        {
+          "idx": 4,
+          "label": "Normal",
+          "slots": [
+            "Face_Normal"
+          ]
+        },
+        {
+          "idx": 5,
+          "label": "Enjoy",
+          "slots": [
+            "Face_Enjoy"
+          ]
+        },
+        {
+          "idx": 6,
+          "label": "Close 1",
+          "slots": [
+            "Face_EyesClose_1"
+          ]
+        },
+        {
+          "idx": 7,
+          "label": "Close 2",
+          "slots": [
+            "Face_EyesClose_2"
+          ]
+        },
+        {
+          "idx": 8,
+          "label": "Heart 1",
+          "slots": [
+            "Face_Heart_1",
+            "Heart"
+          ]
+        },
+        {
+          "idx": 9,
+          "label": "Heart 2",
+          "slots": [
+            "Face_Heart_2",
+            "Heart"
+          ]
+        },
+        {
+          "idx": 10,
+          "label": "Ahegao",
+          "slots": [
+            "Face_Heart_3",
+            "Heart"
+          ]
+        }
+      ],
+      "managedEmotionSlots": [
+        "Face_Curious",
+        "Face_Enjoy",
+        "Face_EyesClose_1",
+        "Face_EyesClose_2",
+        "Face_Heart_1",
+        "Face_Heart_2",
+        "Face_Heart_3",
+        "Face_Normal",
+        "Face_Shock",
+        "Face_Smile",
+        "Heart"
+      ],
+      "fxSlots": {
+        "sweat1": [
+          "Sweat_Body_1",
+          "Sweat_Body_2"
+        ],
+        "sweat2": [
+          "Sweat_Body_4"
+        ],
+        "wet1": [
+          "Water_1",
+          "Water_Hand_Vagina"
+        ],
+        "wet2": [
+          "Water_2",
+          "Water_3",
+          "Water_Ass",
+          "Water_JJ_Ass",
+          "Water_JJ_Vagina",
+          "Water_Vagina"
+        ],
+        "semen": [
+          "Semen_1_1",
+          "Semen_1_1_Sd",
+          "Semen_2_1",
+          "Semen_2_1_Sd",
+          "Semen_Body_1",
+          "Semen_Face_1",
+          "Semen_Face_2",
+          "Semen_Shoot_Breast_1",
+          "Semen_Shoot_Breast_2"
+        ],
+        "jet": [
+          "Semen_Shoot_Ass_1",
+          "Semen_Shoot_Ass_2",
+          "Semen_Shoot_Vagina_1",
+          "Semen_Shoot_Vagina_2"
+        ]
+      },
+      "availableSkins": [
+        "Ass/Ass_Lick",
+        "Ass/Ass_Lv2",
+        "Devil/Devil_Bra",
+        "Devil/Devil_Bra_Inside",
+        "Devil/Devil_Clothe",
+        "Devil/Devil_Head",
+        "Devil/Devil_Panty_OFF",
+        "Devil/Devil_Panty_ON",
+        "Devil/Devil_Skirt",
+        "Devil/Devil_Stocking_Lv1",
+        "Devil/Devil_Stocking_Lv1_S",
+        "Devil/Devil_Stocking_Lv2",
+        "Devil/Devil_Stocking_Lv2_S",
+        "HairStyle/Hair_B_Hat",
+        "HairStyle/Hair_B_Long",
+        "HairStyle/Hair_B_Short",
+        "HairStyle/Hair_H_Short",
+        "Kaiju/Kaiju_Bra",
+        "Kaiju/Kaiju_Clothe",
+        "Kaiju/Kaiju_Head",
+        "Kaiju/Kaiju_Panty_OFF",
+        "Kaiju/Kaiju_Panty_ON",
+        "Kaiju/Kaiju_Skirt",
+        "Kaiju/Kaiju_Stocking_Lv1",
+        "Kaiju/Kaiju_Stocking_Lv2",
+        "Magical/Magical_Bra",
+        "Magical/Magical_Clothe",
+        "Magical/Magical_Head",
+        "Magical/Magical_Panty_OFF",
+        "Magical/Magical_Panty_ON",
+        "Magical/Magical_Skirt",
+        "Magical/Magical_Stocking_Lv1",
+        "Magical/Magical_Stocking_Lv2",
+        "Man/Man_Hand_Insert",
+        "Man/Man_Hand_Touch",
+        "Man/Man_JJ_Ass",
+        "Man/Man_JJ_Standby",
+        "Man/Man_JJ_Vagina",
+        "Nun/Nun_Bra",
+        "Nun/Nun_Clothe",
+        "Nun/Nun_Head",
+        "Nun/Nun_Panty_OFF",
+        "Nun/Nun_Panty_ON",
+        "Nun/Nun_Skirt",
+        "Nun/Nun_Stocking_2_Lv1",
+        "Nun/Nun_Stocking_2_Lv1_W",
+        "Nun/Nun_Stocking_2_Lv2",
+        "Nun/Nun_Stocking_2_Lv2_W",
+        "Nun/Nun_Stocking_Lv1",
+        "Nun/Nun_Stocking_Lv1_W",
+        "Nun/Nun_Stocking_Lv2",
+        "Nun/Nun_Stocking_Lv2_W",
+        "Oppai/Oppai_Egg",
+        "Oppai/Oppai_Lick",
+        "Oppai/Oppai_TitJob",
+        "Oppai/Oppai_TouchBreast",
+        "Oppai/Oppai_Vibrator",
+        "Other/None_Arm",
+        "Other/None_Oppai",
+        "Other/None_Stocking_Lv1",
+        "Other/None_Stocking_Lv2",
+        "Pussy/Pussy_Egg",
+        "Pussy/Pussy_Hand_Insert",
+        "Pussy/Pussy_Lick",
+        "Pussy/Pussy_Lv2",
+        "Pussy/Pussy_Vibrator",
+        "Swimwear/Swimwear_Bra",
+        "Swimwear/Swimwear_Clothe",
+        "Swimwear/Swimwear_Head",
+        "Swimwear/Swimwear_Panty_OFF",
+        "Swimwear/Swimwear_Panty_ON",
+        "Swimwear/Swimwear_Skirt",
+        "Swimwear/Swimwear_Stocking_Lv1",
+        "Swimwear/Swimwear_Stocking_Lv2",
+        "Wedding/Wedding_Bra",
+        "Wedding/Wedding_Bra_Inside",
+        "Wedding/Wedding_Clothe",
+        "Wedding/Wedding_Head",
+        "Wedding/Wedding_Panty_OFF",
+        "Wedding/Wedding_Panty_ON",
+        "Wedding/Wedding_Skirt",
+        "Wedding/Wedding_Stocking_Lv1",
+        "Wedding/Wedding_Stocking_Lv1_S",
+        "Wedding/Wedding_Stocking_Lv2",
+        "Wedding/Wedding_Stocking_Lv2_S",
+        "default"
+      ],
+      "availableSlots": [
+        "Arm_DwL",
+        "Arm_DwR",
+        "Ass_Lv2",
+        "BG",
+        "Blush_1",
+        "Blush_2",
+        "Blush_3",
+        "Body",
+        "Bust",
+        "Calf_L01_Lv2",
+        "Calf_L02_Lv2",
+        "Calf_L03_Lv2",
+        "Calf_Lv1",
+        "Calf_R01_Lv2",
+        "Calf_R02_Lv2",
+        "Calf_R03_Lv2",
+        "Chest",
+        "Clothe_Kaiju_Back",
+        "Clothe_Kaiju_Coat",
+        "Clothe_Kaiju_Hat",
+        "Clothe_Kaiju_Pant_Dw",
+        "Clothe_Kaiju_Pant_Up",
+        "Cost_L_path",
+        "Cost_R_path",
+        "D_Arm_DwL",
+        "D_Arm_DwR",
+        "D_Bra_Dw",
+        "D_Bra_Inside",
+        "D_Bra_Up",
+        "D_Clothe_Dw",
+        "D_Clothe_Dw_Shadow",
+        "D_Clothe_Up",
+        "D_Clothe_Up_Shadow",
+        "D_Hair_BL_Short",
+        "D_Hair_BR_Short",
+        "D_Hair_B_Short",
+        "D_Hat",
+        "D_Hat_Shadow",
+        "D_Knot_DwR",
+        "D_Pantsu_OFF",
+        "D_Pantsu_OFF_Dw",
+        "D_Pantsu_OFF_Shadow",
+        "D_Pantsu_OFF_Up",
+        "D_Pantsu_ON",
+        "D_Pantsu_ON_Shadow",
+        "D_Pantsu_T",
+        "D_Pantsu_Up_OFF",
+        "D_Skirt_B",
+        "D_Skirt_DwR",
+        "D_Skirt_L",
+        "D_Skirt_M",
+        "D_Skirt_R",
+        "D_Skirt_T",
+        "D_Skirt_T_Shadow",
+        "D_Sleeve_DwR",
+        "D_Sleeve_L",
+        "D_Sleeve_R",
+        "D_Socks_Calf_L_Lv2",
+        "D_Socks_Calf_L_Lv2_S",
+        "D_Socks_Calf_Lv1",
+        "D_Socks_Calf_Lv1_S",
+        "D_Socks_Calf_R_Lv2",
+        "D_Socks_Calf_R_Lv2_S",
+        "D_Socks_Dw_Lv1",
+        "D_Socks_Dw_Lv2",
+        "D_Socks_L_Foot_Lv1",
+        "D_Socks_R_Foot_Lv1",
+        "D_Tail",
+        "D_Tail_Path",
+        "D_Wing",
+        "Devil_Sd",
+        "Devil_Skirt_Sd",
+        "Egg_Breast",
+        "Egg_Breast_Oppai",
+        "Egg_Clitoris",
+        "Face_Curious",
+        "Face_Enjoy",
+        "Face_EyesClose_1",
+        "Face_EyesClose_2",
+        "Face_Heart_1",
+        "Face_Heart_2",
+        "Face_Heart_3",
+        "Face_Normal",
+        "Face_Shock",
+        "Face_Smile",
+        "Foot_L01_Lv1",
+        "Foot_L02_Lv1",
+        "Foot_L03_Lv1",
+        "Foot_R01_Lv1",
+        "Foot_R02_Lv1",
+        "Foot_R03_Lv1",
+        "Gasp",
+        "Hair_B",
+        "Hair_BL_path",
+        "Hair_BR_path",
+        "Hair_B_2",
+        "Hair_DwF",
+        "Hair_F",
+        "Hair_L",
+        "Hair_L_path",
+        "Hair_R",
+        "Hair_R_path",
+        "Hair_Shadow",
+        "HandVagina_alpha",
+        "HandVagina_pussy",
+        "Hands_1",
+        "Hands_2",
+        "Hands_3",
+        "Hands_Breast",
+        "Hands_Breast_Up",
+        "Hands_Panty",
+        "Head",
+        "Heart",
+        "Hip_Lv1",
+        "Hip_Lv2",
+        "JJ_Ass",
+        "JJ_Ass_F_path",
+        "JJ_Ass_L_path",
+        "JJ_Ass_R_path",
+        "JJ_Ass_alpha",
+        "JJ_Breast",
+        "JJ_Breast_ArmDw",
+        "JJ_Breast_ArmUp",
+        "JJ_Panty",
+        "JJ_Vagina",
+        "JJ_Vagina_F_path",
+        "JJ_Vagina_L_path",
+        "JJ_Vagina_R_path",
+        "JJ_Vagina_alpha",
+        "K_Bra_Dw",
+        "K_Bra_Up",
+        "K_Clothe_Up",
+        "K_Pant_Up",
+        "K_Pantsu_OFF",
+        "K_Pantsu_ON",
+        "K_Socks_Calf_L_Lv2",
+        "K_Socks_Calf_Lv1",
+        "K_Socks_Calf_R_Lv2",
+        "K_Socks_Dw_Lv1",
+        "K_Socks_Dw_Lv2",
+        "K_Socks_L_Foot_Lv1",
+        "K_Socks_R_Foot_Lv1",
+        "Kaiju_Sd",
+        "LongHair_Sd",
+        "M_Bar_Dw",
+        "M_Bra_Up",
+        "M_Chest",
+        "M_Clothe_Dw",
+        "M_Clothe_Dw_1",
+        "M_Clothe_Up",
+        "M_Clothe_Up_1",
+        "M_Ear",
+        "M_Hand_L",
+        "M_Hand_R",
+        "M_Hat",
+        "M_Knot",
+        "M_Pants",
+        "M_Pantsu_OFF",
+        "M_Pantsu_ON",
+        "M_Pantsu_ON2",
+        "M_Pantsu_Up_OFF",
+        "M_Skirt",
+        "M_Skirt_B",
+        "M_Skirt_T1",
+        "M_Skirt_T2",
+        "M_Skirt_T_Shadow",
+        "M_Sleeve_DwL",
+        "M_Sleeve_DwR",
+        "M_Sleeve_R",
+        "M_Sleeve_UpL",
+        "M_Socks_Calf_L_Lv2",
+        "M_Socks_Calf_Lv1",
+        "M_Socks_Calf_R_Lv2",
+        "M_Socks_Dw_Lv1",
+        "M_Socks_Dw_Lv2",
+        "M_Socks_L_Foot_Lv1",
+        "M_Socks_R_Foot_Lv1",
+        "M_Tail",
+        "M_Tail_Path",
+        "M_Tail_Up",
+        "M_Tie",
+        "M_Tie_Shadow",
+        "Magical_Sd",
+        "Magical_Skirt_Sd",
+        "N_Bra_Dw",
+        "N_Bra_Up",
+        "N_Chest",
+        "N_Hat_Dw",
+        "N_Hat_M",
+        "N_Hat_Up",
+        "N_Necklace",
+        "N_Pantsu_OFF",
+        "N_Pantsu_ON",
+        "N_Pantsu_Up_OFF",
+        "N_Pantsu_Up_ON",
+        "N_Skirt",
+        "N_Skirt2",
+        "N_Skirt_B",
+        "N_Sleeve_DwR",
+        "N_Sleeve_L",
+        "N_Sleeve_L2",
+        "N_Sleeve_R",
+        "N_Socks_Calf_L_Lv2",
+        "N_Socks_Calf_L_Lv2_W",
+        "N_Socks_Calf_Lv1",
+        "N_Socks_Calf_Lv1_W",
+        "N_Socks_Calf_R_Lv2",
+        "N_Socks_Calf_R_Lv2_W",
+        "N_Socks_Dw_Lv1",
+        "N_Socks_Dw_Lv1_W",
+        "N_Socks_Dw_Lv2",
+        "N_Socks_Dw_Lv2_W",
+        "N_Socks_L_Foot_Lv1",
+        "N_Socks_L_Foot_Lv1_W",
+        "N_Socks_R_Foot_Lv1",
+        "N_Socks_R_Foot_Lv1_W",
+        "N_Tape",
+        "N_Wrist",
+        "Nipple",
+        "Nude_Sd",
+        "Nun_Hat_Sd",
+        "Nun_Sd",
+        "Nun_Skirt_Sd",
+        "Pussy_Lv2",
+        "S_Arm_DwL",
+        "S_Arm_DwR",
+        "S_Bra_Dw",
+        "S_Bra_Up",
+        "S_Coat",
+        "S_Coat_B",
+        "S_Hat",
+        "S_Pant_Dw",
+        "S_Pants_T",
+        "S_Pants_T2",
+        "S_Pantsu_OFF",
+        "S_Pantsu_ON",
+        "S_Pantsu_Up_OFF",
+        "S_Pantsu_Up_ON",
+        "S_Sock",
+        "S_Sock2",
+        "Semen_1_1",
+        "Semen_1_1_Sd",
+        "Semen_2_1",
+        "Semen_2_1_Sd",
+        "Semen_Body_1",
+        "Semen_Face_1",
+        "Semen_Face_2",
+        "Semen_Shoot_Ass_1",
+        "Semen_Shoot_Ass_2",
+        "Semen_Shoot_Breast_1",
+        "Semen_Shoot_Breast_2",
+        "Semen_Shoot_Vagina_1",
+        "Semen_Shoot_Vagina_2",
+        "ShortHair_Sd",
+        "Sweat_Body_1",
+        "Sweat_Body_2",
+        "Sweat_Body_4",
+        "Swimwear_Sd",
+        "Tone_Ass",
+        "Tone_Breast",
+        "Tone_Breast_Oppai",
+        "Tone_Clitoris",
+        "Vibrator_Breast",
+        "Vibrator_Clitoris",
+        "W_Arm_L",
+        "W_Arm_R",
+        "W_Bra_Dw",
+        "W_Bra_Dw_Shadow",
+        "W_Bra_Inside",
+        "W_Bra_Up",
+        "W_Calf_L01_Lv2",
+        "W_Calf_L01_Lv2_S",
+        "W_Calf_L02_Lv2",
+        "W_Calf_L03_Lv2",
+        "W_Calf_R01_Lv2",
+        "W_Calf_R01_Lv2_S",
+        "W_Calf_R02_Lv3",
+        "W_Calf_R03_Lv2",
+        "W_Clothe_Dw",
+        "W_Clothe_Dw_1",
+        "W_Clothe_Dw_2",
+        "W_Clothe_Shadow",
+        "W_Clothe_Up",
+        "W_Foot_L01_Lv1",
+        "W_Foot_L02_Lv1",
+        "W_Foot_L03_Lv1",
+        "W_Foot_R01_Lv1",
+        "W_Foot_R02_Lv1",
+        "W_Foot_R03_Lv1",
+        "W_Hat",
+        "W_Hat_Shadow",
+        "W_Pantsu_OFF",
+        "W_Pantsu_ON",
+        "W_Pantsu_Up_OFF",
+        "W_Pantsu_Up_ON",
+        "W_Skirt",
+        "W_Skirt_B",
+        "W_Skirt_T_Shadow",
+        "W_Skirt_Up",
+        "W_Socks_Calf_Lv1",
+        "W_Socks_Calf_Lv1_S",
+        "W_Socks_Dw_Lv1",
+        "W_Socks_Dw_Lv1_S",
+        "W_Socks_Dw_Lv2",
+        "W_Socks_Dw_Lv2_S",
+        "W_Veil_Dw",
+        "W_Veil_UpL",
+        "W_Veil_UpR",
+        "Water_1",
+        "Water_2",
+        "Water_3",
+        "Water_Ass",
+        "Water_Hand_Vagina",
+        "Water_JJ_Ass",
+        "Water_JJ_Vagina",
+        "Water_Vagina",
+        "Wedding_Sd",
+        "Wedding_Skirt_Sd",
+        "Wedding_Veil_Sd"
+      ],
+      "keyedSlots": [
+        "Gasp",
+        "Semen_Shoot_Ass_1",
+        "Semen_Shoot_Ass_2",
+        "Semen_Shoot_Breast_1",
+        "Semen_Shoot_Breast_2",
+        "Semen_Shoot_Vagina_1",
+        "Semen_Shoot_Vagina_2",
+        "Water_Ass",
+        "Water_Vagina"
+      ],
+      "hasPussyToys": true,
+      "hasPussyLick": true
+    },
+    "kaijuprincess2/KPQ_HMode_Cowgirl": {
+      "positionKey": "Cowgirl",
+      "actionAnims": {
+        "idle": "Act_Idle",
+        "hands": "Act_HandVagina",
+        "femoral": "Act_Caress",
+        "shallow": "Act_JJIdle",
+        "hard": "Act_JJHard",
+        "orgasm": "Act_Orgasm",
+        "cum": "Act_Cum"
+      },
+      "costumes": [
+        {
+          "key": "Kaiju",
+          "label": "Kaiju",
+          "head": "Kaiju/Kaiju_Head",
+          "cloth": "Kaiju/Kaiju_Clothe",
+          "clothLv2": "",
+          "skirt": "Kaiju/Kaiju_Skirt",
+          "skirtLv2": "",
+          "bra": "Kaiju/Kaiju_Bra",
+          "braInside": "",
+          "pantyOn": "Kaiju/Kaiju_Panty_ON",
+          "pantyOnInside": "",
+          "pantyOff": "Kaiju/Kaiju_Panty_OFF",
+          "pantyOffLv2": "",
+          "pantyOffInside": "",
+          "stockingLv1": "Kaiju/Kaiju_Stocking_Lv1",
+          "stockingLv2": "Kaiju/Kaiju_Stocking_Lv2"
+        },
+        {
+          "key": "Nun",
+          "label": "Nun",
+          "head": "Nun/Nun_Head",
+          "cloth": "Nun/Nun_Clothe",
+          "clothLv2": "",
+          "skirt": "Nun/Nun_Skirt",
+          "skirtLv2": "",
+          "bra": "Nun/Nun_Bra",
+          "braInside": "",
+          "pantyOn": "Nun/Nun_Panty_ON",
+          "pantyOnInside": "Nun/Nun_Panty_ON_Inside",
+          "pantyOff": "Nun/Nun_Panty_OFF",
+          "pantyOffLv2": "",
+          "pantyOffInside": "Nun/Nun_Panty_OFF_Inside",
+          "stockingLv1": "Nun/Nun_Stocking_Lv1",
+          "stockingLv2": "Nun/Nun_Stocking_Lv2"
+        },
+        {
+          "key": "Devil",
+          "label": "Devil",
+          "head": "Devil/Devil_Head",
+          "cloth": "Devil/Devil_Clothe",
+          "clothLv2": "",
+          "skirt": "Devil/Devil_Skirt",
+          "skirtLv2": "",
+          "bra": "Devil/Devil_Bra",
+          "braInside": "Devil/Devil_Bra_Inside",
+          "pantyOn": "Devil/Devil_Panty_ON",
+          "pantyOnInside": "",
+          "pantyOff": "Devil/Devil_Panty_OFF_Lv1",
+          "pantyOffLv2": "Devil/Devil_Panty_OFF_Lv2",
+          "pantyOffInside": "",
+          "stockingLv1": "Devil/Devil_Stocking_Lv1",
+          "stockingLv2": "Devil/Devil_Stocking_Lv2"
+        },
+        {
+          "key": "Wedding",
+          "label": "Wedding",
+          "head": "Wedding/Wedding_Head",
+          "cloth": "Wedding/Wedding_Clothe",
+          "clothLv2": "",
+          "skirt": "Wedding/Wedding_Skirt",
+          "skirtLv2": "",
+          "bra": "Wedding/Wedding_Bra",
+          "braInside": "Wedding/Wedding_Bra_Inside",
+          "pantyOn": "Wedding/Wedding_Panty_ON",
+          "pantyOnInside": "Wedding/Wedding_Panty_ON_Inside",
+          "pantyOff": "Wedding/Wedding_Panty_OFF",
+          "pantyOffLv2": "",
+          "pantyOffInside": "Wedding/Wedding_Panty_OFF_Inside",
+          "stockingLv1": "Wedding/Wedding_Stocking_Lv1",
+          "stockingLv2": "Wedding/Wedding_Stocking_Lv2"
+        },
+        {
+          "key": "Swimwear",
+          "label": "Swimwear",
+          "head": "Swimwear/Swimwear_Head",
+          "cloth": "Swimwear/Swimwear_Clothe",
+          "clothLv2": "",
+          "skirt": "Swimwear/Swimwear_Skirt",
+          "skirtLv2": "",
+          "bra": "Swimwear/Swimwear_Bra",
+          "braInside": "",
+          "pantyOn": "Swimwear/Swimwear_Panty_ON",
+          "pantyOnInside": "",
+          "pantyOff": "Swimwear/Swimwear_Panty_OFF",
+          "pantyOffLv2": "",
+          "pantyOffInside": "",
+          "stockingLv1": "Swimwear/Swimwear_Stocking_Lv1",
+          "stockingLv2": "Swimwear/Swimwear_Stocking_Lv2"
+        },
+        {
+          "key": "Magical",
+          "label": "Magical",
+          "head": "Magical/Magical_Head",
+          "cloth": "Magical/Magical_Clothe",
+          "clothLv2": "",
+          "skirt": "Magical/Magical_Skirt_Lv1",
+          "skirtLv2": "Magical/Magical_Skirt_Lv2",
+          "bra": "Magical/Magical_Bra",
+          "braInside": "",
+          "pantyOn": "Magical/Magical_Panty_ON",
+          "pantyOnInside": "Magical/Magical_Panty_ON_Inside",
+          "pantyOff": "Magical/Magical_Panty_OFF",
+          "pantyOffLv2": "",
+          "pantyOffInside": "Magical/Magical_Panty_OFF_Inside",
+          "stockingLv1": "Magical/Magical_Stocking_Lv1",
+          "stockingLv2": "Magical/Magical_Stocking_Lv2"
+        }
+      ],
+      "hairstyles": [
+        {
+          "key": "Long",
+          "label": "Long",
+          "skins": [
+            "HairStyle/Hair_B_Long",
+            "HairStyle/Hair_Normal_F"
+          ],
+          "hatSkins": [
+            "HairStyle/Hair_Hat_F"
+          ]
+        },
+        {
+          "key": "Short",
+          "label": "Short",
+          "skins": [
+            "HairStyle/Hair_B_Short",
+            "HairStyle/Hair_Normal_F"
+          ],
+          "hatSkins": [
+            "HairStyle/Hair_Hat_F"
+          ]
+        }
+      ],
+      "emotions": [
+        {
+          "idx": 1,
+          "label": "Smile",
+          "slots": [
+            "Face_Smile"
+          ]
+        },
+        {
+          "idx": 2,
+          "label": "Curious",
+          "slots": [
+            "Face_Curious"
+          ]
+        },
+        {
+          "idx": 3,
+          "label": "Shock",
+          "slots": [
+            "Face_Shock"
+          ]
+        },
+        {
+          "idx": 4,
+          "label": "Normal",
+          "slots": [
+            "Face_Normal"
+          ]
+        },
+        {
+          "idx": 5,
+          "label": "Enjoy",
+          "slots": [
+            "Face_Enjoy"
+          ]
+        },
+        {
+          "idx": 6,
+          "label": "Close 1",
+          "slots": [
+            "Face_EyesClose_1"
+          ]
+        },
+        {
+          "idx": 7,
+          "label": "Close 2",
+          "slots": [
+            "Face_EyesClose_2"
+          ]
+        },
+        {
+          "idx": 8,
+          "label": "Heart 1",
+          "slots": [
+            "Face_Heart_1",
+            "Heart_1"
+          ]
+        },
+        {
+          "idx": 9,
+          "label": "Heart 2",
+          "slots": [
+            "Face_Heart_2",
+            "Heart_2"
+          ]
+        },
+        {
+          "idx": 10,
+          "label": "Ahegao",
+          "slots": [
+            "Face_Heart_3",
+            "Heart_3"
+          ]
+        }
+      ],
+      "managedEmotionSlots": [
+        "Face_Curious",
+        "Face_Enjoy",
+        "Face_EyesClose_1",
+        "Face_EyesClose_2",
+        "Face_Heart_1",
+        "Face_Heart_2",
+        "Face_Heart_3",
+        "Face_Normal",
+        "Face_Shock",
+        "Face_Smile",
+        "Heart_1",
+        "Heart_2",
+        "Heart_3"
+      ],
+      "fxSlots": {
+        "sweat1": [
+          "Sweat_BodyUp_1",
+          "Sweat_BodyUp_2",
+          "Sweat_BodyUp_3",
+          "Sweat_Face_1",
+          "Sweat_Face_2",
+          "Sweat_Face_3"
+        ],
+        "sweat2": [],
+        "wet1": [
+          "Water_HandsVagina"
+        ],
+        "wet2": [
+          "Water_Ass",
+          "Water_JJ_Ass",
+          "Water_JJ_Vagina",
+          "Water_Vagina"
+        ],
+        "semen": [
+          "Semen_1_Lv1",
+          "Semen_1_Lv2",
+          "Semen_2_Lv1",
+          "Semen_2_Lv2",
+          "Semen_Body_1",
+          "Semen_Body_2",
+          "Semen_Face_1",
+          "Semen_Face_2"
+        ],
+        "jet": [
+          "Semen_Ass_Shoot_1",
+          "Semen_Ass_Shoot_2",
+          "Semen_Shoot_1",
+          "Semen_Shoot_2"
+        ]
+      },
+      "availableSkins": [
+        "Ass/Ass_Lv2",
+        "Devil/Devil_Bra",
+        "Devil/Devil_Bra_Inside",
+        "Devil/Devil_Clothe",
+        "Devil/Devil_Head",
+        "Devil/Devil_Panty_OFF_Lv1",
+        "Devil/Devil_Panty_OFF_Lv2",
+        "Devil/Devil_Panty_ON",
+        "Devil/Devil_Skirt",
+        "Devil/Devil_Stocking_Lv1",
+        "Devil/Devil_Stocking_Lv1_S",
+        "Devil/Devil_Stocking_Lv2",
+        "Devil/Devil_Stocking_Lv2_S",
+        "HairStyle/Hair_B_Long",
+        "HairStyle/Hair_B_Short",
+        "HairStyle/Hair_Hat_F",
+        "HairStyle/Hair_Normal_F",
+        "Kaiju/Kaiju_Bra",
+        "Kaiju/Kaiju_Clothe",
+        "Kaiju/Kaiju_Head",
+        "Kaiju/Kaiju_Panty_OFF",
+        "Kaiju/Kaiju_Panty_ON",
+        "Kaiju/Kaiju_Skirt",
+        "Kaiju/Kaiju_Stocking_Lv1",
+        "Kaiju/Kaiju_Stocking_Lv2",
+        "Magical/Magical_Bra",
+        "Magical/Magical_Clothe",
+        "Magical/Magical_Head",
+        "Magical/Magical_Panty_OFF",
+        "Magical/Magical_Panty_OFF_Inside",
+        "Magical/Magical_Panty_ON",
+        "Magical/Magical_Panty_ON_Inside",
+        "Magical/Magical_Skirt_Lv1",
+        "Magical/Magical_Skirt_Lv2",
+        "Magical/Magical_Stocking_Lv1",
+        "Magical/Magical_Stocking_Lv2",
+        "Man/Man_Hand_Insert",
+        "Man/Man_Hand_Touch",
+        "Man/Man_JJ_Ass",
+        "Man/Man_JJ_Standby",
+        "Man/Man_JJ_Standby_Back",
+        "Man/Man_JJ_Vagina",
+        "Nun/Nun_Bra",
+        "Nun/Nun_Clothe",
+        "Nun/Nun_Head",
+        "Nun/Nun_Panty_OFF",
+        "Nun/Nun_Panty_OFF_Inside",
+        "Nun/Nun_Panty_ON",
+        "Nun/Nun_Panty_ON_Inside",
+        "Nun/Nun_Skirt",
+        "Nun/Nun_Stocking_2_Lv1",
+        "Nun/Nun_Stocking_2_Lv1_W",
+        "Nun/Nun_Stocking_2_Lv2",
+        "Nun/Nun_Stocking_2_Lv2_W",
+        "Nun/Nun_Stocking_Lv1",
+        "Nun/Nun_Stocking_Lv1_W",
+        "Nun/Nun_Stocking_Lv2",
+        "Nun/Nun_Stocking_Lv2_W",
+        "Oppai/Oppai_Egg",
+        "Oppai/Oppai_Lick",
+        "Oppai/Oppai_TouchBreast",
+        "Oppai/Oppai_Vibrator",
+        "Other/None_Oppai",
+        "Other/None_Shadow",
+        "Other/None_Stocking_Lv1",
+        "Other/None_Stocking_Lv2",
+        "Pussy/Pussy_Egg",
+        "Pussy/Pussy_Hand_Insert",
+        "Pussy/Pussy_Lick",
+        "Pussy/Pussy_Lv2",
+        "Pussy/Pussy_Vibrator",
+        "Swimwear/Swimwear_Bra",
+        "Swimwear/Swimwear_Clothe",
+        "Swimwear/Swimwear_Head",
+        "Swimwear/Swimwear_Panty_OFF",
+        "Swimwear/Swimwear_Panty_ON",
+        "Swimwear/Swimwear_Skirt",
+        "Swimwear/Swimwear_Stocking_Lv1",
+        "Swimwear/Swimwear_Stocking_Lv2",
+        "Wedding/Wedding_Bra",
+        "Wedding/Wedding_Bra_Inside",
+        "Wedding/Wedding_Clothe",
+        "Wedding/Wedding_Head",
+        "Wedding/Wedding_Panty_OFF",
+        "Wedding/Wedding_Panty_OFF_Inside",
+        "Wedding/Wedding_Panty_OFF_Inside_S",
+        "Wedding/Wedding_Panty_ON",
+        "Wedding/Wedding_Panty_ON_Inside",
+        "Wedding/Wedding_Panty_ON_Inside_S",
+        "Wedding/Wedding_Skirt",
+        "Wedding/Wedding_Stocking_Lv1",
+        "Wedding/Wedding_Stocking_Lv1_S",
+        "Wedding/Wedding_Stocking_Lv2",
+        "Wedding/Wedding_Stocking_Lv2_S",
+        "default"
+      ],
+      "availableSlots": [
+        "Arm",
+        "Ass_Lv2",
+        "BG",
+        "Blush_1",
+        "Blush_2",
+        "Blush_3",
+        "Body",
+        "Calf_L_Lv2",
+        "Calf_Lv1",
+        "Calf_R_Lv2",
+        "Clothe_02_2",
+        "D_Arm_DwL",
+        "D_Arm_DwR",
+        "D_Body",
+        "D_Body_Up",
+        "D_Bra_Dw",
+        "D_Bra_Dw_Sd",
+        "D_Bra_Sash",
+        "D_Bra_Up",
+        "D_Bra_Up1",
+        "D_Chest",
+        "D_Hat",
+        "D_Panty_Dw",
+        "D_Panty_OFF",
+        "D_Panty_OFF_Lv2",
+        "D_Panty_ON",
+        "D_Panty_Sd_OFF",
+        "D_Panty_Sd_OFF_Lv2",
+        "D_Panty_Sd_ON",
+        "D_Panty_Up_OFF",
+        "D_Sd",
+        "D_Skirt_B",
+        "D_Skirt_BL",
+        "D_Skirt_BR",
+        "D_Skirt_BR_Dw",
+        "D_Skirt_BR_Up",
+        "D_Skirt_M",
+        "D_Skirt_Up",
+        "D_Skirt_UpL1",
+        "D_Skirt_UpL2",
+        "D_Skirt_UpR1",
+        "D_Sleeve_L",
+        "D_Sleeve_R",
+        "D_Socks_Calf_L_Lv1",
+        "D_Socks_Calf_L_Lv1_S",
+        "D_Socks_Calf_L_Lv2",
+        "D_Socks_Calf_L_Lv2_S",
+        "D_Socks_Calf_R_Lv1",
+        "D_Socks_Calf_R_Lv1_S",
+        "D_Socks_Calf_R_Lv2",
+        "D_Socks_Calf_R_Lv2_S",
+        "D_Socks_Foot_L_Lv1",
+        "D_Socks_Foot_R_Lv1",
+        "D_Socks_Leg_Lv1",
+        "D_Socks_Leg_Lv1_S",
+        "D_Socks_Leg_Lv2",
+        "D_Socks_Leg_Lv2_S",
+        "D_Tail",
+        "D_Tail_Path",
+        "D_Wing",
+        "Egg",
+        "Egg_Breast_Oppai",
+        "Face",
+        "Face_Curious",
+        "Face_Enjoy",
+        "Face_EyesClose_1",
+        "Face_EyesClose_2",
+        "Face_Heart_1",
+        "Face_Heart_2",
+        "Face_Heart_3",
+        "Face_Normal",
+        "Face_Shock",
+        "Face_Smile",
+        "Foot_L_Lv1",
+        "Foot_R_Lv1",
+        "Gasp",
+        "Hair_B",
+        "Hair_BL2_Path",
+        "Hair_BL3_Path",
+        "Hair_BL_Path",
+        "Hair_BR2_Path",
+        "Hair_BR_Path",
+        "Hair_B_Control",
+        "Hair_B_Path",
+        "Hair_B_Short",
+        "Hair_B_Short_L",
+        "Hair_B_Short_R",
+        "Hair_F",
+        "Hair_F_Up",
+        "Hair_R",
+        "Hand_Vagina_Mask",
+        "Hands_Breast",
+        "Hands_Breast_Sd",
+        "Hands_Panty",
+        "Hands_Vagina",
+        "Heart_1",
+        "Heart_2",
+        "Heart_3",
+        "JJ_Ass",
+        "JJ_Ass_L_Path",
+        "JJ_Ass_M_Path",
+        "JJ_Ass_Mask",
+        "JJ_Ass_R_Path",
+        "JJ_Panty",
+        "JJ_Panty_Back",
+        "JJ_Vagina",
+        "JJ_Vagina_L_Path",
+        "JJ_Vagina_M_Path",
+        "JJ_Vagina_Mask",
+        "JJ_Vagina_R_Path",
+        "K_Bra_Dw",
+        "K_Bra_Up",
+        "K_Chest",
+        "K_Chest_Sd",
+        "K_Coat_B",
+        "K_Coat_BT",
+        "K_Coat_L",
+        "K_Coat_R",
+        "K_Hat",
+        "K_Pants",
+        "K_Pants_Sd",
+        "K_Pants_Up",
+        "K_Panty_OFF",
+        "K_Panty_ON",
+        "K_Panty_Up_OFF",
+        "K_Panty_Up_ON",
+        "K_Socks_Calf_L_Lv1",
+        "K_Socks_Calf_L_Lv2",
+        "K_Socks_Calf_R_Lv1",
+        "K_Socks_Calf_R_Lv2",
+        "K_Socks_Foot_L_Lv1",
+        "K_Socks_Foot_R_Lv1",
+        "K_Socks_Leg_Lv1",
+        "K_Socks_Leg_Lv2",
+        "Leg_Lv1",
+        "Leg_Lv2",
+        "M_Arm_DwL",
+        "M_Arm_R",
+        "M_Arm_UpL",
+        "M_Arm_UpR",
+        "M_Body",
+        "M_Bra_Dw",
+        "M_Bra_Up",
+        "M_Chest",
+        "M_Chest_Sd",
+        "M_Chest_Up",
+        "M_Hat",
+        "M_Knot",
+        "M_Pants",
+        "M_Pants_Sd",
+        "M_Pants_Up",
+        "M_Panty_Dw_OFF",
+        "M_Panty_OFF",
+        "M_Panty_ON",
+        "M_Panty_Sd_OFF",
+        "M_Panty_Sd_ON",
+        "M_Panty_Up_OFF",
+        "M_Panty_Up_ON",
+        "M_Sd",
+        "M_Skirt_B",
+        "M_Skirt_Dw_Lv2",
+        "M_Skirt_Sd_Lv2",
+        "M_Skirt_Up_Lv1",
+        "M_Skirt_Up_Lv1_Sd",
+        "M_Skirt_Up_Lv2",
+        "M_Skirt_Up_Lv3",
+        "M_Socks_Calf_L_Lv1",
+        "M_Socks_Calf_L_Lv2",
+        "M_Socks_Calf_R_Lv1",
+        "M_Socks_Calf_R_Lv2",
+        "M_Socks_Foot_L_Lv1",
+        "M_Socks_Foot_R_Lv1",
+        "M_Socks_Leg_Lv1",
+        "M_Socks_Leg_Lv2",
+        "M_Tail",
+        "M_Tie",
+        "M_Tie_Sd",
+        "Man_Body",
+        "Man_Body_Up",
+        "Man_Body_Up2",
+        "Man_HandsVagina",
+        "Man_HandsVagina_Up",
+        "Man_Leg",
+        "N_Arm_L",
+        "N_Arm_R",
+        "N_Body",
+        "N_Body_Sd",
+        "N_Body_Up",
+        "N_Bra_Up",
+        "N_Chest",
+        "N_Chest_Sd",
+        "N_Hat",
+        "N_Hat_Up",
+        "N_Panty_OFF",
+        "N_Panty_OFF_Up",
+        "N_Panty_ON",
+        "N_Panty_Up_ON",
+        "N_Sd",
+        "N_Skirt_B",
+        "N_Socks_Calf_L_Lv1",
+        "N_Socks_Calf_L_Lv1_W",
+        "N_Socks_Calf_L_Lv2",
+        "N_Socks_Calf_L_Lv2_W",
+        "N_Socks_Calf_R_Lv1",
+        "N_Socks_Calf_R_Lv1_W",
+        "N_Socks_Calf_R_Lv2",
+        "N_Socks_Calf_R_Lv2_W",
+        "N_Socks_Foot_L_Lv1",
+        "N_Socks_Foot_L_Lv1_W",
+        "N_Socks_Foot_R_Lv1",
+        "N_Socks_Foot_R_Lv1_W",
+        "N_Socks_Leg_Lv1",
+        "N_Socks_Leg_Lv1_W",
+        "N_Socks_Leg_Lv2",
+        "N_Socks_Leg_Lv2_W",
+        "N_Tape",
+        "N_Wrist",
+        "N_Wrist_Sd",
+        "None_Shadow",
+        "Oppai_Vibrator",
+        "Pussy_Egg",
+        "Pussy_Lv1",
+        "Pussy_Lv2",
+        "Pussy_Tone",
+        "Pussy_Vibrator",
+        "Ribbon_L_Path",
+        "Ribbon_R_Path",
+        "S_Bra_Up",
+        "S_Coat_Dw",
+        "S_Coat_L",
+        "S_Coat_R",
+        "S_Hat",
+        "S_Pants",
+        "S_Pants_Up",
+        "S_Pants_Up1",
+        "S_Panty_OFF",
+        "S_Panty_ON",
+        "S_Panty_Up_OFF",
+        "S_Panty_Up_ON",
+        "S_Sleeve_L",
+        "S_Sleeve_R",
+        "S_Sock",
+        "S_Socks_Leg_Lv1",
+        "S_Socks_Leg_Lv2",
+        "Semen_1_Lv1",
+        "Semen_1_Lv2",
+        "Semen_2_Lv1",
+        "Semen_2_Lv2",
+        "Semen_Ass_Shoot_1",
+        "Semen_Ass_Shoot_2",
+        "Semen_Body_1",
+        "Semen_Body_2",
+        "Semen_Face_1",
+        "Semen_Face_2",
+        "Semen_Shoot_1",
+        "Semen_Shoot_2",
+        "Sweat_BodyUp_1",
+        "Sweat_BodyUp_2",
+        "Sweat_BodyUp_3",
+        "Sweat_Face_1",
+        "Sweat_Face_2",
+        "Sweat_Face_3",
+        "Tone",
+        "Tone_Breast_Oppai",
+        "Underwear_Kaiju_None",
+        "Vibrator",
+        "W_Arm_DwL",
+        "W_Arm_DwR",
+        "W_Bra_Dw",
+        "W_Bra_Up",
+        "W_Chest",
+        "W_Clothe_Dw",
+        "W_Clothe_Up",
+        "W_Hat",
+        "W_Panty_OFF",
+        "W_Panty_OFF_Sd",
+        "W_Panty_ON",
+        "W_Panty_ON_Sd",
+        "W_Panty_Up_OFF",
+        "W_Sd",
+        "W_Skirt_B",
+        "W_Skirt_Sd",
+        "W_Skirt_Up",
+        "W_Socks_Calf_L_Lv1",
+        "W_Socks_Calf_L_Lv1_S",
+        "W_Socks_Calf_L_Lv2",
+        "W_Socks_Calf_L_Lv2_S",
+        "W_Socks_Calf_R_Lv1",
+        "W_Socks_Calf_R_Lv1_S",
+        "W_Socks_Calf_R_Lv2",
+        "W_Socks_Calf_R_Lv2_S",
+        "W_Socks_Foot_L_Lv1",
+        "W_Socks_Foot_R_Lv1",
+        "W_Socks_Leg_Lv1",
+        "W_Socks_Leg_Lv1_S",
+        "W_Socks_Leg_Lv2",
+        "W_Socks_Leg_Lv2_S",
+        "W_Socks_Leg_Up_Lv1",
+        "W_Veil",
+        "Water_Ass",
+        "Water_HandsVagina",
+        "Water_JJ_Ass",
+        "Water_JJ_Vagina",
+        "Water_Vagina"
+      ],
+      "keyedSlots": [
+        "Gasp",
+        "Semen_Shoot_1",
+        "Semen_Shoot_2",
+        "Water_Ass",
+        "Water_Vagina"
+      ],
+      "hasPussyToys": true,
+      "hasPussyLick": true
+    },
+    "kaijuprincess2/KPQ_HMode_DoggyStyle": {
+      "positionKey": "DoggyStyle",
+      "actionAnims": {
+        "idle": "Act_Idle",
+        "hands": "Act_HandVagina",
+        "femoral": "Act_Caress",
+        "shallow": "Act_JJIdle",
+        "hard": "Act_JJHard",
+        "orgasm": "Act_Orgasm",
+        "cum": "Act_Cum"
+      },
+      "costumes": [
+        {
+          "key": "Kaiju",
+          "label": "Kaiju",
+          "head": "Kaiju/Kaiju_Head",
+          "cloth": "Kaiju/Kaiju_Clothe",
+          "clothLv2": "",
+          "skirt": "Kaiju/Kaiju_Skirt",
+          "skirtLv2": "",
+          "bra": "Kaiju/Kaiju_Bra",
+          "braInside": "Kaiju/Kaiju_Bra_Inside",
+          "pantyOn": "Kaiju/Kaiju_Panty_ON_Lv1",
+          "pantyOnInside": "",
+          "pantyOff": "Kaiju/Kaiju_Panty_OFF_Lv1",
+          "pantyOffLv2": "Kaiju/Kaiju_Panty_OFF_Lv2",
+          "pantyOffInside": "",
+          "stockingLv1": "Kaiju/Kaiju_Stocking_Lv1",
+          "stockingLv2": "Kaiju/Kaiju_Stocking_Lv2"
+        },
+        {
+          "key": "Nun",
+          "label": "Nun",
+          "head": "Nun/Nun_Head",
+          "cloth": "Nun/Nun_Clothe",
+          "clothLv2": "",
+          "skirt": "Nun/Nun_Skirt",
+          "skirtLv2": "",
+          "bra": "Nun/Nun_Bra",
+          "braInside": "Nun/Nun_Bra_Inside",
+          "pantyOn": "Nun/Nun_Panty_ON_Lv1",
+          "pantyOnInside": "",
+          "pantyOff": "Nun/Nun_Panty_OFF_Lv1",
+          "pantyOffLv2": "Nun/Nun_Panty_OFF_Lv2",
+          "pantyOffInside": "",
+          "stockingLv1": "Nun/Nun_Stocking_Lv1",
+          "stockingLv2": "Nun/Nun_Stocking_Lv2"
+        },
+        {
+          "key": "Devil",
+          "label": "Devil",
+          "head": "Devil/Devil_Head",
+          "cloth": "Devil/Devil_Clothe_Lv1",
+          "clothLv2": "Devil/Devil_Clothe_Lv2",
+          "skirt": "Devil/Devil_Skirt_Lv1",
+          "skirtLv2": "",
+          "bra": "Devil/Devil_Bra",
+          "braInside": "Devil/Devil_Bra_Inside",
+          "pantyOn": "Devil/Devil_Panty_ON_Lv1",
+          "pantyOnInside": "",
+          "pantyOff": "Devil/Devil_Panty_OFF_Lv1",
+          "pantyOffLv2": "Devil/Devil_Panty_OFF_Lv2",
+          "pantyOffInside": "",
+          "stockingLv1": "Devil/Devil_Stocking_Lv1",
+          "stockingLv2": "Devil/Devil_Stocking_Lv2"
+        },
+        {
+          "key": "Wedding",
+          "label": "Wedding",
+          "head": "Wedding/Wedding_Head",
+          "cloth": "Wedding/Wedding_Clothe",
+          "clothLv2": "",
+          "skirt": "Wedding/Wedding_Skirt",
+          "skirtLv2": "",
+          "bra": "Wedding/Wedding_Bra",
+          "braInside": "Wedding/Wedding_Bra_Inside",
+          "pantyOn": "Wedding/Wedding_Panty_ON_Lv1",
+          "pantyOnInside": "",
+          "pantyOff": "Wedding/Wedding_Panty_OFF_Lv1",
+          "pantyOffLv2": "Wedding/Wedding_Panty_OFF_Lv2",
+          "pantyOffInside": "",
+          "stockingLv1": "Wedding/Wedding_Stocking_Lv1",
+          "stockingLv2": "Wedding/Wedding_Stocking_Lv2"
+        },
+        {
+          "key": "Swimwear",
+          "label": "Swimwear",
+          "head": "Swimwear/Swimwear_Head",
+          "cloth": "Swimwear/Swimwear_Clothe",
+          "clothLv2": "",
+          "skirt": "Swimwear/Swimwear_Skirt",
+          "skirtLv2": "",
+          "bra": "Swimwear/Swimwear_Bra",
+          "braInside": "Swimwear/Swimwear_Bra_Inside",
+          "pantyOn": "Swimwear/Swimwear_Panty_ON_Lv1",
+          "pantyOnInside": "",
+          "pantyOff": "Swimwear/Swimwear_Panty_OFF_Lv1",
+          "pantyOffLv2": "Swimwear/Swimwear_Panty_OFF_Lv2",
+          "pantyOffInside": "",
+          "stockingLv1": "",
+          "stockingLv2": ""
+        },
+        {
+          "key": "Magical",
+          "label": "Magical",
+          "head": "Magical/Magical_Head",
+          "cloth": "Magical/Magical_Clothe",
+          "clothLv2": "",
+          "skirt": "Magical/Magical_Skirt",
+          "skirtLv2": "",
+          "bra": "Magical/Magical_Bra",
+          "braInside": "Magical/Magical_Bra_Inside",
+          "pantyOn": "Magical/Magical_Panty_ON_Lv1",
+          "pantyOnInside": "",
+          "pantyOff": "Magical/Magical_Panty_OFF_Lv1",
+          "pantyOffLv2": "Magical/Magical_Panty_OFF_Lv2",
+          "pantyOffInside": "",
+          "stockingLv1": "Magical/Magical_Stocking_Lv1",
+          "stockingLv2": "Magical/Magical_Stocking_Lv2"
+        }
+      ],
+      "hairstyles": [
+        {
+          "key": "Long",
+          "label": "Long",
+          "skins": [
+            "HairStyle/Hair_B_Long",
+            "HairStyle/Hair_Normal_F"
+          ],
+          "hatSkins": [
+            "HairStyle/Hair_Hat_F"
+          ]
+        },
+        {
+          "key": "Short",
+          "label": "Short",
+          "skins": [
+            "HairStyle/Hair_B_Short",
+            "HairStyle/Hair_Normal_F"
+          ],
+          "hatSkins": [
+            "HairStyle/Hair_Hat_F"
+          ]
+        }
+      ],
+      "emotions": [
+        {
+          "idx": 1,
+          "label": "Smile",
+          "slots": [
+            "Face_Smile"
+          ]
+        },
+        {
+          "idx": 2,
+          "label": "Curious",
+          "slots": [
+            "Face_Curious"
+          ]
+        },
+        {
+          "idx": 3,
+          "label": "Shock",
+          "slots": [
+            "Face_Shock"
+          ]
+        },
+        {
+          "idx": 4,
+          "label": "Normal",
+          "slots": [
+            "Face_Normal"
+          ]
+        },
+        {
+          "idx": 5,
+          "label": "Enjoy",
+          "slots": [
+            "Face_Enjoy"
+          ]
+        },
+        {
+          "idx": 6,
+          "label": "Close 1",
+          "slots": [
+            "Face_EyesClose_1"
+          ]
+        },
+        {
+          "idx": 7,
+          "label": "Close 2",
+          "slots": [
+            "Face_EyesClose_2"
+          ]
+        },
+        {
+          "idx": 8,
+          "label": "Heart 1",
+          "slots": [
+            "Face_Heart_1",
+            "Heart_1"
+          ]
+        },
+        {
+          "idx": 9,
+          "label": "Heart 2",
+          "slots": [
+            "Face_Heart_2",
+            "Heart_2"
+          ]
+        },
+        {
+          "idx": 10,
+          "label": "Ahegao",
+          "slots": [
+            "Face_Heart_3",
+            "Heart_3"
+          ]
+        }
+      ],
+      "managedEmotionSlots": [
+        "Face_Curious",
+        "Face_Enjoy",
+        "Face_EyesClose_1",
+        "Face_EyesClose_2",
+        "Face_Heart_1",
+        "Face_Heart_2",
+        "Face_Heart_3",
+        "Face_Normal",
+        "Face_Shock",
+        "Face_Smile",
+        "Heart_1",
+        "Heart_2",
+        "Heart_3"
+      ],
+      "fxSlots": {
+        "sweat1": [],
+        "sweat2": [
+          "Sweat_Ass_1",
+          "Sweat_Ass_2",
+          "Sweat_Ass_3",
+          "Sweat_Body_1",
+          "Sweat_Body_2",
+          "Sweat_Body_3",
+          "Sweat_Face_1",
+          "Sweat_Face_2"
+        ],
+        "wet1": [
+          "Water_1",
+          "Water_HandsVagina"
+        ],
+        "wet2": [
+          "Water_2",
+          "Water_3",
+          "Water_Ass",
+          "Water_HandsAss",
+          "Water_JJ_Ass",
+          "Water_JJ_Ass2",
+          "Water_JJ_Vagina",
+          "Water_Vagina"
+        ],
+        "semen": [
+          "Semen_Body_Dw_1",
+          "Semen_Body_Dw_2",
+          "Semen_Body_Dw_Sd_1",
+          "Semen_Body_Dw_Sd_2",
+          "Semen_Body_Up_1",
+          "Semen_Body_Up_2",
+          "Semen_Body_Up_Sd_1",
+          "Semen_Body_Up_Sd_2",
+          "Semen_Face_1",
+          "Semen_Face_2"
+        ],
+        "jet": [
+          "Semen_Shoot_Ass_1",
+          "Semen_Shoot_Ass_2",
+          "Semen_Shoot_Ass_Sd_1",
+          "Semen_Shoot_Ass_Sd_2",
+          "Semen_Shoot_Vagina_1",
+          "Semen_Shoot_Vagina_2",
+          "Semen_Shoot_Vagina_Sd_1",
+          "Semen_Shoot_Vagina_Sd_2"
+        ]
+      },
+      "availableSkins": [
+        "Ass/Ass_Egg",
+        "Ass/Ass_Hand_Insert",
+        "Ass/Ass_Leg_Lv1",
+        "Ass/Ass_Leg_Lv2",
+        "Ass/Ass_Lick",
+        "Ass/Ass_Lv2",
+        "Devil/Devil_Bra",
+        "Devil/Devil_Bra_Inside",
+        "Devil/Devil_Clothe_Lv1",
+        "Devil/Devil_Clothe_Lv2",
+        "Devil/Devil_Head",
+        "Devil/Devil_Panty_OFF_Lv1",
+        "Devil/Devil_Panty_OFF_Lv2",
+        "Devil/Devil_Panty_ON_Lv1",
+        "Devil/Devil_Skirt_Lv1",
+        "Devil/Devil_Stocking_Lv1",
+        "Devil/Devil_Stocking_Lv1_S",
+        "Devil/Devil_Stocking_Lv2",
+        "Devil/Devil_Stocking_Lv2_S",
+        "HairStyle/Hair_B_Long",
+        "HairStyle/Hair_B_Short",
+        "HairStyle/Hair_Hat_F",
+        "HairStyle/Hair_Normal_F",
+        "Kaiju/Kaiju_Bra",
+        "Kaiju/Kaiju_Bra_Inside",
+        "Kaiju/Kaiju_Clothe",
+        "Kaiju/Kaiju_Head",
+        "Kaiju/Kaiju_Panty_OFF_Lv1",
+        "Kaiju/Kaiju_Panty_OFF_Lv2",
+        "Kaiju/Kaiju_Panty_ON_Lv1",
+        "Kaiju/Kaiju_Skirt",
+        "Kaiju/Kaiju_Stocking_Lv1",
+        "Kaiju/Kaiju_Stocking_Lv2",
+        "Magical/Magical_Bra",
+        "Magical/Magical_Bra_Inside",
+        "Magical/Magical_Clothe",
+        "Magical/Magical_Head",
+        "Magical/Magical_Panty_OFF_Lv1",
+        "Magical/Magical_Panty_OFF_Lv2",
+        "Magical/Magical_Panty_ON_Lv1",
+        "Magical/Magical_Skirt",
+        "Magical/Magical_Stocking_Lv1",
+        "Magical/Magical_Stocking_Lv2",
+        "Man/Man_Hand_Ass_Insert",
+        "Man/Man_Hand_Pussy_Insert",
+        "Man/Man_Hand_Touch",
+        "Man/Man_JJ_Ass",
+        "Man/Man_JJ_Standby_Dw",
+        "Man/Man_JJ_Standby_Up",
+        "Man/Man_JJ_Vagina",
+        "Nun/Nun_Bra",
+        "Nun/Nun_Bra_Inside",
+        "Nun/Nun_Clothe",
+        "Nun/Nun_Head",
+        "Nun/Nun_Panty_OFF_Lv1",
+        "Nun/Nun_Panty_OFF_Lv2",
+        "Nun/Nun_Panty_ON_Lv1",
+        "Nun/Nun_Skirt",
+        "Nun/Nun_Stocking_2_Lv1",
+        "Nun/Nun_Stocking_2_Lv1_W",
+        "Nun/Nun_Stocking_2_Lv2",
+        "Nun/Nun_Stocking_2_Lv2_W",
+        "Nun/Nun_Stocking_Lv1",
+        "Nun/Nun_Stocking_Lv1_W",
+        "Nun/Nun_Stocking_Lv2",
+        "Nun/Nun_Stocking_Lv2_W",
+        "Other/None_Oppai",
+        "Other/None_Oppai_Inside",
+        "Other/None_Stocking_Lv1",
+        "Other/None_Stocking_Lv2",
+        "Pussy/Pussy_Egg",
+        "Pussy/Pussy_Hand_Insert",
+        "Pussy/Pussy_Lick",
+        "Pussy/Pussy_Lv2",
+        "Pussy/Pussy_Vibrator",
+        "Swimwear/Swimwear_Bra",
+        "Swimwear/Swimwear_Bra_Inside",
+        "Swimwear/Swimwear_Clothe",
+        "Swimwear/Swimwear_Head",
+        "Swimwear/Swimwear_Panty_OFF_Lv1",
+        "Swimwear/Swimwear_Panty_OFF_Lv2",
+        "Swimwear/Swimwear_Panty_ON_Lv1",
+        "Swimwear/Swimwear_Skirt",
+        "Wedding/Wedding_Bra",
+        "Wedding/Wedding_Bra_Inside",
+        "Wedding/Wedding_Clothe",
+        "Wedding/Wedding_Head",
+        "Wedding/Wedding_Panty_OFF_Lv1",
+        "Wedding/Wedding_Panty_OFF_Lv2",
+        "Wedding/Wedding_Panty_ON_Lv1",
+        "Wedding/Wedding_Skirt",
+        "Wedding/Wedding_Stocking_Lv1",
+        "Wedding/Wedding_Stocking_Lv1_S",
+        "Wedding/Wedding_Stocking_Lv2",
+        "Wedding/Wedding_Stocking_Lv2_S",
+        "default"
+      ],
+      "availableSlots": [
+        "Arm_R",
+        "Ass_Egg",
+        "Ass_Lv2",
+        "Ass_Tongue",
+        "BG",
+        "Blush_1",
+        "Blush_2",
+        "Blush_3",
+        "Body_Up",
+        "D_Arm_DwL",
+        "D_Arm_DwR",
+        "D_Bra",
+        "D_Bra_Inside",
+        "D_Bra_Sd",
+        "D_Bra_Up",
+        "D_Clothe",
+        "D_Clothe_Sd",
+        "D_Hair_B_Short",
+        "D_Hat",
+        "D_Hat_Dw",
+        "D_Pantsu_B_OFF_Lv1",
+        "D_Pantsu_B_OFF_Lv2",
+        "D_Pantsu_B_ON_Lv1",
+        "D_Pantsu_OFF_Lv1",
+        "D_Pantsu_OFF_Lv2",
+        "D_Pantsu_ON_2_Lv1",
+        "D_Pantsu_ON_Lv1",
+        "D_Pantsu_Sd_OFF_Lv1",
+        "D_Pantsu_Sd_OFF_Lv2",
+        "D_Pantsu_Sd_ON_Lv1",
+        "D_Shadow",
+        "D_Skirt_DwM",
+        "D_Skirt_Dw_A",
+        "D_Skirt_Dw_B",
+        "D_Skirt_Sd_UpM",
+        "D_Skirt_Up",
+        "D_Skirt_Up2",
+        "D_Skirt_UpM",
+        "D_Sleeve_L",
+        "D_Socks_Calf_R",
+        "D_Socks_Calf_R_S",
+        "D_Socks_L_Lv1",
+        "D_Socks_L_Lv1_S",
+        "D_Socks_L_Lv2",
+        "D_Socks_UpL_Lv2",
+        "D_Socks_UpL_Lv2_S",
+        "D_Tail",
+        "D_Tail2",
+        "D_Tail_Path",
+        "D_Wing",
+        "Egg_Inside",
+        "Face_Curious",
+        "Face_Enjoy",
+        "Face_EyesClose_1",
+        "Face_EyesClose_2",
+        "Face_Heart_1",
+        "Face_Heart_2",
+        "Face_Heart_3",
+        "Face_Normal",
+        "Face_Shock",
+        "Face_Smile",
+        "Gasp",
+        "Hair_B",
+        "Hair_B2_Path",
+        "Hair_B3_Path",
+        "Hair_BL_Path",
+        "Hair_BR_Path",
+        "Hair_B_Path",
+        "Hair_F",
+        "Hair_F2",
+        "Hair_R",
+        "Hair_UpB",
+        "Hand_Ass_Alpha",
+        "Hand_Vagina_Alpha",
+        "Hands_Ass",
+        "Hands_Vagina",
+        "Head",
+        "Heart_1",
+        "Heart_2",
+        "Heart_3",
+        "JJ_Ass",
+        "JJ_Ass_Alpha",
+        "JJ_Ass_L_Path",
+        "JJ_Ass_M_Path",
+        "JJ_Ass_R_Path",
+        "JJ_Ass_Up",
+        "JJ_Standby",
+        "JJ_Standby_End",
+        "JJ_Standby_Path",
+        "JJ_Standby_Up",
+        "JJ_Vagina",
+        "JJ_Vagina_Alpha",
+        "JJ_Vagina_L_Path",
+        "JJ_Vagina_Move_Path",
+        "JJ_Vagina_R_Path",
+        "K_Bra",
+        "K_Bra_Inside",
+        "K_Clothe_Sd_Up",
+        "K_Clothe_Up",
+        "K_Hat",
+        "K_Pants",
+        "K_Pantsu_OFF_Lv1",
+        "K_Pantsu_OFF_Lv2",
+        "K_Pantsu_ON_2_Lv2",
+        "K_Pantsu_ON_Lv1",
+        "K_Pantsu_ON_Lv2",
+        "K_Pantsu_Sd_OFF_Lv1",
+        "K_Pantsu_Sd_OFF_Lv2",
+        "K_Shadow",
+        "K_Socks_Calf_R",
+        "K_Socks_L_Lv1",
+        "K_Socks_L_Lv2",
+        "K_Socks_UpL_Lv2",
+        "Leg_JJAss_L_Lv1",
+        "Leg_JJAss_L_Lv2",
+        "Leg_L_Lv1",
+        "Leg_L_Lv2",
+        "Leg_L_Lv3",
+        "Leg_R",
+        "Leg_UpL_Lv2",
+        "M_Arm_L",
+        "M_Arm_R",
+        "M_Bra",
+        "M_Bra_Inside",
+        "M_Bra_Up",
+        "M_Clothe",
+        "M_Hat",
+        "M_Knot",
+        "M_Neck",
+        "M_Pants",
+        "M_Pantsu_OFF_Lv1",
+        "M_Pantsu_OFF_Lv2",
+        "M_Pantsu_ON_2_Lv1",
+        "M_Pantsu_ON_Lv1",
+        "M_Pantsu_Sd_OFF_Lv1",
+        "M_Pantsu_Sd_OFF_Lv2",
+        "M_Pantsu_Sd_ON_Lv1",
+        "M_Sd_Bra",
+        "M_Shadow",
+        "M_Skirt_Dw",
+        "M_Skirt_M",
+        "M_Skirt_Up",
+        "M_Socks_Calf_R",
+        "M_Socks_L_Lv1",
+        "M_Socks_L_Lv2",
+        "M_Socks_UpL_Lv2",
+        "Man_HandsAss_1",
+        "Man_HandsAss_2",
+        "Man_HandsPanty",
+        "Man_HandsVagina_1",
+        "Man_HandsVagina_2",
+        "N_Arm_L",
+        "N_Arm_R",
+        "N_Bra",
+        "N_Bra_Dw",
+        "N_Bra_Dw1",
+        "N_Bra_Inside",
+        "N_Clothe_Dw",
+        "N_Clothe_Up",
+        "N_Pantsu_OFF_Lv1",
+        "N_Pantsu_OFF_Lv2",
+        "N_Pantsu_ON_2_Lv1",
+        "N_Pantsu_ON_Lv1",
+        "N_Shadow",
+        "N_Skirt_Dw",
+        "N_Skirt_Sd_Up",
+        "N_Skirt_Shadow",
+        "N_Skirt_Up",
+        "N_Socks_Calf_R",
+        "N_Socks_Calf_R_W",
+        "N_Socks_L_Lv1",
+        "N_Socks_L_Lv1_W",
+        "N_Socks_L_Lv2",
+        "N_Socks_L_Lv2_W",
+        "N_Socks_UpL_Lv2",
+        "N_Socks_UpL_Lv2_W",
+        "N_Tape_R",
+        "N_Veil_Dw",
+        "N_Veil_Up",
+        "Neck",
+        "Pants_Sd",
+        "Pillow",
+        "Pussy_Egg",
+        "Pussy_Lv2",
+        "Pussy_Tongue",
+        "S_Arm_DwL",
+        "S_Arm_DwR",
+        "S_Bra",
+        "S_Bra_Inside",
+        "S_Coat_L",
+        "S_Coat_R",
+        "S_Hat",
+        "S_Pants",
+        "S_Pantsu_OFF_Lv1",
+        "S_Pantsu_OFF_Lv2",
+        "S_Pantsu_ON_2_Lv1",
+        "S_Pantsu_ON_2_Lv2",
+        "S_Pantsu_ON_Lv1",
+        "S_Pantsu_ON_Lv2",
+        "S_Pantsu_Sd_OFF_Lv1",
+        "S_Pantsu_Sd_OFF_Lv2",
+        "S_Pantsu_Sd_ON_Lv2",
+        "S_Shadow",
+        "S_Sleeve_L",
+        "S_Sleeve_R",
+        "S_Straps_Lv1",
+        "S_Straps_Lv2",
+        "Semen_Body_Dw_1",
+        "Semen_Body_Dw_2",
+        "Semen_Body_Dw_Sd_1",
+        "Semen_Body_Dw_Sd_2",
+        "Semen_Body_Up_1",
+        "Semen_Body_Up_2",
+        "Semen_Body_Up_Sd_1",
+        "Semen_Body_Up_Sd_2",
+        "Semen_Face_1",
+        "Semen_Face_2",
+        "Semen_Shoot_Ass_1",
+        "Semen_Shoot_Ass_2",
+        "Semen_Shoot_Ass_Sd_1",
+        "Semen_Shoot_Ass_Sd_2",
+        "Semen_Shoot_Vagina_1",
+        "Semen_Shoot_Vagina_2",
+        "Semen_Shoot_Vagina_Sd_1",
+        "Semen_Shoot_Vagina_Sd_2",
+        "Sweat_Ass_1",
+        "Sweat_Ass_2",
+        "Sweat_Ass_3",
+        "Sweat_Body_1",
+        "Sweat_Body_2",
+        "Sweat_Body_3",
+        "Sweat_Face_1",
+        "Sweat_Face_2",
+        "Underwear_None",
+        "Vibrator",
+        "W_Arm_DwL",
+        "W_Arm_DwR",
+        "W_Bra",
+        "W_Bra_Chain",
+        "W_Bra_Dw",
+        "W_Bra_Inside",
+        "W_Clothe",
+        "W_Clothe_Sd",
+        "W_Hat",
+        "W_Hat_Sd",
+        "W_Pantsu_OFF_Lv1",
+        "W_Pantsu_OFF_Lv2",
+        "W_Pantsu_ON_2_Lv1",
+        "W_Pantsu_ON_Lv1",
+        "W_Pantsu_ON_Sd_Lv1",
+        "W_Pantsu_Sd_OFF_Lv1",
+        "W_Pantsu_Sd_OFF_Lv2",
+        "W_Shadow",
+        "W_Skirt_Dw",
+        "W_Skirt_Sd_Up",
+        "W_Skirt_Up",
+        "W_Socks_Calf_R",
+        "W_Socks_Calf_R_S",
+        "W_Socks_L_Lv1",
+        "W_Socks_L_Lv1_S",
+        "W_Socks_L_Lv2",
+        "W_Socks_L_Lv2_S",
+        "W_Socks_UpL_Lv2",
+        "W_Socks_UpL_Lv2_S",
+        "W_Veil_Dw",
+        "Water_1",
+        "Water_2",
+        "Water_3",
+        "Water_Ass",
+        "Water_HandsAss",
+        "Water_HandsVagina",
+        "Water_JJ_Ass",
+        "Water_JJ_Ass2",
+        "Water_JJ_Ass_Up",
+        "Water_JJ_Vagina",
+        "Water_Vagina"
+      ],
+      "keyedSlots": [
+        "Gasp",
+        "Semen_Shoot_Ass_1",
+        "Semen_Shoot_Ass_2",
+        "Semen_Shoot_Ass_Sd_1",
+        "Semen_Shoot_Ass_Sd_2",
+        "Semen_Shoot_Vagina_1",
+        "Semen_Shoot_Vagina_2",
+        "Semen_Shoot_Vagina_Sd_1",
+        "Semen_Shoot_Vagina_Sd_2",
+        "Water_Ass",
+        "Water_Vagina"
+      ],
+      "hasPussyToys": true,
+      "hasPussyLick": true
+    }
+  }
+}

@@ -1458,13 +1458,22 @@ const GAME_ROOTS = [
 	},
 	// Kaiju Princess: Super Survivor Showdown (Unity 6000.3 IL2CPP + Addressables).
 	// 78 model Spine 4.3.23 straight-alpha (_StraightAlphaInput: 1.0).
-	// Urutan penting: "kaijuprincess-sss" HARUS sebelum "kaijuprincess".
+	// Urutan penting: "kaijuprincess-sss" & "kaijuprincess2" HARUS sebelum "kaijuprincess".
 	{
 		match: "kaijuprincess-sss",
 		key: "kaijuprincess-sss",
 		label: "Kaiju Princess: Super Survivor Showdown",
 		spineRuntime: "4.3",
 		pmaDefault: false,
+	},
+	// Kaiju Princess 2: Galactic Gourmet Quest (Unity 2020.3.49f1 Mono).
+	// Spine 4.1 JSON/skel dengan tekstur PMA (_StraightAlphaInput: 0.0).
+	{
+		match: "kaijuprincess2",
+		key: "kaijuprincess2",
+		label: "Kaiju Princess 2",
+		spineRuntime: "4.1",
+		pmaDefault: true,
 	},
 	// The Arrogant Kaiju Princess and The Detective Servant (Unity 2019.4.13f1).
 	// 42 model Spine 4.1.17 JSON (Portrait, H-Mode, HCG, SD) dengan tekstur PMA
@@ -2352,6 +2361,8 @@ function scanModels() {
 	applyKaijuHMode(models);
 	applyKaijuHcgScenes(models);
 	applyKaijuSssScenes(models);
+	applyKaiju2HMode(models);
+	applyKaiju2HcgScenes(models);
 	applyArkrecodeLovetalk(models);
 	// Lost Sword: fold each character's unit + lobby + pet + cutscene videos
 	// into one family so the "Varian" dropdown carries them all. Videos stay in
@@ -3335,6 +3346,72 @@ function applyKaijuSssScenes(models) {
 }
 
 /**
+ * Kaiju Princess 2: Galactic Gourmet Quest — data H-Mode interaktif
+ * (3 posisi: Missionary / Cowgirl / Doggystyle, 6 kostum, 10 ekspresi,
+ * FX, SFX/voice/BGM, dialog EN/JA) dari tools/kaijuprincess2/build_hmode.py.
+ */
+function applyKaiju2HMode(models) {
+	let data;
+	try {
+		data = JSON.parse(fs.readFileSync(path.join(DATA, "kaijuprincess2-hmode.json"), "utf8"));
+	} catch {
+		return;
+	}
+	const modelMap = data?.models || {};
+	let hits = 0;
+	for (const m of models) {
+		if (m.game !== "kaijuprincess2") continue;
+		const cfg = modelMap[m.id];
+		if (!cfg) continue;
+		m.khMode = {
+			audioBase: data.audioBase || "/kaijuprincess2-audio",
+			speaker: data.speaker || "Poochi Q",
+			skinScheme: data.skinScheme || "kp2",
+			bgm: data.bgm || null,
+			sfx: data.sfx || {},
+			voices: data.voices || {},
+			positions: data.positions || [],
+			dialogues: data.dialogues || {},
+			...cfg,
+		};
+		hits++;
+	}
+	if (hits) console.log(`  kaiju2 H  : ${hits} model punya H-Mode interaktif`);
+}
+
+/**
+ * Kaiju Princess 2: Galactic Gourmet Quest — timeline adegan HCG
+ * (13 HCG: fase animasi + skin/slot dinamis + dialog EN/JA + voice JP
+ * + SFX + BGM) dari tools/kaijuprincess2/build_hcg_scenes.py.
+ */
+function applyKaiju2HcgScenes(models) {
+	let map;
+	try {
+		map = JSON.parse(fs.readFileSync(path.join(DATA, "kaijuprincess2-scenes.json"), "utf8"));
+	} catch {
+		return;
+	}
+	let hits = 0;
+	for (const m of models) {
+		if (m.game !== "kaijuprincess2") continue;
+		const scene = map[m.id];
+		if (!scene?.phases?.length) continue;
+		m.ctScene = {
+			phases: scene.phases,
+			bgm: scene.bgm || null,
+			touch: Array.isArray(scene.touch) ? scene.touch : [],
+			altLang: scene.altLang || "JA",
+			censor: scene.censor === true,
+			freeH: null,
+			eventSfx: scene.eventSfx || null,
+		};
+		if (scene.audio?.tracks?.length) m.audio = scene.audio;
+		hits++;
+	}
+	if (hits) console.log(`  kaiju2 HCG: ${hits} model punya timeline dialog/suara`);
+}
+
+/**
  * Ark Re:Code CG "LoveTalk": state kamera dari AnimatorController asli
  * (data/arkrecode-lovetalk.json, ditulis tools/extract-arkrecode-lovetalk.py).
  * Tiap state = posisi + skala node Align_Object; viewer menerapkannya ke
@@ -3923,6 +4000,8 @@ function getModels({ force = false } = {}) {
 			applyKaijuHMode(cache.models);
 			applyKaijuHcgScenes(cache.models);
 			applyKaijuSssScenes(cache.models);
+			applyKaiju2HMode(cache.models);
+			applyKaiju2HcgScenes(cache.models);
 			applyArkrecodeLovetalk(cache.models);
 			console.log(`[cache] memakai cache ${persisted.models.length} model`);
 			return cache.models;
@@ -4768,6 +4847,7 @@ function attachCharacters(models) {
 		{ game: "peepinghg2", names: "peepinghg2-names.json", family: "peepinghg2-family.json" },
 		{ game: "peepinghg2-video", names: "peepinghg2-video-names.json", family: null },
 		{ game: "kaijuprincess-sss", names: "kaijuprincess-sss-names.json", family: "kaijuprincess-sss-family.json" },
+		{ game: "kaijuprincess2", names: "kaijuprincess2-names.json", family: "kaijuprincess2-family.json" },
 		{ game: "kaijuprincess", names: "kaijuprincess-names.json", family: "kaijuprincess-family.json" },
 		{ game: "kingofkinks", names: "kingofkinks-names.json", family: "kingofkinks-family.json" },
 		{ game: "kingofkinks-r18", names: "kingofkinks-r18-names.json", family: "kingofkinks-r18-family.json" },
@@ -6685,6 +6765,15 @@ app.use(
 app.use(
 	"/kaijuprincess-sss-audio",
 	express.static(path.join(ASSETS, "kaijuprincess-sss-audio"), {
+		fallthrough: false,
+		maxAge: "7d",
+		immutable: true,
+	})
+);
+// Kaiju Princess 2: Galactic Gourmet Quest H-Mode/HCG voices, SFX, dan BGM (.mp3).
+app.use(
+	"/kaijuprincess2-audio",
+	express.static(path.join(ASSETS, "kaijuprincess2-audio"), {
 		fallthrough: false,
 		maxAge: "7d",
 		immutable: true,

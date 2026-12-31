@@ -1,0 +1,506 @@
+{
+  "Aki-1_HCG_Spine": {
+    "name": "Yagi — HCG 1",
+    "character": "Yagi",
+    "skin": "HCG 1",
+    "source": "kaijuprincess2"
+  },
+  "Aki-2_HCG": {
+    "name": "Yagi — HCG 2",
+    "character": "Yagi",
+    "skin": "HCG 2",
+    "source": "kaijuprincess2"
+  },
+  "BossShow_008": {
+    "name": "Boss Cut-in #008",
+    "character": "Bosses",
+    "skin": "Cut-in 008",
+    "source": "kaijuprincess2"
+  },
+  "BossShow_012": {
+    "name": "Boss Cut-in #012",
+    "character": "Bosses",
+    "skin": "Cut-in 012",
+    "source": "kaijuprincess2"
+  },
+  "BossShow_016": {
+    "name": "Boss Cut-in #016",
+    "character": "Bosses",
+    "skin": "Cut-in 016",
+    "source": "kaijuprincess2"
+  },
+  "BossShow_020": {
+    "name": "Boss Cut-in #020",
+    "character": "Bosses",
+    "skin": "Cut-in 020",
+    "source": "kaijuprincess2"
+  },
+  "BossShow_024": {
+    "name": "Boss Cut-in #024",
+    "character": "Bosses",
+    "skin": "Cut-in 024",
+    "source": "kaijuprincess2"
+  },
+  "BossShow_028": {
+    "name": "Boss Cut-in #028",
+    "character": "Bosses",
+    "skin": "Cut-in 028",
+    "source": "kaijuprincess2"
+  },
+  "BossShow_033": {
+    "name": "Boss Cut-in #033",
+    "character": "Bosses",
+    "skin": "Cut-in 033",
+    "source": "kaijuprincess2"
+  },
+  "BossShow_Q1": {
+    "name": "Poochi Q — Boss Cut-in",
+    "character": "Poochi Q",
+    "skin": "Boss Cut-in",
+    "source": "kaijuprincess2"
+  },
+  "Georgie_Stand": {
+    "name": "Georgie — Standing",
+    "character": "Georgie",
+    "skin": "Standing",
+    "source": "kaijuprincess2"
+  },
+  "Georgy_spine": {
+    "name": "Georgie — HCG",
+    "character": "Georgie",
+    "skin": "HCG",
+    "source": "kaijuprincess2"
+  },
+  "HCG_Demon_Spine": {
+    "name": "Poochi Q — Devil (HCG)",
+    "character": "Poochi Q",
+    "skin": "Devil (HCG)",
+    "source": "kaijuprincess2"
+  },
+  "HCG_Magical": {
+    "name": "Poochi Q — Magical Girl (HCG)",
+    "character": "Poochi Q",
+    "skin": "Magical Girl (HCG)",
+    "source": "kaijuprincess2"
+  },
+  "HCG_Swimsuit_Spine": {
+    "name": "Poochi Q — Swimsuit (HCG)",
+    "character": "Poochi Q",
+    "skin": "Swimsuit (HCG)",
+    "source": "kaijuprincess2"
+  },
+  "HCG_Wedding": {
+    "name": "Poochi Q — Wedding (HCG)",
+    "character": "Poochi Q",
+    "skin": "Wedding (HCG)",
+    "source": "kaijuprincess2"
+  },
+  "HMode_Spread_Ass": {
+    "name": "Poochi Q — Spread: Ass",
+    "character": "Poochi Q",
+    "skin": "Spread: Ass",
+    "source": "kaijuprincess2"
+  },
+  "HMode_Spread_Face": {
+    "name": "Poochi Q — Spread: Face",
+    "character": "Poochi Q",
+    "skin": "Spread: Face",
+    "source": "kaijuprincess2"
+  },
+  "HMode_Spread_Foot": {
+    "name": "Poochi Q — Spread: Footjob",
+    "character": "Poochi Q",
+    "skin": "Spread: Footjob",
+    "source": "kaijuprincess2"
+  },
+  "HMode_Spread_Oppai": {
+    "name": "Poochi Q — Spread: Chest",
+    "character": "Poochi Q",
+    "skin": "Spread: Chest",
+    "source": "kaijuprincess2"
+  },
+  "HMode_Spread_Pussy": {
+    "name": "Poochi Q — Spread: Pussy",
+    "character": "Poochi Q",
+    "skin": "Spread: Pussy",
+    "source": "kaijuprincess2"
+  },
+  "KPQ_Cook": {
+    "name": "Poochi Q — Cooking",
+    "character": "Poochi Q",
+    "skin": "Cooking",
+    "source": "kaijuprincess2"
+  },
+  "KPQ_HCG_Blowjob": {
+    "name": "Poochi Q — Blowjob (HCG)",
+    "character": "Poochi Q",
+    "skin": "Blowjob (HCG)",
+    "source": "kaijuprincess2"
+  },
+  "KPQ_HCG_Nun": {
+    "name": "Poochi Q — Nun (HCG)",
+    "character": "Poochi Q",
+    "skin": "Nun (HCG)",
+    "source": "kaijuprincess2"
+  },
+  "KPQ_HMode_Cowgirl": {
+    "name": "Poochi Q — Cowgirl (H-Mode)",
+    "character": "Poochi Q",
+    "skin": "Cowgirl (H-Mode)",
+    "source": "kaijuprincess2"
+  },
+  "KPQ_HMode_DoggyStyle": {
+    "name": "Poochi Q — Doggystyle (H-Mode)",
+    "character": "Poochi Q",
+    "skin": "Doggystyle (H-Mode)",
+    "source": "kaijuprincess2"
+  },
+  "KPQ_HMode_Normal": {
+    "name": "Poochi Q — Missionary (H-Mode)",
+    "character": "Poochi Q",
+    "skin": "Missionary (H-Mode)",
+    "source": "kaijuprincess2"
+  },
+  "KPQ_Main": {
+    "name": "Poochi Q — Main Lobby",
+    "character": "Poochi Q",
+    "skin": "Main Lobby",
+    "source": "kaijuprincess2"
+  },
+  "KPQ_Stand": {
+    "name": "Poochi Q — Standing",
+    "character": "Poochi Q",
+    "skin": "Standing",
+    "source": "kaijuprincess2"
+  },
+  "KPQ_TakeCare": {
+    "name": "Poochi Q — Take Care",
+    "character": "Poochi Q",
+    "skin": "Take Care",
+    "source": "kaijuprincess2"
+  },
+  "Monster_000": {
+    "name": "Monster 000",
+    "character": "Monsters",
+    "skin": "000",
+    "source": "kaijuprincess2"
+  },
+  "Monster_001": {
+    "name": "Monster 001",
+    "character": "Monsters",
+    "skin": "001",
+    "source": "kaijuprincess2"
+  },
+  "Monster_002": {
+    "name": "Monster 002",
+    "character": "Monsters",
+    "skin": "002",
+    "source": "kaijuprincess2"
+  },
+  "Monster_003": {
+    "name": "Monster 003",
+    "character": "Monsters",
+    "skin": "003",
+    "source": "kaijuprincess2"
+  },
+  "Monster_004": {
+    "name": "Monster 004",
+    "character": "Monsters",
+    "skin": "004",
+    "source": "kaijuprincess2"
+  },
+  "Monster_005": {
+    "name": "Monster 005",
+    "character": "Monsters",
+    "skin": "005",
+    "source": "kaijuprincess2"
+  },
+  "Monster_006": {
+    "name": "Monster 006",
+    "character": "Monsters",
+    "skin": "006",
+    "source": "kaijuprincess2"
+  },
+  "Monster_007": {
+    "name": "Monster 007",
+    "character": "Monsters",
+    "skin": "007",
+    "source": "kaijuprincess2"
+  },
+  "Monster_008": {
+    "name": "Monster 008",
+    "character": "Monsters",
+    "skin": "008",
+    "source": "kaijuprincess2"
+  },
+  "Monster_009": {
+    "name": "Monster 009",
+    "character": "Monsters",
+    "skin": "009",
+    "source": "kaijuprincess2"
+  },
+  "Monster_012": {
+    "name": "Monster 012",
+    "character": "Monsters",
+    "skin": "012",
+    "source": "kaijuprincess2"
+  },
+  "Monster_013": {
+    "name": "Monster 013",
+    "character": "Monsters",
+    "skin": "013",
+    "source": "kaijuprincess2"
+  },
+  "Monster_014": {
+    "name": "Monster 014",
+    "character": "Monsters",
+    "skin": "014",
+    "source": "kaijuprincess2"
+  },
+  "Monster_015": {
+    "name": "Monster 015",
+    "character": "Monsters",
+    "skin": "015",
+    "source": "kaijuprincess2"
+  },
+  "Monster_016": {
+    "name": "Monster 016",
+    "character": "Monsters",
+    "skin": "016",
+    "source": "kaijuprincess2"
+  },
+  "Monster_017": {
+    "name": "Monster 017",
+    "character": "Monsters",
+    "skin": "017",
+    "source": "kaijuprincess2"
+  },
+  "Monster_018": {
+    "name": "Monster 018",
+    "character": "Monsters",
+    "skin": "018",
+    "source": "kaijuprincess2"
+  },
+  "Monster_019": {
+    "name": "Monster 019",
+    "character": "Monsters",
+    "skin": "019",
+    "source": "kaijuprincess2"
+  },
+  "Monster_020": {
+    "name": "Monster 020",
+    "character": "Monsters",
+    "skin": "020",
+    "source": "kaijuprincess2"
+  },
+  "Monster_021": {
+    "name": "Monster 021",
+    "character": "Monsters",
+    "skin": "021",
+    "source": "kaijuprincess2"
+  },
+  "Monster_022": {
+    "name": "Monster 022",
+    "character": "Monsters",
+    "skin": "022",
+    "source": "kaijuprincess2"
+  },
+  "Monster_023": {
+    "name": "Monster 023",
+    "character": "Monsters",
+    "skin": "023",
+    "source": "kaijuprincess2"
+  },
+  "Monster_024": {
+    "name": "Monster 024",
+    "character": "Monsters",
+    "skin": "024",
+    "source": "kaijuprincess2"
+  },
+  "Monster_025": {
+    "name": "Monster 025",
+    "character": "Monsters",
+    "skin": "025",
+    "source": "kaijuprincess2"
+  },
+  "Monster_026": {
+    "name": "Monster 026",
+    "character": "Monsters",
+    "skin": "026",
+    "source": "kaijuprincess2"
+  },
+  "Monster_028": {
+    "name": "Monster 028",
+    "character": "Monsters",
+    "skin": "028",
+    "source": "kaijuprincess2"
+  },
+  "Monster_029": {
+    "name": "Monster 029",
+    "character": "Monsters",
+    "skin": "029",
+    "source": "kaijuprincess2"
+  },
+  "Monster_030": {
+    "name": "Monster 030",
+    "character": "Monsters",
+    "skin": "030",
+    "source": "kaijuprincess2"
+  },
+  "Monster_031": {
+    "name": "Monster 031",
+    "character": "Monsters",
+    "skin": "031",
+    "source": "kaijuprincess2"
+  },
+  "Monster_032": {
+    "name": "Monster 032",
+    "character": "Monsters",
+    "skin": "032",
+    "source": "kaijuprincess2"
+  },
+  "Monster_033": {
+    "name": "Monster 033",
+    "character": "Monsters",
+    "skin": "033",
+    "source": "kaijuprincess2"
+  },
+  "Monster_034": {
+    "name": "Monster 034",
+    "character": "Monsters",
+    "skin": "034",
+    "source": "kaijuprincess2"
+  },
+  "Monster_035": {
+    "name": "Monster 035",
+    "character": "Monsters",
+    "skin": "035",
+    "source": "kaijuprincess2"
+  },
+  "Monster_036": {
+    "name": "Monster 036",
+    "character": "Monsters",
+    "skin": "036",
+    "source": "kaijuprincess2"
+  },
+  "Monster_037": {
+    "name": "Monster 037",
+    "character": "Monsters",
+    "skin": "037",
+    "source": "kaijuprincess2"
+  },
+  "Monster_038": {
+    "name": "Monster 038",
+    "character": "Monsters",
+    "skin": "038",
+    "source": "kaijuprincess2"
+  },
+  "Neko_HCG": {
+    "name": "Nyan — HCG",
+    "character": "Nyan",
+    "skin": "HCG",
+    "source": "kaijuprincess2"
+  },
+  "Nun_Stand": {
+    "name": "Mrs. Nun — Standing",
+    "character": "Mrs. Nun",
+    "skin": "Standing",
+    "source": "kaijuprincess2"
+  },
+  "Nyan_Stand": {
+    "name": "Nyan — Standing",
+    "character": "Nyan",
+    "skin": "Standing",
+    "source": "kaijuprincess2"
+  },
+  "Q_Cooking": {
+    "name": "Poochi Q — Chibi Cooking",
+    "character": "Poochi Q",
+    "skin": "Chibi Cooking",
+    "source": "kaijuprincess2"
+  },
+  "Q_Front": {
+    "name": "Poochi Q — Chibi Front",
+    "character": "Poochi Q",
+    "skin": "Chibi Front",
+    "source": "kaijuprincess2"
+  },
+  "Q_eat": {
+    "name": "Poochi Q — Chibi Eat",
+    "character": "Poochi Q",
+    "skin": "Chibi Eat",
+    "source": "kaijuprincess2"
+  },
+  "Q_explore": {
+    "name": "Poochi Q — Explore",
+    "character": "Poochi Q",
+    "skin": "Explore",
+    "source": "kaijuprincess2"
+  },
+  "Q_explore_n": {
+    "name": "Poochi Q — Explore (Alt)",
+    "character": "Poochi Q",
+    "skin": "Explore (Alt)",
+    "source": "kaijuprincess2"
+  },
+  "Shop_Neko": {
+    "name": "Nyan — Shop",
+    "character": "Nyan",
+    "skin": "Shop",
+    "source": "kaijuprincess2"
+  },
+  "Type-V_HCG_1": {
+    "name": "Type-V — HCG 1",
+    "character": "Type-V",
+    "skin": "HCG 1",
+    "source": "kaijuprincess2"
+  },
+  "Type-V_Stand_Lv1": {
+    "name": "Type-V — Standing (Lv.1)",
+    "character": "Type-V",
+    "skin": "Standing Lv.1",
+    "source": "kaijuprincess2"
+  },
+  "Type-V_Stand_Lv2": {
+    "name": "Type-V — Standing (Lv.2)",
+    "character": "Type-V",
+    "skin": "Standing Lv.2",
+    "source": "kaijuprincess2"
+  },
+  "Type-V_Stand_Lv3": {
+    "name": "Type-V — Standing (Lv.3)",
+    "character": "Type-V",
+    "skin": "Standing Lv.3",
+    "source": "kaijuprincess2"
+  },
+  "TypeV-HCG2": {
+    "name": "Type-V — HCG 2",
+    "character": "Type-V",
+    "skin": "HCG 2",
+    "source": "kaijuprincess2"
+  },
+  "TypeV-HCG3": {
+    "name": "Type-V — HCG 3",
+    "character": "Type-V",
+    "skin": "HCG 3",
+    "source": "kaijuprincess2"
+  },
+  "Yagi_Stand": {
+    "name": "Yagi — Standing",
+    "character": "Yagi",
+    "skin": "Standing",
+    "source": "kaijuprincess2"
+  },
+  "eat_5": {
+    "name": "Poochi Q — Eat Effect",
+    "character": "Poochi Q",
+    "skin": "Eat Effect",
+    "source": "kaijuprincess2"
+  },
+  "player": {
+    "name": "Mr. Chef — Explore",
+    "character": "Mr. Chef",
+    "skin": "Explore",
+    "source": "kaijuprincess2"
+  }
+}
