@@ -3403,6 +3403,7 @@ function applyKaiju2HcgScenes(models) {
 			altLang: scene.altLang || "JA",
 			censor: scene.censor === true,
 			freeH: null,
+			slotPool: Array.isArray(scene.slotPool) ? scene.slotPool : [],
 			eventSfx: scene.eventSfx || null,
 		};
 		if (scene.audio?.tracks?.length) m.audio = scene.audio;

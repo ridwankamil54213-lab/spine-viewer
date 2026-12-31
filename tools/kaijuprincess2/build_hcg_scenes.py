@@ -49,9 +49,9 @@ WS_RE = re.compile(r"\s+")
 # (folder_id, spine_id, dma_list, fallback_bgm)
 TARGETS = [
     ("Type-V_HCG_1", 301, ["dma10001"], "bgm42"),
-    ("TypeV-HCG2", 302, ["dma10002"], "bgm42"),
+    ("Neko_HCG", 302, ["dma10002"], "bgm44"),
     ("Aki-1_HCG_Spine", 303, ["dma10003"], "bgm43"),
-    ("Neko_HCG", 304, ["dma10004"], "bgm44"),
+    ("TypeV-HCG2", 304, ["dma10004"], "bgm42"),
     ("Georgy_spine", 305, ["dma10005"], "bgm44"),
     ("Aki-2_HCG", 306, ["dma10006"], "bgm43"),
     ("TypeV-HCG3", 307, ["dma10007"], "bgm42"),
@@ -173,14 +173,52 @@ def main() -> int:
             raise RuntimeError(f"Missing skeleton JSON for HCG {folder}: {skel_path}")
         skel = json.loads(skel_path.read_text(encoding="utf-8"))
         anim_lookup = {a.lower(): a for a in skel.get("animations", {})}
-        valid_skins = {s["name"] for s in skel.get("skins", [])}
-        valid_slots = {s["name"] for s in skel.get("slots", [])}
+        skin_lookup = {s["name"].lower(): s["name"] for s in skel.get("skins", [])}
+        non_default_skins = [s["name"] for s in skel.get("skins", []) if s["name"] != "default"]
+        first_skin = non_default_skins[0] if non_default_skins else None
+        slot_lookup = {s["name"].lower(): s["name"] for s in skel.get("slots", [])}
         skel_events = set(skel.get("events", {}).keys())
+
+        # Pre-scan all slots toggled by effID 49/62/63 (ignoring isStreamMode pra[3] == 1)
+        slot_pool_set: set[str] = set()
+        for dma_name in dma_list:
+            if dma_name not in texts:
+                continue
+            root = ET.fromstring(texts[dma_name])
+            rev_scan = False
+            for ev in root.findall(".//TDramaEvent"):
+                eid = int(ev.findtext("effID") or 0)
+                pra = [int(x.text or 0) for x in ev.findall("./praAy/int")]
+                pstr = [x.text or "" for x in ev.findall("./praStr/string")]
+                if eid == 43 and pra and pra[0] == spine_id:
+                    rev_scan = True
+                    continue
+                if not rev_scan:
+                    continue
+                if eid == 49 and pstr and pstr[0].strip():
+                    if len(pra) >= 4 and pra[3] == 1:
+                        continue
+                    for sl in pstr[0].split(":"):
+                        m = slot_lookup.get(sl.strip().lower())
+                        if m:
+                            slot_pool_set.add(m)
+                elif eid == 62 and pstr and pstr[0].strip():
+                    for sl in pstr[0].split(":"):
+                        m = slot_lookup.get(sl.strip().lower())
+                        if m:
+                            slot_pool_set.add(m)
+                elif eid == 63 and pstr:
+                    for part in pstr[:2]:
+                        for sl in (part or "").split(":"):
+                            m = slot_lookup.get(sl.strip().lower())
+                            if m:
+                                slot_pool_set.add(m)
+        slot_pool = sorted(slot_pool_set)
 
         cur_anim = next(iter(skel.get("animations", {}).keys()), "")
         cur_speed = 1.0
         cur_skins: list[str] = []
-        hidden_slots: set[str] = set()
+        visible_slots: set[str] = set(slot_pool)
         pending_sfx: str | None = None
         chosen_bgm: str | None = fallback_bgm if fallback_bgm in audio_objs else None
 
@@ -237,36 +275,42 @@ def main() -> int:
                         ensure_phase(cur_anim, cur_speed, cur_skins)
                 elif eid in (48, 61) and pstr and pstr[0].strip():
                     raw_s = pstr[0].strip()
-                    picked = [s.strip() for s in raw_s.split(":") if s.strip() in valid_skins]
+                    picked = []
+                    for s in raw_s.split(":"):
+                        ms = skin_lookup.get(s.strip().lower())
+                        if ms and ms not in picked:
+                            picked.append(ms)
                     if picked:
                         cur_skins = picked
                 elif eid == 49 and pstr and pstr[0].strip():
+                    if len(pra) >= 4 and pra[3] == 1:
+                        continue
                     is_on = (pra[1] != 0) if len(pra) >= 2 else False
                     for sl in pstr[0].split(":"):
-                        sl = sl.strip()
-                        if sl not in valid_slots:
+                        ms = slot_lookup.get(sl.strip().lower())
+                        if not ms:
                             continue
                         if is_on:
-                            hidden_slots.discard(sl)
+                            visible_slots.add(ms)
                         else:
-                            hidden_slots.add(sl)
+                            visible_slots.discard(ms)
                 elif eid in (62, 63) and pstr:
                     if eid == 62 and pstr[0].strip():
                         for sl in pstr[0].split(":"):
-                            sl = sl.strip()
-                            if sl in valid_slots:
-                                hidden_slots.discard(sl)
+                            ms = slot_lookup.get(sl.strip().lower())
+                            if ms:
+                                visible_slots.add(ms)
                     elif eid == 63:
                         if len(pstr) >= 1 and pstr[0].strip():
                             for sl in pstr[0].split(":"):
-                                sl = sl.strip()
-                                if sl in valid_slots:
-                                    hidden_slots.discard(sl)
+                                ms = slot_lookup.get(sl.strip().lower())
+                                if ms:
+                                    visible_slots.add(ms)
                         if len(pstr) >= 2 and pstr[1].strip():
                             for sl in pstr[1].split(":"):
-                                sl = sl.strip()
-                                if sl in valid_slots:
-                                    hidden_slots.add(sl)
+                                ms = slot_lookup.get(sl.strip().lower())
+                                if ms:
+                                    visible_slots.discard(ms)
                 elif eid == 1 and len(pra) >= 3 and pra[2] > 0:
                     spk_id = pra[0]
                     tid = pra[2]
@@ -285,30 +329,50 @@ def main() -> int:
                         dur = round(max(1.2, audio_lengths[voice_clip] + 0.35), 2)
                     else:
                         dur = round(max(2.0, min(6.5, len(en or ja) * 0.055 + 1.2)), 2)
+                    eff_skins = list(cur_skins) if cur_skins else ([first_skin] if first_skin else [])
                     line = {
                         "speaker": char_map.get(spk_id, "") if spk_id > 0 else "",
                         "text": en or ja,
                         "textZh": ja,
-                        "dur": dur,
+                        "seconds": dur,
                     }
                     if voice_clip:
                         line["voice"] = f"{AUDIO_BASE}/{voice_clip}.mp3"
                         total_voiced += 1
-                    if cur_skins:
-                        line["skins"] = list(cur_skins)
-                    if hidden_slots:
-                        line["hideSlots"] = sorted(hidden_slots)
+                    if eff_skins:
+                        line["skins"] = eff_skins
+                    if slot_pool:
+                        line["showSlots"] = sorted(visible_slots & slot_pool_set)
                     if pending_sfx:
-                        line["sfx"] = f"{AUDIO_BASE}/{pending_sfx}.mp3"
+                        line["sfx"] = [f"{AUDIO_BASE}/{pending_sfx}.mp3"]
                         pending_sfx = None
                     ph["lines"].append(line)
                     ph["seconds"] = round(ph["seconds"] + dur, 2)
                     total_lines += 1
 
-        # Remove empty phases
+        # Remove empty phases and normalize phase skins/showSlots/seconds
         phases = [p for p in phases if p["lines"]]
         if not phases:
             raise RuntimeError(f"No phases built for HCG {folder} (dmas={dma_list})")
+
+        audio_tracks: list[str] = []
+        seen_tracks: set[str] = set()
+        for p in phases:
+            first_ls = next((l["skins"] for l in p["lines"] if l.get("skins")), None)
+            if first_ls:
+                p["skins"] = list(first_ls)
+            elif first_skin:
+                p["skins"] = [first_skin]
+            if slot_pool:
+                first_sl = next((l["showSlots"] for l in p["lines"] if "showSlots" in l), None)
+                if first_sl is not None:
+                    p["showSlots"] = list(first_sl)
+            p["seconds"] = round(sum(l["seconds"] for l in p["lines"]), 2)
+            for l in p["lines"]:
+                v = l.get("voice")
+                if v and v not in seen_tracks:
+                    seen_tracks.add(v)
+                    audio_tracks.append(v)
 
         if chosen_bgm:
             need_audio.add(chosen_bgm)
@@ -323,13 +387,18 @@ def main() -> int:
             "altLang": "JA",
             "censor": False,
             "bgm": f"{AUDIO_BASE}/{chosen_bgm}.mp3" if chosen_bgm else None,
+            "slotPool": slot_pool,
             "eventSfx": ev_sfx_out,
             "touch": [],
             "phases": phases,
+            "audio": {
+                "lang": "JA",
+                "tracks": audio_tracks,
+            },
         }
         v_cnt = sum(1 for p in phases for l in p["lines"] if l.get("voice"))
         l_cnt = sum(len(p["lines"]) for p in phases)
-        print(f"  {folder:20s}: {len(phases):2d} phases, {l_cnt:3d} lines, {v_cnt:3d} voiced, bgm={chosen_bgm}", flush=True)
+        print(f"  {folder:20s}: {len(phases):2d} phases, {l_cnt:3d} lines, {v_cnt:3d} voiced, slots={len(slot_pool):2d}, bgm={chosen_bgm}", flush=True)
 
     # Extract all needed audio clips into assets/kaijuprincess2-audio/
     AUDIO_DIR.mkdir(parents=True, exist_ok=True)
@@ -375,9 +444,11 @@ def main() -> int:
                     missing.append(u)
         for ph in sc["phases"]:
             for l in ph["lines"]:
-                for k in ("voice", "sfx"):
-                    if l.get(k) and not (AUDIO_DIR / Path(l[k]).name).exists():
-                        missing.append(l[k])
+                if l.get("voice") and not (AUDIO_DIR / Path(l["voice"]).name).exists():
+                    missing.append(l["voice"])
+                for u in l.get("sfx") or []:
+                    if not (AUDIO_DIR / Path(u).name).exists():
+                        missing.append(u)
 
     print(f"\nDONE: {len(scenes_out)} HCG scenes, {total_lines} lines, {total_voiced} voiced, missing_mp3={len(missing)}")
     if missing:

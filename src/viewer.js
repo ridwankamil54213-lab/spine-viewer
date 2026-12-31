@@ -6899,7 +6899,10 @@ function renderCtTimeline(model) {
 		(lastUserSkin.skin === "default" ||
 			lastUserSkin.skin === "(tanpa skin)" ||
 			!!skData?.findSkin?.(lastUserSkin.skin));
-	CT.userSkin = canReuseSkin ? lastUserSkin.skin : null;
+	const hasSceneSkins = phases.some(
+		(p) => p.skins?.length || p.lines?.some((l) => l.skins?.length)
+	);
+	CT.userSkin = !hasSceneSkins && canReuseSkin ? lastUserSkin.skin : null;
 	ui.track.innerHTML = "";
 	if (!phases.length) {
 		ui.root.hidden = true;
