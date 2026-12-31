@@ -1,0 +1,5588 @@
+{
+ "families": [
+  {
+   "root": "shoujoukaisen/anhuofeng01",
+   "name": "闇火風",
+   "members": [
+    {
+     "id": "shoujoukaisen/anhuofeng01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/battlespine_anhuofeng01",
+     "label": "Battle"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/ashi01",
+   "name": "阿時",
+   "members": [
+    {
+     "id": "shoujoukaisen/ashi01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_ashi01",
+     "label": "BG 01"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/ayu01",
+   "name": "Ayu01",
+   "members": [
+    {
+     "id": "shoujoukaisen/ayu01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/ayu02",
+     "label": "Form 02"
+    },
+    {
+     "id": "shoujoukaisen/ayu_03",
+     "label": "Form 03"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/ayuyuji01",
+   "name": "阿羽&虞姫",
+   "members": [
+    {
+     "id": "shoujoukaisen/ayuyuji01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_ayuyuji01",
+     "label": "BG 01"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/babutianlong01",
+   "name": "Babutianlong01",
+   "members": [
+    {
+     "id": "shoujoukaisen/babutianlong01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/q_babutianlong01",
+     "label": "Chibi"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/baijuyi01",
+   "name": "白居易",
+   "members": [
+    {
+     "id": "shoujoukaisen/baijuyi01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_baijuyi01",
+     "label": "BG 01"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/baize01",
+   "name": "Baize01",
+   "members": [
+    {
+     "id": "shoujoukaisen/baize01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/q_baize01",
+     "label": "Chibi"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/banyuanjun01",
+   "name": "Banyuanjun01",
+   "members": [
+    {
+     "id": "shoujoukaisen/banyuanjun01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/q_banyuanjun01",
+     "label": "Chibi"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/baosi01",
+   "name": "褒姒",
+   "members": [
+    {
+     "id": "shoujoukaisen/baosi01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_baosi01",
+     "label": "BG 01"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/baqishemao01",
+   "name": "Baqishemao01",
+   "members": [
+    {
+     "id": "shoujoukaisen/baqishemao01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/q_baqishemao01",
+     "label": "Chibi"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/bashenjiushi01",
+   "name": "Bashenjiushi01",
+   "members": [
+    {
+     "id": "shoujoukaisen/bashenjiushi01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/q_bashenjiushi01",
+     "label": "Chibi"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/beiluoshimen01",
+   "name": "Beiluoshimen01",
+   "members": [
+    {
+     "id": "shoujoukaisen/beiluoshimen01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/q_beiluoshimen01",
+     "label": "Chibi"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/bianfuren01",
+   "name": "卞夫人",
+   "members": [
+    {
+     "id": "shoujoukaisen/bianfuren01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_bianfuren01",
+     "label": "BG 01"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/bulianshi01",
+   "name": "歩練師",
+   "members": [
+    {
+     "id": "shoujoukaisen/bulianshi01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/bulianshi02",
+     "label": "自転車騎士"
+    },
+    {
+     "id": "shoujoukaisen/bg_bulianshi01",
+     "label": "BG 01"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/caiwenji01",
+   "name": "蔡文姫",
+   "members": [
+    {
+     "id": "shoujoukaisen/caiwenji01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/caiwenji02",
+     "label": "彗星スパイク"
+    },
+    {
+     "id": "shoujoukaisen/caiwenji03",
+     "label": "平凡な朝"
+    },
+    {
+     "id": "shoujoukaisen/caiwenji04",
+     "label": "真夏の果実"
+    },
+    {
+     "id": "shoujoukaisen/bg_caiwenji02",
+     "label": "BG 02"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/cangyuanlengyanju01",
+   "name": "Cangyuanlengyanju01",
+   "members": [
+    {
+     "id": "shoujoukaisen/cangyuanlengyanju01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/q_cangyuanlengyanju01",
+     "label": "Chibi"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/canjianshengxintongyuan01",
+   "name": "残剣聖心·童淵",
+   "members": [
+    {
+     "id": "shoujoukaisen/canjianshengxintongyuan01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_canjianshengxintongyuan01",
+     "label": "BG 01"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/caocao01",
+   "name": "曹操",
+   "members": [
+    {
+     "id": "shoujoukaisen/caocao01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/caocao02",
+     "label": "パーティーの星"
+    },
+    {
+     "id": "shoujoukaisen/caocao03",
+     "label": "スクールメモリー"
+    },
+    {
+     "id": "shoujoukaisen/caocao04",
+     "label": "専属シークレット"
+    },
+    {
+     "id": "shoujoukaisen/bg_caocao01",
+     "label": "BG 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_caocao02",
+     "label": "BG 02"
+    },
+    {
+     "id": "shoujoukaisen/bg_caocao03",
+     "label": "BG 03"
+    },
+    {
+     "id": "shoujoukaisen/huajia_caocao01",
+     "label": "花嫁"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/caochong01",
+   "name": "曹冲",
+   "members": [
+    {
+     "id": "shoujoukaisen/caochong01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/caochong02",
+     "label": "守護精霊"
+    },
+    {
+     "id": "shoujoukaisen/caochong03",
+     "label": "新年憂いなし"
+    },
+    {
+     "id": "shoujoukaisen/bg_caochong01",
+     "label": "BG 01"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/caohong01",
+   "name": "曹洪",
+   "members": [
+    {
+     "id": "shoujoukaisen/caohong01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/caohong02",
+     "label": "全年無休"
+    },
+    {
+     "id": "shoujoukaisen/caohong03",
+     "label": "情熱的に急接近"
+    },
+    {
+     "id": "shoujoukaisen/bg_caohong01",
+     "label": "BG 01"
+    },
+    {
+     "id": "shoujoukaisen/battlespine_caohong01",
+     "label": "Battle"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/caopi01",
+   "name": "曹丕",
+   "members": [
+    {
+     "id": "shoujoukaisen/caopi01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/caopi02",
+     "label": "試験の達人"
+    },
+    {
+     "id": "shoujoukaisen/caopi03",
+     "label": "助けてよ〜"
+    },
+    {
+     "id": "shoujoukaisen/bg_caopi01",
+     "label": "BG 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_caopi02",
+     "label": "BG 02"
+    },
+    {
+     "id": "shoujoukaisen/bg_caopi03",
+     "label": "BG 03"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/caoren01",
+   "name": "曹仁",
+   "members": [
+    {
+     "id": "shoujoukaisen/caoren01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/caoren02",
+     "label": "やっちゃった"
+    },
+    {
+     "id": "shoujoukaisen/caoren03",
+     "label": "専用席"
+    },
+    {
+     "id": "shoujoukaisen/bg_caoren02",
+     "label": "BG 02"
+    },
+    {
+     "id": "shoujoukaisen/bg_caoren03",
+     "label": "BG 03"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/caozhang01",
+   "name": "曹彰",
+   "members": [
+    {
+     "id": "shoujoukaisen/caozhang01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/caozhang02",
+     "label": "スイカウィーク"
+    },
+    {
+     "id": "shoujoukaisen/caozhang03",
+     "label": "漂流記"
+    },
+    {
+     "id": "shoujoukaisen/bg_caozhang02",
+     "label": "BG 02"
+    },
+    {
+     "id": "shoujoukaisen/bg_caozhang03",
+     "label": "BG 03"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/caozhen01",
+   "name": "曹真",
+   "members": [
+    {
+     "id": "shoujoukaisen/caozhen01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/caozhen02",
+     "label": "惑わしの波を断つ"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/caozhi01",
+   "name": "曹植",
+   "members": [
+    {
+     "id": "shoujoukaisen/caozhi01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/caozhi02",
+     "label": "詩と遠方"
+    },
+    {
+     "id": "shoujoukaisen/caozhi03",
+     "label": "ロミオ·モンテギュー"
+    },
+    {
+     "id": "shoujoukaisen/bg_caozhi02",
+     "label": "BG 02"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/changsangqingnangshu01",
+   "name": "Changsangqingnangshu01",
+   "members": [
+    {
+     "id": "shoujoukaisen/changsangqingnangshu01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/q_changsangqingnangshu01",
+     "label": "Chibi"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/chaoxinxing01",
+   "name": "Chaoxinxing01",
+   "members": [
+    {
+     "id": "shoujoukaisen/chaoxinxing01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/q_chaoxinxing01",
+     "label": "Chibi"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/chendao01",
+   "name": "陳到",
+   "members": [
+    {
+     "id": "shoujoukaisen/chendao01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/chendao02",
+     "label": "意外な飛び込み"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/chengong01",
+   "name": "陳宮",
+   "members": [
+    {
+     "id": "shoujoukaisen/chengong01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/chengong02",
+     "label": "激情のスピード"
+    },
+    {
+     "id": "shoujoukaisen/chengong03",
+     "label": "テニスの王女様"
+    },
+    {
+     "id": "shoujoukaisen/bg_chengong01",
+     "label": "BG 01"
+    },
+    {
+     "id": "shoujoukaisen/battlespine_chengong01",
+     "label": "Battle"
+    },
+    {
+     "id": "shoujoukaisen/bg_chengong02",
+     "label": "BG 02"
+    },
+    {
+     "id": "shoujoukaisen/bg_chengong03",
+     "label": "BG 03"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/chengpu01",
+   "name": "程普",
+   "members": [
+    {
+     "id": "shoujoukaisen/chengpu01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/chengpu02",
+     "label": "ドルフィンラブ"
+    },
+    {
+     "id": "shoujoukaisen/chengpu03",
+     "label": "貴重な休暇"
+    },
+    {
+     "id": "shoujoukaisen/bg_chengpu02",
+     "label": "BG 02"
+    },
+    {
+     "id": "shoujoukaisen/bg_chengpu03",
+     "label": "BG 03"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/chengyu01",
+   "name": "程昱",
+   "members": [
+    {
+     "id": "shoujoukaisen/chengyu01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/chengyu02",
+     "label": "はい、あ〜ん"
+    },
+    {
+     "id": "shoujoukaisen/chengyu03",
+     "label": "特別研究"
+    },
+    {
+     "id": "shoujoukaisen/bg_chengyu02",
+     "label": "BG 02"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/chenqingzhi01",
+   "name": "陳慶之",
+   "members": [
+    {
+     "id": "shoujoukaisen/chenqingzhi01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/chenqingzhi02",
+     "label": "告白はあなたの嘘"
+    },
+    {
+     "id": "shoujoukaisen/bg_chenqingzhi01",
+     "label": "BG 01"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/chenqun01",
+   "name": "陳群",
+   "members": [
+    {
+     "id": "shoujoukaisen/chenqun01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/chenqun02",
+     "label": "重点防护"
+    },
+    {
+     "id": "shoujoukaisen/bg_chenqun02",
+     "label": "BG 02"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/chenyuluanshishui01",
+   "name": "Chenyuluanshishui01",
+   "members": [
+    {
+     "id": "shoujoukaisen/chenyuluanshishui01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/q_chenyuluanshishui01",
+     "label": "Chibi"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/chun01",
+   "name": "春",
+   "members": [
+    {
+     "id": "shoujoukaisen/chun01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/chun02",
+     "label": "夢と海風の触れ合い"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/chunchanqingmingyuanzhen01",
+   "name": "春蝉晴明·元稹",
+   "members": [
+    {
+     "id": "shoujoukaisen/chunchanqingmingyuanzhen01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_chunchanqingmingyuanzhen01",
+     "label": "BG 01"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/cunmin01",
+   "name": "Cunmin01",
+   "members": [
+    {
+     "id": "shoujoukaisen/cunmin01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/cunmin02",
+     "label": "Form 02"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/dahuangdisunquan01",
+   "name": "大皇帝·孫権",
+   "members": [
+    {
+     "id": "shoujoukaisen/dahuangdisunquan01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_dahuangdisunquan01",
+     "label": "BG 01"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/daqiao01",
+   "name": "大喬",
+   "members": [
+    {
+     "id": "shoujoukaisen/daqiao01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/daqiao02",
+     "label": "サボり失敗"
+    },
+    {
+     "id": "shoujoukaisen/bg_daqiao01",
+     "label": "BG 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_daqiao02",
+     "label": "BG 02"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/daqiaoxiaoqiao01",
+   "name": "大喬&小喬",
+   "members": [
+    {
+     "id": "shoujoukaisen/daqiaoxiaoqiao01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/huajia_daqiaoxiaoqiao01",
+     "label": "花嫁"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/dashenbianjinzhijiechu01",
+   "name": "Dashenbianjinzhijiechu01",
+   "members": [
+    {
+     "id": "shoujoukaisen/dashenbianjinzhijiechu01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/q_dashenbianjinzhijiechu01",
+     "label": "Chibi"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/dengai01",
+   "name": "鄧艾",
+   "members": [
+    {
+     "id": "shoujoukaisen/dengai01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/dengai02",
+     "label": "タピオカチャレンジ"
+    },
+    {
+     "id": "shoujoukaisen/dengai03",
+     "label": "コードネーム「ハンター」"
+    },
+    {
+     "id": "shoujoukaisen/bg_dengai01",
+     "label": "BG 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_dengai03",
+     "label": "BG 03"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/dianwei01",
+   "name": "典韋",
+   "members": [
+    {
+     "id": "shoujoukaisen/dianwei01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_dianwei01",
+     "label": "BG 01"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/diaochan01",
+   "name": "貂蝉",
+   "members": [
+    {
+     "id": "shoujoukaisen/diaochan01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/diaochan02",
+     "label": "初恋と告白"
+    },
+    {
+     "id": "shoujoukaisen/bg_diaochan01",
+     "label": "BG 01"
+    },
+    {
+     "id": "shoujoukaisen/battlespine_diaochan01",
+     "label": "Battle"
+    },
+    {
+     "id": "shoujoukaisen/bg_diaochan02",
+     "label": "BG 02"
+    },
+    {
+     "id": "shoujoukaisen/huajia_diaochan01",
+     "label": "花嫁"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/diaochanzhaoyun01",
+   "name": "貂蝉&趙雲",
+   "members": [
+    {
+     "id": "shoujoukaisen/diaochanzhaoyun01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_diaochanzhaoyun01",
+     "label": "BG 01"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/didao01",
+   "name": "Didao01",
+   "members": [
+    {
+     "id": "shoujoukaisen/didao01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/q_didao01",
+     "label": "Chibi"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/dijiang01",
+   "name": "Dijiang01",
+   "members": [
+    {
+     "id": "shoujoukaisen/dijiang01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/q_dijiang01",
+     "label": "Chibi"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/dingfeng01",
+   "name": "丁奉",
+   "members": [
+    {
+     "id": "shoujoukaisen/dingfeng01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/dingfeng02",
+     "label": "疲れた、壊そうよ"
+    },
+    {
+     "id": "shoujoukaisen/dingfeng03",
+     "label": "プール当番"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/dongbai00",
+   "name": "董白 (Dongbai00)",
+   "members": [
+    {
+     "id": "shoujoukaisen/dongbai00",
+     "label": "Form 00"
+    },
+    {
+     "id": "shoujoukaisen/dongbai01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/dongbai02",
+     "label": "邪神覚醒"
+    },
+    {
+     "id": "shoujoukaisen/dongbai03",
+     "label": "謹賀新年"
+    },
+    {
+     "id": "shoujoukaisen/dongbai04",
+     "label": "残った温もり"
+    },
+    {
+     "id": "shoujoukaisen/dongbai05",
+     "label": "心の中の春"
+    },
+    {
+     "id": "shoujoukaisen/bg_dongbai00",
+     "label": "BG 00"
+    },
+    {
+     "id": "shoujoukaisen/bg_dongbai02",
+     "label": "BG 02"
+    },
+    {
+     "id": "shoujoukaisen/bg_dongbai03",
+     "label": "BG 03"
+    },
+    {
+     "id": "shoujoukaisen/bg_dongbai04",
+     "label": "BG 04"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/dongfeng01",
+   "name": "董奉",
+   "members": [
+    {
+     "id": "shoujoukaisen/dongfeng01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/dongfeng02",
+     "label": "クリスマスショー"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/dongxueguzhoudufu01",
+   "name": "冬雪孤舟·杜甫",
+   "members": [
+    {
+     "id": "shoujoukaisen/dongxueguzhoudufu01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_dongxueguzhoudufu01",
+     "label": "BG 01"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/dongzhuo01",
+   "name": "董卓",
+   "members": [
+    {
+     "id": "shoujoukaisen/dongzhuo01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/dongzhuo02",
+     "label": "反則級攻撃"
+    },
+    {
+     "id": "shoujoukaisen/bg_dongzhuo01",
+     "label": "BG 01"
+    },
+    {
+     "id": "shoujoukaisen/battlespine_dongzhuo01",
+     "label": "Battle"
+    },
+    {
+     "id": "shoujoukaisen/bg_dongzhuo02",
+     "label": "BG 02"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/dudu01",
+   "name": "Dudu01",
+   "members": [
+    {
+     "id": "shoujoukaisen/dudu01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/dudu02",
+     "label": "Form 02"
+    },
+    {
+     "id": "shoujoukaisen/dudu03",
+     "label": "Form 03"
+    },
+    {
+     "id": "shoujoukaisen/dudu04",
+     "label": "Form 04"
+    },
+    {
+     "id": "shoujoukaisen/dudu05",
+     "label": "Form 05"
+    },
+    {
+     "id": "shoujoukaisen/dudu06",
+     "label": "Form 06"
+    },
+    {
+     "id": "shoujoukaisen/dudu07",
+     "label": "Form 07"
+    },
+    {
+     "id": "shoujoukaisen/dudu08",
+     "label": "Form 08"
+    },
+    {
+     "id": "shoujoukaisen/dudu09",
+     "label": "Form 09"
+    },
+    {
+     "id": "shoujoukaisen/dudu10",
+     "label": "Form 10"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/dufu01",
+   "name": "杜甫",
+   "members": [
+    {
+     "id": "shoujoukaisen/dufu01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/dufu02",
+     "label": "浪ノ花"
+    },
+    {
+     "id": "shoujoukaisen/bg_dufu02",
+     "label": "BG 02"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/duiyingduzhuolibai01",
+   "name": "对影独酌・李白",
+   "members": [
+    {
+     "id": "shoujoukaisen/duiyingduzhuolibai01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_duiyingduzhuolibai01",
+     "label": "BG 01"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/fanchou01",
+   "name": "樊稠",
+   "members": [
+    {
+     "id": "shoujoukaisen/fanchou01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/battlespine_fanchou01",
+     "label": "Battle"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/fazheng01",
+   "name": "法正",
+   "members": [
+    {
+     "id": "shoujoukaisen/fazheng01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/fazheng02",
+     "label": "特别デート"
+    },
+    {
+     "id": "shoujoukaisen/bg_fazheng01",
+     "label": "BG 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_fazheng02",
+     "label": "BG 02"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/feizuoxiaomengdufu01",
+   "name": "非昨小夢·杜甫",
+   "members": [
+    {
+     "id": "shoujoukaisen/feizuoxiaomengdufu01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_feizuoxiaomengdufu01",
+     "label": "BG 01"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/fenghuoqiankun01",
+   "name": "Fenghuoqiankun01",
+   "members": [
+    {
+     "id": "shoujoukaisen/fenghuoqiankun01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/q_fenghuoqiankun01",
+     "label": "Chibi"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/fengluotianshiziqie01",
+   "name": "Fengluotianshiziqie01",
+   "members": [
+    {
+     "id": "shoujoukaisen/fengluotianshiziqie01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/q_fengluotianshiziqie01",
+     "label": "Chibi"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/fengyuzhe01",
+   "name": "Fengyuzhe01",
+   "members": [
+    {
+     "id": "shoujoukaisen/fengyuzhe01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/q_fengyuzhe01",
+     "label": "Chibi"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/fububanzang01",
+   "name": "服部半蔵",
+   "members": [
+    {
+     "id": "shoujoukaisen/fububanzang01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/fububanzang02",
+     "label": "肉壁攻勢"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/fuguangwangshu01",
+   "name": "Fuguangwangshu01",
+   "members": [
+    {
+     "id": "shoujoukaisen/fuguangwangshu01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/fuguangwangshu02",
+     "label": "Form 02"
+    },
+    {
+     "id": "shoujoukaisen/q_fuguangwangshu01",
+     "label": "Chibi"
+    },
+    {
+     "id": "shoujoukaisen/q_fuguangwangshu02",
+     "label": "Chibi"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/fushou01",
+   "name": "伏壽",
+   "members": [
+    {
+     "id": "shoujoukaisen/fushou01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/fushou02",
+     "label": "ビーチでの出会い"
+    },
+    {
+     "id": "shoujoukaisen/fushou03",
+     "label": "ラブスイーツ"
+    },
+    {
+     "id": "shoujoukaisen/fushou04",
+     "label": "激しい戦闘事後"
+    },
+    {
+     "id": "shoujoukaisen/bg_fushou01",
+     "label": "BG 01"
+    },
+    {
+     "id": "shoujoukaisen/battlespine_fushou01",
+     "label": "Battle"
+    },
+    {
+     "id": "shoujoukaisen/bg_fushou02",
+     "label": "BG 02"
+    },
+    {
+     "id": "shoujoukaisen/bg_fushou03",
+     "label": "BG 03"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/ganfurenmifuren01",
+   "name": "甘夫人&糜夫人",
+   "members": [
+    {
+     "id": "shoujoukaisen/ganfurenmifuren01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_ganfurenmifuren01",
+     "label": "BG 01"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/ganning01",
+   "name": "甘寧",
+   "members": [
+    {
+     "id": "shoujoukaisen/ganning01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/ganning02",
+     "label": "極悪非道"
+    },
+    {
+     "id": "shoujoukaisen/ganning03",
+     "label": "悪い刑事さん"
+    },
+    {
+     "id": "shoujoukaisen/bg_ganning01",
+     "label": "BG 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_ganning02",
+     "label": "BG 02"
+    },
+    {
+     "id": "shoujoukaisen/bg_ganning03",
+     "label": "BG 03"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/gantiandemengjingzhixia01",
+   "name": "甘美な夢境の夏",
+   "members": [
+    {
+     "id": "shoujoukaisen/gantiandemengjingzhixia01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_gantiandemengjingzhixia01",
+     "label": "BG 01"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/gaoshun01",
+   "name": "高順",
+   "members": [
+    {
+     "id": "shoujoukaisen/gaoshun01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_gaoshun01",
+     "label": "BG 01"
+    },
+    {
+     "id": "shoujoukaisen/battlespine_gaoshun01",
+     "label": "Battle"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/gongsunzan01",
+   "name": "公孫瓚",
+   "members": [
+    {
+     "id": "shoujoukaisen/gongsunzan01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/gongsunzan02",
+     "label": "白き疾風"
+    },
+    {
+     "id": "shoujoukaisen/gongsunzan03",
+     "label": "雪玉の奇襲"
+    },
+    {
+     "id": "shoujoukaisen/bg_gongsunzan01",
+     "label": "BG 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_gongsunzan03",
+     "label": "BG 03"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/guanping01",
+   "name": "関平",
+   "members": [
+    {
+     "id": "shoujoukaisen/guanping01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/guanping02",
+     "label": "体育の授業後"
+    },
+    {
+     "id": "shoujoukaisen/guanping03",
+     "label": "全力応援"
+    },
+    {
+     "id": "shoujoukaisen/bg_guanping01",
+     "label": "BG 01"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/guanyinping01",
+   "name": "関銀屏",
+   "members": [
+    {
+     "id": "shoujoukaisen/guanyinping01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/guanyinping02",
+     "label": "恐怖の延長"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/guanyu01",
+   "name": "関羽",
+   "members": [
+    {
+     "id": "shoujoukaisen/guanyu01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/guanyu02",
+     "label": "帰宅部"
+    },
+    {
+     "id": "shoujoukaisen/guanyu03",
+     "label": "残さず食べなさい！"
+    },
+    {
+     "id": "shoujoukaisen/guanyu04",
+     "label": "新姿勢解除"
+    },
+    {
+     "id": "shoujoukaisen/bg_guanyu01",
+     "label": "BG 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_guanyu02",
+     "label": "BG 02"
+    },
+    {
+     "id": "shoujoukaisen/bg_guanyu03",
+     "label": "BG 03"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/guiguzi01",
+   "name": "鬼谷子",
+   "members": [
+    {
+     "id": "shoujoukaisen/guiguzi01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_guiguzi01",
+     "label": "BG 01"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/guojia01",
+   "name": "郭嘉",
+   "members": [
+    {
+     "id": "shoujoukaisen/guojia01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/guojia02",
+     "label": "虹の邂逅"
+    },
+    {
+     "id": "shoujoukaisen/bg_guojia01",
+     "label": "BG 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_guojia02",
+     "label": "BG 02"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/guonvwang01",
+   "name": "郭女王",
+   "members": [
+    {
+     "id": "shoujoukaisen/guonvwang01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_guonvwang01",
+     "label": "BG 01"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/handang01",
+   "name": "韓当",
+   "members": [
+    {
+     "id": "shoujoukaisen/handang01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/handang02",
+     "label": "女王の教え"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/hangaozuliubang01",
+   "name": "漢高祖·劉邦",
+   "members": [
+    {
+     "id": "shoujoukaisen/hangaozuliubang01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_hangaozuliubang01",
+     "label": "BG 01"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/hanxin01",
+   "name": "韓信",
+   "members": [
+    {
+     "id": "shoujoukaisen/hanxin01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_hanxin01",
+     "label": "BG 01"
+    },
+    {
+     "id": "shoujoukaisen/huajia_hanxin01",
+     "label": "花嫁"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/hanxinxiangyu01",
+   "name": "韩信&項羽",
+   "members": [
+    {
+     "id": "shoujoukaisen/hanxinxiangyu01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_hanxinxiangyu01",
+     "label": "BG 01"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/hanzhaoliediliubei01",
+   "name": "漢昭烈帝·劉備",
+   "members": [
+    {
+     "id": "shoujoukaisen/hanzhaoliediliubei01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_hanzhaoliediliubei01",
+     "label": "BG 01"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/haozhao01",
+   "name": "郝昭",
+   "members": [
+    {
+     "id": "shoujoukaisen/haozhao01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_haozhao01",
+     "label": "BG 01"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/hongchenliuli01",
+   "name": "Hongchenliuli01",
+   "members": [
+    {
+     "id": "shoujoukaisen/hongchenliuli01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/q_hongchenliuli01",
+     "label": "Chibi"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/hongmeng01",
+   "name": "Hongmeng01",
+   "members": [
+    {
+     "id": "shoujoukaisen/hongmeng01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/hongmeng02",
+     "label": "Form 02"
+    },
+    {
+     "id": "shoujoukaisen/q_hongmeng01",
+     "label": "Chibi"
+    },
+    {
+     "id": "shoujoukaisen/q_hongmeng02",
+     "label": "Chibi"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/huamulan01",
+   "name": "花木蘭",
+   "members": [
+    {
+     "id": "shoujoukaisen/huamulan01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_huamulan01",
+     "label": "BG 01"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/huanggai01",
+   "name": "黄蓋",
+   "members": [
+    {
+     "id": "shoujoukaisen/huanggai01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/huanggai02",
+     "label": "心の怪盗"
+    },
+    {
+     "id": "shoujoukaisen/bg_huanggai02",
+     "label": "BG 02"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/huanggushenchuanjiangwei01",
+   "name": "荒骨神川·姜維",
+   "members": [
+    {
+     "id": "shoujoukaisen/huanggushenchuanjiangwei01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_huanggushenchuanjiangwei01",
+     "label": "BG 01"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/huangjindang01",
+   "name": "黄巾党",
+   "members": [
+    {
+     "id": "shoujoukaisen/huangjindang01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_huangjindang01",
+     "label": "BG 01"
+    },
+    {
+     "id": "shoujoukaisen/battlespine_huangjindang01",
+     "label": "Battle"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/huangjinjinwei01",
+   "name": "黄巾近衛",
+   "members": [
+    {
+     "id": "shoujoukaisen/huangjinjinwei01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/battlespine_huangjinjinwei01",
+     "label": "Battle"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/huangjinjun01",
+   "name": "Huangjinjun01",
+   "members": [
+    {
+     "id": "shoujoukaisen/huangjinjun01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/huangjinjun02",
+     "label": "Form 02"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/huangtianqilingu01",
+   "name": "Huangtianqilingu01",
+   "members": [
+    {
+     "id": "shoujoukaisen/huangtianqilingu01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/q_huangtianqilingu01",
+     "label": "Chibi"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/huangyueying01",
+   "name": "黄月英",
+   "members": [
+    {
+     "id": "shoujoukaisen/huangyueying01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/huangyueying02",
+     "label": "無敵投手"
+    },
+    {
+     "id": "shoujoukaisen/huangyueying03",
+     "label": "曖昧なアサシン"
+    },
+    {
+     "id": "shoujoukaisen/bg_huangyueying01",
+     "label": "BG 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_huangyueying02",
+     "label": "BG 02"
+    },
+    {
+     "id": "shoujoukaisen/bg_huangyueying03",
+     "label": "BG 03"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/huangzhong01",
+   "name": "黄忠",
+   "members": [
+    {
+     "id": "shoujoukaisen/huangzhong01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_huangzhong01",
+     "label": "BG 01"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/huatuo01",
+   "name": "華佗",
+   "members": [
+    {
+     "id": "shoujoukaisen/huatuo01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_huatuo01",
+     "label": "BG 01"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/huaxiong01",
+   "name": "華雄",
+   "members": [
+    {
+     "id": "shoujoukaisen/huaxiong01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/huaxiong02",
+     "label": "観覧車の夜"
+    },
+    {
+     "id": "shoujoukaisen/huaxiong03",
+     "label": "星空の下"
+    },
+    {
+     "id": "shoujoukaisen/battlespine_huaxiong01",
+     "label": "Battle"
+    },
+    {
+     "id": "shoujoukaisen/bg_huaxiong02",
+     "label": "BG 02"
+    },
+    {
+     "id": "shoujoukaisen/bg_huaxiong03",
+     "label": "BG 03"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/huayouruomeng01",
+   "name": "Huayouruomeng01",
+   "members": [
+    {
+     "id": "shoujoukaisen/huayouruomeng01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/q_huayouruomeng01",
+     "label": "Chibi"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/hunyuandashenbian01",
+   "name": "Hunyuandashenbian01",
+   "members": [
+    {
+     "id": "shoujoukaisen/hunyuandashenbian01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/q_hunyuandashenbian01",
+     "label": "Chibi"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/jianaifeigong01",
+   "name": "Jianaifeigong01",
+   "members": [
+    {
+     "id": "shoujoukaisen/jianaifeigong01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/q_jianaifeigong01",
+     "label": "Chibi"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/jiaolongjinbian01",
+   "name": "Jiaolongjinbian01",
+   "members": [
+    {
+     "id": "shoujoukaisen/jiaolongjinbian01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/q_jiaolongjinbian01",
+     "label": "Chibi"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/jiaore01",
+   "name": "焦熱",
+   "members": [
+    {
+     "id": "shoujoukaisen/jiaore01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/battlespine_jiaore01",
+     "label": "Battle"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/jiaxu01",
+   "name": "賈ク",
+   "members": [
+    {
+     "id": "shoujoukaisen/jiaxu01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/jiaxu02",
+     "label": "狐の夏"
+    },
+    {
+     "id": "shoujoukaisen/jiaxu03",
+     "label": "冬眠期"
+    },
+    {
+     "id": "shoujoukaisen/bg_jiaxu01",
+     "label": "BG 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_jiaxu02",
+     "label": "BG 02"
+    },
+    {
+     "id": "shoujoukaisen/bg_jiaxu03",
+     "label": "BG 03"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/jibeitianlang01",
+   "name": "Jibeitianlang01",
+   "members": [
+    {
+     "id": "shoujoukaisen/jibeitianlang01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/q_jibeitianlang01",
+     "label": "Chibi"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/jinbianjuelongxinglei01",
+   "name": "Jinbianjuelongxinglei01",
+   "members": [
+    {
+     "id": "shoujoukaisen/jinbianjuelongxinglei01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/q_jinbianjuelongxinglei01",
+     "label": "Chibi"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/jinganggu01",
+   "name": "金剛骨",
+   "members": [
+    {
+     "id": "shoujoukaisen/jinganggu01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/battlespine_jinganggu01",
+     "label": "Battle"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/jingke01",
+   "name": "荊軻",
+   "members": [
+    {
+     "id": "shoujoukaisen/jingke01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_jingke01",
+     "label": "BG 01"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/jinhexinnian202501",
+   "name": "謹賀新年2025",
+   "members": [
+    {
+     "id": "shoujoukaisen/jinhexinnian202501",
+     "label": "Form 202501"
+    },
+    {
+     "id": "shoujoukaisen/jinhexinnian202601",
+     "label": "Form 202601"
+    },
+    {
+     "id": "shoujoukaisen/jinhexinnian202701",
+     "label": "Form 202701"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/jiping01",
+   "name": "吉平",
+   "members": [
+    {
+     "id": "shoujoukaisen/jiping01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/jiping02",
+     "label": "スイーツ屋さん"
+    },
+    {
+     "id": "shoujoukaisen/jiping03",
+     "label": "プールパーティー"
+    },
+    {
+     "id": "shoujoukaisen/bg_jiping01",
+     "label": "BG 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_jiping02",
+     "label": "BG 02"
+    },
+    {
+     "id": "shoujoukaisen/bg_jiping03",
+     "label": "BG 03"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/jiutanhaozhong01",
+   "name": "Jiutanhaozhong01",
+   "members": [
+    {
+     "id": "shoujoukaisen/jiutanhaozhong01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/q_jiutanhaozhong01",
+     "label": "Chibi"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/jueying01",
+   "name": "Jueying01",
+   "members": [
+    {
+     "id": "shoujoukaisen/jueying01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/q_jueying01",
+     "label": "Chibi"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/juyi01",
+   "name": "鞠義",
+   "members": [
+    {
+     "id": "shoujoukaisen/juyi01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_juyi01",
+     "label": "BG 01"
+    },
+    {
+     "id": "shoujoukaisen/battlespine_juyi01",
+     "label": "Battle"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/kexila01",
+   "name": "クティーラ",
+   "members": [
+    {
+     "id": "shoujoukaisen/kexila01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_kexila01",
+     "label": "BG 01"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/kongxianghuanmeng01",
+   "name": "Kongxianghuanmeng01",
+   "members": [
+    {
+     "id": "shoujoukaisen/kongxianghuanmeng01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/q_kongxianghuanmeng01",
+     "label": "Chibi"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/lanchencanyu01",
+   "name": "Lanchencanyu01",
+   "members": [
+    {
+     "id": "shoujoukaisen/lanchencanyu01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/q_lanchencanyu01",
+     "label": "Chibi"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/leitinglongyin01",
+   "name": "Leitinglongyin01",
+   "members": [
+    {
+     "id": "shoujoukaisen/leitinglongyin01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/q_leitinglongyin01",
+     "label": "Chibi"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/libai01",
+   "name": "李白",
+   "members": [
+    {
+     "id": "shoujoukaisen/libai01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_libai01",
+     "label": "BG 01"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/lihuotianque01",
+   "name": "Lihuotianque01",
+   "members": [
+    {
+     "id": "shoujoukaisen/lihuotianque01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/q_lihuotianque01",
+     "label": "Chibi"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/lijing01",
+   "name": "李靖",
+   "members": [
+    {
+     "id": "shoujoukaisen/lijing01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_lijing01",
+     "label": "BG 01"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/lingtong01",
+   "name": "凌統",
+   "members": [
+    {
+     "id": "shoujoukaisen/lingtong01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/lingtong02",
+     "label": "Form 02"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/liqueguosi01",
+   "name": "李傕&郭汜",
+   "members": [
+    {
+     "id": "shoujoukaisen/liqueguosi01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/liqueguosi02",
+     "label": "ハッピーツイスター"
+    },
+    {
+     "id": "shoujoukaisen/bg_liqueguosi01",
+     "label": "BG 01"
+    },
+    {
+     "id": "shoujoukaisen/battlespine_liqueguosi01",
+     "label": "Battle"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/liru01",
+   "name": "李儒",
+   "members": [
+    {
+     "id": "shoujoukaisen/liru01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/liru02",
+     "label": "一緒に起きよう！"
+    },
+    {
+     "id": "shoujoukaisen/bg_liru01",
+     "label": "BG 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_liru02",
+     "label": "BG 02"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/lisu01",
+   "name": "李粛",
+   "members": [
+    {
+     "id": "shoujoukaisen/lisu01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/battlespine_lisu01",
+     "label": "Battle"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/liubei01",
+   "name": "劉備",
+   "members": [
+    {
+     "id": "shoujoukaisen/liubei01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/liubei02",
+     "label": "特別プレゼント"
+    },
+    {
+     "id": "shoujoukaisen/liubei03",
+     "label": "気持ちいい"
+    },
+    {
+     "id": "shoujoukaisen/liubei04",
+     "label": "禁忌浴場"
+    },
+    {
+     "id": "shoujoukaisen/bg_liubei01",
+     "label": "BG 01"
+    },
+    {
+     "id": "shoujoukaisen/battlespine_liubei01",
+     "label": "Battle"
+    },
+    {
+     "id": "shoujoukaisen/bg_liubei02",
+     "label": "BG 02"
+    },
+    {
+     "id": "shoujoukaisen/bg_liubei03",
+     "label": "BG 03"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/liushan01",
+   "name": "劉禅",
+   "members": [
+    {
+     "id": "shoujoukaisen/liushan01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/liushan02",
+     "label": "私頑張るから"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/liuzhang01",
+   "name": "劉璋",
+   "members": [
+    {
+     "id": "shoujoukaisen/liuzhang01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/liuzhang02",
+     "label": "意外な邂逅"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/liyan01",
+   "name": "李彦",
+   "members": [
+    {
+     "id": "shoujoukaisen/liyan01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_liyan01",
+     "label": "BG 01"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/liyiji01",
+   "name": "酈食其",
+   "members": [
+    {
+     "id": "shoujoukaisen/liyiji01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_liyiji01",
+     "label": "BG 01"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/loading01",
+   "name": "Loading01",
+   "members": [
+    {
+     "id": "shoujoukaisen/loading01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/loading02",
+     "label": "Form 02"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/longxuan01",
+   "name": "龍旋",
+   "members": [
+    {
+     "id": "shoujoukaisen/longxuan01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/battlespine_longxuan01",
+     "label": "Battle"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/lukang01",
+   "name": "陸抗",
+   "members": [
+    {
+     "id": "shoujoukaisen/lukang01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/lukang02",
+     "label": "突然の訪問"
+    },
+    {
+     "id": "shoujoukaisen/bg_lukang01",
+     "label": "BG 01"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/luoyanzhizhu01",
+   "name": "ルルイエの主",
+   "members": [
+    {
+     "id": "shoujoukaisen/luoyanzhizhu01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_luoyanzhizhu01",
+     "label": "BG 01"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/lusu01",
+   "name": "魯粛",
+   "members": [
+    {
+     "id": "shoujoukaisen/lusu01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/lusu02",
+     "label": "週末"
+    },
+    {
+     "id": "shoujoukaisen/lusu03",
+     "label": "専属メイド"
+    },
+    {
+     "id": "shoujoukaisen/bg_lusu01",
+     "label": "BG 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_lusu02",
+     "label": "BG 02"
+    },
+    {
+     "id": "shoujoukaisen/bg_lusu03",
+     "label": "BG 03"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/luxun01",
+   "name": "陸遜",
+   "members": [
+    {
+     "id": "shoujoukaisen/luxun01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/luxun02",
+     "label": "全部ほしい"
+    },
+    {
+     "id": "shoujoukaisen/luxun03",
+     "label": "学園の怪談"
+    },
+    {
+     "id": "shoujoukaisen/bg_luxun01",
+     "label": "BG 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_luxun02",
+     "label": "BG 02"
+    },
+    {
+     "id": "shoujoukaisen/bg_luxun03",
+     "label": "BG 03"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/luzhi01",
+   "name": "盧植",
+   "members": [
+    {
+     "id": "shoujoukaisen/luzhi01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/luzhi02",
+     "label": "特別授業"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/lvbu01",
+   "name": "呂布",
+   "members": [
+    {
+     "id": "shoujoukaisen/lvbu01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_lvbu01",
+     "label": "BG 01"
+    },
+    {
+     "id": "shoujoukaisen/battlespine_lvbu01",
+     "label": "Battle"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/lvlingqi01",
+   "name": "呂玲綺",
+   "members": [
+    {
+     "id": "shoujoukaisen/lvlingqi01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/lvlingqi02",
+     "label": "飼いたい！"
+    },
+    {
+     "id": "shoujoukaisen/lvlingqi03",
+     "label": "氷上王女"
+    },
+    {
+     "id": "shoujoukaisen/bg_lvlingqi01",
+     "label": "BG 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_lvlingqi02",
+     "label": "BG 02"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/lvmeng01",
+   "name": "呂蒙",
+   "members": [
+    {
+     "id": "shoujoukaisen/lvmeng01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/lvmeng02",
+     "label": "猫カフェ"
+    },
+    {
+     "id": "shoujoukaisen/lvmeng03",
+     "label": "クリスマスプレゼント"
+    },
+    {
+     "id": "shoujoukaisen/bg_lvmeng01",
+     "label": "BG 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_lvmeng02",
+     "label": "BG 02"
+    },
+    {
+     "id": "shoujoukaisen/bg_lvmeng03",
+     "label": "BG 03"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/machao01",
+   "name": "馬超",
+   "members": [
+    {
+     "id": "shoujoukaisen/machao01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/machao02",
+     "label": "更衣室での瞬間"
+    },
+    {
+     "id": "shoujoukaisen/bg_machao01",
+     "label": "BG 01"
+    },
+    {
+     "id": "shoujoukaisen/battlespine_machao01",
+     "label": "Battle"
+    },
+    {
+     "id": "shoujoukaisen/bg_machao02",
+     "label": "BG 02"
+    },
+    {
+     "id": "shoujoukaisen/huajia_machao01",
+     "label": "花嫁"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/machaozhangfei01",
+   "name": "馬超&張飛",
+   "members": [
+    {
+     "id": "shoujoukaisen/machaozhangfei01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_machaozhangfei01",
+     "label": "BG 01"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/maliang01",
+   "name": "馬良",
+   "members": [
+    {
+     "id": "shoujoukaisen/maliang01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/maliang02",
+     "label": "特別なプレゼント"
+    },
+    {
+     "id": "shoujoukaisen/bg_maliang01",
+     "label": "BG 01"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/masu01",
+   "name": "馬謖",
+   "members": [
+    {
+     "id": "shoujoukaisen/masu01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/masu02",
+     "label": "ズーム自撮り"
+    },
+    {
+     "id": "shoujoukaisen/masu03",
+     "label": "おはよう告白"
+    },
+    {
+     "id": "shoujoukaisen/bg_masu01",
+     "label": "BG 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_masu02",
+     "label": "BG 02"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/mayunlu01",
+   "name": "馬雲騄",
+   "members": [
+    {
+     "id": "shoujoukaisen/mayunlu01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_mayunlu01",
+     "label": "BG 01"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/mengdexinshu01",
+   "name": "Mengdexinshu01",
+   "members": [
+    {
+     "id": "shoujoukaisen/mengdexinshu01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/q_mengdexinshu01",
+     "label": "Chibi"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/menghuo01",
+   "name": "孟獲",
+   "members": [
+    {
+     "id": "shoujoukaisen/menghuo01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/menghuo02",
+     "label": "獅子王"
+    },
+    {
+     "id": "shoujoukaisen/menghuo03",
+     "label": "チョコウェーブ"
+    },
+    {
+     "id": "shoujoukaisen/bg_menghuo01",
+     "label": "BG 01"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/mengzhongrencaiwenji01",
+   "name": "夢の恋人·蔡文姫",
+   "members": [
+    {
+     "id": "shoujoukaisen/mengzhongrencaiwenji01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_mengzhongrencaiwenji01",
+     "label": "BG 01"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/miheng01",
+   "name": "禰衡",
+   "members": [
+    {
+     "id": "shoujoukaisen/miheng01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/miheng02",
+     "label": "聖夜の驚き"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/minghunyinduxiaohe01",
+   "name": "冥魂引渡·蕭何",
+   "members": [
+    {
+     "id": "shoujoukaisen/minghunyinduxiaohe01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_minghunyinduxiaohe01",
+     "label": "BG 01"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/mingyun01",
+   "name": "運命三姉妹",
+   "members": [
+    {
+     "id": "shoujoukaisen/mingyun01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_mingyun01",
+     "label": "BG 01"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/mingyunhuisheng01",
+   "name": "運命の反響",
+   "members": [
+    {
+     "id": "shoujoukaisen/mingyunhuisheng01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_mingyunhuisheng01",
+     "label": "BG 01"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/moxi01",
+   "name": "妹喜",
+   "members": [
+    {
+     "id": "shoujoukaisen/moxi01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_moxi01",
+     "label": "BG 01"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/nanhualaoxian01",
+   "name": "南華老仙",
+   "members": [
+    {
+     "id": "shoujoukaisen/nanhualaoxian01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/nanhualaoxian02",
+     "label": "単独指導"
+    },
+    {
+     "id": "shoujoukaisen/nanhualaoxian03",
+     "label": "ミルクバス"
+    },
+    {
+     "id": "shoujoukaisen/bg_nanhualaoxian01",
+     "label": "BG 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_nanhualaoxian02",
+     "label": "BG 02"
+    },
+    {
+     "id": "shoujoukaisen/bg_nanhualaoxian03",
+     "label": "BG 03"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/nantianjixing01",
+   "name": "Nantianjixing01",
+   "members": [
+    {
+     "id": "shoujoukaisen/nantianjixing01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/nantianjixing02",
+     "label": "Form 02"
+    },
+    {
+     "id": "shoujoukaisen/q_nantianjixing02",
+     "label": "Chibi"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/nezha01",
+   "name": "哪吒",
+   "members": [
+    {
+     "id": "shoujoukaisen/nezha01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/nezha02",
+     "label": "輪火楽隊"
+    },
+    {
+     "id": "shoujoukaisen/bg_nezha01",
+     "label": "BG 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_nezha02",
+     "label": "BG 02"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/nezhajufaluo01",
+   "name": "哪吒·クーバラ",
+   "members": [
+    {
+     "id": "shoujoukaisen/nezhajufaluo01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_nezhajufaluo01",
+     "label": "BG 01"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/nichangyuyiyangyuhuan01",
+   "name": "霓裳羽衣·楊玉環",
+   "members": [
+    {
+     "id": "shoujoukaisen/nichangyuyiyangyuhuan01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_nichangyuyiyangyuhuan01",
+     "label": "BG 01"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/nimoyinhuisheng01",
+   "name": "Nimoyinhuisheng01",
+   "members": [
+    {
+     "id": "shoujoukaisen/nimoyinhuisheng01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/q_nimoyinhuisheng01",
+     "label": "Chibi"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/panfeng01",
+   "name": "潘鳳",
+   "members": [
+    {
+     "id": "shoujoukaisen/panfeng01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_panfeng01",
+     "label": "BG 01"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/pangde01",
+   "name": "龐徳",
+   "members": [
+    {
+     "id": "shoujoukaisen/pangde01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/pangde02",
+     "label": "スーパーホット"
+    },
+    {
+     "id": "shoujoukaisen/pangde03",
+     "label": "ビールタイム"
+    },
+    {
+     "id": "shoujoukaisen/bg_pangde01",
+     "label": "BG 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_pangde03",
+     "label": "BG 03"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/pangtong01",
+   "name": "龐統",
+   "members": [
+    {
+     "id": "shoujoukaisen/pangtong01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/pangtong02",
+     "label": "図書館の夜"
+    },
+    {
+     "id": "shoujoukaisen/pangtong03",
+     "label": "怪盗Z少女"
+    },
+    {
+     "id": "shoujoukaisen/bg_pangtong01",
+     "label": "BG 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_pangtong02",
+     "label": "BG 02"
+    },
+    {
+     "id": "shoujoukaisen/bg_pangtong03",
+     "label": "BG 03"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/panshu01",
+   "name": "潘淑",
+   "members": [
+    {
+     "id": "shoujoukaisen/panshu01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_panshu01",
+     "label": "BG 01"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/panzhang01",
+   "name": "潘璋",
+   "members": [
+    {
+     "id": "shoujoukaisen/panzhang01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/battlespine_panzhang01",
+     "label": "Battle"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/qianlongwuyongyingzheng01",
+   "name": "潜龍勿用・嬴政",
+   "members": [
+    {
+     "id": "shoujoukaisen/qianlongwuyongyingzheng01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_qianlongwuyongyingzheng01",
+     "label": "BG 01"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/qianzicunzhengwujiewangsheng01",
+   "name": "Qianzicunzhengwujiewangsheng01",
+   "members": [
+    {
+     "id": "shoujoukaisen/qianzicunzhengwujiewangsheng01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/q_qianzicunzhengwujiewangsheng01",
+     "label": "Chibi"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/qilinhuojianqiang01",
+   "name": "Qilinhuojianqiang01",
+   "members": [
+    {
+     "id": "shoujoukaisen/qilinhuojianqiang01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/q_qilinhuojianqiang01",
+     "label": "Chibi"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/qinglongqiuqiuguanyu01",
+   "name": "青龍泅囚·関羽",
+   "members": [
+    {
+     "id": "shoujoukaisen/qinglongqiuqiuguanyu01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_qinglongqiuqiuguanyu01",
+     "label": "BG 01"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/qinglongyanyuedao01",
+   "name": "Qinglongyanyuedao01",
+   "members": [
+    {
+     "id": "shoujoukaisen/qinglongyanyuedao01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/q_qinglongyanyuedao01",
+     "label": "Chibi"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/qingluan01",
+   "name": "Qingluan01",
+   "members": [
+    {
+     "id": "shoujoukaisen/qingluan01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/q_qingluan01",
+     "label": "Chibi"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/qingmengjiaren01",
+   "name": "Qingmengjiaren01",
+   "members": [
+    {
+     "id": "shoujoukaisen/qingmengjiaren01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/q_qingmengjiaren01",
+     "label": "Chibi"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/qiongqinian01",
+   "name": "窮奇&年",
+   "members": [
+    {
+     "id": "shoujoukaisen/qiongqinian01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_qiongqinian01",
+     "label": "BG 01"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/ruyijingubang01",
+   "name": "Ruyijingubang01",
+   "members": [
+    {
+     "id": "shoujoukaisen/ruyijingubang01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/q_ruyijingubang01",
+     "label": "Chibi"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/shamoke01",
+   "name": "沙摩柯",
+   "members": [
+    {
+     "id": "shoujoukaisen/shamoke01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/shamoke02",
+     "label": "灼熱の夏"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/shangshanqianxin01",
+   "name": "上杉謙信",
+   "members": [
+    {
+     "id": "shoujoukaisen/shangshanqianxin01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_shangshanqianxin01",
+     "label": "BG 01"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/shengri01",
+   "name": "関羽&曹操",
+   "members": [
+    {
+     "id": "shoujoukaisen/shengri01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_shengri01",
+     "label": "BG 01"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/shenguilvbu01",
+   "name": "神鬼·呂布",
+   "members": [
+    {
+     "id": "shoujoukaisen/shenguilvbu01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_shenguilvbu01",
+     "label": "BG 01"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/shenhaiwangyanzhouyu01",
+   "name": "蜃海妄炎·周瑜",
+   "members": [
+    {
+     "id": "shoujoukaisen/shenhaiwangyanzhouyu01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_shenhaiwangyanzhouyu01",
+     "label": "BG 01"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/shenjiguimouguojia01",
+   "name": "神機鬼謀·郭嘉",
+   "members": [
+    {
+     "id": "shoujoukaisen/shenjiguimouguojia01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_shenjiguimouguojia01",
+     "label": "BG 01"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/shenxiaoleihuang01",
+   "name": "Shenxiaoleihuang01",
+   "members": [
+    {
+     "id": "shoujoukaisen/shenxiaoleihuang01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/q_shenxiaoleihuang01",
+     "label": "Chibi"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/shikonglieren01",
+   "name": "Shikonglieren01",
+   "members": [
+    {
+     "id": "shoujoukaisen/shikonglieren01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/shikonglieren02",
+     "label": "Form 02"
+    },
+    {
+     "id": "shoujoukaisen/shikonglieren03",
+     "label": "Form 03"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/shikongzhizhu01",
+   "name": "時空の主",
+   "members": [
+    {
+     "id": "shoujoukaisen/shikongzhizhu01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_shikongzhizhu01",
+     "label": "BG 01"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/shixie01",
+   "name": "士燮",
+   "members": [
+    {
+     "id": "shoujoukaisen/shixie01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/shixie02",
+     "label": "バスタブの戦場"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/shuangzixiari01",
+   "name": "双子の夏",
+   "members": [
+    {
+     "id": "shoujoukaisen/shuangzixiari01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_shuangzixiari01",
+     "label": "BG 01"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/shuofengzhanming01",
+   "name": "Shuofengzhanming01",
+   "members": [
+    {
+     "id": "shoujoukaisen/shuofengzhanming01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/q_shuofengzhanming01",
+     "label": "Chibi"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/shuoyueqinggangjian01",
+   "name": "Shuoyueqinggangjian01",
+   "members": [
+    {
+     "id": "shoujoukaisen/shuoyueqinggangjian01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/q_shuoyueqinggangjian01",
+     "label": "Chibi"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/simalang01",
+   "name": "司馬朗",
+   "members": [
+    {
+     "id": "shoujoukaisen/simalang01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/simalang02",
+     "label": "十年前"
+    },
+    {
+     "id": "shoujoukaisen/simalang03",
+     "label": "意乱情迷"
+    },
+    {
+     "id": "shoujoukaisen/bg_simalang01",
+     "label": "BG 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_simalang02",
+     "label": "BG 02"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/simashi01",
+   "name": "司馬師",
+   "members": [
+    {
+     "id": "shoujoukaisen/simashi01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_simashi01",
+     "label": "BG 01"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/simayi01",
+   "name": "司馬懿",
+   "members": [
+    {
+     "id": "shoujoukaisen/simayi01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/simayi02",
+     "label": "三人の戯れ"
+    },
+    {
+     "id": "shoujoukaisen/simayi03",
+     "label": "夏潮"
+    },
+    {
+     "id": "shoujoukaisen/bg_simayi01",
+     "label": "BG 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_simayi02",
+     "label": "BG 02"
+    },
+    {
+     "id": "shoujoukaisen/bg_simayi03",
+     "label": "BG 03"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/simazhao01",
+   "name": "司馬昭",
+   "members": [
+    {
+     "id": "shoujoukaisen/simazhao01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/simazhao02",
+     "label": "言えない秘密"
+    },
+    {
+     "id": "shoujoukaisen/bg_simazhao01",
+     "label": "BG 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_simazhao02",
+     "label": "BG 02"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/sunce01",
+   "name": "孫策",
+   "members": [
+    {
+     "id": "shoujoukaisen/sunce01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/sunce02",
+     "label": "ベストパートナー"
+    },
+    {
+     "id": "shoujoukaisen/sunce03",
+     "label": "湯けむり夢境"
+    },
+    {
+     "id": "shoujoukaisen/bg_sunce01",
+     "label": "BG 01"
+    },
+    {
+     "id": "shoujoukaisen/battlespine_sunce01",
+     "label": "Battle"
+    },
+    {
+     "id": "shoujoukaisen/bg_sunce02",
+     "label": "BG 02"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/sunjian01",
+   "name": "孫堅",
+   "members": [
+    {
+     "id": "shoujoukaisen/sunjian01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/sunjian02",
+     "label": "江東の萌え虎"
+    },
+    {
+     "id": "shoujoukaisen/sunjian03",
+     "label": "ホテルの奇遇"
+    },
+    {
+     "id": "shoujoukaisen/bg_sunjian01",
+     "label": "BG 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_sunjian02",
+     "label": "BG 02"
+    },
+    {
+     "id": "shoujoukaisen/bg_sunjian03",
+     "label": "BG 03"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/sunquan01",
+   "name": "孫権",
+   "members": [
+    {
+     "id": "shoujoukaisen/sunquan01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/sunquan02",
+     "label": "放課後の帰り道"
+    },
+    {
+     "id": "shoujoukaisen/sunquan04",
+     "label": "いたずら現行犯"
+    },
+    {
+     "id": "shoujoukaisen/bg_sunquan01",
+     "label": "BG 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_sunquan02",
+     "label": "BG 02"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/sunshangxiang01",
+   "name": "孫尚香",
+   "members": [
+    {
+     "id": "shoujoukaisen/sunshangxiang01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/sunshangxiang02",
+     "label": "君の味"
+    },
+    {
+     "id": "shoujoukaisen/sunshangxiang03",
+     "label": "波とウサギ"
+    },
+    {
+     "id": "shoujoukaisen/sunshangxiang04",
+     "label": "ふか〜く誘い込み"
+    },
+    {
+     "id": "shoujoukaisen/bg_sunshangxiang01",
+     "label": "BG 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_sunshangxiang02",
+     "label": "BG 02"
+    },
+    {
+     "id": "shoujoukaisen/bg_sunshangxiang03",
+     "label": "BG 03"
+    },
+    {
+     "id": "shoujoukaisen/huajia_sunshangxiang01",
+     "label": "花嫁"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/sunsimiao01",
+   "name": "孫思邈",
+   "members": [
+    {
+     "id": "shoujoukaisen/sunsimiao01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/sunsimiao02",
+     "label": "酸いも甘いも"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/sunwu01",
+   "name": "孫武",
+   "members": [
+    {
+     "id": "shoujoukaisen/sunwu01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/sunwu02",
+     "label": "ババ抜き"
+    },
+    {
+     "id": "shoujoukaisen/bg_sunwu01",
+     "label": "BG 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_sunwu02",
+     "label": "BG 02"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/tagefae01",
+   "name": "Tagefae01",
+   "members": [
+    {
+     "id": "shoujoukaisen/tagefae01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/q_tagefae01",
+     "label": "Chibi"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/taishici01",
+   "name": "太史慈",
+   "members": [
+    {
+     "id": "shoujoukaisen/taishici01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_taishici01",
+     "label": "BG 01"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/tangsanzang01",
+   "name": "唐三蔵",
+   "members": [
+    {
+     "id": "shoujoukaisen/tangsanzang01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/tangsanzang02",
+     "label": "Form 02"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/tangtaizonglishimin01",
+   "name": "唐太宗·李世民",
+   "members": [
+    {
+     "id": "shoujoukaisen/tangtaizonglishimin01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_tangtaizonglishimin01",
+     "label": "BG 01"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/tianfeng01",
+   "name": "田豊",
+   "members": [
+    {
+     "id": "shoujoukaisen/tianfeng01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/tianfeng02",
+     "label": "テスト対策"
+    },
+    {
+     "id": "shoujoukaisen/bg_tianfeng01",
+     "label": "BG 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_tianfeng02",
+     "label": "BG 02"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/tiangongbailian01",
+   "name": "Tiangongbailian01",
+   "members": [
+    {
+     "id": "shoujoukaisen/tiangongbailian01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/q_tiangongbailian01",
+     "label": "Chibi"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/tianlongdiyun01",
+   "name": "Tianlongdiyun01",
+   "members": [
+    {
+     "id": "shoujoukaisen/tianlongdiyun01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/q_tianlongdiyun01",
+     "label": "Chibi"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/tianqiongduanchen01",
+   "name": "Tianqiongduanchen01",
+   "members": [
+    {
+     "id": "shoujoukaisen/tianqiongduanchen01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/q_tianqiongduanchen01",
+     "label": "Chibi"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/tianshifangtianji01",
+   "name": "Tianshifangtianji01",
+   "members": [
+    {
+     "id": "shoujoukaisen/tianshifangtianji01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/q_tianshifangtianji01",
+     "label": "Chibi"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/tianweishenshaqiang01",
+   "name": "Tianweishenshaqiang01",
+   "members": [
+    {
+     "id": "shoujoukaisen/tianweishenshaqiang01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/q_tianweishenshaqiang01",
+     "label": "Chibi"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/tianxiamowen01",
+   "name": "Tianxiamowen01",
+   "members": [
+    {
+     "id": "shoujoukaisen/tianxiamowen01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/q_tianxiamowen01",
+     "label": "Chibi"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/tianyu01",
+   "name": "田豫",
+   "members": [
+    {
+     "id": "shoujoukaisen/tianyu01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/tianyu02",
+     "label": "最高の舞台"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/tongtianzhengdaolu01",
+   "name": "Tongtianzhengdaolu01",
+   "members": [
+    {
+     "id": "shoujoukaisen/tongtianzhengdaolu01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/q_tongtianzhengdaolu01",
+     "label": "Chibi"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/tongyuan01",
+   "name": "童淵",
+   "members": [
+    {
+     "id": "shoujoukaisen/tongyuan01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/tongyuan02",
+     "label": "枕投げ大戦"
+    },
+    {
+     "id": "shoujoukaisen/bg_tongyuan01",
+     "label": "BG 01"
+    },
+    {
+     "id": "shoujoukaisen/battlespine_tongyuan01",
+     "label": "Battle"
+    },
+    {
+     "id": "shoujoukaisen/bg_tongyuan02",
+     "label": "BG 02"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/tongziqieangang01",
+   "name": "Tongziqieangang01",
+   "members": [
+    {
+     "id": "shoujoukaisen/tongziqieangang01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/q_tongziqieangang01",
+     "label": "Chibi"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/wangfang01",
+   "name": "王方",
+   "members": [
+    {
+     "id": "shoujoukaisen/wangfang01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/battlespine_wangfang01",
+     "label": "Battle"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/wangyue01",
+   "name": "王越",
+   "members": [
+    {
+     "id": "shoujoukaisen/wangyue01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/wangyue02",
+     "label": "コード・バーテンダー"
+    },
+    {
+     "id": "shoujoukaisen/bg_wangyue01",
+     "label": "BG 01"
+    },
+    {
+     "id": "shoujoukaisen/battlespine_wangyue01",
+     "label": "Battle"
+    },
+    {
+     "id": "shoujoukaisen/bg_wangyue02",
+     "label": "BG 02"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/wangyun01",
+   "name": "王允",
+   "members": [
+    {
+     "id": "shoujoukaisen/wangyun01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/wangyun02",
+     "label": "アシスタント候補"
+    },
+    {
+     "id": "shoujoukaisen/wangyun03",
+     "label": "いらっしゃいませ"
+    },
+    {
+     "id": "shoujoukaisen/bg_wangyun01",
+     "label": "BG 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_wangyun02",
+     "label": "BG 02"
+    },
+    {
+     "id": "shoujoukaisen/bg_wangyun03",
+     "label": "BG 03"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/wanlishanhe01",
+   "name": "Wanlishanhe01",
+   "members": [
+    {
+     "id": "shoujoukaisen/wanlishanhe01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/q_wanlishanhe01",
+     "label": "Chibi"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/wanwuyuhui01",
+   "name": "Wanwuyuhui01",
+   "members": [
+    {
+     "id": "shoujoukaisen/wanwuyuhui01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/q_wanwuyuhui01",
+     "label": "Chibi"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/weilai01",
+   "name": "未来",
+   "members": [
+    {
+     "id": "shoujoukaisen/weilai01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_weilai01",
+     "label": "BG 01"
+    },
+    {
+     "id": "shoujoukaisen/battlespine_weilai01",
+     "label": "Battle"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/weiyan01",
+   "name": "魏延",
+   "members": [
+    {
+     "id": "shoujoukaisen/weiyan01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_weiyan01",
+     "label": "BG 01"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/wenzhong00",
+   "name": "文終 (Wenzhong00)",
+   "members": [
+    {
+     "id": "shoujoukaisen/wenzhong00",
+     "label": "Form 00"
+    },
+    {
+     "id": "shoujoukaisen/wenzhong01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/wenzhong02",
+     "label": "束縛"
+    },
+    {
+     "id": "shoujoukaisen/wenzhong03",
+     "label": "静かなる連れ添い"
+    },
+    {
+     "id": "shoujoukaisen/wenzhong04",
+     "label": "秘密の行動"
+    },
+    {
+     "id": "shoujoukaisen/wenzhong05",
+     "label": "行動失敗"
+    },
+    {
+     "id": "shoujoukaisen/wenzhong10",
+     "label": "Form 10"
+    },
+    {
+     "id": "shoujoukaisen/bg_wenzhong00",
+     "label": "BG 00"
+    },
+    {
+     "id": "shoujoukaisen/bg_wenzhong01",
+     "label": "BG 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_wenzhong02",
+     "label": "BG 02"
+    },
+    {
+     "id": "shoujoukaisen/bg_wenzhong03",
+     "label": "BG 03"
+    },
+    {
+     "id": "shoujoukaisen/bg_wenzhong04",
+     "label": "BG 04"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/wufuren01",
+   "name": "呉夫人",
+   "members": [
+    {
+     "id": "shoujoukaisen/wufuren01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_wufuren01",
+     "label": "BG 01"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/wuluomengjiahuanhuanshemao01",
+   "name": "Wuluomengjiahuanhuanshemao01",
+   "members": [
+    {
+     "id": "shoujoukaisen/wuluomengjiahuanhuanshemao01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/q_wuluomengjiahuanhuanshemao01",
+     "label": "Chibi"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/wuseshi01",
+   "name": "Wuseshi01",
+   "members": [
+    {
+     "id": "shoujoukaisen/wuseshi01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/q_wuseshi01",
+     "label": "Chibi"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/wushengguanyu01",
+   "name": "武聖·関羽",
+   "members": [
+    {
+     "id": "shoujoukaisen/wushengguanyu01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_wushengguanyu01",
+     "label": "BG 01"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/wutianxinxuan01",
+   "name": "武田信玄",
+   "members": [
+    {
+     "id": "shoujoukaisen/wutianxinxuan01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_wutianxinxuan01",
+     "label": "BG 01"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/wuyuntaxue01",
+   "name": "Wuyuntaxue01",
+   "members": [
+    {
+     "id": "shoujoukaisen/wuyuntaxue01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/q_wuyuntaxue01",
+     "label": "Chibi"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/xiahoudun01",
+   "name": "夏侯惇",
+   "members": [
+    {
+     "id": "shoujoukaisen/xiahoudun01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/xiahoudun02",
+     "label": "君が私の淡い花火"
+    },
+    {
+     "id": "shoujoukaisen/battlespine_xiahoudun01",
+     "label": "Battle"
+    },
+    {
+     "id": "shoujoukaisen/bg_xiahoudun02",
+     "label": "BG 02"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/xiahouyuan01",
+   "name": "夏侯淵",
+   "members": [
+    {
+     "id": "shoujoukaisen/xiahouyuan01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/xiahouyuan02",
+     "label": "余暇"
+    },
+    {
+     "id": "shoujoukaisen/xiahouyuan03",
+     "label": "妄想世界"
+    },
+    {
+     "id": "shoujoukaisen/bg_xiahouyuan01",
+     "label": "BG 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_xiahouyuan02",
+     "label": "BG 02"
+    },
+    {
+     "id": "shoujoukaisen/bg_xiahouyuan03",
+     "label": "BG 03"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/xiahouyue01",
+   "name": "夏侯月",
+   "members": [
+    {
+     "id": "shoujoukaisen/xiahouyue01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_xiahouyue01",
+     "label": "BG 01"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/xiangyu01",
+   "name": "項羽",
+   "members": [
+    {
+     "id": "shoujoukaisen/xiangyu01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_xiangyu01",
+     "label": "BG 01"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/xiaohunhun01",
+   "name": "Xiaohunhun01",
+   "members": [
+    {
+     "id": "shoujoukaisen/xiaohunhun01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/xiaohunhun02",
+     "label": "Form 02"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/xiaoqiao01",
+   "name": "小喬",
+   "members": [
+    {
+     "id": "shoujoukaisen/xiaoqiao01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/xiaoqiao02",
+     "label": "シャワールーム"
+    },
+    {
+     "id": "shoujoukaisen/bg_xiaoqiao01",
+     "label": "BG 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_xiaoqiao02",
+     "label": "BG 02"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/xiaoyan01",
+   "name": "蕭衍",
+   "members": [
+    {
+     "id": "shoujoukaisen/xiaoyan01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_xiaoyan01",
+     "label": "BG 01"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/xiaoyuan00",
+   "name": "小元 (Xiaoyuan00)",
+   "members": [
+    {
+     "id": "shoujoukaisen/xiaoyuan00",
+     "label": "Form 00"
+    },
+    {
+     "id": "shoujoukaisen/xiaoyuan01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/xiaoyuan02",
+     "label": "心が一緒"
+    },
+    {
+     "id": "shoujoukaisen/xiaoyuan03",
+     "label": "萬事如意"
+    },
+    {
+     "id": "shoujoukaisen/xiaoyuan04",
+     "label": "未熟な関係"
+    },
+    {
+     "id": "shoujoukaisen/xiaoyuan05",
+     "label": "文豪への夢"
+    },
+    {
+     "id": "shoujoukaisen/bg_xiaoyuan00",
+     "label": "BG 00"
+    },
+    {
+     "id": "shoujoukaisen/bg_xiaoyuan02",
+     "label": "BG 02"
+    },
+    {
+     "id": "shoujoukaisen/bg_xiaoyuan03",
+     "label": "BG 03"
+    },
+    {
+     "id": "shoujoukaisen/bg_xiaoyuan04",
+     "label": "BG 04"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/xiarijiushizhu01",
+   "name": "Xiarijiushizhu01",
+   "members": [
+    {
+     "id": "shoujoukaisen/xiarijiushizhu01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/q_xiarijiushizhu01",
+     "label": "Chibi"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/xichubawangxiangyu01",
+   "name": "西楚の覇王·項羽",
+   "members": [
+    {
+     "id": "shoujoukaisen/xichubawangxiangyu01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_xichubawangxiangyu01",
+     "label": "BG 01"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/xiedushuangshengzi01",
+   "name": "冒涜せし双子",
+   "members": [
+    {
+     "id": "shoujoukaisen/xiedushuangshengzi01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_xiedushuangshengzi01",
+     "label": "BG 01"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/xingguangyiyi01",
+   "name": "スターライト",
+   "members": [
+    {
+     "id": "shoujoukaisen/xingguangyiyi01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_xingguangyiyi01",
+     "label": "BG 01"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/xinghewange01",
+   "name": "Xinghewange01",
+   "members": [
+    {
+     "id": "shoujoukaisen/xinghewange01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/q_xinghewange01",
+     "label": "Chibi"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/xinnian01",
+   "name": "良いお年",
+   "members": [
+    {
+     "id": "shoujoukaisen/xinnian01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_xinnian01",
+     "label": "BG 01"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/xinniankuaile2023",
+   "name": "Xinniankuaile2023",
+   "members": [
+    {
+     "id": "shoujoukaisen/xinniankuaile2023",
+     "label": "Form 2023"
+    },
+    {
+     "id": "shoujoukaisen/xinniankuaile202401",
+     "label": "Form 202401"
+    },
+    {
+     "id": "shoujoukaisen/bg_xinniankuaile202401",
+     "label": "BG 202401"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/xiongshouzhangfei01",
+   "name": "凶獣·張飛",
+   "members": [
+    {
+     "id": "shoujoukaisen/xiongshouzhangfei01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_xiongshouzhangfei01",
+     "label": "BG 01"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/xiubajian01",
+   "name": "Xiubajian01",
+   "members": [
+    {
+     "id": "shoujoukaisen/xiubajian01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/q_xiubajian01",
+     "label": "Chibi"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/xizhicai01",
+   "name": "戯志才",
+   "members": [
+    {
+     "id": "shoujoukaisen/xizhicai01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/xizhicai02",
+     "label": "保健室の秘密"
+    },
+    {
+     "id": "shoujoukaisen/bg_xizhicai01",
+     "label": "BG 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_xizhicai02",
+     "label": "BG 02"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/xuandiaomusushuangya01",
+   "name": "Xuandiaomusushuangya01",
+   "members": [
+    {
+     "id": "shoujoukaisen/xuandiaomusushuangya01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/q_xuandiaomusushuangya01",
+     "label": "Chibi"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/xuanjuejiemian01",
+   "name": "Xuanjuejiemian01",
+   "members": [
+    {
+     "id": "shoujoukaisen/xuanjuejiemian01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_xuanjuejiemian01",
+     "label": "BG 01"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/xuchu01",
+   "name": "許褚",
+   "members": [
+    {
+     "id": "shoujoukaisen/xuchu01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/xuchu02",
+     "label": "涼しい休日"
+    },
+    {
+     "id": "shoujoukaisen/xuchu03",
+     "label": "舞踏会の囚徒"
+    },
+    {
+     "id": "shoujoukaisen/bg_xuchu01",
+     "label": "BG 01"
+    },
+    {
+     "id": "shoujoukaisen/battlespine_xuchu01",
+     "label": "Battle"
+    },
+    {
+     "id": "shoujoukaisen/bg_xuchu02",
+     "label": "BG 02"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/xuehepiao01",
+   "name": "血河漂",
+   "members": [
+    {
+     "id": "shoujoukaisen/xuehepiao01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/battlespine_xuehepiao01",
+     "label": "Battle"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/xuewutianhua01",
+   "name": "Xuewutianhua01",
+   "members": [
+    {
+     "id": "shoujoukaisen/xuewutianhua01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/q_xuewutianhua01",
+     "label": "Chibi"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/xuhuang01",
+   "name": "徐晃",
+   "members": [
+    {
+     "id": "shoujoukaisen/xuhuang01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/xuhuang02",
+     "label": "メイド研修生"
+    },
+    {
+     "id": "shoujoukaisen/xuhuang03",
+     "label": "ベストスリープ"
+    },
+    {
+     "id": "shoujoukaisen/bg_xuhuang01",
+     "label": "BG 01"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/xumiwanxiang01",
+   "name": "Xumiwanxiang01",
+   "members": [
+    {
+     "id": "shoujoukaisen/xumiwanxiang01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/q_xumiwanxiang01",
+     "label": "Chibi"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/xunyou01",
+   "name": "荀攸",
+   "members": [
+    {
+     "id": "shoujoukaisen/xunyou01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/xunyou02",
+     "label": "重装魔法少女"
+    },
+    {
+     "id": "shoujoukaisen/xunyou03",
+     "label": "ウサギちゃんだよ"
+    },
+    {
+     "id": "shoujoukaisen/bg_xunyou01",
+     "label": "BG 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_xunyou02",
+     "label": "BG 02"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/xunyu01",
+   "name": "荀彧",
+   "members": [
+    {
+     "id": "shoujoukaisen/xunyu01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/xunyu02",
+     "label": "魔法少女星光"
+    },
+    {
+     "id": "shoujoukaisen/xunyu03",
+     "label": "悪堕ち魔法少女"
+    },
+    {
+     "id": "shoujoukaisen/bg_xunyu01",
+     "label": "BG 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_xunyu02",
+     "label": "BG 02"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/xusheng01",
+   "name": "徐盛",
+   "members": [
+    {
+     "id": "shoujoukaisen/xusheng01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/xusheng02",
+     "label": "迷惑っ子"
+    },
+    {
+     "id": "shoujoukaisen/xusheng03",
+     "label": "ピンクジム"
+    },
+    {
+     "id": "shoujoukaisen/bg_xusheng01",
+     "label": "BG 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_xusheng02",
+     "label": "BG 02"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/xushu01",
+   "name": "徐庶",
+   "members": [
+    {
+     "id": "shoujoukaisen/xushu01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/xushu02",
+     "label": "籠の中の鳥"
+    },
+    {
+     "id": "shoujoukaisen/bg_xushu01",
+     "label": "BG 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_xushu02",
+     "label": "BG 02"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/yanghu01",
+   "name": "羊祜",
+   "members": [
+    {
+     "id": "shoujoukaisen/yanghu01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/yanghu02",
+     "label": "白き怪人"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/yanliangwenchou01",
+   "name": "顔良&文醜",
+   "members": [
+    {
+     "id": "shoujoukaisen/yanliangwenchou01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/yanliangwenchou02",
+     "label": "トリックオアトリート"
+    },
+    {
+     "id": "shoujoukaisen/yanliangwenchou03",
+     "label": "小ザメとシロシュモクザメ"
+    },
+    {
+     "id": "shoujoukaisen/battlespine_yanliangwenchou01",
+     "label": "Battle"
+    },
+    {
+     "id": "shoujoukaisen/bg_yanliangwenchou02",
+     "label": "BG 02"
+    },
+    {
+     "id": "shoujoukaisen/bg_yanliangwenchou03",
+     "label": "BG 03"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/yanyantianming01",
+   "name": "Yanyantianming01",
+   "members": [
+    {
+     "id": "shoujoukaisen/yanyantianming01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/q_yanyantianming01",
+     "label": "Chibi"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/yanyuqinglian01",
+   "name": "Yanyuqinglian01",
+   "members": [
+    {
+     "id": "shoujoukaisen/yanyuqinglian01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/q_yanyuqinglian01",
+     "label": "Chibi"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/yaoguangshuying01",
+   "name": "Yaoguangshuying01",
+   "members": [
+    {
+     "id": "shoujoukaisen/yaoguangshuying01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/q_yaoguangshuying01",
+     "label": "Chibi"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/yiduanlingshigai01",
+   "name": "Yiduanlingshigai01",
+   "members": [
+    {
+     "id": "shoujoukaisen/yiduanlingshigai01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/q_yiduanlingshigai01",
+     "label": "Chibi"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/yingtiancongren01",
+   "name": "Yingtiancongren01",
+   "members": [
+    {
+     "id": "shoujoukaisen/yingtiancongren01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/q_yingtiancongren01",
+     "label": "Chibi"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/yingxiongji01",
+   "name": "Yingxiongji01",
+   "members": [
+    {
+     "id": "shoujoukaisen/yingxiongji01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/yingxiongji02",
+     "label": "Form 02"
+    },
+    {
+     "id": "shoujoukaisen/q_yingxiongji01",
+     "label": "Chibi"
+    },
+    {
+     "id": "shoujoukaisen/q_yingxiongji02",
+     "label": "Chibi"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/yinyangwoqijing01",
+   "name": "Yinyangwoqijing01",
+   "members": [
+    {
+     "id": "shoujoukaisen/yinyangwoqijing01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/q_yinyangwoqijing01",
+     "label": "Chibi"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/yixin01",
+   "name": "Yixin01",
+   "members": [
+    {
+     "id": "shoujoukaisen/yixin01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/q_yixin01",
+     "label": "Chibi"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/yuanfeizuozhu01",
+   "name": "猿飛佐助",
+   "members": [
+    {
+     "id": "shoujoukaisen/yuanfeizuozhu01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/yuanfeizuozhu02",
+     "label": "マッサージチェア"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/yuanshao01",
+   "name": "袁紹",
+   "members": [
+    {
+     "id": "shoujoukaisen/yuanshao01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/yuanshao02",
+     "label": "爆買い"
+    },
+    {
+     "id": "shoujoukaisen/bg_yuanshao02",
+     "label": "BG 02"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/yuanshu01",
+   "name": "袁術",
+   "members": [
+    {
+     "id": "shoujoukaisen/yuanshu01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/yuanshu02",
+     "label": "女子高生姉御"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/yuanzhen01",
+   "name": "元稹",
+   "members": [
+    {
+     "id": "shoujoukaisen/yuanzhen01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_yuanzhen01",
+     "label": "BG 01"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/yuejin01",
+   "name": "楽進",
+   "members": [
+    {
+     "id": "shoujoukaisen/yuejin01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/yuejin02",
+     "label": "付き添い看護"
+    },
+    {
+     "id": "shoujoukaisen/bg_yuejin02",
+     "label": "BG 02"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/yujia01",
+   "name": "于吉",
+   "members": [
+    {
+     "id": "shoujoukaisen/yujia01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/yujia02",
+     "label": "月光と波"
+    },
+    {
+     "id": "shoujoukaisen/bg_yujia02",
+     "label": "BG 02"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/yujin01",
+   "name": "于禁",
+   "members": [
+    {
+     "id": "shoujoukaisen/yujin01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/yujin02",
+     "label": "傷心の電話BOX"
+    },
+    {
+     "id": "shoujoukaisen/bg_yujin02",
+     "label": "BG 02"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/yurongniaoniaodaqiaoxiaoqiao01",
+   "name": "玉容裊裊·大喬&小喬",
+   "members": [
+    {
+     "id": "shoujoukaisen/yurongniaoniaodaqiaoxiaoqiao01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_yurongniaoniaodaqiaoxiaoqiao01",
+     "label": "BG 01"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/yutu01",
+   "name": "玉兎",
+   "members": [
+    {
+     "id": "shoujoukaisen/yutu01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/yutu02",
+     "label": "うさぎは食べちゃ駄目"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/yuzaoqian01",
+   "name": "玉藻前",
+   "members": [
+    {
+     "id": "shoujoukaisen/yuzaoqian01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/yuzaoqian02",
+     "label": "全心全意"
+    },
+    {
+     "id": "shoujoukaisen/bg_yuzaoqian01",
+     "label": "BG 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_yuzaoqian02",
+     "label": "BG 02"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/yuzhoufeng01",
+   "name": "Yuzhoufeng01",
+   "members": [
+    {
+     "id": "shoujoukaisen/yuzhoufeng01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/yuzhoufeng02",
+     "label": "Form 02"
+    },
+    {
+     "id": "shoujoukaisen/q_yuzhoufeng01",
+     "label": "Chibi"
+    },
+    {
+     "id": "shoujoukaisen/q_yuzhoufeng02",
+     "label": "Chibi"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/zangba01",
+   "name": "臧霸",
+   "members": [
+    {
+     "id": "shoujoukaisen/zangba01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/battlespine_zangba01",
+     "label": "Battle"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/zhangbaoa01",
+   "name": "張苞",
+   "members": [
+    {
+     "id": "shoujoukaisen/zhangbaoa01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/zhangbaoa02",
+     "label": "ミストラップ"
+    },
+    {
+     "id": "shoujoukaisen/zhangbaoa03",
+     "label": "恐怖の襲撃"
+    },
+    {
+     "id": "shoujoukaisen/bg_zhangbaoa01",
+     "label": "BG 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_zhangbaoa02",
+     "label": "BG 02"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/zhangbaob01",
+   "name": "張宝",
+   "members": [
+    {
+     "id": "shoujoukaisen/zhangbaob01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/zhangbaob02",
+     "label": "目覚ましの破壊者"
+    },
+    {
+     "id": "shoujoukaisen/zhangbaob03",
+     "label": "簡単な任務"
+    },
+    {
+     "id": "shoujoukaisen/bg_zhangbaob01",
+     "label": "BG 01"
+    },
+    {
+     "id": "shoujoukaisen/battlespine_zhangbaob01",
+     "label": "Battle"
+    },
+    {
+     "id": "shoujoukaisen/bg_zhangbaob02",
+     "label": "BG 02"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/zhangchuchen01",
+   "name": "張出塵",
+   "members": [
+    {
+     "id": "shoujoukaisen/zhangchuchen01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/zhangchuchen02",
+     "label": "直角挑戦"
+    },
+    {
+     "id": "shoujoukaisen/bg_zhangchuchen02",
+     "label": "BG 02"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/zhangchunhua01",
+   "name": "張春華",
+   "members": [
+    {
+     "id": "shoujoukaisen/zhangchunhua01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/zhangchunhua02",
+     "label": "朝の日常"
+    },
+    {
+     "id": "shoujoukaisen/zhangchunhua03",
+     "label": "発売日"
+    },
+    {
+     "id": "shoujoukaisen/bg_zhangchunhua01",
+     "label": "BG 01"
+    },
+    {
+     "id": "shoujoukaisen/battlespine_zhangchunhua01",
+     "label": "Battle"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/zhangfei01",
+   "name": "張飛",
+   "members": [
+    {
+     "id": "shoujoukaisen/zhangfei01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_zhangfei01",
+     "label": "BG 01"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/zhanghe01",
+   "name": "張郃",
+   "members": [
+    {
+     "id": "shoujoukaisen/zhanghe01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/zhanghe02",
+     "label": "夏の日の花火"
+    },
+    {
+     "id": "shoujoukaisen/bg_zhanghe01",
+     "label": "BG 01"
+    },
+    {
+     "id": "shoujoukaisen/battlespine_zhanghe01",
+     "label": "Battle"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/zhangji01",
+   "name": "張濟",
+   "members": [
+    {
+     "id": "shoujoukaisen/zhangji01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/battlespine_zhangji01",
+     "label": "Battle"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/zhangjiao01",
+   "name": "張角",
+   "members": [
+    {
+     "id": "shoujoukaisen/zhangjiao01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/zhangjiao02",
+     "label": "卒業魔法少女"
+    },
+    {
+     "id": "shoujoukaisen/bg_zhangjiao01",
+     "label": "BG 01"
+    },
+    {
+     "id": "shoujoukaisen/battlespine_zhangjiao01",
+     "label": "Battle"
+    },
+    {
+     "id": "shoujoukaisen/bg_zhangjiao02",
+     "label": "BG 02"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/zhangliang01",
+   "name": "張梁",
+   "members": [
+    {
+     "id": "shoujoukaisen/zhangliang01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/zhangliang02",
+     "label": "特別特訓"
+    },
+    {
+     "id": "shoujoukaisen/zhangliang03",
+     "label": "波の歌"
+    },
+    {
+     "id": "shoujoukaisen/bg_zhangliang01",
+     "label": "BG 01"
+    },
+    {
+     "id": "shoujoukaisen/battlespine_zhangliang01",
+     "label": "Battle"
+    },
+    {
+     "id": "shoujoukaisen/bg_zhangliang02",
+     "label": "BG 02"
+    },
+    {
+     "id": "shoujoukaisen/bg_zhangliang03",
+     "label": "BG 03"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/zhanglianga01",
+   "name": "張良",
+   "members": [
+    {
+     "id": "shoujoukaisen/zhanglianga01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_zhanglianga01",
+     "label": "BG 01"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/zhangliao01",
+   "name": "張遼",
+   "members": [
+    {
+     "id": "shoujoukaisen/zhangliao01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_zhangliao01",
+     "label": "BG 01"
+    },
+    {
+     "id": "shoujoukaisen/battlespine_zhangliao01",
+     "label": "Battle"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/zhanglie01",
+   "name": "張烈",
+   "members": [
+    {
+     "id": "shoujoukaisen/zhanglie01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_zhanglie01",
+     "label": "BG 01"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/zhanglu01",
+   "name": "張魯",
+   "members": [
+    {
+     "id": "shoujoukaisen/zhanglu01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/zhanglu02",
+     "label": "際どい酒場"
+    },
+    {
+     "id": "shoujoukaisen/bg_zhanglu01",
+     "label": "BG 01"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/zhangxingcai01",
+   "name": "張星彩",
+   "members": [
+    {
+     "id": "shoujoukaisen/zhangxingcai01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/zhangxingcai02",
+     "label": "注射はやめて！"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/zhangzhaozhanghong01",
+   "name": "張昭&張紘",
+   "members": [
+    {
+     "id": "shoujoukaisen/zhangzhaozhanghong01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/zhangzhaozhanghong02",
+     "label": "禁忌の花園"
+    },
+    {
+     "id": "shoujoukaisen/zhangzhaozhanghong03",
+     "label": "愛の名の下に"
+    },
+    {
+     "id": "shoujoukaisen/bg_zhangzhaozhanghong01",
+     "label": "BG 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_zhangzhaozhanghong02",
+     "label": "BG 02"
+    },
+    {
+     "id": "shoujoukaisen/bg_zhangzhaozhanghong03",
+     "label": "BG 03"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/zhangzhongjing01",
+   "name": "張仲景",
+   "members": [
+    {
+     "id": "shoujoukaisen/zhangzhongjing01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/zhangzhongjing02",
+     "label": "スピードスライダー"
+    },
+    {
+     "id": "shoujoukaisen/zhangzhongjing03",
+     "label": "入稿日"
+    },
+    {
+     "id": "shoujoukaisen/bg_zhangzhongjing01",
+     "label": "BG 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_zhangzhongjing02",
+     "label": "BG 02"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/zhaofeiyan01",
+   "name": "趙飛燕",
+   "members": [
+    {
+     "id": "shoujoukaisen/zhaofeiyan01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_zhaofeiyan01",
+     "label": "BG 01"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/zhaoyun01",
+   "name": "趙雲",
+   "members": [
+    {
+     "id": "shoujoukaisen/zhaoyun01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/zhaoyun02",
+     "label": "4番打者"
+    },
+    {
+     "id": "shoujoukaisen/zhaoyun03",
+     "label": "デート初心者"
+    },
+    {
+     "id": "shoujoukaisen/bg_zhaoyun01",
+     "label": "BG 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_zhaoyun02",
+     "label": "BG 02"
+    },
+    {
+     "id": "shoujoukaisen/bg_zhaoyun03",
+     "label": "BG 03"
+    },
+    {
+     "id": "shoujoukaisen/huajia_zhaoyun01",
+     "label": "花嫁"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/zhenji01",
+   "name": "甄姫",
+   "members": [
+    {
+     "id": "shoujoukaisen/zhenji01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/zhenji02",
+     "label": "ジュリエット·キャピュレット"
+    },
+    {
+     "id": "shoujoukaisen/bg_zhenji01",
+     "label": "BG 01"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/zhentianxingcun01",
+   "name": "真田幸村",
+   "members": [
+    {
+     "id": "shoujoukaisen/zhentianxingcun01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_zhentianxingcun01",
+     "label": "BG 01"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/zhitianshi01",
+   "name": "織田市",
+   "members": [
+    {
+     "id": "shoujoukaisen/zhitianshi01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_zhitianshi01",
+     "label": "BG 01"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/zhiyaozhugeliang01",
+   "name": "智妖·諸葛亮",
+   "members": [
+    {
+     "id": "shoujoukaisen/zhiyaozhugeliang01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_zhiyaozhugeliang01",
+     "label": "BG 01"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/zhonghui01",
+   "name": "鐘会",
+   "members": [
+    {
+     "id": "shoujoukaisen/zhonghui01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/zhonghui02",
+     "label": "同棲日記"
+    },
+    {
+     "id": "shoujoukaisen/bg_zhonghui01",
+     "label": "BG 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_zhonghui02",
+     "label": "BG 02"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/zhongmoxixuejiweiyan01",
+   "name": "終末吸血姫·魏延",
+   "members": [
+    {
+     "id": "shoujoukaisen/zhongmoxixuejiweiyan01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_zhongmoxixuejiweiyan01",
+     "label": "BG 01"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/zhongxiayekuangxiangqu01",
+   "name": "真夏の夜のラプソディー",
+   "members": [
+    {
+     "id": "shoujoukaisen/zhongxiayekuangxiangqu01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_zhongxiayekuangxiangqu01",
+     "label": "BG 01"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/zhongyao01",
+   "name": "鍾繇",
+   "members": [
+    {
+     "id": "shoujoukaisen/zhongyao01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/zhongyao02",
+     "label": "桃色の夜雨"
+    },
+    {
+     "id": "shoujoukaisen/bg_zhongyao01",
+     "label": "BG 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_zhongyao02",
+     "label": "BG 02"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/zhoucang01",
+   "name": "周倉",
+   "members": [
+    {
+     "id": "shoujoukaisen/zhoucang01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/zhoucang02",
+     "label": "水泳部主将"
+    },
+    {
+     "id": "shoujoukaisen/bg_zhoucang01",
+     "label": "BG 01"
+    },
+    {
+     "id": "shoujoukaisen/battlespine_zhoucang01",
+     "label": "Battle"
+    },
+    {
+     "id": "shoujoukaisen/bg_zhoucang02",
+     "label": "BG 02"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/zhoutai01",
+   "name": "周泰",
+   "members": [
+    {
+     "id": "shoujoukaisen/zhoutai01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/zhoutai02",
+     "label": "掃除の日"
+    },
+    {
+     "id": "shoujoukaisen/zhoutai03",
+     "label": "引き篭もり挑戦"
+    },
+    {
+     "id": "shoujoukaisen/bg_zhoutai01",
+     "label": "BG 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_zhoutai02",
+     "label": "BG 02"
+    },
+    {
+     "id": "shoujoukaisen/bg_zhoutai03",
+     "label": "BG 03"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/zhouyu01",
+   "name": "周瑜",
+   "members": [
+    {
+     "id": "shoujoukaisen/zhouyu01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/zhouyu02",
+     "label": "盲目の愛"
+    },
+    {
+     "id": "shoujoukaisen/bg_zhouyu01",
+     "label": "BG 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_zhouyu02",
+     "label": "BG 02"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/zhugejin01",
+   "name": "諸葛瑾",
+   "members": [
+    {
+     "id": "shoujoukaisen/zhugejin01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_zhugejin01",
+     "label": "BG 01"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/zhugeliang01",
+   "name": "諸葛亮",
+   "members": [
+    {
+     "id": "shoujoukaisen/zhugeliang01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/zhugeliang02",
+     "label": "サマーハス"
+    },
+    {
+     "id": "shoujoukaisen/zhugeliang03",
+     "label": "夢は真と也"
+    },
+    {
+     "id": "shoujoukaisen/bg_zhugeliang01",
+     "label": "BG 01"
+    },
+    {
+     "id": "shoujoukaisen/battlespine_zhugeliang01",
+     "label": "Battle"
+    },
+    {
+     "id": "shoujoukaisen/bg_zhugeliang02",
+     "label": "BG 02"
+    },
+    {
+     "id": "shoujoukaisen/bg_zhugeliang03",
+     "label": "BG 03"
+    },
+    {
+     "id": "shoujoukaisen/huajia_zhugeliang01",
+     "label": "花嫁"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/zhujun01",
+   "name": "朱儁",
+   "members": [
+    {
+     "id": "shoujoukaisen/zhujun01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/zhujun02",
+     "label": "色々とまずい姿勢"
+    }
+   ]
+  },
+  {
+   "root": "shoujoukaisen/zhurong01",
+   "name": "祝融",
+   "members": [
+    {
+     "id": "shoujoukaisen/zhurong01",
+     "label": "Form 01"
+    },
+    {
+     "id": "shoujoukaisen/zhurong02",
+     "label": "クリスマス前夜"
+    },
+    {
+     "id": "shoujoukaisen/zhurong03",
+     "label": "海と火の歌"
+    },
+    {
+     "id": "shoujoukaisen/bg_zhurong01",
+     "label": "BG 01"
+    },
+    {
+     "id": "shoujoukaisen/bg_zhurong02",
+     "label": "BG 02"
+    },
+    {
+     "id": "shoujoukaisen/bg_zhurong03",
+     "label": "BG 03"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "caiwenji12": {
+  "name": "蔡文姫 (Caiwenji12)",
+  "character": "蔡文姫",
+  "kind": "l2d"
+ },
+ "huajia_caiwenji01": {
+  "name": "蔡文姫 — 星夜落花の雨 (Live2D 花嫁)",
+  "character": "蔡文姫",
+  "skin": "星夜落花の雨",
+  "kind": "marry-l2d",
+  "source": "table_MarryLive2dRes"
+ },
+ "huajia_dufu01": {
+  "name": "杜甫 — 彼岸の弦歌 (Live2D 花嫁)",
+  "character": "杜甫",
+  "skin": "彼岸の弦歌",
+  "kind": "marry-l2d",
+  "source": "table_MarryLive2dRes"
+ },
+ "huajia_huangyueying01": {
+  "name": "黄月英 — 心からの言葉 (Live2D 花嫁)",
+  "character": "黄月英",
+  "skin": "心からの言葉",
+  "kind": "marry-l2d",
+  "source": "table_MarryLive2dRes"
+ },
+ "huajia_libai01": {
+  "name": "李白 — 酔墨の紅鸞 (Live2D 花嫁)",
+  "character": "李白",
+  "skin": "酔墨の紅鸞",
+  "kind": "marry-l2d",
+  "source": "table_MarryLive2dRes"
+ },
+ "huajia_sunquan01": {
+  "name": "孫権 — お姫様の夢の続き (Live2D 花嫁)",
+  "character": "孫権",
+  "skin": "お姫様の夢の続き",
+  "kind": "marry-l2d",
+  "source": "table_MarryLive2dRes"
+ },
+ "huajia_tongyuan01": {
+  "name": "童淵 — 君心吾心 (Live2D 花嫁)",
+  "character": "童淵",
+  "skin": "君心吾心",
+  "kind": "marry-l2d",
+  "source": "table_MarryLive2dRes"
+ },
+ "lolichitu4": {
+  "name": "赤兎 (LoliChitu 4)",
+  "character": "赤兎",
+  "kind": "l2d"
+ },
+ "lolichitu_all_1": {
+  "name": "赤兎 (LoliChitu all_1)",
+  "character": "赤兎",
+  "kind": "l2d"
+ },
+ "lolichitu_all_2": {
+  "name": "赤兎 (LoliChitu all_2)",
+  "character": "赤兎",
+  "kind": "l2d"
+ },
+ "lolichitu_all_3": {
+  "name": "赤兎 (LoliChitu all_3)",
+  "character": "赤兎",
+  "kind": "l2d"
+ },
+ "lolichitu_all_6": {
+  "name": "赤兎 (LoliChitu all_6)",
+  "character": "赤兎",
+  "kind": "l2d"
+ },
+ "lolichitu_all_7": {
+  "name": "赤兎 (LoliChitu all_7)",
+  "character": "赤兎",
+  "kind": "l2d"
+ }
+}

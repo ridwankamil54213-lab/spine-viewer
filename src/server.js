@@ -855,10 +855,18 @@ const GAME_ROOTS = [
 		label: "Depose Girls",
 		pmaDefault: false,
 	},
-	// Shoujou Kaisen (少女廻戦). Spine 3.8.97, so pixi-spine reads these
-	// directly — no conversion and no legacy viewer (unlike Project QT).
-	// Extraction notes: tools/shoujoukaisen/README.md (junk header prefix,
-	// textures sometimes in a separate `_texture.asset` bundle).
+	// Shoujou Kaisen (少女廻戦). Urutan PENTING: prefix terpanjang dulu
+	// agar "-l2d" dan "-video" tidak terserap ke bucket "shoujoukaisen".
+	{
+		match: "shoujoukaisen-l2d",
+		key: "shoujoukaisen-l2d",
+		label: "Shoujou Kaisen — Live2D",
+	},
+	{
+		match: "shoujoukaisen-video",
+		key: "shoujoukaisen-video",
+		label: "Shoujou Kaisen — Video BG",
+	},
 	{
 		match: "shoujoukaisen",
 		key: "shoujoukaisen",
@@ -2377,6 +2385,7 @@ function scanModels() {
 	applyPeepinghg2Scenes(models);
 	applyPeepingdmScenes(models);
 	applyMitaoInteractive(models);
+	applyShoujoukaisenInteractive(models);
 	applyKaijuHMode(models);
 	applyKaijuHcgScenes(models);
 	applyKaijuSssScenes(models);
@@ -2595,6 +2604,8 @@ function scanVideos(models) {
 	scanVideoFolder(models, "kingofkinks-video", "King of Kinks — Video");
 	// Peeping Office Worker (PeepingHG2) cutscene & surveillance MP4.
 	scanVideoFolder(models, "peepinghg2-video", "Peeping Office Worker — Video");
+	// Shoujou Kaisen loopable video background MP4.
+	scanVideoFolder(models, "shoujoukaisen-video", "Shoujou Kaisen — Video BG");
 }
 
 /**
@@ -3353,6 +3364,28 @@ function applyMitaoInteractive(models) {
 }
 
 /**
+ * Shoujou Kaisen: mode interaktif (Spine BG / Video BG MP4, hitbox prefab,
+ * aksi animasi/motion Live2D, voice c_XXXX & hs_*, serta BGM) dari
+ * data/shoujoukaisen-interactive.json.
+ */
+function applyShoujoukaisenInteractive(models) {
+	let inter = {};
+	try {
+		inter = JSON.parse(fs.readFileSync(path.join(DATA, "shoujoukaisen-interactive.json"), "utf8"));
+	} catch { /* belum dibuat */ }
+	let hits = 0;
+	for (const m of models) {
+		if (m.game !== "shoujoukaisen" && m.game !== "shoujoukaisen-l2d") continue;
+		const sk = inter[m.id];
+		if (sk) {
+			m.skMode = sk;
+			hits++;
+		}
+	}
+	if (hits) console.log(`  sk int    : ${hits} rig interaktif (Spine + Live2D)`);
+}
+
+/**
  * The Arrogant Kaiju Princess and The Detective Servant: data H-Mode interaktif
  * (kostum/undress modular, 11 ekspresi wajah, FX, 43 SFX/voice/BGM, dialog EN/JA)
  * dari tools/kaijuprincess/build_hmode.py.
@@ -4104,6 +4137,7 @@ function getModels({ force = false } = {}) {
 			applyPeepinghg2Scenes(cache.models);
 			applyPeepingdmScenes(cache.models);
 			applyMitaoInteractive(cache.models);
+			applyShoujoukaisenInteractive(cache.models);
 			applyKaijuHMode(cache.models);
 			applyKaijuHcgScenes(cache.models);
 			applyKaijuSssScenes(cache.models);
@@ -4955,6 +4989,8 @@ function attachCharacters(models) {
 		{ game: "peepinghg2-video", names: "peepinghg2-video-names.json", family: null },
 		{ game: "peepingdm", names: "peepingdm-names.json", family: "peepingdm-family.json" },
 		{ game: "mitao-utopia-cg", names: "mitao-utopia-cg-names.json", family: null },
+		{ game: "shoujoukaisen", names: "shoujoukaisen-names.json", family: "shoujoukaisen-family.json" },
+		{ game: "shoujoukaisen-l2d", names: "shoujoukaisen-l2d-names.json", family: null },
 		{ game: "kaijuprincess-sss", names: "kaijuprincess-sss-names.json", family: "kaijuprincess-sss-family.json" },
 		{ game: "kaijuprincess2", names: "kaijuprincess2-names.json", family: "kaijuprincess2-family.json" },
 		{ game: "kaijuprincess", names: "kaijuprincess-names.json", family: "kaijuprincess-family.json" },
@@ -6883,6 +6919,24 @@ app.use(
 app.use(
 	"/mitao-utopia-extra",
 	express.static(path.join(ASSETS, "mitao-utopia-extra"), {
+		fallthrough: false,
+		maxAge: "7d",
+		immutable: true,
+	})
+);
+// Shoujou Kaisen Wwise audio (voice c_XXXX, marry hs_*, BGM .opus).
+app.use(
+	"/shoujoukaisen-audio",
+	express.static(path.join(ASSETS, "shoujoukaisen-audio"), {
+		fallthrough: false,
+		maxAge: "7d",
+		immutable: true,
+	})
+);
+// Shoujou Kaisen loopable video background MP4.
+app.use(
+	"/shoujoukaisen-video",
+	express.static(path.join(ASSETS, "shoujoukaisen-video"), {
 		fallthrough: false,
 		maxAge: "7d",
 		immutable: true,

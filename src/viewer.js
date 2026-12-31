@@ -413,6 +413,7 @@ const el = {
 	fhOnoBtn: $("#fh-ono-btn"),
 	fhOno: $("#fh-ono"),
 	mtBar: $("#mt-bar"),
+	skBar: $("#sk-bar"),
 	khBar: $("#kh-bar"),
 	khPos: $("#kh-pos"),
 	khAct: $("#kh-act"),
@@ -768,6 +769,7 @@ function poseAt(inst, animName, t) {
 
 function destroyCurrent({ removeFromStage = true } = {}) {
 	mtDispose();
+	skDispose();
 	const s = spine;
 	const d = live2dDispose;
 	// Clear both referents FIRST so a re-entrant teardown is a no-op.
@@ -2916,6 +2918,7 @@ app.ticker.add(() => {
 	if (insp.hidden.size) applySlotVisibility();
 	if (KH.active) khTick(dt, track);
 	if (MT.active) mtTick(dt);
+	if (SK.active) skTick(dt);
 	if (CT.playing && CT.eventSfx) ctTick(dt, track);
 	// Sorotan slot ikut mesh yang bergerak, jadi harus digambar ulang tiap
 	// frame — posisinya bukan nilai tetap.
@@ -3861,6 +3864,7 @@ async function loadLive2DModel(model) {
 	renderCtTimeline(model);
 	renderLoveTalk(model);
 	khDetach();
+	skRender(model);
 
 	tl.anim = null;
 	if (!el.timeline.hidden) renderTimeline();
@@ -3915,6 +3919,7 @@ async function loadVideoModel(model) {
 	renderCtTimeline(model);
 	renderLoveTalk(model);
 	khDetach();
+	skRender(model);
 
 	vid.addEventListener("error", () => {
 		showError(new Error("Gagal memutar video (kode " + (vid.error?.code ?? "?") + ")."));
@@ -4410,6 +4415,7 @@ async function load3DModel(model) {
 	renderCtTimeline(model);
 	renderLoveTalk(model);
 	khDetach();
+	skRender(model);
 	el.empty.hidden = true;
 	setActive(model.id);
 	renderHud();
@@ -4559,6 +4565,7 @@ async function loadModelBody(model) {
 		renderCtTimeline(model);
 		renderLoveTalk(model);
 		mtRender(model);
+		skRender(model);
 
 		// Rebuild the timeline for the new skeleton. It may already be visible
 		// from a previous model (or opened before anything was loaded), in
@@ -7263,6 +7270,7 @@ el.canvasWrap.addEventListener("pointerup", (e) => {
 	if (dist > 8 || performance.now() - down.t > 400) return;
 	if (KH.active && khCanvasTap(e)) return;
 	if (MT.active && mtCanvasTap(e)) return;
+	if (SK.active && skCanvasTap(e)) return;
 	if (!CT.phases.length) return;
 	ctTap();
 });
@@ -7938,6 +7946,359 @@ function mtRender(model) {
 	MT.plugState = "off";
 	MT.renderIdx = -1;
 	mtPaintBar();
+}
+
+/* --- Shoujou Kaisen: mode interaktif (Spine/Video BG, hitbox, voice, BGM, L2D) --- */
+const SK = {
+	active: false,
+	cfg: null,
+	model: null,
+	seq: 0,
+	bgMode: "off", // off | spine | video
+	bgSpine: null,
+	bgLoading: false,
+	bgVideoEl: null,
+	stanceAnim: "Stand",
+	voiceEl: null,
+	voiceIdx: 0,
+	bgmEl: null,
+	bgmOn: false,
+	revertTimer: 0,
+	tapIdx: 0,
+};
+
+function skClearRevert() {
+	if (SK.revertTimer) {
+		clearTimeout(SK.revertTimer);
+		SK.revertTimer = 0;
+	}
+}
+
+function skPlayVoice(list) {
+	const arr = Array.isArray(list) && list.length ? list : (SK.cfg?.voices || []);
+	if (!arr.length) return;
+	const url = list?.length
+		? arr[Math.floor(Math.random() * arr.length)]
+		: arr[SK.voiceIdx++ % arr.length];
+	if (!url) return;
+	if (!SK.voiceEl) {
+		SK.voiceEl = new Audio();
+		SK.voiceEl.volume = 0.85;
+	}
+	SK.voiceEl.src = url;
+	SK.voiceEl.play().catch(() => {});
+}
+
+function skStopBgm() {
+	SK.bgmOn = false;
+	if (SK.bgmEl) {
+		SK.bgmEl.pause();
+		SK.bgmEl.currentTime = 0;
+	}
+}
+
+function skToggleBgm() {
+	if (!SK.cfg?.bgm) return;
+	SK.bgmOn = !SK.bgmOn;
+	if (!SK.bgmOn) {
+		SK.bgmEl?.pause();
+	} else {
+		if (!SK.bgmEl) {
+			SK.bgmEl = new Audio();
+			SK.bgmEl.loop = true;
+			SK.bgmEl.volume = 0.35;
+		}
+		if (!SK.bgmEl.src.endsWith(SK.cfg.bgm)) SK.bgmEl.src = SK.cfg.bgm;
+		SK.bgmEl.play().catch(() => {});
+	}
+	skPaintBar();
+}
+
+function skDestroyBgSpine() {
+	const bg = SK.bgSpine;
+	SK.bgSpine = null;
+	if (!bg) return;
+	try { stageRoot.removeChild(bg); } catch { /* abaikan */ }
+	try { bg.destroy?.(true); } catch { /* abaikan */ }
+}
+
+function skDestroyBgVideo() {
+	if (SK.bgVideoEl) {
+		try { SK.bgVideoEl.pause(); } catch { /* abaikan */ }
+		SK.bgVideoEl.removeAttribute("src");
+		SK.bgVideoEl.remove();
+		SK.bgVideoEl = null;
+	}
+	el.canvasWrap?.classList.remove("has-sk-bg-video");
+}
+
+function skDispose() {
+	SK.seq++;
+	skClearRevert();
+	skStopBgm();
+	SK.voiceEl?.pause();
+	skDestroyBgSpine();
+	skDestroyBgVideo();
+	SK.active = false;
+	SK.cfg = null;
+	SK.model = null;
+	SK.bgMode = "off";
+	SK.bgLoading = false;
+	if (el.skBar) {
+		el.skBar.hidden = true;
+		el.skBar.innerHTML = "";
+	}
+}
+
+function skSetBgVideo(url) {
+	skDestroyBgSpine();
+	if (!url) {
+		skDestroyBgVideo();
+		return;
+	}
+	if (!SK.bgVideoEl) {
+		const v = document.createElement("video");
+		v.id = "sk-bg-video";
+		v.className = "sk-bg-video";
+		v.muted = true;
+		v.loop = true;
+		v.playsInline = true;
+		v.autoplay = true;
+		el.canvasWrap.insertBefore(v, el.canvasWrap.firstChild);
+		SK.bgVideoEl = v;
+	}
+	el.canvasWrap.classList.add("has-sk-bg-video");
+	if (!SK.bgVideoEl.src.endsWith(url)) SK.bgVideoEl.src = url;
+	SK.bgVideoEl.play().catch(() => {});
+}
+
+async function skEnsureBgSpine() {
+	skDestroyBgVideo();
+	if (SK.bgMode !== "spine" || !SK.cfg?.bgSpineId || SK.bgSpine || SK.bgLoading) return;
+	const m = models.find((x) => x.id === SK.cfg.bgSpineId);
+	if (!m) return;
+	const token = SK.seq;
+	SK.bgLoading = true;
+	skPaintBar();
+	try {
+		await ensureModelDetail(m);
+		const parsed = await loadSkeletonDataFor(m);
+		if (token !== SK.seq || SK.bgMode !== "spine" || !spine) return;
+		const bg = makeSpine(parsed.runtime, parsed.data);
+		bg.autoUpdate = false;
+		const anims = (parsed.data.animations || []).map((a) => a.name);
+		const pick = anims.find((a) => /^stand$/i.test(a))
+			|| anims.find((a) => /^animation$/i.test(a))
+			|| anims[0];
+		if (pick) bg.state.setAnimation(0, pick, true);
+		bg.update?.(0);
+		try {
+			const hb = spine.getLocalBounds?.();
+			const bb = bg.getLocalBounds?.();
+			if (hb && bb && hb.height > 1 && bb.height > 1) {
+				const sc = (hb.height * 1.08) / bb.height;
+				bg.scale.set(sc);
+				bg.position.set(
+					(hb.x + hb.width * 0.5) - (bb.x + bb.width * 0.5) * sc,
+					(hb.y + hb.height * 0.5) - (bb.y + bb.height * 0.5) * sc
+				);
+			}
+		} catch { /* biarkan posisi bawaan */ }
+		SK.bgSpine = bg;
+		stageRoot.addChildAt(bg, 0);
+	} catch (err) {
+		console.warn("SK BG Spine load failed", err);
+		if (token === SK.seq) SK.bgMode = "off";
+	} finally {
+		if (token === SK.seq) {
+			SK.bgLoading = false;
+			skPaintBar();
+		}
+	}
+}
+
+function skApplyBg(mode) {
+	SK.bgMode = mode || "off";
+	if (SK.bgMode === "video" && SK.cfg?.bgVideoUrl) {
+		skSetBgVideo(SK.cfg.bgVideoUrl);
+	} else if (SK.bgMode === "spine" && SK.cfg?.bgSpineId) {
+		skEnsureBgSpine();
+	} else {
+		SK.bgMode = "off";
+		skDestroyBgSpine();
+		skDestroyBgVideo();
+	}
+	skPaintBar();
+}
+
+function skPlayAction(act) {
+	if (!SK.active || !SK.cfg || !act || !spine) return;
+	skClearRevert();
+	if (SK.cfg.kind === "l2d") {
+		playLive2DMotion(spine, act.motion);
+		if (el.animSelect?.querySelector(`option[value="${CSS.escape(act.motion)}"]`)) {
+			el.animSelect.value = act.motion;
+		}
+		skPlayVoice(act.voices);
+		skPaintBar();
+		return;
+	}
+	if (!state.playing) setPlaying(true);
+	if (act.loop) {
+		SK.stanceAnim = act.anim;
+		setAnimation(act.anim, true);
+		const tr = spine.state?.tracks?.[0];
+		if (tr) tr.loop = true;
+		if (el.animSelect?.querySelector(`option[value="${CSS.escape(act.anim)}"]`)) {
+			el.animSelect.value = act.anim;
+		}
+		skPaintBar();
+		return;
+	}
+	setAnimation(act.anim, true);
+	const tr = spine.state?.tracks?.[0];
+	if (tr) tr.loop = false;
+	if (el.animSelect?.querySelector(`option[value="${CSS.escape(act.anim)}"]`)) {
+		el.animSelect.value = act.anim;
+	}
+	const specific = SK.cfg.actionVoices?.[act.anim];
+	skPlayVoice(specific);
+	let dur = 2.0;
+	try {
+		const a = (spine.spineData || spine.skeleton?.data)?.findAnimation?.(act.anim);
+		if (a?.duration > 0.1) dur = a.duration;
+	} catch { /* abaikan */ }
+	// Transfrom -> switch idle stance to Stand 2 if available
+	if (/transfrom|transform/i.test(act.anim)) {
+		const altStance = (SK.cfg.actions || []).find((x) => x.loop && x.anim !== SK.stanceAnim);
+		if (altStance) SK.stanceAnim = altStance.anim;
+	}
+	const ms = Math.max(500, Math.min(24000, Math.round(dur * 1000) - 40));
+	SK.revertTimer = setTimeout(() => {
+		SK.revertTimer = 0;
+		if (!SK.active || !spine?.state || !SK.stanceAnim) return;
+		setAnimation(SK.stanceAnim, true);
+		const tr2 = spine.state.tracks?.[0];
+		if (tr2) tr2.loop = true;
+		if (el.animSelect?.querySelector(`option[value="${CSS.escape(SK.stanceAnim)}"]`)) {
+			el.animSelect.value = SK.stanceAnim;
+		}
+	}, ms);
+}
+
+function skCanvasTap(e) {
+	if (!SK.active || !SK.cfg) return false;
+	const actions = SK.cfg.actions || [];
+	if (!actions.length) return false;
+	if (SK.cfg.kind === "l2d") {
+		const nonIdle = actions.filter((a) => !a.loop);
+		const pool = nonIdle.length ? nonIdle : actions;
+		const pick = pool[SK.tapIdx++ % pool.length];
+		skPlayAction(pick);
+		return true;
+	}
+	const hitboxes = SK.cfg.hitboxes || [];
+	if (hitboxes.length) {
+		const rect = el.canvasWrap.getBoundingClientRect();
+		const nx = (e.clientX - rect.left) / Math.max(1, rect.width);
+		const ny = (e.clientY - rect.top) / Math.max(1, rect.height);
+		const hit = hitboxes.find((hb) =>
+			Math.abs(nx - hb.x) <= Math.max(0.08, hb.w * 0.65) &&
+			Math.abs(ny - hb.y) <= Math.max(0.08, hb.h * 0.65)
+		);
+		if (hit) {
+			const matchLabel = hit.zone === "special01" ? "Special 1"
+				: hit.zone === "special02" ? "Special 2"
+				: hit.zone === "baowu" ? "Special 1"
+				: "Click";
+			const act = actions.find((a) => a.label === matchLabel) || actions.find((a) => a.label === "Click");
+			if (act) {
+				skPlayAction(act);
+				return true;
+			}
+		}
+	}
+	const react = actions.filter((a) => !a.loop && /click|special|attack/i.test(a.label));
+	if (react.length) {
+		skPlayAction(react[SK.tapIdx++ % react.length]);
+		return true;
+	}
+	return false;
+}
+
+function skTick(dt) {
+	if (SK.bgSpine?.state) {
+		try { SK.bgSpine.update?.(dt); } catch { /* abaikan */ }
+	}
+}
+
+function skPaintBar() {
+	const bar = el.skBar;
+	if (!bar) return;
+	if (!SK.active || !SK.cfg) {
+		bar.hidden = true;
+		bar.innerHTML = "";
+		return;
+	}
+	bar.hidden = false;
+	bar.innerHTML = "";
+	const cfg = SK.cfg;
+
+	const bgBtns = [];
+	if (cfg.bgVideoUrl) {
+		bgBtns.push(mtBtn("BG: Video", {
+			on: SK.bgMode === "video",
+			click: () => skApplyBg(SK.bgMode === "video" ? "off" : "video"),
+		}));
+	}
+	if (cfg.bgSpineId) {
+		bgBtns.push(mtBtn(SK.bgLoading ? "BG…" : "BG: Spine", {
+			on: SK.bgMode === "spine",
+			disabled: SK.bgLoading,
+			click: () => skApplyBg(SK.bgMode === "spine" ? "off" : "spine"),
+		}));
+	}
+	if (bgBtns.length) bar.appendChild(mtGroup("BG", bgBtns));
+
+	const acts = cfg.actions || [];
+	if (acts.length) {
+		if (bar.children.length) bar.appendChild(mtSep());
+		bar.appendChild(mtGroup("Aksi", acts.map((act) =>
+			mtBtn(act.label, {
+				on: act.loop && cfg.kind === "spine" && SK.stanceAnim === act.anim,
+				cls: act.loop ? "" : "mt-act",
+				click: () => skPlayAction(act),
+			})
+		)));
+	}
+
+	const audioBtns = [];
+	if (cfg.voices?.length) {
+		audioBtns.push(mtBtn(`Voice (${cfg.voices.length})`, { cls: "mt-act", click: () => skPlayVoice() }));
+	}
+	if (cfg.bgm) {
+		audioBtns.push(mtBtn("BGM", { on: SK.bgmOn, click: skToggleBgm }));
+	}
+	if (audioBtns.length) {
+		if (bar.children.length) bar.appendChild(mtSep());
+		bar.appendChild(mtGroup("Audio", audioBtns));
+	}
+}
+
+function skRender(model) {
+	skDispose();
+	const cfg = model?.skMode;
+	if (!cfg) return;
+	SK.active = true;
+	SK.cfg = cfg;
+	SK.model = model;
+	SK.voiceIdx = 0;
+	SK.tapIdx = 0;
+	const firstLoop = (cfg.actions || []).find((a) => a.loop);
+	SK.stanceAnim = firstLoop?.anim || "Stand";
+	if (cfg.preferBg === "video" && cfg.bgVideoUrl) skApplyBg("video");
+	else if (cfg.preferBg === "spine" && cfg.bgSpineId) skApplyBg("spine");
+	else skPaintBar();
 }
 
 

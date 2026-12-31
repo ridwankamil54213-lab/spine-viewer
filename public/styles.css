@@ -4599,3 +4599,31 @@ input:focus-visible {
 	border-color: color-mix(in srgb, #c084fc 50%, var(--line));
 	color: #f3e8ff;
 }
+.sk-bar {
+	border-color: color-mix(in srgb, #38bdf8 36%, var(--line));
+	background: color-mix(in srgb, var(--ink-850) 92%, #0f2130);
+}
+.sk-bar .mt-label {
+	color: #7dd3fc;
+}
+.sk-bar .mt-pill:hover {
+	border-color: color-mix(in srgb, #38bdf8 55%, var(--line));
+}
+.sk-bar .mt-pill[data-on="true"] {
+	border-color: #38bdf8;
+	background: color-mix(in srgb, #38bdf8 28%, var(--ink-800));
+}
+.sk-bg-video {
+	position: absolute;
+	inset: 0;
+	width: 100%;
+	height: 100%;
+	object-fit: contain;
+	z-index: 0;
+	pointer-events: none;
+	opacity: 0.92;
+}
+#canvas-wrap.has-sk-bg-video canvas {
+	position: relative;
+	z-index: 1;
+}

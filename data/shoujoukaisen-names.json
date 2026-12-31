@@ -1,0 +1,6969 @@
+{
+ "anheijuntuan01": {
+  "name": "Anheijuntuan01"
+ },
+ "anhuofeng01": {
+  "name": "闇火風",
+  "character": "闇火風",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "asatuosi01": {
+  "name": "アザトース",
+  "character": "アザトース",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "ashi01": {
+  "name": "阿時",
+  "character": "阿時",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "awu01": {
+  "name": "阿無",
+  "character": "阿無",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "ayu01": {
+  "name": "Ayu01"
+ },
+ "ayu02": {
+  "name": "Ayu02"
+ },
+ "ayu_03": {
+  "name": "Ayu 03"
+ },
+ "ayuyuji01": {
+  "name": "阿羽&虞姫",
+  "character": "阿羽&虞姫",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "babutianlong01": {
+  "name": "Babutianlong01"
+ },
+ "baijuyi01": {
+  "name": "白居易",
+  "character": "白居易",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "baize01": {
+  "name": "Baize01"
+ },
+ "banyuanjun01": {
+  "name": "Banyuanjun01"
+ },
+ "baosi01": {
+  "name": "褒姒",
+  "character": "褒姒",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "baqishemao01": {
+  "name": "Baqishemao01"
+ },
+ "bashenjiushi01": {
+  "name": "Bashenjiushi01"
+ },
+ "battlespine_anhuofeng01": {
+  "name": "闇火風 (Battle)",
+  "character": "闇火風",
+  "kind": "battle"
+ },
+ "battlespine_caohong01": {
+  "name": "曹洪 (Battle)",
+  "character": "曹洪",
+  "kind": "battle"
+ },
+ "battlespine_chengong01": {
+  "name": "陳宮 (Battle)",
+  "character": "陳宮",
+  "kind": "battle"
+ },
+ "battlespine_diaochan01": {
+  "name": "貂蝉 (Battle)",
+  "character": "貂蝉",
+  "kind": "battle"
+ },
+ "battlespine_dongzhuo01": {
+  "name": "董卓 (Battle)",
+  "character": "董卓",
+  "kind": "battle"
+ },
+ "battlespine_fanchou01": {
+  "name": "樊稠 (Battle)",
+  "character": "樊稠",
+  "kind": "battle"
+ },
+ "battlespine_fushou01": {
+  "name": "伏壽 (Battle)",
+  "character": "伏壽",
+  "kind": "battle"
+ },
+ "battlespine_gaoshun01": {
+  "name": "高順 (Battle)",
+  "character": "高順",
+  "kind": "battle"
+ },
+ "battlespine_guoqu01": {
+  "name": "Guoqu01 (Battle)",
+  "character": "Guoqu01",
+  "kind": "battle"
+ },
+ "battlespine_huangjindang01": {
+  "name": "黄巾党 (Battle)",
+  "character": "黄巾党",
+  "kind": "battle"
+ },
+ "battlespine_huangjinjinwei01": {
+  "name": "黄巾近衛 (Battle)",
+  "character": "黄巾近衛",
+  "kind": "battle"
+ },
+ "battlespine_huaxiong01": {
+  "name": "華雄 (Battle)",
+  "character": "華雄",
+  "kind": "battle"
+ },
+ "battlespine_jiaore01": {
+  "name": "焦熱 (Battle)",
+  "character": "焦熱",
+  "kind": "battle"
+ },
+ "battlespine_jinganggu01": {
+  "name": "金剛骨 (Battle)",
+  "character": "金剛骨",
+  "kind": "battle"
+ },
+ "battlespine_juyi01": {
+  "name": "鞠義 (Battle)",
+  "character": "鞠義",
+  "kind": "battle"
+ },
+ "battlespine_liqueguosi01": {
+  "name": "李傕&郭汜 (Battle)",
+  "character": "李傕&郭汜",
+  "kind": "battle"
+ },
+ "battlespine_lisu01": {
+  "name": "李粛 (Battle)",
+  "character": "李粛",
+  "kind": "battle"
+ },
+ "battlespine_liubei01": {
+  "name": "劉備 (Battle)",
+  "character": "劉備",
+  "kind": "battle"
+ },
+ "battlespine_longxuan01": {
+  "name": "龍旋 (Battle)",
+  "character": "龍旋",
+  "kind": "battle"
+ },
+ "battlespine_lvbu01": {
+  "name": "呂布 (Battle)",
+  "character": "呂布",
+  "kind": "battle"
+ },
+ "battlespine_machao01": {
+  "name": "馬超 (Battle)",
+  "character": "馬超",
+  "kind": "battle"
+ },
+ "battlespine_panzhang01": {
+  "name": "潘璋 (Battle)",
+  "character": "潘璋",
+  "kind": "battle"
+ },
+ "battlespine_sunce01": {
+  "name": "孫策 (Battle)",
+  "character": "孫策",
+  "kind": "battle"
+ },
+ "battlespine_tongyuan01": {
+  "name": "童淵 (Battle)",
+  "character": "童淵",
+  "kind": "battle"
+ },
+ "battlespine_wangfang01": {
+  "name": "王方 (Battle)",
+  "character": "王方",
+  "kind": "battle"
+ },
+ "battlespine_wangyue01": {
+  "name": "王越 (Battle)",
+  "character": "王越",
+  "kind": "battle"
+ },
+ "battlespine_weilai01": {
+  "name": "未来 (Battle)",
+  "character": "未来",
+  "kind": "battle"
+ },
+ "battlespine_wuzhongmoru01": {
+  "name": "Wuzhongmoru01 (Battle)",
+  "character": "Wuzhongmoru01",
+  "kind": "battle"
+ },
+ "battlespine_xiahoudun01": {
+  "name": "夏侯惇 (Battle)",
+  "character": "夏侯惇",
+  "kind": "battle"
+ },
+ "battlespine_xianzai01": {
+  "name": "Xianzai01 (Battle)",
+  "character": "Xianzai01",
+  "kind": "battle"
+ },
+ "battlespine_xuchu01": {
+  "name": "許褚 (Battle)",
+  "character": "許褚",
+  "kind": "battle"
+ },
+ "battlespine_xuehepiao01": {
+  "name": "血河漂 (Battle)",
+  "character": "血河漂",
+  "kind": "battle"
+ },
+ "battlespine_yanliangwenchou01": {
+  "name": "顔良&文醜 (Battle)",
+  "character": "顔良&文醜",
+  "kind": "battle"
+ },
+ "battlespine_zangba01": {
+  "name": "臧霸 (Battle)",
+  "character": "臧霸",
+  "kind": "battle"
+ },
+ "battlespine_zhangbaob01": {
+  "name": "張宝 (Battle)",
+  "character": "張宝",
+  "kind": "battle"
+ },
+ "battlespine_zhangchunhua01": {
+  "name": "張春華 (Battle)",
+  "character": "張春華",
+  "kind": "battle"
+ },
+ "battlespine_zhanghe01": {
+  "name": "張郃 (Battle)",
+  "character": "張郃",
+  "kind": "battle"
+ },
+ "battlespine_zhangji01": {
+  "name": "張濟 (Battle)",
+  "character": "張濟",
+  "kind": "battle"
+ },
+ "battlespine_zhangjiao01": {
+  "name": "張角 (Battle)",
+  "character": "張角",
+  "kind": "battle"
+ },
+ "battlespine_zhangliang01": {
+  "name": "張梁 (Battle)",
+  "character": "張梁",
+  "kind": "battle"
+ },
+ "battlespine_zhangliao01": {
+  "name": "張遼 (Battle)",
+  "character": "張遼",
+  "kind": "battle"
+ },
+ "battlespine_zhoucang01": {
+  "name": "周倉 (Battle)",
+  "character": "周倉",
+  "kind": "battle"
+ },
+ "battlespine_zhugeliang01": {
+  "name": "諸葛亮 (Battle)",
+  "character": "諸葛亮",
+  "kind": "battle"
+ },
+ "bayuqian01": {
+  "name": "巴御前",
+  "character": "巴御前",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "beiluoshimen01": {
+  "name": "Beiluoshimen01"
+ },
+ "benduozhongsheng01": {
+  "name": "本多忠勝",
+  "character": "本多忠勝",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "bg_ashi01": {
+  "name": "BG: 阿時 (ashi01)",
+  "character": "阿時",
+  "kind": "bg"
+ },
+ "bg_ayuyuji01": {
+  "name": "BG: 阿羽&虞姫 (ayuyuji01)",
+  "character": "阿羽&虞姫",
+  "kind": "bg"
+ },
+ "bg_baijuyi01": {
+  "name": "BG: 白居易 (baijuyi01)",
+  "character": "白居易",
+  "kind": "bg"
+ },
+ "bg_baosi01": {
+  "name": "BG: 褒姒 (baosi01)",
+  "character": "褒姒",
+  "kind": "bg"
+ },
+ "bg_bianfuren01": {
+  "name": "BG: 卞夫人 (bianfuren01)",
+  "character": "卞夫人",
+  "kind": "bg"
+ },
+ "bg_bulianshi01": {
+  "name": "BG: 歩練師 (bulianshi01)",
+  "character": "歩練師",
+  "kind": "bg"
+ },
+ "bg_caiwenji02": {
+  "name": "BG: 蔡文姫 (caiwenji02)",
+  "character": "蔡文姫",
+  "kind": "bg"
+ },
+ "bg_canjianshengxintongyuan01": {
+  "name": "BG: 残剣聖心·童淵 (canjianshengxintongyuan01)",
+  "character": "残剣聖心·童淵",
+  "kind": "bg"
+ },
+ "bg_caocao01": {
+  "name": "BG: 曹操 (caocao01)",
+  "character": "曹操",
+  "kind": "bg"
+ },
+ "bg_caocao02": {
+  "name": "BG: 曹操 (caocao02)",
+  "character": "曹操",
+  "kind": "bg"
+ },
+ "bg_caocao03": {
+  "name": "BG: 曹操 (caocao03)",
+  "character": "曹操",
+  "kind": "bg"
+ },
+ "bg_caochong01": {
+  "name": "BG: 曹冲 (caochong01)",
+  "character": "曹冲",
+  "kind": "bg"
+ },
+ "bg_caohong01": {
+  "name": "BG: 曹洪 (caohong01)",
+  "character": "曹洪",
+  "kind": "bg"
+ },
+ "bg_caopi01": {
+  "name": "BG: 曹丕 (caopi01)",
+  "character": "曹丕",
+  "kind": "bg"
+ },
+ "bg_caopi02": {
+  "name": "BG: 曹丕 (caopi02)",
+  "character": "曹丕",
+  "kind": "bg"
+ },
+ "bg_caopi03": {
+  "name": "BG: 曹丕 (caopi03)",
+  "character": "曹丕",
+  "kind": "bg"
+ },
+ "bg_caoren02": {
+  "name": "BG: 曹仁 (caoren02)",
+  "character": "曹仁",
+  "kind": "bg"
+ },
+ "bg_caoren03": {
+  "name": "BG: 曹仁 (caoren03)",
+  "character": "曹仁",
+  "kind": "bg"
+ },
+ "bg_caozhang02": {
+  "name": "BG: 曹彰 (caozhang02)",
+  "character": "曹彰",
+  "kind": "bg"
+ },
+ "bg_caozhang03": {
+  "name": "BG: 曹彰 (caozhang03)",
+  "character": "曹彰",
+  "kind": "bg"
+ },
+ "bg_caozhi02": {
+  "name": "BG: 曹植 (caozhi02)",
+  "character": "曹植",
+  "kind": "bg"
+ },
+ "bg_chengong01": {
+  "name": "BG: 陳宮 (chengong01)",
+  "character": "陳宮",
+  "kind": "bg"
+ },
+ "bg_chengong02": {
+  "name": "BG: 陳宮 (chengong02)",
+  "character": "陳宮",
+  "kind": "bg"
+ },
+ "bg_chengong03": {
+  "name": "BG: 陳宮 (chengong03)",
+  "character": "陳宮",
+  "kind": "bg"
+ },
+ "bg_chengpu02": {
+  "name": "BG: 程普 (chengpu02)",
+  "character": "程普",
+  "kind": "bg"
+ },
+ "bg_chengpu03": {
+  "name": "BG: 程普 (chengpu03)",
+  "character": "程普",
+  "kind": "bg"
+ },
+ "bg_chengyu02": {
+  "name": "BG: 程昱 (chengyu02)",
+  "character": "程昱",
+  "kind": "bg"
+ },
+ "bg_chenqingzhi01": {
+  "name": "BG: 陳慶之 (chenqingzhi01)",
+  "character": "陳慶之",
+  "kind": "bg"
+ },
+ "bg_chenqun02": {
+  "name": "BG: 陳群 (chenqun02)",
+  "character": "陳群",
+  "kind": "bg"
+ },
+ "bg_chunchanqingmingyuanzhen01": {
+  "name": "BG: 春蝉晴明·元稹 (chunchanqingmingyuanzhen01)",
+  "character": "春蝉晴明·元稹",
+  "kind": "bg"
+ },
+ "bg_dahuangdisunquan01": {
+  "name": "BG: 大皇帝·孫権 (dahuangdisunquan01)",
+  "character": "大皇帝·孫権",
+  "kind": "bg"
+ },
+ "bg_daqiao01": {
+  "name": "BG: 大喬 (daqiao01)",
+  "character": "大喬",
+  "kind": "bg"
+ },
+ "bg_daqiao02": {
+  "name": "BG: 大喬 (daqiao02)",
+  "character": "大喬",
+  "kind": "bg"
+ },
+ "bg_dengai01": {
+  "name": "BG: 鄧艾 (dengai01)",
+  "character": "鄧艾",
+  "kind": "bg"
+ },
+ "bg_dengai03": {
+  "name": "BG: 鄧艾 (dengai03)",
+  "character": "鄧艾",
+  "kind": "bg"
+ },
+ "bg_dianwei01": {
+  "name": "BG: 典韋 (dianwei01)",
+  "character": "典韋",
+  "kind": "bg"
+ },
+ "bg_diaochan01": {
+  "name": "BG: 貂蝉 (diaochan01)",
+  "character": "貂蝉",
+  "kind": "bg"
+ },
+ "bg_diaochan02": {
+  "name": "BG: 貂蝉 (diaochan02)",
+  "character": "貂蝉",
+  "kind": "bg"
+ },
+ "bg_diaochanzhaoyun01": {
+  "name": "BG: 貂蝉&趙雲 (diaochanzhaoyun01)",
+  "character": "貂蝉&趙雲",
+  "kind": "bg"
+ },
+ "bg_dongbai00": {
+  "name": "BG: Dongbai00",
+  "character": "Dongbai00",
+  "kind": "bg"
+ },
+ "bg_dongbai02": {
+  "name": "BG: 董白 (dongbai02)",
+  "character": "董白",
+  "kind": "bg"
+ },
+ "bg_dongbai03": {
+  "name": "BG: 董白 (dongbai03)",
+  "character": "董白",
+  "kind": "bg"
+ },
+ "bg_dongbai04": {
+  "name": "BG: 董白 (dongbai04)",
+  "character": "董白",
+  "kind": "bg"
+ },
+ "bg_dongbaixiaoyuan01": {
+  "name": "BG: Dongbaixiaoyuan01",
+  "character": "Dongbaixiaoyuan01",
+  "kind": "bg"
+ },
+ "bg_dongxueguzhoudufu01": {
+  "name": "BG: 冬雪孤舟·杜甫 (dongxueguzhoudufu01)",
+  "character": "冬雪孤舟·杜甫",
+  "kind": "bg"
+ },
+ "bg_dongzhuo01": {
+  "name": "BG: 董卓 (dongzhuo01)",
+  "character": "董卓",
+  "kind": "bg"
+ },
+ "bg_dongzhuo02": {
+  "name": "BG: 董卓 (dongzhuo02)",
+  "character": "董卓",
+  "kind": "bg"
+ },
+ "bg_dufu02": {
+  "name": "BG: 杜甫 (dufu02)",
+  "character": "杜甫",
+  "kind": "bg"
+ },
+ "bg_duiyingduzhuolibai01": {
+  "name": "BG: 对影独酌・李白 (duiyingduzhuolibai01)",
+  "character": "对影独酌・李白",
+  "kind": "bg"
+ },
+ "bg_fanzheng01": {
+  "name": "BG: Fanzheng01",
+  "character": "Fanzheng01",
+  "kind": "bg"
+ },
+ "bg_fazheng01": {
+  "name": "BG: 法正 (fazheng01)",
+  "character": "法正",
+  "kind": "bg"
+ },
+ "bg_fazheng02": {
+  "name": "BG: 法正 (fazheng02)",
+  "character": "法正",
+  "kind": "bg"
+ },
+ "bg_feizuoxiaomengdufu01": {
+  "name": "BG: 非昨小夢·杜甫 (feizuoxiaomengdufu01)",
+  "character": "非昨小夢·杜甫",
+  "kind": "bg"
+ },
+ "bg_fushou01": {
+  "name": "BG: 伏壽 (fushou01)",
+  "character": "伏壽",
+  "kind": "bg"
+ },
+ "bg_fushou02": {
+  "name": "BG: 伏壽 (fushou02)",
+  "character": "伏壽",
+  "kind": "bg"
+ },
+ "bg_fushou03": {
+  "name": "BG: 伏壽 (fushou03)",
+  "character": "伏壽",
+  "kind": "bg"
+ },
+ "bg_ganfurenmifuren01": {
+  "name": "BG: 甘夫人&糜夫人 (ganfurenmifuren01)",
+  "character": "甘夫人&糜夫人",
+  "kind": "bg"
+ },
+ "bg_ganning01": {
+  "name": "BG: 甘寧 (ganning01)",
+  "character": "甘寧",
+  "kind": "bg"
+ },
+ "bg_ganning02": {
+  "name": "BG: 甘寧 (ganning02)",
+  "character": "甘寧",
+  "kind": "bg"
+ },
+ "bg_ganning03": {
+  "name": "BG: 甘寧 (ganning03)",
+  "character": "甘寧",
+  "kind": "bg"
+ },
+ "bg_gantiandemengjingzhixia01": {
+  "name": "BG: 甘美な夢境の夏 (gantiandemengjingzhixia01)",
+  "character": "甘美な夢境の夏",
+  "kind": "bg"
+ },
+ "bg_gaoshun01": {
+  "name": "BG: 高順 (gaoshun01)",
+  "character": "高順",
+  "kind": "bg"
+ },
+ "bg_gongsunzan01": {
+  "name": "BG: 公孫瓚 (gongsunzan01)",
+  "character": "公孫瓚",
+  "kind": "bg"
+ },
+ "bg_gongsunzan03": {
+  "name": "BG: 公孫瓚 (gongsunzan03)",
+  "character": "公孫瓚",
+  "kind": "bg"
+ },
+ "bg_guanping01": {
+  "name": "BG: 関平 (guanping01)",
+  "character": "関平",
+  "kind": "bg"
+ },
+ "bg_guanyu01": {
+  "name": "BG: 関羽 (guanyu01)",
+  "character": "関羽",
+  "kind": "bg"
+ },
+ "bg_guanyu02": {
+  "name": "BG: 関羽 (guanyu02)",
+  "character": "関羽",
+  "kind": "bg"
+ },
+ "bg_guanyu03": {
+  "name": "BG: 関羽 (guanyu03)",
+  "character": "関羽",
+  "kind": "bg"
+ },
+ "bg_guiguzi01": {
+  "name": "BG: 鬼谷子 (guiguzi01)",
+  "character": "鬼谷子",
+  "kind": "bg"
+ },
+ "bg_guojia01": {
+  "name": "BG: 郭嘉 (guojia01)",
+  "character": "郭嘉",
+  "kind": "bg"
+ },
+ "bg_guojia02": {
+  "name": "BG: 郭嘉 (guojia02)",
+  "character": "郭嘉",
+  "kind": "bg"
+ },
+ "bg_guonvwang01": {
+  "name": "BG: 郭女王 (guonvwang01)",
+  "character": "郭女王",
+  "kind": "bg"
+ },
+ "bg_hangaozuliubang01": {
+  "name": "BG: 漢高祖·劉邦 (hangaozuliubang01)",
+  "character": "漢高祖·劉邦",
+  "kind": "bg"
+ },
+ "bg_hanxin01": {
+  "name": "BG: 韓信 (hanxin01)",
+  "character": "韓信",
+  "kind": "bg"
+ },
+ "bg_hanxinxiangyu01": {
+  "name": "BG: 韩信&項羽 (hanxinxiangyu01)",
+  "character": "韩信&項羽",
+  "kind": "bg"
+ },
+ "bg_hanzhaoliediliubei01": {
+  "name": "BG: 漢昭烈帝·劉備 (hanzhaoliediliubei01)",
+  "character": "漢昭烈帝·劉備",
+  "kind": "bg"
+ },
+ "bg_haozhao01": {
+  "name": "BG: 郝昭 (haozhao01)",
+  "character": "郝昭",
+  "kind": "bg"
+ },
+ "bg_houzhai_yutang01": {
+  "name": "BG: Houzhai Yutang01",
+  "character": "Houzhai Yutang01",
+  "kind": "bg"
+ },
+ "bg_huajiasunquan01": {
+  "name": "BG: Huajiasunquan01",
+  "character": "Huajiasunquan01",
+  "kind": "bg"
+ },
+ "bg_hualialibai01": {
+  "name": "BG: Hualialibai01",
+  "character": "Hualialibai01",
+  "kind": "bg"
+ },
+ "bg_huamulan01": {
+  "name": "BG: 花木蘭 (huamulan01)",
+  "character": "花木蘭",
+  "kind": "bg"
+ },
+ "bg_huanggai02": {
+  "name": "BG: 黄蓋 (huanggai02)",
+  "character": "黄蓋",
+  "kind": "bg"
+ },
+ "bg_huanggushenchuanjiangwei01": {
+  "name": "BG: 荒骨神川·姜維 (huanggushenchuanjiangwei01)",
+  "character": "荒骨神川·姜維",
+  "kind": "bg"
+ },
+ "bg_huangjindang01": {
+  "name": "BG: 黄巾党 (huangjindang01)",
+  "character": "黄巾党",
+  "kind": "bg"
+ },
+ "bg_huangyueying01": {
+  "name": "BG: 黄月英 (huangyueying01)",
+  "character": "黄月英",
+  "kind": "bg"
+ },
+ "bg_huangyueying02": {
+  "name": "BG: 黄月英 (huangyueying02)",
+  "character": "黄月英",
+  "kind": "bg"
+ },
+ "bg_huangyueying03": {
+  "name": "BG: 黄月英 (huangyueying03)",
+  "character": "黄月英",
+  "kind": "bg"
+ },
+ "bg_huangzhong01": {
+  "name": "BG: 黄忠 (huangzhong01)",
+  "character": "黄忠",
+  "kind": "bg"
+ },
+ "bg_huatuo01": {
+  "name": "BG: 華佗 (huatuo01)",
+  "character": "華佗",
+  "kind": "bg"
+ },
+ "bg_huaxiong02": {
+  "name": "BG: 華雄 (huaxiong02)",
+  "character": "華雄",
+  "kind": "bg"
+ },
+ "bg_huaxiong03": {
+  "name": "BG: 華雄 (huaxiong03)",
+  "character": "華雄",
+  "kind": "bg"
+ },
+ "bg_jiaxu01": {
+  "name": "BG: 賈ク (jiaxu01)",
+  "character": "賈ク",
+  "kind": "bg"
+ },
+ "bg_jiaxu02": {
+  "name": "BG: 賈ク (jiaxu02)",
+  "character": "賈ク",
+  "kind": "bg"
+ },
+ "bg_jiaxu03": {
+  "name": "BG: 賈ク (jiaxu03)",
+  "character": "賈ク",
+  "kind": "bg"
+ },
+ "bg_jingke01": {
+  "name": "BG: 荊軻 (jingke01)",
+  "character": "荊軻",
+  "kind": "bg"
+ },
+ "bg_jiping01": {
+  "name": "BG: 吉平 (jiping01)",
+  "character": "吉平",
+  "kind": "bg"
+ },
+ "bg_jiping02": {
+  "name": "BG: 吉平 (jiping02)",
+  "character": "吉平",
+  "kind": "bg"
+ },
+ "bg_jiping03": {
+  "name": "BG: 吉平 (jiping03)",
+  "character": "吉平",
+  "kind": "bg"
+ },
+ "bg_juyi01": {
+  "name": "BG: 鞠義 (juyi01)",
+  "character": "鞠義",
+  "kind": "bg"
+ },
+ "bg_kexila01": {
+  "name": "BG: クティーラ (kexila01)",
+  "character": "クティーラ",
+  "kind": "bg"
+ },
+ "bg_kfhd_01": {
+  "name": "BG: Kfhd 01",
+  "character": "Kfhd 01",
+  "kind": "bg"
+ },
+ "bg_kfhd_02": {
+  "name": "BG: Kfhd 02",
+  "character": "Kfhd 02",
+  "kind": "bg"
+ },
+ "bg_libai01": {
+  "name": "BG: 李白 (libai01)",
+  "character": "李白",
+  "kind": "bg"
+ },
+ "bg_lijing01": {
+  "name": "BG: 李靖 (lijing01)",
+  "character": "李靖",
+  "kind": "bg"
+ },
+ "bg_liqueguosi01": {
+  "name": "BG: 李傕&郭汜 (liqueguosi01)",
+  "character": "李傕&郭汜",
+  "kind": "bg"
+ },
+ "bg_liru01": {
+  "name": "BG: 李儒 (liru01)",
+  "character": "李儒",
+  "kind": "bg"
+ },
+ "bg_liru02": {
+  "name": "BG: 李儒 (liru02)",
+  "character": "李儒",
+  "kind": "bg"
+ },
+ "bg_liubei01": {
+  "name": "BG: 劉備 (liubei01)",
+  "character": "劉備",
+  "kind": "bg"
+ },
+ "bg_liubei02": {
+  "name": "BG: 劉備 (liubei02)",
+  "character": "劉備",
+  "kind": "bg"
+ },
+ "bg_liubei03": {
+  "name": "BG: 劉備 (liubei03)",
+  "character": "劉備",
+  "kind": "bg"
+ },
+ "bg_liyan01": {
+  "name": "BG: 李彦 (liyan01)",
+  "character": "李彦",
+  "kind": "bg"
+ },
+ "bg_liyiji01": {
+  "name": "BG: 酈食其 (liyiji01)",
+  "character": "酈食其",
+  "kind": "bg"
+ },
+ "bg_lukang01": {
+  "name": "BG: 陸抗 (lukang01)",
+  "character": "陸抗",
+  "kind": "bg"
+ },
+ "bg_luoyanzhizhu01": {
+  "name": "BG: ルルイエの主 (luoyanzhizhu01)",
+  "character": "ルルイエの主",
+  "kind": "bg"
+ },
+ "bg_lusu01": {
+  "name": "BG: 魯粛 (lusu01)",
+  "character": "魯粛",
+  "kind": "bg"
+ },
+ "bg_lusu02": {
+  "name": "BG: 魯粛 (lusu02)",
+  "character": "魯粛",
+  "kind": "bg"
+ },
+ "bg_lusu03": {
+  "name": "BG: 魯粛 (lusu03)",
+  "character": "魯粛",
+  "kind": "bg"
+ },
+ "bg_luxun01": {
+  "name": "BG: 陸遜 (luxun01)",
+  "character": "陸遜",
+  "kind": "bg"
+ },
+ "bg_luxun02": {
+  "name": "BG: 陸遜 (luxun02)",
+  "character": "陸遜",
+  "kind": "bg"
+ },
+ "bg_luxun03": {
+  "name": "BG: 陸遜 (luxun03)",
+  "character": "陸遜",
+  "kind": "bg"
+ },
+ "bg_lvbu01": {
+  "name": "BG: 呂布 (lvbu01)",
+  "character": "呂布",
+  "kind": "bg"
+ },
+ "bg_lvlingqi01": {
+  "name": "BG: 呂玲綺 (lvlingqi01)",
+  "character": "呂玲綺",
+  "kind": "bg"
+ },
+ "bg_lvlingqi02": {
+  "name": "BG: 呂玲綺 (lvlingqi02)",
+  "character": "呂玲綺",
+  "kind": "bg"
+ },
+ "bg_lvmeng01": {
+  "name": "BG: 呂蒙 (lvmeng01)",
+  "character": "呂蒙",
+  "kind": "bg"
+ },
+ "bg_lvmeng02": {
+  "name": "BG: 呂蒙 (lvmeng02)",
+  "character": "呂蒙",
+  "kind": "bg"
+ },
+ "bg_lvmeng03": {
+  "name": "BG: 呂蒙 (lvmeng03)",
+  "character": "呂蒙",
+  "kind": "bg"
+ },
+ "bg_lyhg_dongbai": {
+  "name": "BG: Lyhg Dongbai",
+  "character": "Lyhg Dongbai",
+  "kind": "bg"
+ },
+ "bg_lyhg_dudu": {
+  "name": "BG: Lyhg Dudu",
+  "character": "Lyhg Dudu",
+  "kind": "bg"
+ },
+ "bg_lyhg_wenzhong": {
+  "name": "BG: Lyhg Wenzhong",
+  "character": "Lyhg Wenzhong",
+  "kind": "bg"
+ },
+ "bg_lyhg_xiaoyuan": {
+  "name": "BG: Lyhg Xiaoyuan",
+  "character": "Lyhg Xiaoyuan",
+  "kind": "bg"
+ },
+ "bg_machao01": {
+  "name": "BG: 馬超 (machao01)",
+  "character": "馬超",
+  "kind": "bg"
+ },
+ "bg_machao02": {
+  "name": "BG: 馬超 (machao02)",
+  "character": "馬超",
+  "kind": "bg"
+ },
+ "bg_machaozhangfei01": {
+  "name": "BG: 馬超&張飛 (machaozhangfei01)",
+  "character": "馬超&張飛",
+  "kind": "bg"
+ },
+ "bg_maliang01": {
+  "name": "BG: 馬良 (maliang01)",
+  "character": "馬良",
+  "kind": "bg"
+ },
+ "bg_masu01": {
+  "name": "BG: 馬謖 (masu01)",
+  "character": "馬謖",
+  "kind": "bg"
+ },
+ "bg_masu02": {
+  "name": "BG: 馬謖 (masu02)",
+  "character": "馬謖",
+  "kind": "bg"
+ },
+ "bg_mayunlu01": {
+  "name": "BG: 馬雲騄 (mayunlu01)",
+  "character": "馬雲騄",
+  "kind": "bg"
+ },
+ "bg_menghuo01": {
+  "name": "BG: 孟獲 (menghuo01)",
+  "character": "孟獲",
+  "kind": "bg"
+ },
+ "bg_mengzhongrencaiwenji01": {
+  "name": "BG: 夢の恋人·蔡文姫 (mengzhongrencaiwenji01)",
+  "character": "夢の恋人·蔡文姫",
+  "kind": "bg"
+ },
+ "bg_minghunyinduxiaohe01": {
+  "name": "BG: 冥魂引渡·蕭何 (minghunyinduxiaohe01)",
+  "character": "冥魂引渡·蕭何",
+  "kind": "bg"
+ },
+ "bg_mingyun01": {
+  "name": "BG: 運命三姉妹 (mingyun01)",
+  "character": "運命三姉妹",
+  "kind": "bg"
+ },
+ "bg_mingyunhuisheng01": {
+  "name": "BG: 運命の反響 (mingyunhuisheng01)",
+  "character": "運命の反響",
+  "kind": "bg"
+ },
+ "bg_moxi01": {
+  "name": "BG: 妹喜 (moxi01)",
+  "character": "妹喜",
+  "kind": "bg"
+ },
+ "bg_nanhualaoxian01": {
+  "name": "BG: 南華老仙 (nanhualaoxian01)",
+  "character": "南華老仙",
+  "kind": "bg"
+ },
+ "bg_nanhualaoxian02": {
+  "name": "BG: 南華老仙 (nanhualaoxian02)",
+  "character": "南華老仙",
+  "kind": "bg"
+ },
+ "bg_nanhualaoxian03": {
+  "name": "BG: 南華老仙 (nanhualaoxian03)",
+  "character": "南華老仙",
+  "kind": "bg"
+ },
+ "bg_nezha01": {
+  "name": "BG: 哪吒 (nezha01)",
+  "character": "哪吒",
+  "kind": "bg"
+ },
+ "bg_nezha02": {
+  "name": "BG: 哪吒 (nezha02)",
+  "character": "哪吒",
+  "kind": "bg"
+ },
+ "bg_nezhajufaluo01": {
+  "name": "BG: 哪吒·クーバラ (nezhajufaluo01)",
+  "character": "哪吒·クーバラ",
+  "kind": "bg"
+ },
+ "bg_nichangyuyiyangyuhuan01": {
+  "name": "BG: 霓裳羽衣·楊玉環 (nichangyuyiyangyuhuan01)",
+  "character": "霓裳羽衣·楊玉環",
+  "kind": "bg"
+ },
+ "bg_panfeng01": {
+  "name": "BG: 潘鳳 (panfeng01)",
+  "character": "潘鳳",
+  "kind": "bg"
+ },
+ "bg_pangde01": {
+  "name": "BG: 龐徳 (pangde01)",
+  "character": "龐徳",
+  "kind": "bg"
+ },
+ "bg_pangde03": {
+  "name": "BG: 龐徳 (pangde03)",
+  "character": "龐徳",
+  "kind": "bg"
+ },
+ "bg_pangtong01": {
+  "name": "BG: 龐統 (pangtong01)",
+  "character": "龐統",
+  "kind": "bg"
+ },
+ "bg_pangtong02": {
+  "name": "BG: 龐統 (pangtong02)",
+  "character": "龐統",
+  "kind": "bg"
+ },
+ "bg_pangtong03": {
+  "name": "BG: 龐統 (pangtong03)",
+  "character": "龐統",
+  "kind": "bg"
+ },
+ "bg_panshu01": {
+  "name": "BG: 潘淑 (panshu01)",
+  "character": "潘淑",
+  "kind": "bg"
+ },
+ "bg_qianlongwuyongyingzheng01": {
+  "name": "BG: 潜龍勿用・嬴政 (qianlongwuyongyingzheng01)",
+  "character": "潜龍勿用・嬴政",
+  "kind": "bg"
+ },
+ "bg_qinglongqiuqiuguanyu01": {
+  "name": "BG: 青龍泅囚·関羽 (qinglongqiuqiuguanyu01)",
+  "character": "青龍泅囚·関羽",
+  "kind": "bg"
+ },
+ "bg_qinshi01_baozhen01": {
+  "name": "BG: Qinshi01 Baozhen01",
+  "character": "Qinshi01 Baozhen01",
+  "kind": "bg"
+ },
+ "bg_qinshi01_chuang01": {
+  "name": "BG: Qinshi01 Chuang01",
+  "character": "Qinshi01 Chuang01",
+  "kind": "bg"
+ },
+ "bg_qinshi01_damo01": {
+  "name": "BG: Qinshi01 Damo01",
+  "character": "Qinshi01 Damo01",
+  "kind": "bg"
+ },
+ "bg_qinshi01_diaodeng01": {
+  "name": "BG: Qinshi01 Diaodeng01",
+  "character": "Qinshi01 Diaodeng01",
+  "kind": "bg"
+ },
+ "bg_qinshi01_diaolian01": {
+  "name": "BG: Qinshi01 Diaolian01",
+  "character": "Qinshi01 Diaolian01",
+  "kind": "bg"
+ },
+ "bg_qinshi01_dideng01": {
+  "name": "BG: Qinshi01 Dideng01",
+  "character": "Qinshi01 Dideng01",
+  "kind": "bg"
+ },
+ "bg_qinshi01_ditan01": {
+  "name": "BG: Qinshi01 Ditan01",
+  "character": "Qinshi01 Ditan01",
+  "kind": "bg"
+ },
+ "bg_qinshi01_huaping01": {
+  "name": "BG: Qinshi01 Huaping01",
+  "character": "Qinshi01 Huaping01",
+  "kind": "bg"
+ },
+ "bg_qinshi01_men01": {
+  "name": "BG: Qinshi01 Men01",
+  "character": "Qinshi01 Men01",
+  "kind": "bg"
+ },
+ "bg_qinshi01_pingfeng01": {
+  "name": "BG: Qinshi01 Pingfeng01",
+  "character": "Qinshi01 Pingfeng01",
+  "kind": "bg"
+ },
+ "bg_qinshi02_baozhen02": {
+  "name": "BG: Qinshi02 Baozhen02",
+  "character": "Qinshi02 Baozhen02",
+  "kind": "bg"
+ },
+ "bg_qinshi02_chuang02": {
+  "name": "BG: Qinshi02 Chuang02",
+  "character": "Qinshi02 Chuang02",
+  "kind": "bg"
+ },
+ "bg_qinshi02_damo02": {
+  "name": "BG: Qinshi02 Damo02",
+  "character": "Qinshi02 Damo02",
+  "kind": "bg"
+ },
+ "bg_qinshi02_diaodeng02": {
+  "name": "BG: Qinshi02 Diaodeng02",
+  "character": "Qinshi02 Diaodeng02",
+  "kind": "bg"
+ },
+ "bg_qinshi02_diaolian02": {
+  "name": "BG: Qinshi02 Diaolian02",
+  "character": "Qinshi02 Diaolian02",
+  "kind": "bg"
+ },
+ "bg_qinshi02_dideng02": {
+  "name": "BG: Qinshi02 Dideng02",
+  "character": "Qinshi02 Dideng02",
+  "kind": "bg"
+ },
+ "bg_qinshi02_ditan02": {
+  "name": "BG: Qinshi02 Ditan02",
+  "character": "Qinshi02 Ditan02",
+  "kind": "bg"
+ },
+ "bg_qinshi02_huaping02": {
+  "name": "BG: Qinshi02 Huaping02",
+  "character": "Qinshi02 Huaping02",
+  "kind": "bg"
+ },
+ "bg_qinshi02_men02": {
+  "name": "BG: Qinshi02 Men02",
+  "character": "Qinshi02 Men02",
+  "kind": "bg"
+ },
+ "bg_qinshi02_pingfeng02": {
+  "name": "BG: Qinshi02 Pingfeng02",
+  "character": "Qinshi02 Pingfeng02",
+  "kind": "bg"
+ },
+ "bg_qinshi03_baozhen03": {
+  "name": "BG: Qinshi03 Baozhen03",
+  "character": "Qinshi03 Baozhen03",
+  "kind": "bg"
+ },
+ "bg_qinshi03_chuang03": {
+  "name": "BG: Qinshi03 Chuang03",
+  "character": "Qinshi03 Chuang03",
+  "kind": "bg"
+ },
+ "bg_qinshi03_damo03": {
+  "name": "BG: Qinshi03 Damo03",
+  "character": "Qinshi03 Damo03",
+  "kind": "bg"
+ },
+ "bg_qinshi03_diaodeng03": {
+  "name": "BG: Qinshi03 Diaodeng03",
+  "character": "Qinshi03 Diaodeng03",
+  "kind": "bg"
+ },
+ "bg_qinshi03_diaolian03": {
+  "name": "BG: Qinshi03 Diaolian03",
+  "character": "Qinshi03 Diaolian03",
+  "kind": "bg"
+ },
+ "bg_qinshi03_dideng03": {
+  "name": "BG: Qinshi03 Dideng03",
+  "character": "Qinshi03 Dideng03",
+  "kind": "bg"
+ },
+ "bg_qinshi03_ditan03": {
+  "name": "BG: Qinshi03 Ditan03",
+  "character": "Qinshi03 Ditan03",
+  "kind": "bg"
+ },
+ "bg_qinshi03_huaping03": {
+  "name": "BG: Qinshi03 Huaping03",
+  "character": "Qinshi03 Huaping03",
+  "kind": "bg"
+ },
+ "bg_qinshi03_men03": {
+  "name": "BG: Qinshi03 Men03",
+  "character": "Qinshi03 Men03",
+  "kind": "bg"
+ },
+ "bg_qinshi03_pingfeng03": {
+  "name": "BG: Qinshi03 Pingfeng03",
+  "character": "Qinshi03 Pingfeng03",
+  "kind": "bg"
+ },
+ "bg_qinshi04_baozhen04": {
+  "name": "BG: Qinshi04 Baozhen04",
+  "character": "Qinshi04 Baozhen04",
+  "kind": "bg"
+ },
+ "bg_qinshi04_chuang04": {
+  "name": "BG: Qinshi04 Chuang04",
+  "character": "Qinshi04 Chuang04",
+  "kind": "bg"
+ },
+ "bg_qinshi04_damo04": {
+  "name": "BG: Qinshi04 Damo04",
+  "character": "Qinshi04 Damo04",
+  "kind": "bg"
+ },
+ "bg_qinshi04_diaodeng04": {
+  "name": "BG: Qinshi04 Diaodeng04",
+  "character": "Qinshi04 Diaodeng04",
+  "kind": "bg"
+ },
+ "bg_qinshi04_diaolian04": {
+  "name": "BG: Qinshi04 Diaolian04",
+  "character": "Qinshi04 Diaolian04",
+  "kind": "bg"
+ },
+ "bg_qinshi04_dideng04": {
+  "name": "BG: Qinshi04 Dideng04",
+  "character": "Qinshi04 Dideng04",
+  "kind": "bg"
+ },
+ "bg_qinshi04_ditan04": {
+  "name": "BG: Qinshi04 Ditan04",
+  "character": "Qinshi04 Ditan04",
+  "kind": "bg"
+ },
+ "bg_qinshi04_huaping04": {
+  "name": "BG: Qinshi04 Huaping04",
+  "character": "Qinshi04 Huaping04",
+  "kind": "bg"
+ },
+ "bg_qinshi04_men04": {
+  "name": "BG: Qinshi04 Men04",
+  "character": "Qinshi04 Men04",
+  "kind": "bg"
+ },
+ "bg_qinshi04_pingfeng04": {
+  "name": "BG: Qinshi04 Pingfeng04",
+  "character": "Qinshi04 Pingfeng04",
+  "kind": "bg"
+ },
+ "bg_qinshi05_baozhen05": {
+  "name": "BG: Qinshi05 Baozhen05",
+  "character": "Qinshi05 Baozhen05",
+  "kind": "bg"
+ },
+ "bg_qinshi05_chuang05": {
+  "name": "BG: Qinshi05 Chuang05",
+  "character": "Qinshi05 Chuang05",
+  "kind": "bg"
+ },
+ "bg_qinshi05_damo05": {
+  "name": "BG: Qinshi05 Damo05",
+  "character": "Qinshi05 Damo05",
+  "kind": "bg"
+ },
+ "bg_qinshi05_diaodeng05": {
+  "name": "BG: Qinshi05 Diaodeng05",
+  "character": "Qinshi05 Diaodeng05",
+  "kind": "bg"
+ },
+ "bg_qinshi05_diaolian05": {
+  "name": "BG: Qinshi05 Diaolian05",
+  "character": "Qinshi05 Diaolian05",
+  "kind": "bg"
+ },
+ "bg_qinshi05_dideng05": {
+  "name": "BG: Qinshi05 Dideng05",
+  "character": "Qinshi05 Dideng05",
+  "kind": "bg"
+ },
+ "bg_qinshi05_ditan05": {
+  "name": "BG: Qinshi05 Ditan05",
+  "character": "Qinshi05 Ditan05",
+  "kind": "bg"
+ },
+ "bg_qinshi05_huaping05": {
+  "name": "BG: Qinshi05 Huaping05",
+  "character": "Qinshi05 Huaping05",
+  "kind": "bg"
+ },
+ "bg_qinshi05_men05": {
+  "name": "BG: Qinshi05 Men05",
+  "character": "Qinshi05 Men05",
+  "kind": "bg"
+ },
+ "bg_qinshi05_pingfeng05": {
+  "name": "BG: Qinshi05 Pingfeng05",
+  "character": "Qinshi05 Pingfeng05",
+  "kind": "bg"
+ },
+ "bg_qinshi_baozhen": {
+  "name": "BG: Qinshi Baozhen",
+  "character": "Qinshi Baozhen",
+  "kind": "bg"
+ },
+ "bg_qinshi_bg": {
+  "name": "BG: Qinshi Bg",
+  "character": "Qinshi Bg",
+  "kind": "bg"
+ },
+ "bg_qinshi_chuang": {
+  "name": "BG: Qinshi Chuang",
+  "character": "Qinshi Chuang",
+  "kind": "bg"
+ },
+ "bg_qinshi_damo": {
+  "name": "BG: Qinshi Damo",
+  "character": "Qinshi Damo",
+  "kind": "bg"
+ },
+ "bg_qinshi_diaodeng": {
+  "name": "BG: Qinshi Diaodeng",
+  "character": "Qinshi Diaodeng",
+  "kind": "bg"
+ },
+ "bg_qinshi_diaolian": {
+  "name": "BG: Qinshi Diaolian",
+  "character": "Qinshi Diaolian",
+  "kind": "bg"
+ },
+ "bg_qinshi_dideng": {
+  "name": "BG: Qinshi Dideng",
+  "character": "Qinshi Dideng",
+  "kind": "bg"
+ },
+ "bg_qinshi_ditan": {
+  "name": "BG: Qinshi Ditan",
+  "character": "Qinshi Ditan",
+  "kind": "bg"
+ },
+ "bg_qinshi_guang": {
+  "name": "BG: Qinshi Guang",
+  "character": "Qinshi Guang",
+  "kind": "bg"
+ },
+ "bg_qinshi_huaping": {
+  "name": "BG: Qinshi Huaping",
+  "character": "Qinshi Huaping",
+  "kind": "bg"
+ },
+ "bg_qinshi_men": {
+  "name": "BG: Qinshi Men",
+  "character": "Qinshi Men",
+  "kind": "bg"
+ },
+ "bg_qinshi_pingfeng": {
+  "name": "BG: Qinshi Pingfeng",
+  "character": "Qinshi Pingfeng",
+  "kind": "bg"
+ },
+ "bg_qiongqinian01": {
+  "name": "BG: 窮奇&年 (qiongqinian01)",
+  "character": "窮奇&年",
+  "kind": "bg"
+ },
+ "bg_shangshanqianxin01": {
+  "name": "BG: 上杉謙信 (shangshanqianxin01)",
+  "character": "上杉謙信",
+  "kind": "bg"
+ },
+ "bg_shengri01": {
+  "name": "BG: 関羽&曹操 (shengri01)",
+  "character": "関羽&曹操",
+  "kind": "bg"
+ },
+ "bg_shenguilvbu01": {
+  "name": "BG: 神鬼·呂布 (shenguilvbu01)",
+  "character": "神鬼·呂布",
+  "kind": "bg"
+ },
+ "bg_shenhaiwangyanzhouyu01": {
+  "name": "BG: 蜃海妄炎·周瑜 (shenhaiwangyanzhouyu01)",
+  "character": "蜃海妄炎·周瑜",
+  "kind": "bg"
+ },
+ "bg_shenjiguimouguojia01": {
+  "name": "BG: 神機鬼謀·郭嘉 (shenjiguimouguojia01)",
+  "character": "神機鬼謀·郭嘉",
+  "kind": "bg"
+ },
+ "bg_shikongzhizhu01": {
+  "name": "BG: 時空の主 (shikongzhizhu01)",
+  "character": "時空の主",
+  "kind": "bg"
+ },
+ "bg_shuangdan_shiwaitaoyuan202401": {
+  "name": "BG: Shuangdan Shiwaitaoyuan202401",
+  "character": "Shuangdan Shiwaitaoyuan202401",
+  "kind": "bg"
+ },
+ "bg_shuangzixiari01": {
+  "name": "BG: 双子の夏 (shuangzixiari01)",
+  "character": "双子の夏",
+  "kind": "bg"
+ },
+ "bg_shuijingxianshui01": {
+  "name": "BG: Shuijingxianshui01",
+  "character": "Shuijingxianshui01",
+  "kind": "bg"
+ },
+ "bg_simalang01": {
+  "name": "BG: 司馬朗 (simalang01)",
+  "character": "司馬朗",
+  "kind": "bg"
+ },
+ "bg_simalang02": {
+  "name": "BG: 司馬朗 (simalang02)",
+  "character": "司馬朗",
+  "kind": "bg"
+ },
+ "bg_simashi01": {
+  "name": "BG: 司馬師 (simashi01)",
+  "character": "司馬師",
+  "kind": "bg"
+ },
+ "bg_simayi01": {
+  "name": "BG: 司馬懿 (simayi01)",
+  "character": "司馬懿",
+  "kind": "bg"
+ },
+ "bg_simayi02": {
+  "name": "BG: 司馬懿 (simayi02)",
+  "character": "司馬懿",
+  "kind": "bg"
+ },
+ "bg_simayi03": {
+  "name": "BG: 司馬懿 (simayi03)",
+  "character": "司馬懿",
+  "kind": "bg"
+ },
+ "bg_simazhao01": {
+  "name": "BG: 司馬昭 (simazhao01)",
+  "character": "司馬昭",
+  "kind": "bg"
+ },
+ "bg_simazhao02": {
+  "name": "BG: 司馬昭 (simazhao02)",
+  "character": "司馬昭",
+  "kind": "bg"
+ },
+ "bg_spnvwa01": {
+  "name": "BG: Spnvwa01",
+  "character": "Spnvwa01",
+  "kind": "bg"
+ },
+ "bg_spzhangfei02": {
+  "name": "BG: Spzhangfei02",
+  "character": "Spzhangfei02",
+  "kind": "bg"
+ },
+ "bg_sunce01": {
+  "name": "BG: 孫策 (sunce01)",
+  "character": "孫策",
+  "kind": "bg"
+ },
+ "bg_sunce02": {
+  "name": "BG: 孫策 (sunce02)",
+  "character": "孫策",
+  "kind": "bg"
+ },
+ "bg_sunjian01": {
+  "name": "BG: 孫堅 (sunjian01)",
+  "character": "孫堅",
+  "kind": "bg"
+ },
+ "bg_sunjian02": {
+  "name": "BG: 孫堅 (sunjian02)",
+  "character": "孫堅",
+  "kind": "bg"
+ },
+ "bg_sunjian03": {
+  "name": "BG: 孫堅 (sunjian03)",
+  "character": "孫堅",
+  "kind": "bg"
+ },
+ "bg_sunquan01": {
+  "name": "BG: 孫権 (sunquan01)",
+  "character": "孫権",
+  "kind": "bg"
+ },
+ "bg_sunquan02": {
+  "name": "BG: 孫権 (sunquan02)",
+  "character": "孫権",
+  "kind": "bg"
+ },
+ "bg_sunshangxiang01": {
+  "name": "BG: 孫尚香 (sunshangxiang01)",
+  "character": "孫尚香",
+  "kind": "bg"
+ },
+ "bg_sunshangxiang02": {
+  "name": "BG: 孫尚香 (sunshangxiang02)",
+  "character": "孫尚香",
+  "kind": "bg"
+ },
+ "bg_sunshangxiang03": {
+  "name": "BG: 孫尚香 (sunshangxiang03)",
+  "character": "孫尚香",
+  "kind": "bg"
+ },
+ "bg_sunwu01": {
+  "name": "BG: 孫武 (sunwu01)",
+  "character": "孫武",
+  "kind": "bg"
+ },
+ "bg_sunwu02": {
+  "name": "BG: 孫武 (sunwu02)",
+  "character": "孫武",
+  "kind": "bg"
+ },
+ "bg_taishici01": {
+  "name": "BG: 太史慈 (taishici01)",
+  "character": "太史慈",
+  "kind": "bg"
+ },
+ "bg_tangtaizonglishimin01": {
+  "name": "BG: 唐太宗·李世民 (tangtaizonglishimin01)",
+  "character": "唐太宗·李世民",
+  "kind": "bg"
+ },
+ "bg_tianfeng01": {
+  "name": "BG: 田豊 (tianfeng01)",
+  "character": "田豊",
+  "kind": "bg"
+ },
+ "bg_tianfeng02": {
+  "name": "BG: 田豊 (tianfeng02)",
+  "character": "田豊",
+  "kind": "bg"
+ },
+ "bg_tongyuan01": {
+  "name": "BG: 童淵 (tongyuan01)",
+  "character": "童淵",
+  "kind": "bg"
+ },
+ "bg_tongyuan02": {
+  "name": "BG: 童淵 (tongyuan02)",
+  "character": "童淵",
+  "kind": "bg"
+ },
+ "bg_wangyue01": {
+  "name": "BG: 王越 (wangyue01)",
+  "character": "王越",
+  "kind": "bg"
+ },
+ "bg_wangyue02": {
+  "name": "BG: 王越 (wangyue02)",
+  "character": "王越",
+  "kind": "bg"
+ },
+ "bg_wangyun01": {
+  "name": "BG: 王允 (wangyun01)",
+  "character": "王允",
+  "kind": "bg"
+ },
+ "bg_wangyun02": {
+  "name": "BG: 王允 (wangyun02)",
+  "character": "王允",
+  "kind": "bg"
+ },
+ "bg_wangyun03": {
+  "name": "BG: 王允 (wangyun03)",
+  "character": "王允",
+  "kind": "bg"
+ },
+ "bg_weilai01": {
+  "name": "BG: 未来 (weilai01)",
+  "character": "未来",
+  "kind": "bg"
+ },
+ "bg_weiyan01": {
+  "name": "BG: 魏延 (weiyan01)",
+  "character": "魏延",
+  "kind": "bg"
+ },
+ "bg_wenzhong00": {
+  "name": "BG: Wenzhong00",
+  "character": "Wenzhong00",
+  "kind": "bg"
+ },
+ "bg_wenzhong01": {
+  "name": "BG: 文終 (wenzhong01)",
+  "character": "文終",
+  "kind": "bg"
+ },
+ "bg_wenzhong02": {
+  "name": "BG: 文終 (wenzhong02)",
+  "character": "文終",
+  "kind": "bg"
+ },
+ "bg_wenzhong03": {
+  "name": "BG: 文終 (wenzhong03)",
+  "character": "文終",
+  "kind": "bg"
+ },
+ "bg_wenzhong04": {
+  "name": "BG: 文終 (wenzhong04)",
+  "character": "文終",
+  "kind": "bg"
+ },
+ "bg_wufuren01": {
+  "name": "BG: 呉夫人 (wufuren01)",
+  "character": "呉夫人",
+  "kind": "bg"
+ },
+ "bg_wushengguanyu01": {
+  "name": "BG: 武聖·関羽 (wushengguanyu01)",
+  "character": "武聖·関羽",
+  "kind": "bg"
+ },
+ "bg_wutianxinxuan01": {
+  "name": "BG: 武田信玄 (wutianxinxuan01)",
+  "character": "武田信玄",
+  "kind": "bg"
+ },
+ "bg_xiahoudun02": {
+  "name": "BG: 夏侯惇 (xiahoudun02)",
+  "character": "夏侯惇",
+  "kind": "bg"
+ },
+ "bg_xiahouyuan01": {
+  "name": "BG: 夏侯淵 (xiahouyuan01)",
+  "character": "夏侯淵",
+  "kind": "bg"
+ },
+ "bg_xiahouyuan02": {
+  "name": "BG: 夏侯淵 (xiahouyuan02)",
+  "character": "夏侯淵",
+  "kind": "bg"
+ },
+ "bg_xiahouyuan03": {
+  "name": "BG: 夏侯淵 (xiahouyuan03)",
+  "character": "夏侯淵",
+  "kind": "bg"
+ },
+ "bg_xiahouyue01": {
+  "name": "BG: 夏侯月 (xiahouyue01)",
+  "character": "夏侯月",
+  "kind": "bg"
+ },
+ "bg_xiangyu01": {
+  "name": "BG: 項羽 (xiangyu01)",
+  "character": "項羽",
+  "kind": "bg"
+ },
+ "bg_xiaoqiao01": {
+  "name": "BG: 小喬 (xiaoqiao01)",
+  "character": "小喬",
+  "kind": "bg"
+ },
+ "bg_xiaoqiao02": {
+  "name": "BG: 小喬 (xiaoqiao02)",
+  "character": "小喬",
+  "kind": "bg"
+ },
+ "bg_xiaoyan01": {
+  "name": "BG: 蕭衍 (xiaoyan01)",
+  "character": "蕭衍",
+  "kind": "bg"
+ },
+ "bg_xiaoyuan00": {
+  "name": "BG: Xiaoyuan00",
+  "character": "Xiaoyuan00",
+  "kind": "bg"
+ },
+ "bg_xiaoyuan02": {
+  "name": "BG: 小元 (xiaoyuan02)",
+  "character": "小元",
+  "kind": "bg"
+ },
+ "bg_xiaoyuan03": {
+  "name": "BG: 小元 (xiaoyuan03)",
+  "character": "小元",
+  "kind": "bg"
+ },
+ "bg_xiaoyuan04": {
+  "name": "BG: 小元 (xiaoyuan04)",
+  "character": "小元",
+  "kind": "bg"
+ },
+ "bg_xichubawangxiangyu01": {
+  "name": "BG: 西楚の覇王·項羽 (xichubawangxiangyu01)",
+  "character": "西楚の覇王·項羽",
+  "kind": "bg"
+ },
+ "bg_xiedushuangshengzi01": {
+  "name": "BG: 冒涜せし双子 (xiedushuangshengzi01)",
+  "character": "冒涜せし双子",
+  "kind": "bg"
+ },
+ "bg_xingguangyiyi01": {
+  "name": "BG: スターライト (xingguangyiyi01)",
+  "character": "スターライト",
+  "kind": "bg"
+ },
+ "bg_xinnian01": {
+  "name": "BG: 良いお年 (xinnian01)",
+  "character": "良いお年",
+  "kind": "bg"
+ },
+ "bg_xinniankuaile202301": {
+  "name": "BG: 謹賀新年2023 (xinniankuaile202301)",
+  "character": "謹賀新年2023",
+  "kind": "bg"
+ },
+ "bg_xinniankuaile202401": {
+  "name": "BG: 謹賀新年2024 (xinniankuaile202401)",
+  "character": "謹賀新年2024",
+  "kind": "bg"
+ },
+ "bg_xiongshouzhangfei01": {
+  "name": "BG: 凶獣·張飛 (xiongshouzhangfei01)",
+  "character": "凶獣·張飛",
+  "kind": "bg"
+ },
+ "bg_xizhicai01": {
+  "name": "BG: 戯志才 (xizhicai01)",
+  "character": "戯志才",
+  "kind": "bg"
+ },
+ "bg_xizhicai02": {
+  "name": "BG: 戯志才 (xizhicai02)",
+  "character": "戯志才",
+  "kind": "bg"
+ },
+ "bg_xuanjuejiemian01": {
+  "name": "BG: Xuanjuejiemian01",
+  "character": "Xuanjuejiemian01",
+  "kind": "bg"
+ },
+ "bg_xuchu01": {
+  "name": "BG: 許褚 (xuchu01)",
+  "character": "許褚",
+  "kind": "bg"
+ },
+ "bg_xuchu02": {
+  "name": "BG: 許褚 (xuchu02)",
+  "character": "許褚",
+  "kind": "bg"
+ },
+ "bg_xuhuang01": {
+  "name": "BG: 徐晃 (xuhuang01)",
+  "character": "徐晃",
+  "kind": "bg"
+ },
+ "bg_xunyou01": {
+  "name": "BG: 荀攸 (xunyou01)",
+  "character": "荀攸",
+  "kind": "bg"
+ },
+ "bg_xunyou02": {
+  "name": "BG: 荀攸 (xunyou02)",
+  "character": "荀攸",
+  "kind": "bg"
+ },
+ "bg_xunyu01": {
+  "name": "BG: 荀彧 (xunyu01)",
+  "character": "荀彧",
+  "kind": "bg"
+ },
+ "bg_xunyu02": {
+  "name": "BG: 荀彧 (xunyu02)",
+  "character": "荀彧",
+  "kind": "bg"
+ },
+ "bg_xusheng01": {
+  "name": "BG: 徐盛 (xusheng01)",
+  "character": "徐盛",
+  "kind": "bg"
+ },
+ "bg_xusheng02": {
+  "name": "BG: 徐盛 (xusheng02)",
+  "character": "徐盛",
+  "kind": "bg"
+ },
+ "bg_xushu01": {
+  "name": "BG: 徐庶 (xushu01)",
+  "character": "徐庶",
+  "kind": "bg"
+ },
+ "bg_xushu02": {
+  "name": "BG: 徐庶 (xushu02)",
+  "character": "徐庶",
+  "kind": "bg"
+ },
+ "bg_yanliangwenchou02": {
+  "name": "BG: 顔良&文醜 (yanliangwenchou02)",
+  "character": "顔良&文醜",
+  "kind": "bg"
+ },
+ "bg_yanliangwenchou03": {
+  "name": "BG: 顔良&文醜 (yanliangwenchou03)",
+  "character": "顔良&文醜",
+  "kind": "bg"
+ },
+ "bg_yinglongyihui": {
+  "name": "BG: Yinglongyihui",
+  "character": "Yinglongyihui",
+  "kind": "bg"
+ },
+ "bg_yuandan_xinniankuaile202301": {
+  "name": "BG: Yuandan Xinniankuaile202301",
+  "character": "Yuandan Xinniankuaile202301",
+  "kind": "bg"
+ },
+ "bg_yuanshao02": {
+  "name": "BG: 袁紹 (yuanshao02)",
+  "character": "袁紹",
+  "kind": "bg"
+ },
+ "bg_yuanzhen01": {
+  "name": "BG: 元稹 (yuanzhen01)",
+  "character": "元稹",
+  "kind": "bg"
+ },
+ "bg_yuejin02": {
+  "name": "BG: 楽進 (yuejin02)",
+  "character": "楽進",
+  "kind": "bg"
+ },
+ "bg_yujia02": {
+  "name": "BG: 于吉 (yujia02)",
+  "character": "于吉",
+  "kind": "bg"
+ },
+ "bg_yujin02": {
+  "name": "BG: 于禁 (yujin02)",
+  "character": "于禁",
+  "kind": "bg"
+ },
+ "bg_yurongniaoniaodaqiaoxiaoqiao01": {
+  "name": "BG: 玉容裊裊·大喬&小喬 (yurongniaoniaodaqiaoxiaoqiao01)",
+  "character": "玉容裊裊·大喬&小喬",
+  "kind": "bg"
+ },
+ "bg_yuzaoqian01": {
+  "name": "BG: 玉藻前 (yuzaoqian01)",
+  "character": "玉藻前",
+  "kind": "bg"
+ },
+ "bg_yuzaoqian02": {
+  "name": "BG: 玉藻前 (yuzaoqian02)",
+  "character": "玉藻前",
+  "kind": "bg"
+ },
+ "bg_zhangbaoa01": {
+  "name": "BG: 張苞 (zhangbaoa01)",
+  "character": "張苞",
+  "kind": "bg"
+ },
+ "bg_zhangbaoa02": {
+  "name": "BG: 張苞 (zhangbaoa02)",
+  "character": "張苞",
+  "kind": "bg"
+ },
+ "bg_zhangbaob01": {
+  "name": "BG: 張宝 (zhangbaob01)",
+  "character": "張宝",
+  "kind": "bg"
+ },
+ "bg_zhangbaob02": {
+  "name": "BG: 張宝 (zhangbaob02)",
+  "character": "張宝",
+  "kind": "bg"
+ },
+ "bg_zhangchuchen02": {
+  "name": "BG: 張出塵 (zhangchuchen02)",
+  "character": "張出塵",
+  "kind": "bg"
+ },
+ "bg_zhangchunhua01": {
+  "name": "BG: 張春華 (zhangchunhua01)",
+  "character": "張春華",
+  "kind": "bg"
+ },
+ "bg_zhangfei01": {
+  "name": "BG: 張飛 (zhangfei01)",
+  "character": "張飛",
+  "kind": "bg"
+ },
+ "bg_zhanghe01": {
+  "name": "BG: 張郃 (zhanghe01)",
+  "character": "張郃",
+  "kind": "bg"
+ },
+ "bg_zhangjiao01": {
+  "name": "BG: 張角 (zhangjiao01)",
+  "character": "張角",
+  "kind": "bg"
+ },
+ "bg_zhangjiao02": {
+  "name": "BG: 張角 (zhangjiao02)",
+  "character": "張角",
+  "kind": "bg"
+ },
+ "bg_zhangliang01": {
+  "name": "BG: 張梁 (zhangliang01)",
+  "character": "張梁",
+  "kind": "bg"
+ },
+ "bg_zhangliang02": {
+  "name": "BG: 張梁 (zhangliang02)",
+  "character": "張梁",
+  "kind": "bg"
+ },
+ "bg_zhangliang03": {
+  "name": "BG: 張梁 (zhangliang03)",
+  "character": "張梁",
+  "kind": "bg"
+ },
+ "bg_zhanglianga01": {
+  "name": "BG: 張良 (zhanglianga01)",
+  "character": "張良",
+  "kind": "bg"
+ },
+ "bg_zhangliao01": {
+  "name": "BG: 張遼 (zhangliao01)",
+  "character": "張遼",
+  "kind": "bg"
+ },
+ "bg_zhanglie01": {
+  "name": "BG: 張烈 (zhanglie01)",
+  "character": "張烈",
+  "kind": "bg"
+ },
+ "bg_zhanglu01": {
+  "name": "BG: 張魯 (zhanglu01)",
+  "character": "張魯",
+  "kind": "bg"
+ },
+ "bg_zhangzhaozhanghong01": {
+  "name": "BG: 張昭&張紘 (zhangzhaozhanghong01)",
+  "character": "張昭&張紘",
+  "kind": "bg"
+ },
+ "bg_zhangzhaozhanghong02": {
+  "name": "BG: 張昭&張紘 (zhangzhaozhanghong02)",
+  "character": "張昭&張紘",
+  "kind": "bg"
+ },
+ "bg_zhangzhaozhanghong03": {
+  "name": "BG: 張昭&張紘 (zhangzhaozhanghong03)",
+  "character": "張昭&張紘",
+  "kind": "bg"
+ },
+ "bg_zhangzhongjing01": {
+  "name": "BG: 張仲景 (zhangzhongjing01)",
+  "character": "張仲景",
+  "kind": "bg"
+ },
+ "bg_zhangzhongjing02": {
+  "name": "BG: 張仲景 (zhangzhongjing02)",
+  "character": "張仲景",
+  "kind": "bg"
+ },
+ "bg_zhaofeiyan01": {
+  "name": "BG: 趙飛燕 (zhaofeiyan01)",
+  "character": "趙飛燕",
+  "kind": "bg"
+ },
+ "bg_zhaoyun01": {
+  "name": "BG: 趙雲 (zhaoyun01)",
+  "character": "趙雲",
+  "kind": "bg"
+ },
+ "bg_zhaoyun02": {
+  "name": "BG: 趙雲 (zhaoyun02)",
+  "character": "趙雲",
+  "kind": "bg"
+ },
+ "bg_zhaoyun03": {
+  "name": "BG: 趙雲 (zhaoyun03)",
+  "character": "趙雲",
+  "kind": "bg"
+ },
+ "bg_zhenji01": {
+  "name": "BG: 甄姫 (zhenji01)",
+  "character": "甄姫",
+  "kind": "bg"
+ },
+ "bg_zhentianxingcun01": {
+  "name": "BG: 真田幸村 (zhentianxingcun01)",
+  "character": "真田幸村",
+  "kind": "bg"
+ },
+ "bg_zhitianshi01": {
+  "name": "BG: 織田市 (zhitianshi01)",
+  "character": "織田市",
+  "kind": "bg"
+ },
+ "bg_zhiyaozhugeliang01": {
+  "name": "BG: 智妖·諸葛亮 (zhiyaozhugeliang01)",
+  "character": "智妖·諸葛亮",
+  "kind": "bg"
+ },
+ "bg_zhonghui01": {
+  "name": "BG: 鐘会 (zhonghui01)",
+  "character": "鐘会",
+  "kind": "bg"
+ },
+ "bg_zhonghui02": {
+  "name": "BG: 鐘会 (zhonghui02)",
+  "character": "鐘会",
+  "kind": "bg"
+ },
+ "bg_zhongmoxixuejiweiyan01": {
+  "name": "BG: 終末吸血姫·魏延 (zhongmoxixuejiweiyan01)",
+  "character": "終末吸血姫·魏延",
+  "kind": "bg"
+ },
+ "bg_zhongxiayekuangxiangqu01": {
+  "name": "BG: 真夏の夜のラプソディー (zhongxiayekuangxiangqu01)",
+  "character": "真夏の夜のラプソディー",
+  "kind": "bg"
+ },
+ "bg_zhongyao01": {
+  "name": "BG: 鍾繇 (zhongyao01)",
+  "character": "鍾繇",
+  "kind": "bg"
+ },
+ "bg_zhongyao02": {
+  "name": "BG: 鍾繇 (zhongyao02)",
+  "character": "鍾繇",
+  "kind": "bg"
+ },
+ "bg_zhoucang01": {
+  "name": "BG: 周倉 (zhoucang01)",
+  "character": "周倉",
+  "kind": "bg"
+ },
+ "bg_zhoucang02": {
+  "name": "BG: 周倉 (zhoucang02)",
+  "character": "周倉",
+  "kind": "bg"
+ },
+ "bg_zhoutai01": {
+  "name": "BG: 周泰 (zhoutai01)",
+  "character": "周泰",
+  "kind": "bg"
+ },
+ "bg_zhoutai02": {
+  "name": "BG: 周泰 (zhoutai02)",
+  "character": "周泰",
+  "kind": "bg"
+ },
+ "bg_zhoutai03": {
+  "name": "BG: 周泰 (zhoutai03)",
+  "character": "周泰",
+  "kind": "bg"
+ },
+ "bg_zhouyu01": {
+  "name": "BG: 周瑜 (zhouyu01)",
+  "character": "周瑜",
+  "kind": "bg"
+ },
+ "bg_zhouyu02": {
+  "name": "BG: 周瑜 (zhouyu02)",
+  "character": "周瑜",
+  "kind": "bg"
+ },
+ "bg_zhugejin01": {
+  "name": "BG: 諸葛瑾 (zhugejin01)",
+  "character": "諸葛瑾",
+  "kind": "bg"
+ },
+ "bg_zhugeliang01": {
+  "name": "BG: 諸葛亮 (zhugeliang01)",
+  "character": "諸葛亮",
+  "kind": "bg"
+ },
+ "bg_zhugeliang02": {
+  "name": "BG: 諸葛亮 (zhugeliang02)",
+  "character": "諸葛亮",
+  "kind": "bg"
+ },
+ "bg_zhugeliang03": {
+  "name": "BG: 諸葛亮 (zhugeliang03)",
+  "character": "諸葛亮",
+  "kind": "bg"
+ },
+ "bg_zhurong01": {
+  "name": "BG: 祝融 (zhurong01)",
+  "character": "祝融",
+  "kind": "bg"
+ },
+ "bg_zhurong02": {
+  "name": "BG: 祝融 (zhurong02)",
+  "character": "祝融",
+  "kind": "bg"
+ },
+ "bg_zhurong03": {
+  "name": "BG: 祝融 (zhurong03)",
+  "character": "祝融",
+  "kind": "bg"
+ },
+ "bianfuren01": {
+  "name": "卞夫人",
+  "character": "卞夫人",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "bingluoxingyunmachaohuangzhong01": {
+  "name": "氷落星隕·馬超&黄忠",
+  "character": "氷落星隕·馬超&黄忠",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "bingmuqinghaimachao01": {
+  "name": "氷沐晴海·馬超",
+  "character": "氷沐晴海·馬超",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "bulianshi01": {
+  "name": "歩練師",
+  "character": "歩練師",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "bulianshi02": {
+  "name": "歩練師 — 自転車騎士",
+  "character": "歩練師",
+  "skin": "自転車騎士",
+  "source": "table_Hero"
+ },
+ "caiwenji01": {
+  "name": "蔡文姫",
+  "character": "蔡文姫",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "caiwenji02": {
+  "name": "蔡文姫 — 彗星スパイク",
+  "character": "蔡文姫",
+  "skin": "彗星スパイク",
+  "source": "table_Hero"
+ },
+ "caiwenji03": {
+  "name": "蔡文姫 — 平凡な朝",
+  "character": "蔡文姫",
+  "skin": "平凡な朝",
+  "source": "table_Hero"
+ },
+ "caiwenji04": {
+  "name": "蔡文姫 — 真夏の果実",
+  "character": "蔡文姫",
+  "skin": "真夏の果実",
+  "source": "table_Hero"
+ },
+ "cangkongzhilongzhaoyun01": {
+  "name": "蒼空の龍·趙雲",
+  "character": "蒼空の龍·趙雲",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "cangyuanlengyanju01": {
+  "name": "Cangyuanlengyanju01"
+ },
+ "canjianshengxintongyuan01": {
+  "name": "残剣聖心·童淵",
+  "character": "残剣聖心·童淵",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "caocao01": {
+  "name": "曹操",
+  "character": "曹操",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "caocao02": {
+  "name": "曹操 — パーティーの星",
+  "character": "曹操",
+  "skin": "パーティーの星",
+  "source": "table_Hero"
+ },
+ "caocao03": {
+  "name": "曹操 — スクールメモリー",
+  "character": "曹操",
+  "skin": "スクールメモリー",
+  "source": "table_Hero"
+ },
+ "caocao04": {
+  "name": "曹操 — 専属シークレット",
+  "character": "曹操",
+  "skin": "専属シークレット",
+  "source": "table_Hero"
+ },
+ "caochong01": {
+  "name": "曹冲",
+  "character": "曹冲",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "caochong02": {
+  "name": "曹冲 — 守護精霊",
+  "character": "曹冲",
+  "skin": "守護精霊",
+  "source": "table_Hero"
+ },
+ "caochong03": {
+  "name": "曹冲 — 新年憂いなし",
+  "character": "曹冲",
+  "skin": "新年憂いなし",
+  "source": "table_Hero"
+ },
+ "caohong01": {
+  "name": "曹洪",
+  "character": "曹洪",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "caohong02": {
+  "name": "曹洪 — 全年無休",
+  "character": "曹洪",
+  "skin": "全年無休",
+  "source": "table_Hero"
+ },
+ "caohong03": {
+  "name": "曹洪 — 情熱的に急接近",
+  "character": "曹洪",
+  "skin": "情熱的に急接近",
+  "source": "table_Hero"
+ },
+ "caopi01": {
+  "name": "曹丕",
+  "character": "曹丕",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "caopi02": {
+  "name": "曹丕 — 試験の達人",
+  "character": "曹丕",
+  "skin": "試験の達人",
+  "source": "table_Hero"
+ },
+ "caopi03": {
+  "name": "曹丕 — 助けてよ〜",
+  "character": "曹丕",
+  "skin": "助けてよ〜",
+  "source": "table_Hero"
+ },
+ "caoren01": {
+  "name": "曹仁",
+  "character": "曹仁",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "caoren02": {
+  "name": "曹仁 — やっちゃった",
+  "character": "曹仁",
+  "skin": "やっちゃった",
+  "source": "table_Hero"
+ },
+ "caoren03": {
+  "name": "曹仁 — 専用席",
+  "character": "曹仁",
+  "skin": "専用席",
+  "source": "table_Hero"
+ },
+ "caozhang01": {
+  "name": "曹彰",
+  "character": "曹彰",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "caozhang02": {
+  "name": "曹彰 — スイカウィーク",
+  "character": "曹彰",
+  "skin": "スイカウィーク",
+  "source": "table_Hero"
+ },
+ "caozhang03": {
+  "name": "曹彰 — 漂流記",
+  "character": "曹彰",
+  "skin": "漂流記",
+  "source": "table_Hero"
+ },
+ "caozhen01": {
+  "name": "曹真",
+  "character": "曹真",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "caozhen02": {
+  "name": "曹真 — 惑わしの波を断つ",
+  "character": "曹真",
+  "skin": "惑わしの波を断つ",
+  "source": "table_Hero"
+ },
+ "caozhi01": {
+  "name": "曹植",
+  "character": "曹植",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "caozhi02": {
+  "name": "曹植 — 詩と遠方",
+  "character": "曹植",
+  "skin": "詩と遠方",
+  "source": "table_Hero"
+ },
+ "caozhi03": {
+  "name": "曹植 — ロミオ·モンテギュー",
+  "character": "曹植",
+  "skin": "ロミオ·モンテギュー",
+  "source": "table_Hero"
+ },
+ "chacha01": {
+  "name": "茶茶",
+  "character": "茶茶",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "change01": {
+  "name": "嫦娥",
+  "character": "嫦娥",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "changsangqingnangshu01": {
+  "name": "Changsangqingnangshu01"
+ },
+ "chaoxinxing01": {
+  "name": "Chaoxinxing01"
+ },
+ "chendao01": {
+  "name": "陳到",
+  "character": "陳到",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "chendao02": {
+  "name": "陳到 — 意外な飛び込み",
+  "character": "陳到",
+  "skin": "意外な飛び込み",
+  "source": "table_Hero"
+ },
+ "chenghuang01": {
+  "name": "Chenghuang01"
+ },
+ "chengong01": {
+  "name": "陳宮",
+  "character": "陳宮",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "chengong02": {
+  "name": "陳宮 — 激情のスピード",
+  "character": "陳宮",
+  "skin": "激情のスピード",
+  "source": "table_Hero"
+ },
+ "chengong03": {
+  "name": "陳宮 — テニスの王女様",
+  "character": "陳宮",
+  "skin": "テニスの王女様",
+  "source": "table_Hero"
+ },
+ "chengpu01": {
+  "name": "程普",
+  "character": "程普",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "chengpu02": {
+  "name": "程普 — ドルフィンラブ",
+  "character": "程普",
+  "skin": "ドルフィンラブ",
+  "source": "table_Hero"
+ },
+ "chengpu03": {
+  "name": "程普 — 貴重な休暇",
+  "character": "程普",
+  "skin": "貴重な休暇",
+  "source": "table_Hero"
+ },
+ "chengyu01": {
+  "name": "程昱",
+  "character": "程昱",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "chengyu02": {
+  "name": "程昱 — はい、あ〜ん",
+  "character": "程昱",
+  "skin": "はい、あ〜ん",
+  "source": "table_Hero"
+ },
+ "chengyu03": {
+  "name": "程昱 — 特別研究",
+  "character": "程昱",
+  "skin": "特別研究",
+  "source": "table_Hero"
+ },
+ "chenping01": {
+  "name": "陳平",
+  "character": "陳平",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "chenqingzhi01": {
+  "name": "陳慶之",
+  "character": "陳慶之",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "chenqingzhi02": {
+  "name": "陳慶之 — 告白はあなたの嘘",
+  "character": "陳慶之",
+  "skin": "告白はあなたの嘘",
+  "source": "table_Hero"
+ },
+ "chenqun01": {
+  "name": "陳群",
+  "character": "陳群",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "chenqun02": {
+  "name": "陳群 — 重点防护",
+  "character": "陳群",
+  "skin": "重点防护",
+  "source": "table_Hero"
+ },
+ "chenyuluanshishui01": {
+  "name": "Chenyuluanshishui01"
+ },
+ "chiyantianlongzhentianxingcun01": {
+  "name": "赤焔天龍·真田幸村",
+  "character": "赤焔天龍·真田幸村",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "chuanlingbing01": {
+  "name": "Chuanlingbing01"
+ },
+ "chun01": {
+  "name": "春",
+  "character": "春",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "chun02": {
+  "name": "春 — 夢と海風の触れ合い",
+  "character": "春",
+  "skin": "夢と海風の触れ合い",
+  "source": "table_Hero"
+ },
+ "chunchanqingmingyuanzhen01": {
+  "name": "春蝉晴明·元稹",
+  "character": "春蝉晴明·元稹",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "cpdt01": {
+  "name": "Cpdt01"
+ },
+ "cunmin01": {
+  "name": "Cunmin01"
+ },
+ "cunmin02": {
+  "name": "Cunmin02"
+ },
+ "cwjdt01": {
+  "name": "Cwjdt01"
+ },
+ "cydt01": {
+  "name": "Cydt01"
+ },
+ "dafuweng_xiaoren_dongbai01": {
+  "name": "Dafuweng Xiaoren Dongbai01"
+ },
+ "dafuweng_xiaoren_lvmeng01": {
+  "name": "Dafuweng Xiaoren Lvmeng01"
+ },
+ "dafuweng_xiaoren_spzhugeliang01": {
+  "name": "Dafuweng Xiaoren Spzhugeliang01"
+ },
+ "dafuweng_xiaoren_zhentianxingcun01": {
+  "name": "Dafuweng Xiaoren Zhentianxingcun01"
+ },
+ "dahuangdisunquan01": {
+  "name": "大皇帝·孫権",
+  "character": "大皇帝·孫権",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "dahuxiaohu01": {
+  "name": "大虎&小虎",
+  "character": "大虎&小虎",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "daqiao01": {
+  "name": "大喬",
+  "character": "大喬",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "daqiao02": {
+  "name": "大喬 — サボり失敗",
+  "character": "大喬",
+  "skin": "サボり失敗",
+  "source": "table_Hero"
+ },
+ "daqiaoxiaoqiao01": {
+  "name": "大喬&小喬",
+  "character": "大喬&小喬",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "dashenbianjinzhijiechu01": {
+  "name": "Dashenbianjinzhijiechu01"
+ },
+ "daxianliangshizhangjiao01": {
+  "name": "大賢良師·張角",
+  "character": "大賢良師·張角",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "dengai01": {
+  "name": "鄧艾",
+  "character": "鄧艾",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "dengai02": {
+  "name": "鄧艾 — タピオカチャレンジ",
+  "character": "鄧艾",
+  "skin": "タピオカチャレンジ",
+  "source": "table_Hero"
+ },
+ "dengai03": {
+  "name": "鄧艾 — コードネーム「ハンター」",
+  "character": "鄧艾",
+  "skin": "コードネーム「ハンター」",
+  "source": "table_Hero"
+ },
+ "dfdt01": {
+  "name": "Dfdt01"
+ },
+ "dianwei01": {
+  "name": "典韋",
+  "character": "典韋",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "diaochan01": {
+  "name": "貂蝉",
+  "character": "貂蝉",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "diaochan02": {
+  "name": "貂蝉 — 初恋と告白",
+  "character": "貂蝉",
+  "skin": "初恋と告白",
+  "source": "table_Hero"
+ },
+ "diaochanmianju01": {
+  "name": "Diaochanmianju01"
+ },
+ "diaochanzhaoyun01": {
+  "name": "貂蝉&趙雲",
+  "character": "貂蝉&趙雲",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "didao01": {
+  "name": "Didao01"
+ },
+ "dijiang01": {
+  "name": "Dijiang01"
+ },
+ "diliutianmowangzhitianxinchang01": {
+  "name": "第六天魔王·織田信長",
+  "character": "第六天魔王·織田信長",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "dilu01": {
+  "name": "Dilu01"
+ },
+ "dingfeng01": {
+  "name": "丁奉",
+  "character": "丁奉",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "dingfeng02": {
+  "name": "丁奉 — 疲れた、壊そうよ",
+  "character": "丁奉",
+  "skin": "疲れた、壊そうよ",
+  "source": "table_Hero"
+ },
+ "dingfeng03": {
+  "name": "丁奉 — プール当番",
+  "character": "丁奉",
+  "skin": "プール当番",
+  "source": "table_Hero"
+ },
+ "dixin01": {
+  "name": "帝辛",
+  "character": "帝辛",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "dongbai00": {
+  "name": "董白 (Dongbai00)",
+  "character": "董白"
+ },
+ "dongbai01": {
+  "name": "董白",
+  "character": "董白",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "dongbai02": {
+  "name": "董白 — 邪神覚醒",
+  "character": "董白",
+  "skin": "邪神覚醒",
+  "source": "table_Hero"
+ },
+ "dongbai03": {
+  "name": "董白 — 謹賀新年",
+  "character": "董白",
+  "skin": "謹賀新年",
+  "source": "table_Hero"
+ },
+ "dongbai04": {
+  "name": "董白 — 残った温もり",
+  "character": "董白",
+  "skin": "残った温もり",
+  "source": "table_Hero"
+ },
+ "dongbai05": {
+  "name": "董白 — 心の中の春",
+  "character": "董白",
+  "skin": "心の中の春",
+  "source": "table_Hero"
+ },
+ "dongfeng01": {
+  "name": "董奉",
+  "character": "董奉",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "dongfeng02": {
+  "name": "董奉 — クリスマスショー",
+  "character": "董奉",
+  "skin": "クリスマスショー",
+  "source": "table_Hero"
+ },
+ "donghuangtaiyizhangliang01": {
+  "name": "東皇太一·張良",
+  "character": "東皇太一·張良",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "dongxueguzhoudufu01": {
+  "name": "冬雪孤舟·杜甫",
+  "character": "冬雪孤舟·杜甫",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "dongzhuo01": {
+  "name": "董卓",
+  "character": "董卓",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "dongzhuo02": {
+  "name": "董卓 — 反則級攻撃",
+  "character": "董卓",
+  "skin": "反則級攻撃",
+  "source": "table_Hero"
+ },
+ "dongzhuojun01": {
+  "name": "Dongzhuojun01"
+ },
+ "dsmj_bg": {
+  "name": "Dsmj Bg"
+ },
+ "dsmj_bg_100": {
+  "name": "Dsmj Bg 100"
+ },
+ "dsmj_bg_2": {
+  "name": "Dsmj Bg 2"
+ },
+ "dsmj_bg_3": {
+  "name": "Dsmj Bg 3"
+ },
+ "dudu01": {
+  "name": "Dudu01"
+ },
+ "dudu02": {
+  "name": "Dudu02"
+ },
+ "dudu03": {
+  "name": "Dudu03"
+ },
+ "dudu04": {
+  "name": "Dudu04"
+ },
+ "dudu05": {
+  "name": "Dudu05"
+ },
+ "dudu06": {
+  "name": "Dudu06"
+ },
+ "dudu07": {
+  "name": "Dudu07"
+ },
+ "dudu08": {
+  "name": "Dudu08"
+ },
+ "dudu09": {
+  "name": "Dudu09"
+ },
+ "dudu10": {
+  "name": "Dudu10"
+ },
+ "duduweiba01": {
+  "name": "Duduweiba01"
+ },
+ "dufu01": {
+  "name": "杜甫",
+  "character": "杜甫",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "dufu02": {
+  "name": "杜甫 — 浪ノ花",
+  "character": "杜甫",
+  "skin": "浪ノ花",
+  "source": "table_Hero"
+ },
+ "duiyingduzhuolibai01": {
+  "name": "对影独酌・李白",
+  "character": "对影独酌・李白",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "dulietianyitaishici01": {
+  "name": "篤烈天義·太史慈",
+  "character": "篤烈天義·太史慈",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "erlangxianshengzhenjunayu01": {
+  "name": "二郎顕聖真君·阿羽",
+  "character": "二郎顕聖真君·阿羽",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "erzhurong01": {
+  "name": "爾朱栄",
+  "character": "爾朱栄",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "fanchou01": {
+  "name": "樊稠",
+  "character": "樊稠",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "fanzeng01": {
+  "name": "范増",
+  "character": "范増",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "fazheng01": {
+  "name": "法正",
+  "character": "法正",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "fazheng02": {
+  "name": "法正 — 特别デート",
+  "character": "法正",
+  "skin": "特别デート",
+  "source": "table_Hero"
+ },
+ "feiyigongyaojisunshangxiang01": {
+  "name": "飛翼弓腰姫·孫尚香",
+  "character": "飛翼弓腰姫·孫尚香",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "feizuoxiaomengdufu01": {
+  "name": "非昨小夢·杜甫",
+  "character": "非昨小夢·杜甫",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "fenggongjiu01": {
+  "name": "鄷公玖",
+  "character": "鄷公玖",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "fenggongzhu01": {
+  "name": "酆公珠",
+  "character": "酆公珠",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "fenghuoqiankun01": {
+  "name": "Fenghuoqiankun01"
+ },
+ "fengluotianshiziqie01": {
+  "name": "Fengluotianshiziqie01"
+ },
+ "fengxiaolian01": {
+  "name": "馮小憐",
+  "character": "馮小憐",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "fengyunqianzaizhangliao01": {
+  "name": "風雲千載·張遼",
+  "character": "風雲千載·張遼",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "fengyuzhe01": {
+  "name": "Fengyuzhe01"
+ },
+ "fhhdt_01": {
+  "name": "Fhhdt 01"
+ },
+ "fububanzang01": {
+  "name": "服部半蔵",
+  "character": "服部半蔵",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "fububanzang02": {
+  "name": "服部半蔵 — 肉壁攻勢",
+  "character": "服部半蔵",
+  "skin": "肉壁攻勢",
+  "source": "table_Hero"
+ },
+ "fuguangwangshu01": {
+  "name": "Fuguangwangshu01"
+ },
+ "fuguangwangshu02": {
+  "name": "Fuguangwangshu02"
+ },
+ "fushengguzuicaiwenji01": {
+  "name": "浮生故醉·蔡文姫",
+  "character": "浮生故醉·蔡文姫",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "fushou01": {
+  "name": "伏壽",
+  "character": "伏壽",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "fushou02": {
+  "name": "伏壽 — ビーチでの出会い",
+  "character": "伏壽",
+  "skin": "ビーチでの出会い",
+  "source": "table_Hero"
+ },
+ "fushou03": {
+  "name": "伏壽 — ラブスイーツ",
+  "character": "伏壽",
+  "skin": "ラブスイーツ",
+  "source": "table_Hero"
+ },
+ "fushou04": {
+  "name": "伏壽 — 激しい戦闘事後",
+  "character": "伏壽",
+  "skin": "激しい戦闘事後",
+  "source": "table_Hero"
+ },
+ "ganfurenmifuren01": {
+  "name": "甘夫人&糜夫人",
+  "character": "甘夫人&糜夫人",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "ganning01": {
+  "name": "甘寧",
+  "character": "甘寧",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "ganning02": {
+  "name": "甘寧 — 極悪非道",
+  "character": "甘寧",
+  "skin": "極悪非道",
+  "source": "table_Hero"
+ },
+ "ganning03": {
+  "name": "甘寧 — 悪い刑事さん",
+  "character": "甘寧",
+  "skin": "悪い刑事さん",
+  "source": "table_Hero"
+ },
+ "gantiandemengjingzhixia01": {
+  "name": "甘美な夢境の夏",
+  "character": "甘美な夢境の夏",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "gaohuan01": {
+  "name": "高歓",
+  "character": "高歓",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "gaojianli01": {
+  "name": "高漸離",
+  "character": "高漸離",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "gaoshun01": {
+  "name": "高順",
+  "character": "高順",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "geheluosi01": {
+  "name": "グロース",
+  "character": "グロース",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "gongsunzan01": {
+  "name": "公孫瓚",
+  "character": "公孫瓚",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "gongsunzan02": {
+  "name": "公孫瓚 — 白き疾風",
+  "character": "公孫瓚",
+  "skin": "白き疾風",
+  "source": "table_Hero"
+ },
+ "gongsunzan03": {
+  "name": "公孫瓚 — 雪玉の奇襲",
+  "character": "公孫瓚",
+  "skin": "雪玉の奇襲",
+  "source": "table_Hero"
+ },
+ "guangwudiliuxiu01": {
+  "name": "光武帝·劉秀",
+  "character": "光武帝·劉秀",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "guanping01": {
+  "name": "関平",
+  "character": "関平",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "guanping02": {
+  "name": "関平 — 体育の授業後",
+  "character": "関平",
+  "skin": "体育の授業後",
+  "source": "table_Hero"
+ },
+ "guanping03": {
+  "name": "関平 — 全力応援",
+  "character": "関平",
+  "skin": "全力応援",
+  "source": "table_Hero"
+ },
+ "guanyinping01": {
+  "name": "関銀屏",
+  "character": "関銀屏",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "guanyinping02": {
+  "name": "関銀屏 — 恐怖の延長",
+  "character": "関銀屏",
+  "skin": "恐怖の延長",
+  "source": "table_Hero"
+ },
+ "guanyu01": {
+  "name": "関羽",
+  "character": "関羽",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "guanyu02": {
+  "name": "関羽 — 帰宅部",
+  "character": "関羽",
+  "skin": "帰宅部",
+  "source": "table_Hero"
+ },
+ "guanyu03": {
+  "name": "関羽 — 残さず食べなさい！",
+  "character": "関羽",
+  "skin": "残さず食べなさい！",
+  "source": "table_Hero"
+ },
+ "guanyu04": {
+  "name": "関羽 — 新姿勢解除",
+  "character": "関羽",
+  "skin": "新姿勢解除",
+  "source": "table_Hero"
+ },
+ "guiguzi01": {
+  "name": "鬼谷子",
+  "character": "鬼谷子",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "guojia01": {
+  "name": "郭嘉",
+  "character": "郭嘉",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "guojia02": {
+  "name": "郭嘉 — 虹の邂逅",
+  "character": "郭嘉",
+  "skin": "虹の邂逅",
+  "source": "table_Hero"
+ },
+ "guonvwang01": {
+  "name": "郭女王",
+  "character": "郭女王",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "guoqujiabanjinghun01": {
+  "name": "過去·残業魂",
+  "character": "過去·残業魂",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "guoshiwushuanghanxin01": {
+  "name": "国士無双·韓信",
+  "character": "国士無双·韓信",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "handang01": {
+  "name": "韓当",
+  "character": "韓当",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "handang02": {
+  "name": "韓当 — 女王の教え",
+  "character": "韓当",
+  "skin": "女王の教え",
+  "source": "table_Hero"
+ },
+ "hangaozuliubang01": {
+  "name": "漢高祖·劉邦",
+  "character": "漢高祖·劉邦",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "hanwudiliuche01": {
+  "name": "漢武帝·劉徹",
+  "character": "漢武帝·劉徹",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "hanxin01": {
+  "name": "韓信",
+  "character": "韓信",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "hanxinxiangyu01": {
+  "name": "韩信&項羽",
+  "character": "韩信&項羽",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "hanzhaoliediliubei01": {
+  "name": "漢昭烈帝·劉備",
+  "character": "漢昭烈帝·劉備",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "haozhao01": {
+  "name": "郝昭",
+  "character": "郝昭",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "hd_shengdanshu01": {
+  "name": "Hd Shengdanshu01"
+ },
+ "hd_shengdanshu02": {
+  "name": "Hd Shengdanshu02"
+ },
+ "hejin01": {
+  "name": "何進",
+  "character": "何進",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "hongchenliuli01": {
+  "name": "Hongchenliuli01"
+ },
+ "honglianyeyanzhouyu01": {
+  "name": "紅蓮業炎·周瑜",
+  "character": "紅蓮業炎·周瑜",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "hongmeng01": {
+  "name": "Hongmeng01"
+ },
+ "hongmeng02": {
+  "name": "Hongmeng02"
+ },
+ "houzhai_ayu": {
+  "name": "Houzhai Ayu"
+ },
+ "houzhai_chitu": {
+  "name": "Houzhai Chitu"
+ },
+ "houzhai_huahai": {
+  "name": "Houzhai Huahai"
+ },
+ "houzhaitujian": {
+  "name": "Houzhaitujian"
+ },
+ "huajia_caocao01": {
+  "name": "曹操 — エンプティーノクターン (花嫁)",
+  "character": "曹操",
+  "skin": "エンプティーノクターン",
+  "kind": "marry",
+  "source": "table_MarryLive2dRes"
+ },
+ "huajia_daqiaoxiaoqiao01": {
+  "name": "大喬&小喬 — 星月の童話 (花嫁)",
+  "character": "大喬&小喬",
+  "skin": "星月の童話",
+  "kind": "marry",
+  "source": "table_MarryLive2dRes"
+ },
+ "huajia_diaochan01": {
+  "name": "貂蝉 — 皎月白羽 (花嫁)",
+  "character": "貂蝉",
+  "skin": "皎月白羽",
+  "kind": "marry",
+  "source": "table_MarryLive2dRes"
+ },
+ "huajia_hanxin01": {
+  "name": "韓信 — 運命の外 (花嫁)",
+  "character": "韓信",
+  "skin": "運命の外",
+  "kind": "marry",
+  "source": "table_MarryLive2dRes"
+ },
+ "huajia_machao01": {
+  "name": "馬超 — 渙然氷解 (花嫁)",
+  "character": "馬超",
+  "skin": "渙然氷解",
+  "kind": "marry",
+  "source": "table_MarryLive2dRes"
+ },
+ "huajia_sunshangxiang01": {
+  "name": "孫尚香 — 応相思 (花嫁)",
+  "character": "孫尚香",
+  "skin": "応相思",
+  "kind": "marry",
+  "source": "table_MarryLive2dRes"
+ },
+ "huajia_zhaoyun01": {
+  "name": "趙雲 — 浮世の約束 (花嫁)",
+  "character": "趙雲",
+  "skin": "浮世の約束",
+  "kind": "marry",
+  "source": "table_MarryLive2dRes"
+ },
+ "huajia_zhugeliang01": {
+  "name": "諸葛亮 — 眠雲 (花嫁)",
+  "character": "諸葛亮",
+  "skin": "眠雲",
+  "kind": "marry",
+  "source": "table_MarryLive2dRes"
+ },
+ "huamulan01": {
+  "name": "花木蘭",
+  "character": "花木蘭",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "huangfusong02": {
+  "name": "皇甫嵩 — ラッキーコピー機",
+  "character": "皇甫嵩",
+  "skin": "ラッキーコピー機",
+  "source": "table_Hero"
+ },
+ "huanggai01": {
+  "name": "黄蓋",
+  "character": "黄蓋",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "huanggai02": {
+  "name": "黄蓋 — 心の怪盗",
+  "character": "黄蓋",
+  "skin": "心の怪盗",
+  "source": "table_Hero"
+ },
+ "huanggushenchuanjiangwei01": {
+  "name": "荒骨神川·姜維",
+  "character": "荒骨神川·姜維",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "huangjindang01": {
+  "name": "黄巾党",
+  "character": "黄巾党",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "huangjinjiandu01": {
+  "name": "Huangjinjiandu01"
+ },
+ "huangjinjinwei01": {
+  "name": "黄巾近衛",
+  "character": "黄巾近衛",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "huangjinjun01": {
+  "name": "Huangjinjun01"
+ },
+ "huangjinjun02": {
+  "name": "Huangjinjun02"
+ },
+ "huangjinshushi01": {
+  "name": "Huangjinshushi01"
+ },
+ "huangpusong01": {
+  "name": "Huangpusong01"
+ },
+ "huangtianqilingu01": {
+  "name": "Huangtianqilingu01"
+ },
+ "huangyizhiwang01": {
+  "name": "黄衣の王",
+  "character": "黄衣の王",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "huangyueying01": {
+  "name": "黄月英",
+  "character": "黄月英",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "huangyueying02": {
+  "name": "黄月英 — 無敵投手",
+  "character": "黄月英",
+  "skin": "無敵投手",
+  "source": "table_Hero"
+ },
+ "huangyueying03": {
+  "name": "黄月英 — 曖昧なアサシン",
+  "character": "黄月英",
+  "skin": "曖昧なアサシン",
+  "source": "table_Hero"
+ },
+ "huangzhong01": {
+  "name": "黄忠",
+  "character": "黄忠",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "huashengwanwunvwa01": {
+  "name": "化生万物·女媧",
+  "character": "化生万物·女媧",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "huatuo01": {
+  "name": "華佗",
+  "character": "華佗",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "huaxiong01": {
+  "name": "華雄",
+  "character": "華雄",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "huaxiong02": {
+  "name": "華雄 — 観覧車の夜",
+  "character": "華雄",
+  "skin": "観覧車の夜",
+  "source": "table_Hero"
+ },
+ "huaxiong03": {
+  "name": "華雄 — 星空の下",
+  "character": "華雄",
+  "skin": "星空の下",
+  "source": "table_Hero"
+ },
+ "huayouruomeng01": {
+  "name": "Huayouruomeng01"
+ },
+ "hunlidazuozhan01": {
+  "name": "結婚大作戦",
+  "character": "結婚大作戦",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "hunyuandashenbian01": {
+  "name": "Hunyuandashenbian01"
+ },
+ "hyydt01": {
+  "name": "Hyydt01"
+ },
+ "jianaifeigong01": {
+  "name": "Jianaifeigong01"
+ },
+ "jiaolongjinbian01": {
+  "name": "Jiaolongjinbian01"
+ },
+ "jiaore01": {
+  "name": "焦熱",
+  "character": "焦熱",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "jiaxu01": {
+  "name": "賈ク",
+  "character": "賈ク",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "jiaxu02": {
+  "name": "賈ク — 狐の夏",
+  "character": "賈ク",
+  "skin": "狐の夏",
+  "source": "table_Hero"
+ },
+ "jiaxu03": {
+  "name": "賈ク — 冬眠期",
+  "character": "賈ク",
+  "skin": "冬眠期",
+  "source": "table_Hero"
+ },
+ "jiaxudt01": {
+  "name": "Jiaxudt01"
+ },
+ "jibeitianlang01": {
+  "name": "Jibeitianlang01"
+ },
+ "jinbianjuelongxinglei01": {
+  "name": "Jinbianjuelongxinglei01"
+ },
+ "jinganggu01": {
+  "name": "金剛骨",
+  "character": "金剛骨",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "jinghuashuiyuedaji01": {
+  "name": "鏡花水月·妲己",
+  "character": "鏡花水月·妲己",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "jingke01": {
+  "name": "荊軻",
+  "character": "荊軻",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "jinhexinnian202501": {
+  "name": "謹賀新年2025",
+  "character": "謹賀新年2025",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "jinhexinnian202601": {
+  "name": "謹賀新年2026",
+  "character": "謹賀新年2026",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "jinhexinnian202701": {
+  "name": "謹賀新年2027",
+  "character": "謹賀新年2027",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "jiping01": {
+  "name": "吉平",
+  "character": "吉平",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "jiping02": {
+  "name": "吉平 — スイーツ屋さん",
+  "character": "吉平",
+  "skin": "スイーツ屋さん",
+  "source": "table_Hero"
+ },
+ "jiping03": {
+  "name": "吉平 — プールパーティー",
+  "character": "吉平",
+  "skin": "プールパーティー",
+  "source": "table_Hero"
+ },
+ "jiutanhaozhong01": {
+  "name": "Jiutanhaozhong01"
+ },
+ "jueying01": {
+  "name": "Jueying01"
+ },
+ "juyi01": {
+  "name": "鞠義",
+  "character": "鞠義",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "kexila01": {
+  "name": "クティーラ",
+  "character": "クティーラ",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "kongxianghuanmeng01": {
+  "name": "Kongxianghuanmeng01"
+ },
+ "kuaihang01": {
+  "name": "Kuaihang01"
+ },
+ "lanchencanyu01": {
+  "name": "Lanchencanyu01"
+ },
+ "leitinglongyin01": {
+  "name": "Leitinglongyin01"
+ },
+ "libai01": {
+  "name": "李白",
+  "character": "李白",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "lidian01": {
+  "name": "李典",
+  "character": "李典",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "lihuotianque01": {
+  "name": "Lihuotianque01"
+ },
+ "lijing01": {
+  "name": "李靖",
+  "character": "李靖",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "lingtong01": {
+  "name": "凌統",
+  "character": "凌統",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "lingtong02": {
+  "name": "凌統",
+  "character": "凌統",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "liqueguosi01": {
+  "name": "李傕&郭汜",
+  "character": "李傕&郭汜",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "liqueguosi02": {
+  "name": "李傕&郭汜 — ハッピーツイスター",
+  "character": "李傕&郭汜",
+  "skin": "ハッピーツイスター",
+  "source": "table_Hero"
+ },
+ "liru01": {
+  "name": "李儒",
+  "character": "李儒",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "liru02": {
+  "name": "李儒 — 一緒に起きよう！",
+  "character": "李儒",
+  "skin": "一緒に起きよう！",
+  "source": "table_Hero"
+ },
+ "lisi01": {
+  "name": "李斯",
+  "character": "李斯",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "lisu01": {
+  "name": "李粛",
+  "character": "李粛",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "liubei01": {
+  "name": "劉備",
+  "character": "劉備",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "liubei02": {
+  "name": "劉備 — 特別プレゼント",
+  "character": "劉備",
+  "skin": "特別プレゼント",
+  "source": "table_Hero"
+ },
+ "liubei03": {
+  "name": "劉備 — 気持ちいい",
+  "character": "劉備",
+  "skin": "気持ちいい",
+  "source": "table_Hero"
+ },
+ "liubei04": {
+  "name": "劉備 — 禁忌浴場",
+  "character": "劉備",
+  "skin": "禁忌浴場",
+  "source": "table_Hero"
+ },
+ "liushan01": {
+  "name": "劉禅",
+  "character": "劉禅",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "liushan02": {
+  "name": "劉禅 — 私頑張るから",
+  "character": "劉禅",
+  "skin": "私頑張るから",
+  "source": "table_Hero"
+ },
+ "liuxie01": {
+  "name": "劉協",
+  "character": "劉協",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "liuxiuyinlihua01": {
+  "name": "劉秀＆陰麗華",
+  "character": "劉秀＆陰麗華",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "liuzhang01": {
+  "name": "劉璋",
+  "character": "劉璋",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "liuzhang02": {
+  "name": "劉璋 — 意外な邂逅",
+  "character": "劉璋",
+  "skin": "意外な邂逅",
+  "source": "table_Hero"
+ },
+ "liyan01": {
+  "name": "李彦",
+  "character": "李彦",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "liyiji01": {
+  "name": "酈食其",
+  "character": "酈食其",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "loading01": {
+  "name": "Loading01"
+ },
+ "loading02": {
+  "name": "Loading02"
+ },
+ "longxuan01": {
+  "name": "龍旋",
+  "character": "龍旋",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "lukang01": {
+  "name": "陸抗",
+  "character": "陸抗",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "lukang02": {
+  "name": "陸抗 — 突然の訪問",
+  "character": "陸抗",
+  "skin": "突然の訪問",
+  "source": "table_Hero"
+ },
+ "luobinwang01": {
+  "name": "駱賓王",
+  "character": "駱賓王",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "luoshengmen01": {
+  "name": "羅生門",
+  "character": "羅生門",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "luoyanzhizhu01": {
+  "name": "ルルイエの主",
+  "character": "ルルイエの主",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "lusu01": {
+  "name": "魯粛",
+  "character": "魯粛",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "lusu02": {
+  "name": "魯粛 — 週末",
+  "character": "魯粛",
+  "skin": "週末",
+  "source": "table_Hero"
+ },
+ "lusu03": {
+  "name": "魯粛 — 専属メイド",
+  "character": "魯粛",
+  "skin": "専属メイド",
+  "source": "table_Hero"
+ },
+ "luxun01": {
+  "name": "陸遜",
+  "character": "陸遜",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "luxun02": {
+  "name": "陸遜 — 全部ほしい",
+  "character": "陸遜",
+  "skin": "全部ほしい",
+  "source": "table_Hero"
+ },
+ "luxun03": {
+  "name": "陸遜 — 学園の怪談",
+  "character": "陸遜",
+  "skin": "学園の怪談",
+  "source": "table_Hero"
+ },
+ "luzhi01": {
+  "name": "盧植",
+  "character": "盧植",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "luzhi02": {
+  "name": "盧植 — 特別授業",
+  "character": "盧植",
+  "skin": "特別授業",
+  "source": "table_Hero"
+ },
+ "lvbu01": {
+  "name": "呂布",
+  "character": "呂布",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "lvbujunsongxian": {
+  "name": "Lvbujunsongxian"
+ },
+ "lvbujunweixu": {
+  "name": "Lvbujunweixu"
+ },
+ "lvbuwei01": {
+  "name": "呂不韋",
+  "character": "呂不韋",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "lvlingqi01": {
+  "name": "呂玲綺",
+  "character": "呂玲綺",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "lvlingqi02": {
+  "name": "呂玲綺 — 飼いたい！",
+  "character": "呂玲綺",
+  "skin": "飼いたい！",
+  "source": "table_Hero"
+ },
+ "lvlingqi03": {
+  "name": "呂玲綺 — 氷上王女",
+  "character": "呂玲綺",
+  "skin": "氷上王女",
+  "source": "table_Hero"
+ },
+ "lvmeng01": {
+  "name": "呂蒙",
+  "character": "呂蒙",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "lvmeng02": {
+  "name": "呂蒙 — 猫カフェ",
+  "character": "呂蒙",
+  "skin": "猫カフェ",
+  "source": "table_Hero"
+ },
+ "lvmeng03": {
+  "name": "呂蒙 — クリスマスプレゼント",
+  "character": "呂蒙",
+  "skin": "クリスマスプレゼント",
+  "source": "table_Hero"
+ },
+ "machao01": {
+  "name": "馬超",
+  "character": "馬超",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "machao02": {
+  "name": "馬超 — 更衣室での瞬間",
+  "character": "馬超",
+  "skin": "更衣室での瞬間",
+  "source": "table_Hero"
+ },
+ "machaozhangfei01": {
+  "name": "馬超&張飛",
+  "character": "馬超&張飛",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "maliang01": {
+  "name": "馬良",
+  "character": "馬良",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "maliang02": {
+  "name": "馬良 — 特別なプレゼント",
+  "character": "馬良",
+  "skin": "特別なプレゼント",
+  "source": "table_Hero"
+ },
+ "manchong01": {
+  "name": "満寵",
+  "character": "満寵",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "masu01": {
+  "name": "馬謖",
+  "character": "馬謖",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "masu02": {
+  "name": "馬謖 — ズーム自撮り",
+  "character": "馬謖",
+  "skin": "ズーム自撮り",
+  "source": "table_Hero"
+ },
+ "masu03": {
+  "name": "馬謖 — おはよう告白",
+  "character": "馬謖",
+  "skin": "おはよう告白",
+  "source": "table_Hero"
+ },
+ "mayunlu01": {
+  "name": "馬雲騄",
+  "character": "馬雲騄",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "meiyingzhiyixiatake01": {
+  "name": "Meiyingzhiyixiatake01"
+ },
+ "mengdexinshu01": {
+  "name": "Mengdexinshu01"
+ },
+ "menghuo01": {
+  "name": "孟獲",
+  "character": "孟獲",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "menghuo02": {
+  "name": "孟獲 — 獅子王",
+  "character": "孟獲",
+  "skin": "獅子王",
+  "source": "table_Hero"
+ },
+ "menghuo03": {
+  "name": "孟獲 — チョコウェーブ",
+  "character": "孟獲",
+  "skin": "チョコウェーブ",
+  "source": "table_Hero"
+ },
+ "mengzhongrencaiwenji01": {
+  "name": "夢の恋人·蔡文姫",
+  "character": "夢の恋人·蔡文姫",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "miheng01": {
+  "name": "禰衡",
+  "character": "禰衡",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "miheng02": {
+  "name": "禰衡 — 聖夜の驚き",
+  "character": "禰衡",
+  "skin": "聖夜の驚き",
+  "source": "table_Hero"
+ },
+ "mingdingzhiyuechangeyi01": {
+  "name": "命定之月·嫦娥&羿",
+  "character": "命定之月·嫦娥&羿",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "minghunyinduxiaohe01": {
+  "name": "冥魂引渡·蕭何",
+  "character": "冥魂引渡·蕭何",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "mingyuanningjuemachao01": {
+  "name": "冥淵凝絶·馬超",
+  "character": "冥淵凝絶·馬超",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "mingyun01": {
+  "name": "運命三姉妹",
+  "character": "運命三姉妹",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "mingyunhuisheng01": {
+  "name": "運命の反響",
+  "character": "運命の反響",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "moranjianxindiaochan01": {
+  "name": "墨染剣心·貂蝉",
+  "character": "墨染剣心·貂蝉",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "moxi01": {
+  "name": "妹喜",
+  "character": "妹喜",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "myj_q_lb": {
+  "name": "Myj Q Lb"
+ },
+ "myqd_q_zgl": {
+  "name": "Myqd Q Zgl"
+ },
+ "naiyalatuotipu01": {
+  "name": "ナイヤーラトテップ",
+  "character": "ナイヤーラトテップ",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "nanhualaoxian01": {
+  "name": "南華老仙",
+  "character": "南華老仙",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "nanhualaoxian02": {
+  "name": "南華老仙 — 単独指導",
+  "character": "南華老仙",
+  "skin": "単独指導",
+  "source": "table_Hero"
+ },
+ "nanhualaoxian03": {
+  "name": "南華老仙 — ミルクバス",
+  "character": "南華老仙",
+  "skin": "ミルクバス",
+  "source": "table_Hero"
+ },
+ "nantianjixing01": {
+  "name": "Nantianjixing01"
+ },
+ "nantianjixing02": {
+  "name": "Nantianjixing02"
+ },
+ "nezha01": {
+  "name": "哪吒",
+  "character": "哪吒",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "nezha02": {
+  "name": "哪吒 — 輪火楽隊",
+  "character": "哪吒",
+  "skin": "輪火楽隊",
+  "source": "table_Hero"
+ },
+ "nezhajufaluo01": {
+  "name": "哪吒·クーバラ",
+  "character": "哪吒·クーバラ",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "nian01": {
+  "name": "年",
+  "character": "年",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "nichangyuyiyangyuhuan01": {
+  "name": "霓裳羽衣·楊玉環",
+  "character": "霓裳羽衣·楊玉環",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "nimoyinhuisheng01": {
+  "name": "Nimoyinhuisheng01"
+ },
+ "nixingshikonghuangyueying01": {
+  "name": "逆行時空·黄月英",
+  "character": "逆行時空·黄月英",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "ny_zhangliangzhangbao": {
+  "name": "Ny Zhangliangzhangbao"
+ },
+ "open_eye": {
+  "name": "Open Eye"
+ },
+ "panfeng01": {
+  "name": "潘鳳",
+  "character": "潘鳳",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "pangde01": {
+  "name": "龐徳",
+  "character": "龐徳",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "pangde02": {
+  "name": "龐徳 — スーパーホット",
+  "character": "龐徳",
+  "skin": "スーパーホット",
+  "source": "table_Hero"
+ },
+ "pangde03": {
+  "name": "龐徳 — ビールタイム",
+  "character": "龐徳",
+  "skin": "ビールタイム",
+  "source": "table_Hero"
+ },
+ "pangtong01": {
+  "name": "龐統",
+  "character": "龐統",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "pangtong02": {
+  "name": "龐統 — 図書館の夜",
+  "character": "龐統",
+  "skin": "図書館の夜",
+  "source": "table_Hero"
+ },
+ "pangtong03": {
+  "name": "龐統 — 怪盗Z少女",
+  "character": "龐統",
+  "skin": "怪盗Z少女",
+  "source": "table_Hero"
+ },
+ "panshu01": {
+  "name": "潘淑",
+  "character": "潘淑",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "panzhang01": {
+  "name": "潘璋",
+  "character": "潘璋",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "q_babutianlong01": {
+  "name": "Babutianlong01 (Q)",
+  "character": "Babutianlong01",
+  "kind": "chibi"
+ },
+ "q_baize01": {
+  "name": "Baize01 (Q)",
+  "character": "Baize01",
+  "kind": "chibi"
+ },
+ "q_banyuanjun01": {
+  "name": "Banyuanjun01 (Q)",
+  "character": "Banyuanjun01",
+  "kind": "chibi"
+ },
+ "q_baqishemao01": {
+  "name": "Baqishemao01 (Q)",
+  "character": "Baqishemao01",
+  "kind": "chibi"
+ },
+ "q_bashenjiushi01": {
+  "name": "Bashenjiushi01 (Q)",
+  "character": "Bashenjiushi01",
+  "kind": "chibi"
+ },
+ "q_beiluoshimen01": {
+  "name": "Beiluoshimen01 (Q)",
+  "character": "Beiluoshimen01",
+  "kind": "chibi"
+ },
+ "q_cangyuanlengyanju01": {
+  "name": "Cangyuanlengyanju01 (Q)",
+  "character": "Cangyuanlengyanju01",
+  "kind": "chibi"
+ },
+ "q_changsangqingnangshu01": {
+  "name": "Changsangqingnangshu01 (Q)",
+  "character": "Changsangqingnangshu01",
+  "kind": "chibi"
+ },
+ "q_chaoxinxing01": {
+  "name": "Chaoxinxing01 (Q)",
+  "character": "Chaoxinxing01",
+  "kind": "chibi"
+ },
+ "q_chenyuluanshishui01": {
+  "name": "Chenyuluanshishui01 (Q)",
+  "character": "Chenyuluanshishui01",
+  "kind": "chibi"
+ },
+ "q_dashenbianjinzhijiechu01": {
+  "name": "Dashenbianjinzhijiechu01 (Q)",
+  "character": "Dashenbianjinzhijiechu01",
+  "kind": "chibi"
+ },
+ "q_didao01": {
+  "name": "Didao01 (Q)",
+  "character": "Didao01",
+  "kind": "chibi"
+ },
+ "q_dijiang01": {
+  "name": "Dijiang01 (Q)",
+  "character": "Dijiang01",
+  "kind": "chibi"
+ },
+ "q_fenghuoqiankun01": {
+  "name": "Fenghuoqiankun01 (Q)",
+  "character": "Fenghuoqiankun01",
+  "kind": "chibi"
+ },
+ "q_fengluotianshiziqie01": {
+  "name": "Fengluotianshiziqie01 (Q)",
+  "character": "Fengluotianshiziqie01",
+  "kind": "chibi"
+ },
+ "q_fengyuzhe01": {
+  "name": "Fengyuzhe01 (Q)",
+  "character": "Fengyuzhe01",
+  "kind": "chibi"
+ },
+ "q_fuguangwangshu01": {
+  "name": "Fuguangwangshu01 (Q)",
+  "character": "Fuguangwangshu01",
+  "kind": "chibi"
+ },
+ "q_fuguangwangshu02": {
+  "name": "Fuguangwangshu02 (Q)",
+  "character": "Fuguangwangshu02",
+  "kind": "chibi"
+ },
+ "q_hongchenliuli01": {
+  "name": "Hongchenliuli01 (Q)",
+  "character": "Hongchenliuli01",
+  "kind": "chibi"
+ },
+ "q_hongmeng01": {
+  "name": "Hongmeng01 (Q)",
+  "character": "Hongmeng01",
+  "kind": "chibi"
+ },
+ "q_hongmeng02": {
+  "name": "Hongmeng02 (Q)",
+  "character": "Hongmeng02",
+  "kind": "chibi"
+ },
+ "q_huangtianqilingu01": {
+  "name": "Huangtianqilingu01 (Q)",
+  "character": "Huangtianqilingu01",
+  "kind": "chibi"
+ },
+ "q_huayouruomeng01": {
+  "name": "Huayouruomeng01 (Q)",
+  "character": "Huayouruomeng01",
+  "kind": "chibi"
+ },
+ "q_hunyuandashenbian01": {
+  "name": "Hunyuandashenbian01 (Q)",
+  "character": "Hunyuandashenbian01",
+  "kind": "chibi"
+ },
+ "q_jianaifeigong01": {
+  "name": "Jianaifeigong01 (Q)",
+  "character": "Jianaifeigong01",
+  "kind": "chibi"
+ },
+ "q_jiaolongjinbian01": {
+  "name": "Jiaolongjinbian01 (Q)",
+  "character": "Jiaolongjinbian01",
+  "kind": "chibi"
+ },
+ "q_jibeitianlang01": {
+  "name": "Jibeitianlang01 (Q)",
+  "character": "Jibeitianlang01",
+  "kind": "chibi"
+ },
+ "q_jinbianjuelongxinglei01": {
+  "name": "Jinbianjuelongxinglei01 (Q)",
+  "character": "Jinbianjuelongxinglei01",
+  "kind": "chibi"
+ },
+ "q_jiutanhaozhong01": {
+  "name": "Jiutanhaozhong01 (Q)",
+  "character": "Jiutanhaozhong01",
+  "kind": "chibi"
+ },
+ "q_jueying01": {
+  "name": "Jueying01 (Q)",
+  "character": "Jueying01",
+  "kind": "chibi"
+ },
+ "q_kongxianghuanmeng01": {
+  "name": "Kongxianghuanmeng01 (Q)",
+  "character": "Kongxianghuanmeng01",
+  "kind": "chibi"
+ },
+ "q_lanchencanyu01": {
+  "name": "Lanchencanyu01 (Q)",
+  "character": "Lanchencanyu01",
+  "kind": "chibi"
+ },
+ "q_leitinglongyin01": {
+  "name": "Leitinglongyin01 (Q)",
+  "character": "Leitinglongyin01",
+  "kind": "chibi"
+ },
+ "q_lihuotianque01": {
+  "name": "Lihuotianque01 (Q)",
+  "character": "Lihuotianque01",
+  "kind": "chibi"
+ },
+ "q_mengdexinshu01": {
+  "name": "Mengdexinshu01 (Q)",
+  "character": "Mengdexinshu01",
+  "kind": "chibi"
+ },
+ "q_nantianjixing01q_nantianjixing01": {
+  "name": "Nantianjixing01Q Nantianjixing01 (Q)",
+  "character": "Nantianjixing01Q Nantianjixing01",
+  "kind": "chibi"
+ },
+ "q_nantianjixing02": {
+  "name": "Nantianjixing02 (Q)",
+  "character": "Nantianjixing02",
+  "kind": "chibi"
+ },
+ "q_nimoyinhuisheng01": {
+  "name": "Nimoyinhuisheng01 (Q)",
+  "character": "Nimoyinhuisheng01",
+  "kind": "chibi"
+ },
+ "q_qianzicunzhengwujiewangsheng01": {
+  "name": "Qianzicunzhengwujiewangsheng01 (Q)",
+  "character": "Qianzicunzhengwujiewangsheng01",
+  "kind": "chibi"
+ },
+ "q_qilinhuojianqiang01": {
+  "name": "Qilinhuojianqiang01 (Q)",
+  "character": "Qilinhuojianqiang01",
+  "kind": "chibi"
+ },
+ "q_qinglongyanyuedao01": {
+  "name": "Qinglongyanyuedao01 (Q)",
+  "character": "Qinglongyanyuedao01",
+  "kind": "chibi"
+ },
+ "q_qingluan01": {
+  "name": "Qingluan01 (Q)",
+  "character": "Qingluan01",
+  "kind": "chibi"
+ },
+ "q_qingmengjiaren01": {
+  "name": "Qingmengjiaren01 (Q)",
+  "character": "Qingmengjiaren01",
+  "kind": "chibi"
+ },
+ "q_ruyijingubang01": {
+  "name": "Ruyijingubang01 (Q)",
+  "character": "Ruyijingubang01",
+  "kind": "chibi"
+ },
+ "q_shenxiaoleihuang01": {
+  "name": "Shenxiaoleihuang01 (Q)",
+  "character": "Shenxiaoleihuang01",
+  "kind": "chibi"
+ },
+ "q_shuofengzhanming01": {
+  "name": "Shuofengzhanming01 (Q)",
+  "character": "Shuofengzhanming01",
+  "kind": "chibi"
+ },
+ "q_shuoyueqinggangjian01": {
+  "name": "Shuoyueqinggangjian01 (Q)",
+  "character": "Shuoyueqinggangjian01",
+  "kind": "chibi"
+ },
+ "q_tagefae01": {
+  "name": "Tagefae01 (Q)",
+  "character": "Tagefae01",
+  "kind": "chibi"
+ },
+ "q_tiangongbailian01": {
+  "name": "Tiangongbailian01 (Q)",
+  "character": "Tiangongbailian01",
+  "kind": "chibi"
+ },
+ "q_tianlongdiyun01": {
+  "name": "Tianlongdiyun01 (Q)",
+  "character": "Tianlongdiyun01",
+  "kind": "chibi"
+ },
+ "q_tianqiongduanchen01": {
+  "name": "Tianqiongduanchen01 (Q)",
+  "character": "Tianqiongduanchen01",
+  "kind": "chibi"
+ },
+ "q_tianshifangtianji01": {
+  "name": "Tianshifangtianji01 (Q)",
+  "character": "Tianshifangtianji01",
+  "kind": "chibi"
+ },
+ "q_tianweishenshaqiang01": {
+  "name": "Tianweishenshaqiang01 (Q)",
+  "character": "Tianweishenshaqiang01",
+  "kind": "chibi"
+ },
+ "q_tianxiamowen01": {
+  "name": "Tianxiamowen01 (Q)",
+  "character": "Tianxiamowen01",
+  "kind": "chibi"
+ },
+ "q_tongtianzhengdaolu01": {
+  "name": "Tongtianzhengdaolu01 (Q)",
+  "character": "Tongtianzhengdaolu01",
+  "kind": "chibi"
+ },
+ "q_tongziqieangang01": {
+  "name": "Tongziqieangang01 (Q)",
+  "character": "Tongziqieangang01",
+  "kind": "chibi"
+ },
+ "q_wanlishanhe01": {
+  "name": "Wanlishanhe01 (Q)",
+  "character": "Wanlishanhe01",
+  "kind": "chibi"
+ },
+ "q_wanwuyuhui01": {
+  "name": "Wanwuyuhui01 (Q)",
+  "character": "Wanwuyuhui01",
+  "kind": "chibi"
+ },
+ "q_wuluomengjiahuanhuanshemao01": {
+  "name": "Wuluomengjiahuanhuanshemao01 (Q)",
+  "character": "Wuluomengjiahuanhuanshemao01",
+  "kind": "chibi"
+ },
+ "q_wuseshi01": {
+  "name": "Wuseshi01 (Q)",
+  "character": "Wuseshi01",
+  "kind": "chibi"
+ },
+ "q_wuyuntaxue01": {
+  "name": "Wuyuntaxue01 (Q)",
+  "character": "Wuyuntaxue01",
+  "kind": "chibi"
+ },
+ "q_xiarijiushizhu01": {
+  "name": "Xiarijiushizhu01 (Q)",
+  "character": "Xiarijiushizhu01",
+  "kind": "chibi"
+ },
+ "q_xinghewange01": {
+  "name": "Xinghewange01 (Q)",
+  "character": "Xinghewange01",
+  "kind": "chibi"
+ },
+ "q_xiubajian01": {
+  "name": "Xiubajian01 (Q)",
+  "character": "Xiubajian01",
+  "kind": "chibi"
+ },
+ "q_xuandiaomusushuangya01": {
+  "name": "Xuandiaomusushuangya01 (Q)",
+  "character": "Xuandiaomusushuangya01",
+  "kind": "chibi"
+ },
+ "q_xuewutianhua01": {
+  "name": "Xuewutianhua01 (Q)",
+  "character": "Xuewutianhua01",
+  "kind": "chibi"
+ },
+ "q_xumiwanxiang01": {
+  "name": "Xumiwanxiang01 (Q)",
+  "character": "Xumiwanxiang01",
+  "kind": "chibi"
+ },
+ "q_yanyantianming01": {
+  "name": "Yanyantianming01 (Q)",
+  "character": "Yanyantianming01",
+  "kind": "chibi"
+ },
+ "q_yanyuqinglian01": {
+  "name": "Yanyuqinglian01 (Q)",
+  "character": "Yanyuqinglian01",
+  "kind": "chibi"
+ },
+ "q_yaoguangshuying01": {
+  "name": "Yaoguangshuying01 (Q)",
+  "character": "Yaoguangshuying01",
+  "kind": "chibi"
+ },
+ "q_yiduanlingshigai01": {
+  "name": "Yiduanlingshigai01 (Q)",
+  "character": "Yiduanlingshigai01",
+  "kind": "chibi"
+ },
+ "q_yingtiancongren01": {
+  "name": "Yingtiancongren01 (Q)",
+  "character": "Yingtiancongren01",
+  "kind": "chibi"
+ },
+ "q_yingxiongji01": {
+  "name": "Yingxiongji01 (Q)",
+  "character": "Yingxiongji01",
+  "kind": "chibi"
+ },
+ "q_yingxiongji02": {
+  "name": "Yingxiongji02 (Q)",
+  "character": "Yingxiongji02",
+  "kind": "chibi"
+ },
+ "q_yinyangwoqijing01": {
+  "name": "Yinyangwoqijing01 (Q)",
+  "character": "Yinyangwoqijing01",
+  "kind": "chibi"
+ },
+ "q_yixin01": {
+  "name": "Yixin01 (Q)",
+  "character": "Yixin01",
+  "kind": "chibi"
+ },
+ "q_yuzhoufeng01": {
+  "name": "Yuzhoufeng01 (Q)",
+  "character": "Yuzhoufeng01",
+  "kind": "chibi"
+ },
+ "q_yuzhoufeng02": {
+  "name": "Yuzhoufeng02 (Q)",
+  "character": "Yuzhoufeng02",
+  "kind": "chibi"
+ },
+ "qianlongshuangshengliubei01": {
+  "name": "潜龍双生·劉備",
+  "character": "潜龍双生·劉備",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "qianlongwuyongyingzheng01": {
+  "name": "潜龍勿用・嬴政",
+  "character": "潜龍勿用・嬴政",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "qianyuqianmolvzhi01": {
+  "name": "千羽千墨·呂雉",
+  "character": "千羽千墨·呂雉",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "qianzicunzhengwujiewangsheng01": {
+  "name": "Qianzicunzhengwujiewangsheng01"
+ },
+ "qilinhuojianqiang01": {
+  "name": "Qilinhuojianqiang01"
+ },
+ "qinglongqiuqiuguanyu01": {
+  "name": "青龍泅囚·関羽",
+  "character": "青龍泅囚·関羽",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "qinglongyanyuedao01": {
+  "name": "Qinglongyanyuedao01"
+ },
+ "qingluan01": {
+  "name": "Qingluan01"
+ },
+ "qingmengjiaren01": {
+  "name": "Qingmengjiaren01"
+ },
+ "qingxuan01": {
+  "name": "青玄",
+  "character": "青玄",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "qiongqi01": {
+  "name": "窮奇",
+  "character": "窮奇",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "qiongqinian01": {
+  "name": "窮奇&年",
+  "character": "窮奇&年",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "qitiandashengdudu01": {
+  "name": "斉天大聖·ドゥドゥ",
+  "character": "斉天大聖·ドゥドゥ",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "qiuyukuanggelibai01": {
+  "name": "秋雨狂歌·李白",
+  "character": "秋雨狂歌·李白",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "qrj_q_cwj": {
+  "name": "Qrj Q Cwj"
+ },
+ "qrj_q_xq": {
+  "name": "Qrj Q Xq"
+ },
+ "qrj_q_zgl": {
+  "name": "Qrj Q Zgl"
+ },
+ "quyuan01": {
+  "name": "杜若",
+  "character": "杜若",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "qxiaoren01": {
+  "name": "Qxiaoren01"
+ },
+ "rouguqinxin01": {
+  "name": "Rouguqinxin01"
+ },
+ "ruyijingubang01": {
+  "name": "Ruyijingubang01"
+ },
+ "saiboemoxiangyu01": {
+  "name": "サイボーグデビル·項羽",
+  "character": "サイボーグデビル·項羽",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "saluzi01": {
+  "name": "Saluzi01"
+ },
+ "sanjiefengshentaigongwang01": {
+  "name": "三世封神·太公望",
+  "character": "三世封神·太公望",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "santanhaihuidashennezha01": {
+  "name": "三壇海会大神·哪吒",
+  "character": "三壇海会大神·哪吒",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "sddh_xiaogui01": {
+  "name": "Sddh Xiaogui01"
+ },
+ "sddh_xiaogui02": {
+  "name": "Sddh Xiaogui02"
+ },
+ "sddh_xiaogui03": {
+  "name": "Sddh Xiaogui03"
+ },
+ "sddh_xiaogui04": {
+  "name": "Sddh Xiaogui04"
+ },
+ "sddh_xiaogui05": {
+  "name": "Sddh Xiaogui05"
+ },
+ "sddh_xiaogui06": {
+  "name": "Sddh Xiaogui06"
+ },
+ "sddh_xiaogui07": {
+  "name": "Sddh Xiaogui07"
+ },
+ "sddh_xiaogui08": {
+  "name": "Sddh Xiaogui08"
+ },
+ "sddh_xiaogui09": {
+  "name": "Sddh Xiaogui09"
+ },
+ "sddh_xiaogui10": {
+  "name": "Sddh Xiaogui10"
+ },
+ "sddh_xiaogui11": {
+  "name": "Sddh Xiaogui11"
+ },
+ "senlanwan01": {
+  "name": "森蘭丸",
+  "character": "森蘭丸",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "shabunigulasi01": {
+  "name": "シュブ·ニグラス",
+  "character": "シュブ·ニグラス",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "shamoke01": {
+  "name": "沙摩柯",
+  "character": "沙摩柯",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "shamoke02": {
+  "name": "沙摩柯 — 灼熱の夏",
+  "character": "沙摩柯",
+  "skin": "灼熱の夏",
+  "source": "table_Hero"
+ },
+ "shangdianlaobanniang01": {
+  "name": "Shangdianlaobanniang01"
+ },
+ "shangshanqianxin01": {
+  "name": "上杉謙信",
+  "character": "上杉謙信",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "shashenbaiqi01": {
+  "name": "殺神·白起",
+  "character": "殺神·白起",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "shengdanjinglingludaofu01": {
+  "name": "聖誕精霊·ルドルフ",
+  "character": "聖誕精霊·ルドルフ",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "shengri01": {
+  "name": "関羽&曹操",
+  "character": "関羽&曹操",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "shenguilvbu01": {
+  "name": "神鬼·呂布",
+  "character": "神鬼·呂布",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "shenhaiwangyanzhouyu01": {
+  "name": "蜃海妄炎·周瑜",
+  "character": "蜃海妄炎·周瑜",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "shenjiguimouguojia01": {
+  "name": "神機鬼謀·郭嘉",
+  "character": "神機鬼謀·郭嘉",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "shenlu01": {
+  "name": "Shenlu01"
+ },
+ "shenxiaoleihuang01": {
+  "name": "Shenxiaoleihuang01"
+ },
+ "shenyuanzhongyanshitu01": {
+  "name": "深淵·終焉の使徒",
+  "character": "深淵·終焉の使徒",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "shenzhidaixingchongtianzongsi01": {
+  "name": "神之代行・沖田総司",
+  "character": "神之代行・沖田総司",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "shijianzhulongzhugeliang01": {
+  "name": "時の燭龍·諸葛亮",
+  "character": "時の燭龍·諸葛亮",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "shikonglieren01": {
+  "name": "Shikonglieren01"
+ },
+ "shikonglieren02": {
+  "name": "Shikonglieren02"
+ },
+ "shikonglieren03": {
+  "name": "Shikonglieren03"
+ },
+ "shikongzhizhu01": {
+  "name": "時空の主",
+  "character": "時空の主",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "shixie01": {
+  "name": "士燮",
+  "character": "士燮",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "shixie02": {
+  "name": "士燮 — バスタブの戦場",
+  "character": "士燮",
+  "skin": "バスタブの戦場",
+  "source": "table_Hero"
+ },
+ "shuangzixiari01": {
+  "name": "双子の夏",
+  "character": "双子の夏",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "shuijingxiansheng01": {
+  "name": "水鏡先生",
+  "character": "水鏡先生",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "shumatianshihanxin01": {
+  "name": "デジタルエンジェル·韓信",
+  "character": "デジタルエンジェル·韓信",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "shuofengzhanming01": {
+  "name": "Shuofengzhanming01"
+ },
+ "shuomoguihongwangzhaojun01": {
+  "name": "朔漠帰鴻·王昭君",
+  "character": "朔漠帰鴻·王昭君",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "shuoyueqinggangjian01": {
+  "name": "Shuoyueqinggangjian01"
+ },
+ "sibuxiang01": {
+  "name": "Sibuxiang01"
+ },
+ "simalang01": {
+  "name": "司馬朗",
+  "character": "司馬朗",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "simalang02": {
+  "name": "司馬朗 — 十年前",
+  "character": "司馬朗",
+  "skin": "十年前",
+  "source": "table_Hero"
+ },
+ "simalang03": {
+  "name": "司馬朗 — 意乱情迷",
+  "character": "司馬朗",
+  "skin": "意乱情迷",
+  "source": "table_Hero"
+ },
+ "simashi01": {
+  "name": "司馬師",
+  "character": "司馬師",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "simayi01": {
+  "name": "司馬懿",
+  "character": "司馬懿",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "simayi02": {
+  "name": "司馬懿 — 三人の戯れ",
+  "character": "司馬懿",
+  "skin": "三人の戯れ",
+  "source": "table_Hero"
+ },
+ "simayi03": {
+  "name": "司馬懿 — 夏潮",
+  "character": "司馬懿",
+  "skin": "夏潮",
+  "source": "table_Hero"
+ },
+ "simazhao01": {
+  "name": "司馬昭",
+  "character": "司馬昭",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "simazhao02": {
+  "name": "司馬昭 — 言えない秘密",
+  "character": "司馬昭",
+  "skin": "言えない秘密",
+  "source": "table_Hero"
+ },
+ "sjdt01": {
+  "name": "Sjdt01"
+ },
+ "sunce01": {
+  "name": "孫策",
+  "character": "孫策",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "sunce02": {
+  "name": "孫策 — ベストパートナー",
+  "character": "孫策",
+  "skin": "ベストパートナー",
+  "source": "table_Hero"
+ },
+ "sunce03": {
+  "name": "孫策 — 湯けむり夢境",
+  "character": "孫策",
+  "skin": "湯けむり夢境",
+  "source": "table_Hero"
+ },
+ "sunjian01": {
+  "name": "孫堅",
+  "character": "孫堅",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "sunjian02": {
+  "name": "孫堅 — 江東の萌え虎",
+  "character": "孫堅",
+  "skin": "江東の萌え虎",
+  "source": "table_Hero"
+ },
+ "sunjian03": {
+  "name": "孫堅 — ホテルの奇遇",
+  "character": "孫堅",
+  "skin": "ホテルの奇遇",
+  "source": "table_Hero"
+ },
+ "sunquan01": {
+  "name": "孫権",
+  "character": "孫権",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "sunquan02": {
+  "name": "孫権 — 放課後の帰り道",
+  "character": "孫権",
+  "skin": "放課後の帰り道",
+  "source": "table_Hero"
+ },
+ "sunquan04": {
+  "name": "孫権 — いたずら現行犯",
+  "character": "孫権",
+  "skin": "いたずら現行犯",
+  "source": "table_Hero"
+ },
+ "sunshangxiang01": {
+  "name": "孫尚香",
+  "character": "孫尚香",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "sunshangxiang02": {
+  "name": "孫尚香 — 君の味",
+  "character": "孫尚香",
+  "skin": "君の味",
+  "source": "table_Hero"
+ },
+ "sunshangxiang03": {
+  "name": "孫尚香 — 波とウサギ",
+  "character": "孫尚香",
+  "skin": "波とウサギ",
+  "source": "table_Hero"
+ },
+ "sunshangxiang04": {
+  "name": "孫尚香 — ふか〜く誘い込み",
+  "character": "孫尚香",
+  "skin": "ふか〜く誘い込み",
+  "source": "table_Hero"
+ },
+ "sunsimiao01": {
+  "name": "孫思邈",
+  "character": "孫思邈",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "sunsimiao02": {
+  "name": "孫思邈 — 酸いも甘いも",
+  "character": "孫思邈",
+  "skin": "酸いも甘いも",
+  "source": "table_Hero"
+ },
+ "sunwu01": {
+  "name": "孫武",
+  "character": "孫武",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "sunwu02": {
+  "name": "孫武 — ババ抜き",
+  "character": "孫武",
+  "skin": "ババ抜き",
+  "source": "table_Hero"
+ },
+ "sushi01": {
+  "name": "蘇軾",
+  "character": "蘇軾",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "tagefae01": {
+  "name": "Tagefae01"
+ },
+ "taishici01": {
+  "name": "太史慈",
+  "character": "太史慈",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "taiyinxingjun01": {
+  "name": "太陰星君",
+  "character": "太陰星君",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "tangsanzang01": {
+  "name": "唐三蔵",
+  "character": "唐三蔵",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "tangsanzang02": {
+  "name": "唐三蔵",
+  "character": "唐三蔵",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "tangtaizonglishimin01": {
+  "name": "唐太宗·李世民",
+  "character": "唐太宗·李世民",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "taotie01": {
+  "name": "饕餮",
+  "character": "饕餮",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "taotiexiarixingtai01": {
+  "name": "饕餮·夏形態",
+  "character": "饕餮·夏形態",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "taoyuanming01": {
+  "name": "陶淵明",
+  "character": "陶淵明",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "tianceshangjianglishimin01": {
+  "name": "天策上将·李世民",
+  "character": "天策上将·李世民",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "tianchijiangui01": {
+  "name": "天池剣鬼",
+  "character": "天池剣鬼",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "tianfeng01": {
+  "name": "田豊",
+  "character": "田豊",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "tianfeng02": {
+  "name": "田豊 — テスト対策",
+  "character": "田豊",
+  "skin": "テスト対策",
+  "source": "table_Hero"
+ },
+ "tiangongbailian01": {
+  "name": "Tiangongbailian01"
+ },
+ "tianhuanglongweizhaoyun01": {
+  "name": "天煌龍威·趙雲",
+  "character": "天煌龍威·趙雲",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "tianlongdiyun01": {
+  "name": "Tianlongdiyun01"
+ },
+ "tianqiongduanchen01": {
+  "name": "Tianqiongduanchen01"
+ },
+ "tianshenweimachao01": {
+  "name": "天神威·馬超",
+  "character": "天神威·馬超",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "tianshifangtianji01": {
+  "name": "Tianshifangtianji01"
+ },
+ "tianweishenshaqiang01": {
+  "name": "Tianweishenshaqiang01"
+ },
+ "tianxiabuwuzhitianxinchang01": {
+  "name": "天下布武・織田信長",
+  "character": "天下布武・織田信長",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "tianxiamowen01": {
+  "name": "Tianxiamowen01"
+ },
+ "tianyu01": {
+  "name": "田豫",
+  "character": "田豫",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "tianyu02": {
+  "name": "田豫 — 最高の舞台",
+  "character": "田豫",
+  "skin": "最高の舞台",
+  "source": "table_Hero"
+ },
+ "tiehuo01": {
+  "name": "無終没入",
+  "character": "無終没入",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "tongtianzhengdaolu01": {
+  "name": "Tongtianzhengdaolu01"
+ },
+ "tongyuan01": {
+  "name": "童淵",
+  "character": "童淵",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "tongyuan02": {
+  "name": "童淵 — 枕投げ大戦",
+  "character": "童淵",
+  "skin": "枕投げ大戦",
+  "source": "table_Hero"
+ },
+ "tongziqieangang01": {
+  "name": "Tongziqieangang01"
+ },
+ "tongziqieguitaiexian01": {
+  "name": "Tongziqieguitaiexian01"
+ },
+ "ui_1unload": {
+  "name": "UI: 1Unload",
+  "kind": "ui"
+ },
+ "ui_2zhounian_dangao": {
+  "name": "UI: 2Zhounian Dangao",
+  "kind": "ui"
+ },
+ "ui_3zhounian_dangao": {
+  "name": "UI: 3Zhounian Dangao",
+  "kind": "ui"
+ },
+ "ui_baowuxuyuan": {
+  "name": "UI: Baowuxuyuan",
+  "kind": "ui"
+ },
+ "ui_chitu01": {
+  "name": "UI: Chitu01",
+  "kind": "ui"
+ },
+ "ui_chitu02": {
+  "name": "UI: Chitu02",
+  "kind": "ui"
+ },
+ "ui_dbqb_01": {
+  "name": "UI: Dbqb 01",
+  "kind": "ui"
+ },
+ "ui_dfw_feiting01": {
+  "name": "UI: Dfw Feiting01",
+  "kind": "ui"
+ },
+ "ui_dfw_putongshaizi": {
+  "name": "UI: Dfw Putongshaizi",
+  "kind": "ui"
+ },
+ "ui_dfw_yaokongshaizi": {
+  "name": "UI: Dfw Yaokongshaizi",
+  "kind": "ui"
+ },
+ "ui_dizhai": {
+  "name": "UI: Dizhai",
+  "kind": "ui"
+ },
+ "ui_houzhai_angel": {
+  "name": "UI: Houzhai Angel",
+  "kind": "ui"
+ },
+ "ui_houzhai_cat": {
+  "name": "UI: Houzhai Cat",
+  "kind": "ui"
+ },
+ "ui_houzhai_cat05": {
+  "name": "UI: Houzhai Cat05",
+  "kind": "ui"
+ },
+ "ui_houzhai_dog": {
+  "name": "UI: Houzhai Dog",
+  "kind": "ui"
+ },
+ "ui_houzhai_rabbit01": {
+  "name": "UI: Houzhai Rabbit01",
+  "kind": "ui"
+ },
+ "ui_houzhai_rabbit02": {
+  "name": "UI: Houzhai Rabbit02",
+  "kind": "ui"
+ },
+ "ui_houzhai_rabbit03": {
+  "name": "UI: Houzhai Rabbit03",
+  "kind": "ui"
+ },
+ "ui_houzhai_rabbit04": {
+  "name": "UI: Houzhai Rabbit04",
+  "kind": "ui"
+ },
+ "ui_houzhai_rabbit05": {
+  "name": "UI: Houzhai Rabbit05",
+  "kind": "ui"
+ },
+ "ui_houzhai_slime": {
+  "name": "UI: Houzhai Slime",
+  "kind": "ui"
+ },
+ "ui_huajiakachi01": {
+  "name": "UI: Huajiakachi01",
+  "kind": "ui"
+ },
+ "ui_huoji_dangao": {
+  "name": "UI: Huoji Dangao",
+  "kind": "ui"
+ },
+ "ui_juesechouka": {
+  "name": "UI: Juesechouka",
+  "kind": "ui"
+ },
+ "ui_pailian_chitu": {
+  "name": "UI: Pailian Chitu",
+  "kind": "ui"
+ },
+ "ui_pata_zhugeliang01": {
+  "name": "UI: Pata Zhugeliang01",
+  "kind": "ui"
+ },
+ "ui_renou_caiwenji01": {
+  "name": "UI: Renou Caiwenji01",
+  "kind": "ui"
+ },
+ "ui_renou_caiwenji02": {
+  "name": "UI: Renou Caiwenji02",
+  "kind": "ui"
+ },
+ "ui_renou_caiwenji03": {
+  "name": "UI: Renou Caiwenji03",
+  "kind": "ui"
+ },
+ "ui_renou_caocao01": {
+  "name": "UI: Renou Caocao01",
+  "kind": "ui"
+ },
+ "ui_renou_caocao02": {
+  "name": "UI: Renou Caocao02",
+  "kind": "ui"
+ },
+ "ui_renou_caocao03": {
+  "name": "UI: Renou Caocao03",
+  "kind": "ui"
+ },
+ "ui_renou_dongbai01": {
+  "name": "UI: Renou Dongbai01",
+  "kind": "ui"
+ },
+ "ui_renou_dongbai02": {
+  "name": "UI: Renou Dongbai02",
+  "kind": "ui"
+ },
+ "ui_renou_dongbai03": {
+  "name": "UI: Renou Dongbai03",
+  "kind": "ui"
+ },
+ "ui_renou_dongzhuo01": {
+  "name": "UI: Renou Dongzhuo01",
+  "kind": "ui"
+ },
+ "ui_renou_dongzhuo02": {
+  "name": "UI: Renou Dongzhuo02",
+  "kind": "ui"
+ },
+ "ui_renou_dongzhuo03": {
+  "name": "UI: Renou Dongzhuo03",
+  "kind": "ui"
+ },
+ "ui_renou_fazheng01": {
+  "name": "UI: Renou Fazheng01",
+  "kind": "ui"
+ },
+ "ui_renou_fazheng02": {
+  "name": "UI: Renou Fazheng02",
+  "kind": "ui"
+ },
+ "ui_renou_fazheng03": {
+  "name": "UI: Renou Fazheng03",
+  "kind": "ui"
+ },
+ "ui_renou_hanxin01": {
+  "name": "UI: Renou Hanxin01",
+  "kind": "ui"
+ },
+ "ui_renou_hanxin02": {
+  "name": "UI: Renou Hanxin02",
+  "kind": "ui"
+ },
+ "ui_renou_hanxin03": {
+  "name": "UI: Renou Hanxin03",
+  "kind": "ui"
+ },
+ "ui_renou_huangyueying01": {
+  "name": "UI: Renou Huangyueying01",
+  "kind": "ui"
+ },
+ "ui_renou_huangyueying02": {
+  "name": "UI: Renou Huangyueying02",
+  "kind": "ui"
+ },
+ "ui_renou_huangyueying03": {
+  "name": "UI: Renou Huangyueying03",
+  "kind": "ui"
+ },
+ "ui_renou_liubei01": {
+  "name": "UI: Renou Liubei01",
+  "kind": "ui"
+ },
+ "ui_renou_liubei02": {
+  "name": "UI: Renou Liubei02",
+  "kind": "ui"
+ },
+ "ui_renou_liubei03": {
+  "name": "UI: Renou Liubei03",
+  "kind": "ui"
+ },
+ "ui_renou_lvlingqi01": {
+  "name": "UI: Renou Lvlingqi01",
+  "kind": "ui"
+ },
+ "ui_renou_lvlingqi02": {
+  "name": "UI: Renou Lvlingqi02",
+  "kind": "ui"
+ },
+ "ui_renou_lvlingqi03": {
+  "name": "UI: Renou Lvlingqi03",
+  "kind": "ui"
+ },
+ "ui_renou_lvmeng01": {
+  "name": "UI: Renou Lvmeng01",
+  "kind": "ui"
+ },
+ "ui_renou_lvmeng02": {
+  "name": "UI: Renou Lvmeng02",
+  "kind": "ui"
+ },
+ "ui_renou_lvmeng03": {
+  "name": "UI: Renou Lvmeng03",
+  "kind": "ui"
+ },
+ "ui_renou_spzhouyu01": {
+  "name": "UI: Renou Spzhouyu01",
+  "kind": "ui"
+ },
+ "ui_renou_spzhouyu02": {
+  "name": "UI: Renou Spzhouyu02",
+  "kind": "ui"
+ },
+ "ui_renou_spzhouyu03": {
+  "name": "UI: Renou Spzhouyu03",
+  "kind": "ui"
+ },
+ "ui_renou_sunquan01": {
+  "name": "UI: Renou Sunquan01",
+  "kind": "ui"
+ },
+ "ui_renou_sunquan02": {
+  "name": "UI: Renou Sunquan02",
+  "kind": "ui"
+ },
+ "ui_renou_sunquan03": {
+  "name": "UI: Renou Sunquan03",
+  "kind": "ui"
+ },
+ "ui_renou_tongyuan01": {
+  "name": "UI: Renou Tongyuan01",
+  "kind": "ui"
+ },
+ "ui_renou_tongyuan02": {
+  "name": "UI: Renou Tongyuan02",
+  "kind": "ui"
+ },
+ "ui_renou_tongyuan03": {
+  "name": "UI: Renou Tongyuan03",
+  "kind": "ui"
+ },
+ "ui_renou_wangyue01": {
+  "name": "UI: Renou Wangyue01",
+  "kind": "ui"
+ },
+ "ui_renou_wangyue02": {
+  "name": "UI: Renou Wangyue02",
+  "kind": "ui"
+ },
+ "ui_renou_wangyue03": {
+  "name": "UI: Renou Wangyue03",
+  "kind": "ui"
+ },
+ "ui_renou_wenzhong01": {
+  "name": "UI: Renou Wenzhong01",
+  "kind": "ui"
+ },
+ "ui_renou_wenzhong02": {
+  "name": "UI: Renou Wenzhong02",
+  "kind": "ui"
+ },
+ "ui_renou_wenzhong03": {
+  "name": "UI: Renou Wenzhong03",
+  "kind": "ui"
+ },
+ "ui_renou_xiaoyuan01": {
+  "name": "UI: Renou Xiaoyuan01",
+  "kind": "ui"
+ },
+ "ui_renou_xiaoyuan02": {
+  "name": "UI: Renou Xiaoyuan02",
+  "kind": "ui"
+ },
+ "ui_renou_xiaoyuan03": {
+  "name": "UI: Renou Xiaoyuan03",
+  "kind": "ui"
+ },
+ "ui_renou_zhaoyun01": {
+  "name": "UI: Renou Zhaoyun01",
+  "kind": "ui"
+ },
+ "ui_renou_zhaoyun02": {
+  "name": "UI: Renou Zhaoyun02",
+  "kind": "ui"
+ },
+ "ui_renou_zhaoyun03": {
+  "name": "UI: Renou Zhaoyun03",
+  "kind": "ui"
+ },
+ "ui_renou_zhugeliang01": {
+  "name": "UI: Renou Zhugeliang01",
+  "kind": "ui"
+ },
+ "ui_renou_zhugeliang02": {
+  "name": "UI: Renou Zhugeliang02",
+  "kind": "ui"
+ },
+ "ui_renou_zhugeliang03": {
+  "name": "UI: Renou Zhugeliang03",
+  "kind": "ui"
+ },
+ "ui_shijianzhongshu": {
+  "name": "UI: Shijianzhongshu",
+  "kind": "ui"
+ },
+ "ui_tiaojianpata": {
+  "name": "UI: Tiaojianpata",
+  "kind": "ui"
+ },
+ "ui_tingyuan": {
+  "name": "UI: Tingyuan",
+  "kind": "ui"
+ },
+ "ui_tingyuan_fengling": {
+  "name": "UI: Tingyuan Fengling",
+  "kind": "ui"
+ },
+ "ui_wanshiwu": {
+  "name": "UI: Wanshiwu",
+  "kind": "ui"
+ },
+ "ui_wenquan_caiwenji01": {
+  "name": "UI: Wenquan Caiwenji01",
+  "kind": "ui"
+ },
+ "ui_wenquan_caocao01": {
+  "name": "UI: Wenquan Caocao01",
+  "kind": "ui"
+ },
+ "ui_wenquan_daqiao01": {
+  "name": "UI: Wenquan Daqiao01",
+  "kind": "ui"
+ },
+ "ui_wenquan_diaochan01": {
+  "name": "UI: Wenquan Diaochan01",
+  "kind": "ui"
+ },
+ "ui_wenquan_dongbai01": {
+  "name": "UI: Wenquan Dongbai01",
+  "kind": "ui"
+ },
+ "ui_wenquan_guanyu01": {
+  "name": "UI: Wenquan Guanyu01",
+  "kind": "ui"
+ },
+ "ui_wenquan_hanxin01": {
+  "name": "UI: Wenquan Hanxin01",
+  "kind": "ui"
+ },
+ "ui_wenquan_lvbu01": {
+  "name": "UI: Wenquan Lvbu01",
+  "kind": "ui"
+ },
+ "ui_wenquan_lvlingqi01": {
+  "name": "UI: Wenquan Lvlingqi01",
+  "kind": "ui"
+ },
+ "ui_wenquan_tongyuan01": {
+  "name": "UI: Wenquan Tongyuan01",
+  "kind": "ui"
+ },
+ "ui_wenquan_wangyue01": {
+  "name": "UI: Wenquan Wangyue01",
+  "kind": "ui"
+ },
+ "ui_wenquan_wenzhong01": {
+  "name": "UI: Wenquan Wenzhong01",
+  "kind": "ui"
+ },
+ "ui_wenquan_xiaoqiao01": {
+  "name": "UI: Wenquan Xiaoqiao01",
+  "kind": "ui"
+ },
+ "ui_wenquan_xiaoyuan01": {
+  "name": "UI: Wenquan Xiaoyuan01",
+  "kind": "ui"
+ },
+ "ui_wenquan_zhaoyun01": {
+  "name": "UI: Wenquan Zhaoyun01",
+  "kind": "ui"
+ },
+ "ui_wenquan_zhouyu01": {
+  "name": "UI: Wenquan Zhouyu01",
+  "kind": "ui"
+ },
+ "ui_wenquan_zhugeliang01": {
+  "name": "UI: Wenquan Zhugeliang01",
+  "kind": "ui"
+ },
+ "ui_xyqb_01": {
+  "name": "UI: Xyqb 01",
+  "kind": "ui"
+ },
+ "ui_yabiao": {
+  "name": "UI: Yabiao",
+  "kind": "ui"
+ },
+ "ui_yabiao_jindutiao": {
+  "name": "UI: Yabiao Jindutiao",
+  "kind": "ui"
+ },
+ "ui_zhounianqing_mofang": {
+  "name": "UI: Zhounianqing Mofang",
+  "kind": "ui"
+ },
+ "ui_zhounianqing_zhengheye": {
+  "name": "UI: Zhounianqing Zhengheye",
+  "kind": "ui"
+ },
+ "ui_zhugeliang01": {
+  "name": "UI: Zhugeliang01",
+  "kind": "ui"
+ },
+ "wangfang01": {
+  "name": "王方",
+  "character": "王方",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "wangmang01": {
+  "name": "王莽",
+  "character": "王莽",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "wangxizhi01": {
+  "name": "王羲之",
+  "character": "王羲之",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "wangyi01": {
+  "name": "王異",
+  "character": "王異",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "wangyue01": {
+  "name": "王越",
+  "character": "王越",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "wangyue02": {
+  "name": "王越 — コード・バーテンダー",
+  "character": "王越",
+  "skin": "コード・バーテンダー",
+  "source": "table_Hero"
+ },
+ "wangyuemianju01": {
+  "name": "Wangyuemianju01"
+ },
+ "wangyun01": {
+  "name": "王允",
+  "character": "王允",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "wangyun02": {
+  "name": "王允 — アシスタント候補",
+  "character": "王允",
+  "skin": "アシスタント候補",
+  "source": "table_Hero"
+ },
+ "wangyun03": {
+  "name": "王允 — いらっしゃいませ",
+  "character": "王允",
+  "skin": "いらっしゃいませ",
+  "source": "table_Hero"
+ },
+ "wanlishanhe01": {
+  "name": "Wanlishanhe01"
+ },
+ "wanwuyuhui01": {
+  "name": "Wanwuyuhui01"
+ },
+ "weilai01": {
+  "name": "未来",
+  "character": "未来",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "weilaiquxiezuozhan01": {
+  "name": "未来·悪霊退散作戦",
+  "character": "未来·悪霊退散作戦",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "weilaiwuxian01": {
+  "name": "Weilaiwuxian01"
+ },
+ "weiwudicaocao01": {
+  "name": "魏武帝·曹操",
+  "character": "魏武帝·曹操",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "weiyan01": {
+  "name": "魏延",
+  "character": "魏延",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "weizifu01": {
+  "name": "衛子夫",
+  "character": "衛子夫",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "wenquan_shuichi": {
+  "name": "Wenquan Shuichi"
+ },
+ "wenzhong00": {
+  "name": "文終 (Wenzhong00)",
+  "character": "文終"
+ },
+ "wenzhong01": {
+  "name": "文終",
+  "character": "文終",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "wenzhong02": {
+  "name": "文終 — 束縛",
+  "character": "文終",
+  "skin": "束縛",
+  "source": "table_Hero"
+ },
+ "wenzhong03": {
+  "name": "文終 — 静かなる連れ添い",
+  "character": "文終",
+  "skin": "静かなる連れ添い",
+  "source": "table_Hero"
+ },
+ "wenzhong04": {
+  "name": "文終 — 秘密の行動",
+  "character": "文終",
+  "skin": "秘密の行動",
+  "source": "table_Hero"
+ },
+ "wenzhong05": {
+  "name": "文終 — 行動失敗",
+  "character": "文終",
+  "skin": "行動失敗",
+  "source": "table_Hero"
+ },
+ "wenzhong10": {
+  "name": "文終 (Wenzhong10)",
+  "character": "文終"
+ },
+ "wish_pic_baize": {
+  "name": "Wish Pic Baize"
+ },
+ "wish_pic_budailaoren": {
+  "name": "Wish Pic Budailaoren"
+ },
+ "wish_pic_chiyou": {
+  "name": "Wish Pic Chiyou"
+ },
+ "wish_pic_daheitian": {
+  "name": "Wish Pic Daheitian"
+ },
+ "wish_pic_huibishou": {
+  "name": "Wish Pic Huibishou"
+ },
+ "wish_pic_mocaitian": {
+  "name": "Wish Pic Mocaitian"
+ },
+ "wish_pic_pishamentian": {
+  "name": "Wish Pic Pishamentian"
+ },
+ "wish_pic_qifushen": {
+  "name": "Wish Pic Qifushen"
+ },
+ "wish_pic_shoulaoren": {
+  "name": "Wish Pic Shoulaoren"
+ },
+ "wish_pic_xuzuozhinan": {
+  "name": "Wish Pic Xuzuozhinan"
+ },
+ "wish_pic_yuelao": {
+  "name": "Wish Pic Yuelao"
+ },
+ "wish_pic_zhongerzhishen": {
+  "name": "Wish Pic Zhongerzhishen"
+ },
+ "wnxxgj_bingluoxingyunmachaohuangzhong01": {
+  "name": "Wnxxgj Bingluoxingyunmachaohuangzhong01"
+ },
+ "wnxxgj_cangkongzhilongzhaoyun_01": {
+  "name": "Wnxxgj Cangkongzhilongzhaoyun 01"
+ },
+ "wnxxgj_canjianshengxintongyuan_01": {
+  "name": "Wnxxgj Canjianshengxintongyuan 01"
+ },
+ "wnxxgj_chunchanqingmingyuanzhen_01": {
+  "name": "Wnxxgj Chunchanqingmingyuanzhen 01"
+ },
+ "wnxxgj_daxianliangshizhangjiao_01": {
+  "name": "Wnxxgj Daxianliangshizhangjiao 01"
+ },
+ "wnxxgj_diliutianmowangzhitianxinchang_01": {
+  "name": "Wnxxgj Diliutianmowangzhitianxinchang 01"
+ },
+ "wnxxgj_donghuangtaiyizhangliang_01": {
+  "name": "Wnxxgj Donghuangtaiyizhangliang 01"
+ },
+ "wnxxgj_dongxueguzhoudufu_01": {
+  "name": "Wnxxgj Dongxueguzhoudufu 01"
+ },
+ "wnxxgj_duiyingduzhuolibai_01": {
+  "name": "Wnxxgj Duiyingduzhuolibai 01"
+ },
+ "wnxxgj_dulietianyitaishici_01": {
+  "name": "Wnxxgj Dulietianyitaishici 01"
+ },
+ "wnxxgj_erlangxianshengzhenjunayu_01": {
+  "name": "Wnxxgj Erlangxianshengzhenjunayu 01"
+ },
+ "wnxxgj_feiyigongyaojisunshangxiang_01": {
+  "name": "Wnxxgj Feiyigongyaojisunshangxiang 01"
+ },
+ "wnxxgj_feizuoxiaomengdufu_01": {
+  "name": "Wnxxgj Feizuoxiaomengdufu 01"
+ },
+ "wnxxgj_fengyunqianzaizhangliao_01": {
+  "name": "Wnxxgj Fengyunqianzaizhangliao 01"
+ },
+ "wnxxgj_fushengguzuicaiwenji_01": {
+  "name": "Wnxxgj Fushengguzuicaiwenji 01"
+ },
+ "wnxxgj_guangwudiliuxiu_01": {
+  "name": "Wnxxgj Guangwudiliuxiu 01"
+ },
+ "wnxxgj_guoshiwushuanghanxin_01": {
+  "name": "Wnxxgj Guoshiwushuanghanxin 01"
+ },
+ "wnxxgj_hangaozuliubang_01": {
+  "name": "Wnxxgj Hangaozuliubang 01"
+ },
+ "wnxxgj_hanwudiliuche_01": {
+  "name": "Wnxxgj Hanwudiliuche 01"
+ },
+ "wnxxgj_hanzhaoliediliubei_01": {
+  "name": "Wnxxgj Hanzhaoliediliubei 01"
+ },
+ "wnxxgj_henjiguimouguojia_01": {
+  "name": "Wnxxgj Henjiguimouguojia 01"
+ },
+ "wnxxgj_huanggushenchuanjiangwei_01": {
+  "name": "Wnxxgj Huanggushenchuanjiangwei 01"
+ },
+ "wnxxgj_huashengwanwunvwa_01": {
+  "name": "Wnxxgj Huashengwanwunvwa 01"
+ },
+ "wnxxgj_huatuo_01": {
+  "name": "Wnxxgj Huatuo 01"
+ },
+ "wnxxgj_jinghuashuiyuedaji_01": {
+  "name": "Wnxxgj Jinghuashuiyuedaji 01"
+ },
+ "wnxxgj_mengzhongrencaiwenji_01": {
+  "name": "Wnxxgj Mengzhongrencaiwenji 01"
+ },
+ "wnxxgj_mingdingzhiyuechangeyi_01": {
+  "name": "Wnxxgj Mingdingzhiyuechangeyi 01"
+ },
+ "wnxxgj_minghunyinduxiaohe_01": {
+  "name": "Wnxxgj Minghunyinduxiaohe 01"
+ },
+ "wnxxgj_mingyuanningjuemachao_01": {
+  "name": "Wnxxgj Mingyuanningjuemachao 01"
+ },
+ "wnxxgj_moranjianxindiaochan_01": {
+  "name": "Wnxxgj Moranjianxindiaochan 01"
+ },
+ "wnxxgj_nezhajufaluo_01": {
+  "name": "Wnxxgj Nezhajufaluo 01"
+ },
+ "wnxxgj_nichangyuyiyangyuhuan_01": {
+  "name": "Wnxxgj Nichangyuyiyangyuhuan 01"
+ },
+ "wnxxgj_nixingshikonghuangyueying_01": {
+  "name": "Wnxxgj Nixingshikonghuangyueying 01"
+ },
+ "wnxxgj_qianlongshuangshengliubei_01": {
+  "name": "Wnxxgj Qianlongshuangshengliubei 01"
+ },
+ "wnxxgj_qianlongwuyongyingzheng_01": {
+  "name": "Wnxxgj Qianlongwuyongyingzheng 01"
+ },
+ "wnxxgj_qianyuqianmolvzhi_01": {
+  "name": "Wnxxgj Qianyuqianmolvzhi 01"
+ },
+ "wnxxgj_qinglongqiuqiuguanyu_01": {
+  "name": "Wnxxgj Qinglongqiuqiuguanyu 01"
+ },
+ "wnxxgj_qitiandashengdudu_01": {
+  "name": "Wnxxgj Qitiandashengdudu 01"
+ },
+ "wnxxgj_qiuyukuanggelibai_01": {
+  "name": "Wnxxgj Qiuyukuanggelibai 01"
+ },
+ "wnxxgj_saiboemoxiangyu_01": {
+  "name": "Wnxxgj Saiboemoxiangyu 01"
+ },
+ "wnxxgj_sanjiefengshentaigongwang_01": {
+  "name": "Wnxxgj Sanjiefengshentaigongwang 01"
+ },
+ "wnxxgj_santanhaihuidashennezha_01": {
+  "name": "Wnxxgj Santanhaihuidashennezha 01"
+ },
+ "wnxxgj_shashenbaiqi_01": {
+  "name": "Wnxxgj Shashenbaiqi 01"
+ },
+ "wnxxgj_shenguilvbu_01": {
+  "name": "Wnxxgj Shenguilvbu 01"
+ },
+ "wnxxgj_shenhaiwangyanzhouyu_01": {
+  "name": "Wnxxgj Shenhaiwangyanzhouyu 01"
+ },
+ "wnxxgj_shenyuanzhongyanshitu01": {
+  "name": "Wnxxgj Shenyuanzhongyanshitu01"
+ },
+ "wnxxgj_shenzhidaixingchongtianzongsi_01": {
+  "name": "Wnxxgj Shenzhidaixingchongtianzongsi 01"
+ },
+ "wnxxgj_shijianzhulongzhugeliang_01": {
+  "name": "Wnxxgj Shijianzhulongzhugeliang 01"
+ },
+ "wnxxgj_shumatianshihanxin_01": {
+  "name": "Wnxxgj Shumatianshihanxin 01"
+ },
+ "wnxxgj_tangtaizonglishimin_01": {
+  "name": "Wnxxgj Tangtaizonglishimin 01"
+ },
+ "wnxxgj_tianceshangjianglishimin_01": {
+  "name": "Wnxxgj Tianceshangjianglishimin 01"
+ },
+ "wnxxgj_tianhuanglongweizhaoyun_01": {
+  "name": "Wnxxgj Tianhuanglongweizhaoyun 01"
+ },
+ "wnxxgj_tianshenweimachao01_01": {
+  "name": "Wnxxgj Tianshenweimachao01 01"
+ },
+ "wnxxgj_tianxiabuwuzhitianxinchang_01": {
+  "name": "Wnxxgj Tianxiabuwuzhitianxinchang 01"
+ },
+ "wnxxgj_weiwudicaocao_01": {
+  "name": "Wnxxgj Weiwudicaocao 01"
+ },
+ "wnxxgj_wushengguanyu_01": {
+  "name": "Wnxxgj Wushengguanyu 01"
+ },
+ "wnxxgj_xiaoyuebailudiaochan_01": {
+  "name": "Wnxxgj Xiaoyuebailudiaochan 01"
+ },
+ "wnxxgj_xichubawangxiangyu_01": {
+  "name": "Wnxxgj Xichubawangxiangyu 01"
+ },
+ "wnxxgj_xinghaitushenhuangzhong_01": {
+  "name": "Wnxxgj Xinghaitushenhuangzhong 01"
+ },
+ "wnxxgj_xinghunhuangzhong01": {
+  "name": "Wnxxgj Xinghunhuangzhong01"
+ },
+ "wnxxgj_xiongshouzhangfei_01": {
+  "name": "Wnxxgj Xiongshouzhangfei 01"
+ },
+ "wnxxgj_xiongyuaomozhangfei_01": {
+  "name": "Wnxxgj Xiongyuaomozhangfei 01"
+ },
+ "wnxxgj_yuanchuzhizuohuangyueying_01": {
+  "name": "Wnxxgj Yuanchuzhizuohuangyueying 01"
+ },
+ "wnxxgj_yuntuhaikezhugeliang_01": {
+  "name": "Wnxxgj Yuntuhaikezhugeliang 01"
+ },
+ "wnxxgj_yurongniaoniaodaqiaoxiaoqiao01": {
+  "name": "Wnxxgj Yurongniaoniaodaqiaoxiaoqiao01"
+ },
+ "wnxxgj_zetianshengshenhuangdiwuzhao_01": {
+  "name": "Wnxxgj Zetianshengshenhuangdiwuzhao 01"
+ },
+ "wnxxgj_zhaogedangkouwenzhong_01": {
+  "name": "Wnxxgj Zhaogedangkouwenzhong 01"
+ },
+ "wnxxgj_zhiyaozhugeliang_01": {
+  "name": "Wnxxgj Zhiyaozhugeliang 01"
+ },
+ "wnxxgj_zhongmoxixuejiweiyan01": {
+  "name": "Wnxxgj Zhongmoxixuejiweiyan01"
+ },
+ "wnxxgj_zhouyu_01": {
+  "name": "Wnxxgj Zhouyu 01"
+ },
+ "wnxxgj_zuiyinxiayoubaijuyi_01": {
+  "name": "Wnxxgj Zuiyinxiayoubaijuyi 01"
+ },
+ "wufuren01": {
+  "name": "呉夫人",
+  "character": "呉夫人",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "wuluomengjiahuanhuanshemao01": {
+  "name": "Wuluomengjiahuanhuanshemao01"
+ },
+ "wumeiniang01": {
+  "name": "武媚娘",
+  "character": "武媚娘",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "wuseshi01": {
+  "name": "Wuseshi01"
+ },
+ "wushengguanyu01": {
+  "name": "武聖·関羽",
+  "character": "武聖·関羽",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "wutianxinxuan01": {
+  "name": "武田信玄",
+  "character": "武田信玄",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "wuxianxingchen01": {
+  "name": "無限星辰",
+  "character": "無限星辰",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "wuyuntaxue01": {
+  "name": "Wuyuntaxue01"
+ },
+ "xi01": {
+  "name": "夕",
+  "character": "夕",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "xiahoudun01": {
+  "name": "夏侯惇",
+  "character": "夏侯惇",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "xiahoudun02": {
+  "name": "夏侯惇 — 君が私の淡い花火",
+  "character": "夏侯惇",
+  "skin": "君が私の淡い花火",
+  "source": "table_Hero"
+ },
+ "xiahouyuan01": {
+  "name": "夏侯淵",
+  "character": "夏侯淵",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "xiahouyuan02": {
+  "name": "夏侯淵 — 余暇",
+  "character": "夏侯淵",
+  "skin": "余暇",
+  "source": "table_Hero"
+ },
+ "xiahouyuan03": {
+  "name": "夏侯淵 — 妄想世界",
+  "character": "夏侯淵",
+  "skin": "妄想世界",
+  "source": "table_Hero"
+ },
+ "xiahouyue01": {
+  "name": "夏侯月",
+  "character": "夏侯月",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "xiangyu01": {
+  "name": "項羽",
+  "character": "項羽",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "xianzaiyoulingzaixian01": {
+  "name": "現在･幽霊再び",
+  "character": "現在･幽霊再び",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "xiaohunhun01": {
+  "name": "Xiaohunhun01"
+ },
+ "xiaohunhun02": {
+  "name": "Xiaohunhun02"
+ },
+ "xiaoqiao01": {
+  "name": "小喬",
+  "character": "小喬",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "xiaoqiao02": {
+  "name": "小喬 — シャワールーム",
+  "character": "小喬",
+  "skin": "シャワールーム",
+  "source": "table_Hero"
+ },
+ "xiaoyan01": {
+  "name": "蕭衍",
+  "character": "蕭衍",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "xiaoyuan00": {
+  "name": "小元 (Xiaoyuan00)",
+  "character": "小元"
+ },
+ "xiaoyuan01": {
+  "name": "小元",
+  "character": "小元",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "xiaoyuan02": {
+  "name": "小元 — 心が一緒",
+  "character": "小元",
+  "skin": "心が一緒",
+  "source": "table_Hero"
+ },
+ "xiaoyuan03": {
+  "name": "小元 — 萬事如意",
+  "character": "小元",
+  "skin": "萬事如意",
+  "source": "table_Hero"
+ },
+ "xiaoyuan04": {
+  "name": "小元 — 未熟な関係",
+  "character": "小元",
+  "skin": "未熟な関係",
+  "source": "table_Hero"
+ },
+ "xiaoyuan05": {
+  "name": "小元 — 文豪への夢",
+  "character": "小元",
+  "skin": "文豪への夢",
+  "source": "table_Hero"
+ },
+ "xiaoyuebailudiaochan01": {
+  "name": "暁月白露·貂蝉",
+  "character": "暁月白露·貂蝉",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "xiarijiushizhu01": {
+  "name": "Xiarijiushizhu01"
+ },
+ "xichubawangxiangyu01": {
+  "name": "西楚の覇王·項羽",
+  "character": "西楚の覇王·項羽",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "xiedushuangshengzi01": {
+  "name": "冒涜せし双子",
+  "character": "冒涜せし双子",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "xiemozhizu01": {
+  "name": "邪魔の祖",
+  "character": "邪魔の祖",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "xingguangyiyi01": {
+  "name": "スターライト",
+  "character": "スターライト",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "xinghaitushenhuangzhong01": {
+  "name": "星海屠神·黄忠",
+  "character": "星海屠神·黄忠",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "xinghewange01": {
+  "name": "Xinghewange01"
+ },
+ "xinghunhuangzhong01": {
+  "name": "星魂·黄忠",
+  "character": "星魂·黄忠",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "xinnian01": {
+  "name": "良いお年",
+  "character": "良いお年",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "xinniankuaile2023": {
+  "name": "Xinniankuaile2023"
+ },
+ "xinniankuaile202401": {
+  "name": "謹賀新年2024",
+  "character": "謹賀新年2024",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "xiongshouzhangfei01": {
+  "name": "凶獣·張飛",
+  "character": "凶獣·張飛",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "xiongyuaomozhangfei01": {
+  "name": "凶獄鏖魔·張飛",
+  "character": "凶獄鏖魔·張飛",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "xishi01": {
+  "name": "西施",
+  "character": "西施",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "xishiyangyuhuan01": {
+  "name": "西施&楊玉環",
+  "character": "西施&楊玉環",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "xiubajian01": {
+  "name": "Xiubajian01"
+ },
+ "xizhicai01": {
+  "name": "戯志才",
+  "character": "戯志才",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "xizhicai02": {
+  "name": "戯志才 — 保健室の秘密",
+  "character": "戯志才",
+  "skin": "保健室の秘密",
+  "source": "table_Hero"
+ },
+ "xuandiaomusushuangya01": {
+  "name": "Xuandiaomusushuangya01"
+ },
+ "xuanjuejiemian01": {
+  "name": "Xuanjuejiemian01"
+ },
+ "xuchu01": {
+  "name": "許褚",
+  "character": "許褚",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "xuchu02": {
+  "name": "許褚 — 涼しい休日",
+  "character": "許褚",
+  "skin": "涼しい休日",
+  "source": "table_Hero"
+ },
+ "xuchu03": {
+  "name": "許褚 — 舞踏会の囚徒",
+  "character": "許褚",
+  "skin": "舞踏会の囚徒",
+  "source": "table_Hero"
+ },
+ "xuehepiao01": {
+  "name": "血河漂",
+  "character": "血河漂",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "xuewutianhua01": {
+  "name": "Xuewutianhua01"
+ },
+ "xuhuang01": {
+  "name": "徐晃",
+  "character": "徐晃",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "xuhuang02": {
+  "name": "徐晃 — メイド研修生",
+  "character": "徐晃",
+  "skin": "メイド研修生",
+  "source": "table_Hero"
+ },
+ "xuhuang03": {
+  "name": "徐晃 — ベストスリープ",
+  "character": "徐晃",
+  "skin": "ベストスリープ",
+  "source": "table_Hero"
+ },
+ "xumiwanxiang01": {
+  "name": "Xumiwanxiang01"
+ },
+ "xunyou01": {
+  "name": "荀攸",
+  "character": "荀攸",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "xunyou02": {
+  "name": "荀攸 — 重装魔法少女",
+  "character": "荀攸",
+  "skin": "重装魔法少女",
+  "source": "table_Hero"
+ },
+ "xunyou03": {
+  "name": "荀攸 — ウサギちゃんだよ",
+  "character": "荀攸",
+  "skin": "ウサギちゃんだよ",
+  "source": "table_Hero"
+ },
+ "xunyu01": {
+  "name": "荀彧",
+  "character": "荀彧",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "xunyu02": {
+  "name": "荀彧 — 魔法少女星光",
+  "character": "荀彧",
+  "skin": "魔法少女星光",
+  "source": "table_Hero"
+ },
+ "xunyu03": {
+  "name": "荀彧 — 悪堕ち魔法少女",
+  "character": "荀彧",
+  "skin": "悪堕ち魔法少女",
+  "source": "table_Hero"
+ },
+ "xunyudt01": {
+  "name": "Xunyudt01"
+ },
+ "xusheng01": {
+  "name": "徐盛",
+  "character": "徐盛",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "xusheng02": {
+  "name": "徐盛 — 迷惑っ子",
+  "character": "徐盛",
+  "skin": "迷惑っ子",
+  "source": "table_Hero"
+ },
+ "xusheng03": {
+  "name": "徐盛 — ピンクジム",
+  "character": "徐盛",
+  "skin": "ピンクジム",
+  "source": "table_Hero"
+ },
+ "xushu01": {
+  "name": "徐庶",
+  "character": "徐庶",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "xushu02": {
+  "name": "徐庶 — 籠の中の鳥",
+  "character": "徐庶",
+  "skin": "籠の中の鳥",
+  "source": "table_Hero"
+ },
+ "yangguang01": {
+  "name": "楊広",
+  "character": "楊広",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "yanghu01": {
+  "name": "羊祜",
+  "character": "羊祜",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "yanghu02": {
+  "name": "羊祜 — 白き怪人",
+  "character": "羊祜",
+  "skin": "白き怪人",
+  "source": "table_Hero"
+ },
+ "yanliangwenchou01": {
+  "name": "顔良&文醜",
+  "character": "顔良&文醜",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "yanliangwenchou02": {
+  "name": "顔良&文醜 — トリックオアトリート",
+  "character": "顔良&文醜",
+  "skin": "トリックオアトリート",
+  "source": "table_Hero"
+ },
+ "yanliangwenchou03": {
+  "name": "顔良&文醜 — 小ザメとシロシュモクザメ",
+  "character": "顔良&文醜",
+  "skin": "小ザメとシロシュモクザメ",
+  "source": "table_Hero"
+ },
+ "yanyantianming01": {
+  "name": "Yanyantianming01"
+ },
+ "yanyuqinglian01": {
+  "name": "Yanyuqinglian01"
+ },
+ "yaoguangshuying01": {
+  "name": "Yaoguangshuying01"
+ },
+ "yi01": {
+  "name": "羿",
+  "character": "羿",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "yidazhengzong01": {
+  "name": "伊達政宗",
+  "character": "伊達政宗",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "yiduanlingshigai01": {
+  "name": "Yiduanlingshigai01"
+ },
+ "yingtiancongren01": {
+  "name": "Yingtiancongren01"
+ },
+ "yingxiongji01": {
+  "name": "Yingxiongji01"
+ },
+ "yingxiongji02": {
+  "name": "Yingxiongji02"
+ },
+ "yingzheng01": {
+  "name": "嬴政",
+  "character": "嬴政",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "yinyangwoqijing01": {
+  "name": "Yinyangwoqijing01"
+ },
+ "yixin01": {
+  "name": "Yixin01"
+ },
+ "ylwc_bai": {
+  "name": "Ylwc Bai"
+ },
+ "ylwc_hei": {
+  "name": "Ylwc Hei"
+ },
+ "yougesuotuosi01": {
+  "name": "ヨグ·ソトース",
+  "character": "ヨグ·ソトース",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "youxiankuanianye01": {
+  "name": "まったり年越し",
+  "character": "まったり年越し",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "yuanchuzhizuohuangyueying01": {
+  "name": "原初の作·黄月英",
+  "character": "原初の作·黄月英",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "yuanfeizuozhu01": {
+  "name": "猿飛佐助",
+  "character": "猿飛佐助",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "yuanfeizuozhu02": {
+  "name": "猿飛佐助 — マッサージチェア",
+  "character": "猿飛佐助",
+  "skin": "マッサージチェア",
+  "source": "table_Hero"
+ },
+ "yuanshao01": {
+  "name": "袁紹",
+  "character": "袁紹",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "yuanshao02": {
+  "name": "袁紹 — 爆買い",
+  "character": "袁紹",
+  "skin": "爆買い",
+  "source": "table_Hero"
+ },
+ "yuanshaojun01": {
+  "name": "Yuanshaojun01"
+ },
+ "yuanshu01": {
+  "name": "袁術",
+  "character": "袁術",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "yuanshu02": {
+  "name": "袁術 — 女子高生姉御",
+  "character": "袁術",
+  "skin": "女子高生姉御",
+  "source": "table_Hero"
+ },
+ "yuanzhen01": {
+  "name": "元稹",
+  "character": "元稹",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "yuejin01": {
+  "name": "楽進",
+  "character": "楽進",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "yuejin02": {
+  "name": "楽進 — 付き添い看護",
+  "character": "楽進",
+  "skin": "付き添い看護",
+  "source": "table_Hero"
+ },
+ "yujia01": {
+  "name": "于吉",
+  "character": "于吉",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "yujia02": {
+  "name": "于吉 — 月光と波",
+  "character": "于吉",
+  "skin": "月光と波",
+  "source": "table_Hero"
+ },
+ "yujib01": {
+  "name": "虞姫",
+  "character": "虞姫",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "yujin01": {
+  "name": "于禁",
+  "character": "于禁",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "yujin02": {
+  "name": "于禁 — 傷心の電話BOX",
+  "character": "于禁",
+  "skin": "傷心の電話BOX",
+  "source": "table_Hero"
+ },
+ "yuntuhaikezhugeliang01": {
+  "name": "雲図駭客·諸葛亮",
+  "character": "雲図駭客·諸葛亮",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "yurongniaoniaodaqiaoxiaoqiao01": {
+  "name": "玉容裊裊·大喬&小喬",
+  "character": "玉容裊裊·大喬&小喬",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "yusezhuyanyinlihua01": {
+  "name": "玉色朱顔·陰麗華",
+  "character": "玉色朱顔·陰麗華",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "yutu01": {
+  "name": "玉兎",
+  "character": "玉兎",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "yutu02": {
+  "name": "玉兎 — うさぎは食べちゃ駄目",
+  "character": "玉兎",
+  "skin": "うさぎは食べちゃ駄目",
+  "source": "table_Hero"
+ },
+ "yuwentai01": {
+  "name": "宇文泰",
+  "character": "宇文泰",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "yuzaoqian01": {
+  "name": "玉藻前",
+  "character": "玉藻前",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "yuzaoqian02": {
+  "name": "玉藻前 — 全心全意",
+  "character": "玉藻前",
+  "skin": "全心全意",
+  "source": "table_Hero"
+ },
+ "yuzhoufeng01": {
+  "name": "Yuzhoufeng01"
+ },
+ "yuzhoufeng02": {
+  "name": "Yuzhoufeng02"
+ },
+ "zadantequan_dudu": {
+  "name": "Zadantequan Dudu"
+ },
+ "zangba01": {
+  "name": "臧霸",
+  "character": "臧霸",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "zetianshengshenhuangdiwuzhao01": {
+  "name": "則天聖神皇帝·武曌",
+  "character": "則天聖神皇帝·武曌",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "zhangbaoa01": {
+  "name": "張苞",
+  "character": "張苞",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "zhangbaoa02": {
+  "name": "張苞 — ミストラップ",
+  "character": "張苞",
+  "skin": "ミストラップ",
+  "source": "table_Hero"
+ },
+ "zhangbaoa03": {
+  "name": "張苞 — 恐怖の襲撃",
+  "character": "張苞",
+  "skin": "恐怖の襲撃",
+  "source": "table_Hero"
+ },
+ "zhangbaob01": {
+  "name": "張宝",
+  "character": "張宝",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "zhangbaob02": {
+  "name": "張宝 — 目覚ましの破壊者",
+  "character": "張宝",
+  "skin": "目覚ましの破壊者",
+  "source": "table_Hero"
+ },
+ "zhangbaob03": {
+  "name": "張宝 — 簡単な任務",
+  "character": "張宝",
+  "skin": "簡単な任務",
+  "source": "table_Hero"
+ },
+ "zhangchuchen01": {
+  "name": "張出塵",
+  "character": "張出塵",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "zhangchuchen02": {
+  "name": "張出塵 — 直角挑戦",
+  "character": "張出塵",
+  "skin": "直角挑戦",
+  "source": "table_Hero"
+ },
+ "zhangchunhua01": {
+  "name": "張春華",
+  "character": "張春華",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "zhangchunhua02": {
+  "name": "張春華 — 朝の日常",
+  "character": "張春華",
+  "skin": "朝の日常",
+  "source": "table_Hero"
+ },
+ "zhangchunhua03": {
+  "name": "張春華 — 発売日",
+  "character": "張春華",
+  "skin": "発売日",
+  "source": "table_Hero"
+ },
+ "zhangchunhuajunjiling": {
+  "name": "Zhangchunhuajunjiling"
+ },
+ "zhangfei01": {
+  "name": "張飛",
+  "character": "張飛",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "zhanghe01": {
+  "name": "張郃",
+  "character": "張郃",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "zhanghe02": {
+  "name": "張郃 — 夏の日の花火",
+  "character": "張郃",
+  "skin": "夏の日の花火",
+  "source": "table_Hero"
+ },
+ "zhangji01": {
+  "name": "張濟",
+  "character": "張濟",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "zhangjiao01": {
+  "name": "張角",
+  "character": "張角",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "zhangjiao02": {
+  "name": "張角 — 卒業魔法少女",
+  "character": "張角",
+  "skin": "卒業魔法少女",
+  "source": "table_Hero"
+ },
+ "zhangliang01": {
+  "name": "張梁",
+  "character": "張梁",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "zhangliang02": {
+  "name": "張梁 — 特別特訓",
+  "character": "張梁",
+  "skin": "特別特訓",
+  "source": "table_Hero"
+ },
+ "zhangliang03": {
+  "name": "張梁 — 波の歌",
+  "character": "張梁",
+  "skin": "波の歌",
+  "source": "table_Hero"
+ },
+ "zhanglianga01": {
+  "name": "張良",
+  "character": "張良",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "zhangliao01": {
+  "name": "張遼",
+  "character": "張遼",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "zhanglie01": {
+  "name": "張烈",
+  "character": "張烈",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "zhanglu01": {
+  "name": "張魯",
+  "character": "張魯",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "zhanglu02": {
+  "name": "張魯 — 際どい酒場",
+  "character": "張魯",
+  "skin": "際どい酒場",
+  "source": "table_Hero"
+ },
+ "zhangxingcai01": {
+  "name": "張星彩",
+  "character": "張星彩",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "zhangxingcai02": {
+  "name": "張星彩 — 注射はやめて！",
+  "character": "張星彩",
+  "skin": "注射はやめて！",
+  "source": "table_Hero"
+ },
+ "zhangzhaozhanghong01": {
+  "name": "張昭&張紘",
+  "character": "張昭&張紘",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "zhangzhaozhanghong02": {
+  "name": "張昭&張紘 — 禁忌の花園",
+  "character": "張昭&張紘",
+  "skin": "禁忌の花園",
+  "source": "table_Hero"
+ },
+ "zhangzhaozhanghong03": {
+  "name": "張昭&張紘 — 愛の名の下に",
+  "character": "張昭&張紘",
+  "skin": "愛の名の下に",
+  "source": "table_Hero"
+ },
+ "zhangzhongjing01": {
+  "name": "張仲景",
+  "character": "張仲景",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "zhangzhongjing02": {
+  "name": "張仲景 — スピードスライダー",
+  "character": "張仲景",
+  "skin": "スピードスライダー",
+  "source": "table_Hero"
+ },
+ "zhangzhongjing03": {
+  "name": "張仲景 — 入稿日",
+  "character": "張仲景",
+  "skin": "入稿日",
+  "source": "table_Hero"
+ },
+ "zhaofeiyan01": {
+  "name": "趙飛燕",
+  "character": "趙飛燕",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "zhaogedangkouwenzhong01": {
+  "name": "朝歌盪寇・聞仲",
+  "character": "朝歌盪寇・聞仲",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "zhaohuangfeidian01": {
+  "name": "Zhaohuangfeidian01"
+ },
+ "zhaoji01": {
+  "name": "趙姫",
+  "character": "趙姫",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "zhaoyun01": {
+  "name": "趙雲",
+  "character": "趙雲",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "zhaoyun02": {
+  "name": "趙雲 — 4番打者",
+  "character": "趙雲",
+  "skin": "4番打者",
+  "source": "table_Hero"
+ },
+ "zhaoyun03": {
+  "name": "趙雲 — デート初心者",
+  "character": "趙雲",
+  "skin": "デート初心者",
+  "source": "table_Hero"
+ },
+ "zhenji01": {
+  "name": "甄姫",
+  "character": "甄姫",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "zhenji02": {
+  "name": "甄姫 — ジュリエット·キャピュレット",
+  "character": "甄姫",
+  "skin": "ジュリエット·キャピュレット",
+  "source": "table_Hero"
+ },
+ "zhentianxingcun01": {
+  "name": "真田幸村",
+  "character": "真田幸村",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "zhitianshi01": {
+  "name": "織田市",
+  "character": "織田市",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "zhiyaozhugeliang01": {
+  "name": "智妖·諸葛亮",
+  "character": "智妖·諸葛亮",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "zhonghui01": {
+  "name": "鐘会",
+  "character": "鐘会",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "zhonghui02": {
+  "name": "鐘会 — 同棲日記",
+  "character": "鐘会",
+  "skin": "同棲日記",
+  "source": "table_Hero"
+ },
+ "zhongmoxixuejiweiyan01": {
+  "name": "終末吸血姫·魏延",
+  "character": "終末吸血姫·魏延",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "zhongqiuhuodong01": {
+  "name": "Zhongqiuhuodong01"
+ },
+ "zhongxiayekuangxiangqu01": {
+  "name": "真夏の夜のラプソディー",
+  "character": "真夏の夜のラプソディー",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "zhongyao01": {
+  "name": "鍾繇",
+  "character": "鍾繇",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "zhongyao02": {
+  "name": "鍾繇 — 桃色の夜雨",
+  "character": "鍾繇",
+  "skin": "桃色の夜雨",
+  "source": "table_Hero"
+ },
+ "zhoucang01": {
+  "name": "周倉",
+  "character": "周倉",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "zhoucang02": {
+  "name": "周倉 — 水泳部主将",
+  "character": "周倉",
+  "skin": "水泳部主将",
+  "source": "table_Hero"
+ },
+ "zhounianqing_chitu01": {
+  "name": "Zhounianqing Chitu01"
+ },
+ "zhoutai01": {
+  "name": "周泰",
+  "character": "周泰",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "zhoutai02": {
+  "name": "周泰 — 掃除の日",
+  "character": "周泰",
+  "skin": "掃除の日",
+  "source": "table_Hero"
+ },
+ "zhoutai03": {
+  "name": "周泰 — 引き篭もり挑戦",
+  "character": "周泰",
+  "skin": "引き篭もり挑戦",
+  "source": "table_Hero"
+ },
+ "zhouyu01": {
+  "name": "周瑜",
+  "character": "周瑜",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "zhouyu02": {
+  "name": "周瑜 — 盲目の愛",
+  "character": "周瑜",
+  "skin": "盲目の愛",
+  "source": "table_Hero"
+ },
+ "zhuangbeironglian": {
+  "name": "Zhuangbeironglian"
+ },
+ "zhubajieshawujing01": {
+  "name": "猪八戒&沙悟浄",
+  "character": "猪八戒&沙悟浄",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "zhugejin01": {
+  "name": "諸葛瑾",
+  "character": "諸葛瑾",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "zhugeliang01": {
+  "name": "諸葛亮",
+  "character": "諸葛亮",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "zhugeliang02": {
+  "name": "諸葛亮 — サマーハス",
+  "character": "諸葛亮",
+  "skin": "サマーハス",
+  "source": "table_Hero"
+ },
+ "zhugeliang03": {
+  "name": "諸葛亮 — 夢は真と也",
+  "character": "諸葛亮",
+  "skin": "夢は真と也",
+  "source": "table_Hero"
+ },
+ "zhujun01": {
+  "name": "朱儁",
+  "character": "朱儁",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "zhujun02": {
+  "name": "朱儁 — 色々とまずい姿勢",
+  "character": "朱儁",
+  "skin": "色々とまずい姿勢",
+  "source": "table_Hero"
+ },
+ "zhurong01": {
+  "name": "祝融",
+  "character": "祝融",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "zhurong02": {
+  "name": "祝融 — クリスマス前夜",
+  "character": "祝融",
+  "skin": "クリスマス前夜",
+  "source": "table_Hero"
+ },
+ "zhurong03": {
+  "name": "祝融 — 海と火の歌",
+  "character": "祝融",
+  "skin": "海と火の歌",
+  "source": "table_Hero"
+ },
+ "zoushi01": {
+  "name": "鄒氏",
+  "character": "鄒氏",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "zuiyinxiayoubaijuyi01": {
+  "name": "醉吟夏憂·白居易",
+  "character": "醉吟夏憂·白居易",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "zuoci01": {
+  "name": "左慈",
+  "character": "左慈",
+  "skin": null,
+  "source": "table_Hero"
+ },
+ "zzzhdt01": {
+  "name": "Zzzhdt01"
+ }
+}

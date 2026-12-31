@@ -325,9 +325,27 @@ def apply_update(limit: int = 0, workers: int = 8) -> dict:
                     os.makedirs(tmp_out, exist_ok=True)
                     err = sk.extract_bundle(main_data, tmp_out, base_stem, tex_data)
                     if err:
+                        # Cek apakah bundle ini sebenarnya Live2D Cubism 4 (bukan Spine).
+                        if b"MOC3" in main_data:
+                            try:
+                                l2d_mod_path = os.path.join(ROOT, "tools", "shoujoukaisen", "extract_l2d.py")
+                                import importlib.util as _iu
+                                _sp = _iu.spec_from_file_location("sk_l2d", l2d_mod_path)
+                                _lm = _iu.module_from_spec(_sp)
+                                _sp.loader.exec_module(_lm)
+                                l2d_out = os.path.join(ROOT, "assets", "shoujoukaisen-l2d", base_stem)
+                                l2d_err = _lm.extract_l2d_bundle(main_data, l2d_out, base_stem, tex_data)
+                                if not l2d_err:
+                                    extracted += 1
+                                    if len(seen_new) < 10:
+                                        seen_new.append(f"l2d:{base_stem}")
+                                    _log(f"ekstrak Live2D OK {base_stem}")
+                                    continue
+                                errors_ext.append(f"{base_stem} (l2d): {l2d_err}")
+                            except Exception as _exc:
+                                errors_ext.append(f"{base_stem} (l2d): {_exc}")
                         errors_ext.append(f"{base_stem}: {err}")
-                        # "no skel+atlas" = bukan Spine (Live2D Cubism). Tandai
-                        # permanen supaya tidak diunduh/dilaporkan lagi.
+                        # "no skel+atlas" dan bukan Live2D -> tandai permanen.
                         if "no skel" in err or "no skeleton" in err.lower():
                             skipped.add(base_stem)
                         continue
