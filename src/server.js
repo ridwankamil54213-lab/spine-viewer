@@ -1456,6 +1456,16 @@ const GAME_ROOTS = [
 		spineRuntime: "4.2",
 		pmaDefault: "upload",
 	},
+	// Peeping Dorm Manager (Horny Doge, Unity 2021.3.45f2 IL2CPP).
+	// 49 model Spine 4.1 (CG/HCG, X-Ray & Portrait). Mayoritas PMA (atlas `pma: true`),
+	// kecuali CG_A_01 straight-alpha (`pma: false` di atlas-nya sehingga Auto mengikuti).
+	{
+		match: "peepingdm",
+		key: "peepingdm",
+		label: "Peeping Dorm Manager",
+		spineRuntime: "4.1",
+		pmaDefault: true,
+	},
 	// Kaiju Princess: Super Survivor Showdown (Unity 6000.3 IL2CPP + Addressables).
 	// 78 model Spine 4.3.23 straight-alpha (_StraightAlphaInput: 1.0).
 	// Urutan penting: "kaijuprincess-sss" & "kaijuprincess2" HARUS sebelum "kaijuprincess".
@@ -2358,6 +2368,7 @@ function scanModels() {
 	applyCherrytaleScenes(models);
 	applyArkrecodeScenes(models);
 	applyPeepinghg2Scenes(models);
+	applyPeepingdmScenes(models);
 	applyKaijuHMode(models);
 	applyKaijuHcgScenes(models);
 	applyKaijuSssScenes(models);
@@ -3249,6 +3260,39 @@ function applyPeepinghg2Scenes(models) {
 }
 
 /**
+ * Peeping Dorm Manager (peepingdm): timeline adegan CG/HCG lengkap
+ * (fase animasi + layer Mix + skin outfit + dialog EN/JA + voice JP +
+ * SFX H-scene + BGM + mode Free H) dari tools/peepingdm/build_scenes.py.
+ */
+function applyPeepingdmScenes(models) {
+	let map;
+	try {
+		map = JSON.parse(fs.readFileSync(path.join(DATA, "peepingdm-scenes.json"), "utf8"));
+	} catch {
+		return;
+	}
+	let hits = 0;
+	for (const m of models) {
+		if (m.game !== "peepingdm") continue;
+		const scene = map[m.id];
+		if (!scene?.phases?.length) continue;
+		m.ctScene = {
+			phases: scene.phases,
+			bgm: scene.bgm || null,
+			touch: Array.isArray(scene.touch) ? scene.touch : [],
+			altLang: scene.altLang || "JA",
+			censor: scene.censor === true,
+			freeH: scene.freeH || null,
+			slotPool: Array.isArray(scene.slotPool) ? scene.slotPool : [],
+			eventSfx: scene.eventSfx || null,
+		};
+		if (scene.audio?.tracks?.length) m.audio = scene.audio;
+		hits++;
+	}
+	if (hits) console.log(`  pdm scene : ${hits} model punya timeline dialog/suara`);
+}
+
+/**
  * The Arrogant Kaiju Princess and The Detective Servant: data H-Mode interaktif
  * (kostum/undress modular, 11 ekspresi wajah, FX, 43 SFX/voice/BGM, dialog EN/JA)
  * dari tools/kaijuprincess/build_hmode.py.
@@ -3998,6 +4042,7 @@ function getModels({ force = false } = {}) {
 			applyCherrytaleScenes(cache.models);
 			applyArkrecodeScenes(cache.models);
 			applyPeepinghg2Scenes(cache.models);
+			applyPeepingdmScenes(cache.models);
 			applyKaijuHMode(cache.models);
 			applyKaijuHcgScenes(cache.models);
 			applyKaijuSssScenes(cache.models);
@@ -4847,6 +4892,7 @@ function attachCharacters(models) {
 		{ game: "asharms-l2d", names: "asharms-l2d-names.json", family: "asharms-l2d-family.json" },
 		{ game: "peepinghg2", names: "peepinghg2-names.json", family: "peepinghg2-family.json" },
 		{ game: "peepinghg2-video", names: "peepinghg2-video-names.json", family: null },
+		{ game: "peepingdm", names: "peepingdm-names.json", family: "peepingdm-family.json" },
 		{ game: "kaijuprincess-sss", names: "kaijuprincess-sss-names.json", family: "kaijuprincess-sss-family.json" },
 		{ game: "kaijuprincess2", names: "kaijuprincess2-names.json", family: "kaijuprincess2-family.json" },
 		{ game: "kaijuprincess", names: "kaijuprincess-names.json", family: "kaijuprincess-family.json" },
@@ -6748,6 +6794,15 @@ app.use(
 app.use(
 	"/peepinghg2-audio",
 	express.static(path.join(ASSETS, "peepinghg2-audio"), {
+		fallthrough: false,
+		maxAge: "7d",
+		immutable: true,
+	})
+);
+// Peeping Dorm Manager voice JP, SFX H-scene, dan BGM (.opus).
+app.use(
+	"/peepingdm-audio",
+	express.static(path.join(ASSETS, "peepingdm-audio"), {
 		fallthrough: false,
 		maxAge: "7d",
 		immutable: true,
