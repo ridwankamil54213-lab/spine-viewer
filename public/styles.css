@@ -4538,3 +4538,64 @@ input:focus-visible {
 	.kh-sep { display: none; }
 	.kh-speed-wrap { flex: 1 1 100%; }
 }
+
+/* --- Mode interaktif Mitao Utopia (Shadow / X-Ray / Flow / Touch / Spank / Plug) --- */
+.mt-bar {
+	display: flex;
+	align-items: center;
+	gap: 6px;
+	flex-wrap: wrap;
+	padding: 7px 10px;
+	margin-bottom: 6px;
+	border: 1px solid color-mix(in srgb, #f472b6 36%, var(--line));
+	border-radius: 10px;
+	background: color-mix(in srgb, var(--ink-850) 92%, #291222);
+}
+.mt-bar[hidden] { display: none; }
+.mt-group {
+	display: inline-flex;
+	align-items: center;
+	gap: 4px;
+	flex-wrap: wrap;
+}
+.mt-label {
+	font: 700 10px/1 var(--font-body, system-ui);
+	text-transform: uppercase;
+	letter-spacing: 0.05em;
+	color: #f9a8d4;
+	margin-right: 2px;
+}
+.mt-sep {
+	width: 1px;
+	height: 18px;
+	background: var(--line);
+	margin: 0 2px;
+}
+.mt-pill {
+	height: 24px;
+	padding: 0 8px;
+	border: 1px solid var(--line);
+	border-radius: 6px;
+	background: var(--ink-850);
+	color: var(--fg-mute);
+	font: 600 11px/1 var(--font-body, system-ui);
+	cursor: pointer;
+	white-space: nowrap;
+}
+.mt-pill:hover {
+	color: var(--fg);
+	border-color: color-mix(in srgb, #f472b6 55%, var(--line));
+}
+.mt-pill[data-on="true"] {
+	border-color: #f472b6;
+	color: #fff;
+	background: color-mix(in srgb, #f472b6 30%, var(--ink-800));
+}
+.mt-pill:disabled {
+	opacity: 0.4;
+	cursor: wait;
+}
+.mt-act {
+	border-color: color-mix(in srgb, #c084fc 50%, var(--line));
+	color: #f3e8ff;
+}

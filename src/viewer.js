@@ -1,4 +1,4 @@
-import { Application, Container, Graphics, Assets, BaseTexture, Texture, RenderTexture, Rectangle, SCALE_MODES, MIPMAP_MODES, WRAP_MODES, ALPHA_MODES, BLEND_MODES } from "pixi.js";
+import { Application, Container, Graphics, Sprite, Assets, BaseTexture, Texture, RenderTexture, Rectangle, SCALE_MODES, MIPMAP_MODES, WRAP_MODES, ALPHA_MODES, BLEND_MODES } from "pixi.js";
 import { Spine, SkeletonBounds, TextureAtlas } from "pixi-spine";
 import * as runtime37 from "@pixi-spine/runtime-3.7";
 import { AtlasAttachmentLoader as AtlasAttachmentLoader41 } from "@pixi-spine/runtime-4.1";
@@ -412,6 +412,7 @@ const el = {
 	fhClimax: $("#fh-climax"),
 	fhOnoBtn: $("#fh-ono-btn"),
 	fhOno: $("#fh-ono"),
+	mtBar: $("#mt-bar"),
 	khBar: $("#kh-bar"),
 	khPos: $("#kh-pos"),
 	khAct: $("#kh-act"),
@@ -766,6 +767,7 @@ function poseAt(inst, animName, t) {
 }
 
 function destroyCurrent({ removeFromStage = true } = {}) {
+	mtDispose();
 	const s = spine;
 	const d = live2dDispose;
 	// Clear both referents FIRST so a re-entrant teardown is a no-op.
@@ -2908,6 +2910,7 @@ app.ticker.add(() => {
 	// pengguna (murah, dan hanya saat ada yang disembunyikan).
 	if (insp.hidden.size) applySlotVisibility();
 	if (KH.active) khTick(dt, track);
+	if (MT.active) mtTick(dt);
 	if (CT.playing && CT.eventSfx) ctTick(dt, track);
 	// Sorotan slot ikut mesh yang bergerak, jadi harus digambar ulang tiap
 	// frame — posisinya bukan nilai tetap.
@@ -4550,6 +4553,7 @@ async function loadModelBody(model) {
 		renderAudio(model, { auto: !model?.ctScene });
 		renderCtTimeline(model);
 		renderLoveTalk(model);
+		mtRender(model);
 
 		// Rebuild the timeline for the new skeleton. It may already be visible
 		// from a previous model (or opened before anything was loaded), in
@@ -5114,6 +5118,7 @@ const CT = {
 	loop: true,
 	censored: true,
 	censorable: true,
+	noSub: false,
 	altLang: "ZH",
 	zh: false,
 	userSkin: null,
@@ -6413,7 +6418,7 @@ function ctSubEls() {
 function ctSubtitle(line) {
 	const { sub, subEn, subZh, subSpk } = ctSubEls();
 	if (!sub) return;
-	if (!line || (!line.text && !line.textZh)) {
+	if (CT.noSub || !line || (!line.text && !line.textZh)) {
 		sub.hidden = true;
 		return;
 	}
@@ -6885,6 +6890,9 @@ function renderCtTimeline(model) {
 	CT.touch = Array.isArray(model?.ctScene?.touch) ? model.ctScene.touch : [];
 	CT.touchIdx = 0;
 	CT.censorable = model?.ctScene?.censor !== false;
+	const hasText = phases.some((p) => (p.lines || []).some((l) => l.text || l.textZh));
+	const hasAlt = phases.some((p) => (p.lines || []).some((l) => l.textZh));
+	CT.noSub = model?.ctScene?.noSubtitle === true || !hasText;
 	CT.altLang = model?.ctScene?.altLang || "ZH";
 	CT.slotPool = Array.isArray(model?.ctScene?.slotPool) ? model.ctScene.slotPool : [];
 	CT.eventSfx = model?.ctScene?.eventSfx || null;
@@ -6926,10 +6934,12 @@ function renderCtTimeline(model) {
 		ui.censor.dataset.on = String(CT.censored);
 	}
 	if (ui.zh) {
+		ui.zh.hidden = CT.noSub || !hasAlt;
 		ui.zh.textContent = CT.altLang;
 		ui.zh.title = `Tampilkan teks asli (${CT.altLang}) di bawah subtitle`;
 		ui.zh.dataset.on = String(CT.zh);
 	}
+	if (CT.noSub && el.ctSub) el.ctSub.hidden = true;
 	for (const [i, phase] of phases.entries()) {
 		const seg = document.createElement("button");
 		seg.type = "button";
@@ -7183,8 +7193,12 @@ function fhRender(model) {
 		el.fhClimax.onclick = fhTriggerClimax;
 	}
 	if (el.fhOnoBtn) {
-		el.fhOnoBtn.dataset.on = String(FH.onoOn);
+		const hasOno = Array.isArray(FH.spec?.ono?.words) && FH.spec.ono.words.length > 0;
+		el.fhOnoBtn.hidden = !hasOno;
+		if (!hasOno) fhOnoStop();
+		el.fhOnoBtn.dataset.on = String(hasOno && FH.onoOn);
 		el.fhOnoBtn.onclick = () => {
+			if (!hasOno) return;
 			FH.onoOn = !FH.onoOn;
 			el.fhOnoBtn.dataset.on = String(FH.onoOn);
 			if (FH.onoOn && FH.active) {
@@ -7243,9 +7257,663 @@ el.canvasWrap.addEventListener("pointerup", (e) => {
 	const dist = Math.hypot(e.clientX - down.x, e.clientY - down.y);
 	if (dist > 8 || performance.now() - down.t > 400) return;
 	if (KH.active && khCanvasTap(e)) return;
+	if (MT.active && mtCanvasTap(e)) return;
 	if (!CT.phases.length) return;
 	ctTap();
 });
+
+/* --- Mitao Utopia: mode interaktif (Shadow, X-Ray, Flow, Render, Touch, Spank, Plug) --- */
+const MT = {
+	active: false,
+	cfg: null,
+	model: null,
+	seq: 0,
+	exprIdx: 0,
+	talk: false,
+	skin: "default",
+	stance: "idle",
+	plugState: "off", // off | in | open
+	renderIdx: -1,
+	shadowOn: false,
+	shadowOpIdx: 0,
+	shadowOpacities: [0.7, 0.45, 0.95],
+	shadowSprite: null,
+	insideOn: false,
+	insideMode: "sync", // sync | inside_half | inside_full | inside_overflow
+	insideSpine: null,
+	insideAnims: new Set(),
+	insideLastAnim: "",
+	insideLoading: false,
+	flowOn: false,
+	flowIdx: 0,
+	flowSpine: null,
+	flowAnims: [],
+	flowLoading: false,
+	bgmOn: false,
+	bgmEl: null,
+	voiceEl: null,
+	sfxEl: null,
+	revertTimer: 0,
+	touchIdx: 0,
+};
+
+function mtPick(arr) {
+	if (!Array.isArray(arr) || !arr.length) return "";
+	return arr[Math.floor(Math.random() * arr.length)];
+}
+
+function mtPlayVoice(urls) {
+	const u = mtPick(urls);
+	if (!u) return;
+	if (!MT.voiceEl) {
+		MT.voiceEl = new Audio();
+		MT.voiceEl.volume = 0.85;
+	}
+	MT.voiceEl.src = u;
+	MT.voiceEl.play().catch(() => {});
+}
+
+function mtPlaySfx(urls) {
+	const u = mtPick(urls);
+	if (!u) return;
+	if (!MT.sfxEl) {
+		MT.sfxEl = new Audio();
+		MT.sfxEl.volume = 0.65;
+	}
+	MT.sfxEl.src = u;
+	MT.sfxEl.play().catch(() => {});
+}
+
+function mtStopBgm() {
+	MT.bgmOn = false;
+	if (MT.bgmEl) {
+		MT.bgmEl.pause();
+		MT.bgmEl.currentTime = 0;
+	}
+}
+
+function mtToggleBgm() {
+	if (!MT.cfg?.bgm) return;
+	MT.bgmOn = !MT.bgmOn;
+	if (!MT.bgmOn) {
+		MT.bgmEl?.pause();
+	} else {
+		if (!MT.bgmEl) {
+			MT.bgmEl = new Audio();
+			MT.bgmEl.loop = true;
+			MT.bgmEl.volume = 0.35;
+		}
+		if (!MT.bgmEl.src.endsWith(MT.cfg.bgm)) MT.bgmEl.src = MT.cfg.bgm;
+		MT.bgmEl.play().catch(() => {});
+	}
+	mtPaintBar();
+}
+
+function mtClearRevert() {
+	if (MT.revertTimer) {
+		clearTimeout(MT.revertTimer);
+		MT.revertTimer = 0;
+	}
+}
+
+function mtDestroyOverlay(key) {
+	const obj = MT[key];
+	MT[key] = null;
+	if (!obj) return;
+	try {
+		stageRoot.removeChild(obj);
+	} catch { /* sudah terlepas */ }
+	try {
+		if (key === "shadowSprite") obj.destroy?.({ children: true, texture: false, baseTexture: false });
+		else obj.destroy?.(true);
+	} catch { /* abaikan */ }
+}
+
+function mtDispose() {
+	MT.seq++;
+	mtClearRevert();
+	mtStopBgm();
+	MT.voiceEl?.pause();
+	MT.sfxEl?.pause();
+	mtDestroyOverlay("shadowSprite");
+	mtDestroyOverlay("insideSpine");
+	mtDestroyOverlay("flowSpine");
+	MT.active = false;
+	MT.cfg = null;
+	MT.model = null;
+	MT.insideOn = false;
+	MT.insideLoading = false;
+	MT.insideLastAnim = "";
+	MT.flowOn = false;
+	MT.flowLoading = false;
+	MT.shadowOn = false;
+	MT.renderIdx = -1;
+	if (el.mtBar) {
+		el.mtBar.hidden = true;
+		el.mtBar.innerHTML = "";
+	}
+}
+
+function mtMainBounds() {
+	try {
+		const b = spine?.getLocalBounds?.();
+		if (b && b.width > 1 && b.height > 1) return b;
+	} catch { /* fallback */ }
+	const sz = MT.model?.size;
+	const w = sz?.width || 1200;
+	const h = sz?.height || 1800;
+	return { x: -w / 2, y: -h, width: w, height: h };
+}
+
+function mtApplyShadow() {
+	if (!MT.shadowOn || !MT.cfg?.shadow || !spine) {
+		mtDestroyOverlay("shadowSprite");
+		return;
+	}
+	if (!MT.shadowSprite) {
+		const sp = Sprite.from(MT.cfg.shadow);
+		sp.anchor.set(0.5, 0.5);
+		const fit = () => {
+			if (!MT.shadowSprite || MT.shadowSprite !== sp || !spine) return;
+			const b = mtMainBounds();
+			const th = sp.texture?.height || 2048;
+			const sc = (b.height * 0.92) / Math.max(1, th);
+			sp.scale.set(sc);
+			sp.position.set(b.x + b.width * 0.5, b.y + b.height * 0.5);
+		};
+		sp.texture.baseTexture.valid ? fit() : sp.texture.baseTexture.once("loaded", fit);
+		MT.shadowSprite = sp;
+		stageRoot.addChildAt(sp, Math.min(1, stageRoot.children.length));
+	}
+	MT.shadowSprite.alpha = MT.shadowOpacities[MT.shadowOpIdx] ?? 0.7;
+	MT.shadowSprite.visible = true;
+}
+
+function mtApplyUploadAlpha(ov, parsedAtlas) {
+	if (!ov) return;
+	const seen = new Set();
+	for (const page of parsedAtlas?.pages || []) {
+		const bt = page?.baseTexture || page?.texture?.texture?.baseTexture;
+		if (bt && !seen.has(bt.uid)) {
+			seen.add(bt.uid);
+			if (bt.alphaMode !== ALPHA_MODES.UNPACK) {
+				bt.alphaMode = ALPHA_MODES.UNPACK;
+				bt.update();
+			}
+		}
+	}
+	if (!ov.skeleton?.slots) return;
+	const NPM_FOR = new Map([
+		[BLEND_MODES.NORMAL, BLEND_MODES.NORMAL_NPM],
+		[BLEND_MODES.ADD, BLEND_MODES.ADD_NPM],
+		[BLEND_MODES.SCREEN, BLEND_MODES.SCREEN_NPM],
+	]);
+	for (const slot of ov.skeleton.slots) {
+		const base = slot.data.blendMode ?? BLEND_MODES.NORMAL;
+		const mapped = NPM_FOR.get(base) ?? base;
+		slot.blendMode = mapped;
+		if (slot.currentSprite) slot.currentSprite.blendMode = mapped;
+		if (slot.currentMesh) slot.currentMesh.blendMode = mapped;
+	}
+}
+
+async function mtEnsureInside() {
+	if (!MT.insideOn || !MT.cfg?.insideModelId || MT.insideSpine || MT.insideLoading) return;
+	const m = models.find((x) => x.id === MT.cfg.insideModelId);
+	if (!m) return;
+	const token = MT.seq;
+	MT.insideLoading = true;
+	mtPaintBar();
+	try {
+		await ensureModelDetail(m);
+		const parsed = await loadSkeletonDataFor(m);
+		if (token !== MT.seq || !MT.insideOn || !spine) return;
+		const ov = makeSpine(parsed.runtime, parsed.data);
+		mtApplyUploadAlpha(ov, parsed.atlas);
+		ov.autoUpdate = false;
+		const anims = (parsed.data.animations || []).map((a) => a.name);
+		MT.insideAnims = new Set(anims);
+		MT.insideLastAnim = "";
+		ov.state.setAnimation(0, anims.includes("h_1_1_idle") ? "h_1_1_idle" : anims[0], true);
+		ov.update?.(0);
+		mtApplyUploadAlpha(ov, parsed.atlas);
+		const b = mtMainBounds();
+		const ob = ov.getLocalBounds?.();
+		const oh = ob?.height > 1 ? ob.height : (m.size?.height || 620);
+		const sc = (b.height * 0.52) / Math.max(1, oh);
+		ov.scale.set(sc);
+		ov.position.set(b.x + b.width * 0.82, b.y + b.height * 0.58);
+		MT.insideSpine = ov;
+		stageRoot.addChild(ov);
+		stageRoot.addChild(bonesGfx);
+	} catch (err) {
+		console.warn("MT X-Ray load failed", err);
+		MT.insideOn = false;
+	} finally {
+		if (token === MT.seq) {
+			MT.insideLoading = false;
+			mtPaintBar();
+		}
+	}
+}
+
+async function mtEnsureFlow() {
+	if (!MT.flowOn || !MT.cfg?.flowModelId || MT.flowSpine || MT.flowLoading) return;
+	const m = models.find((x) => x.id === MT.cfg.flowModelId);
+	if (!m) return;
+	const token = MT.seq;
+	MT.flowLoading = true;
+	mtPaintBar();
+	try {
+		await ensureModelDetail(m);
+		const parsed = await loadSkeletonDataFor(m);
+		if (token !== MT.seq || !MT.flowOn || !spine) return;
+		const ov = makeSpine(parsed.runtime, parsed.data);
+		mtApplyUploadAlpha(ov, parsed.atlas);
+		ov.autoUpdate = false;
+		MT.flowAnims = (parsed.data.animations || []).map((a) => a.name);
+		const curAnim = MT.flowAnims[MT.flowIdx % MT.flowAnims.length] || MT.flowAnims[0];
+		if (curAnim) ov.state.setAnimation(0, curAnim, true);
+		ov.update?.(0);
+		mtApplyUploadAlpha(ov, parsed.atlas);
+		const b = mtMainBounds();
+		const ob = ov.getLocalBounds?.();
+		const oh = ob?.height > 1 ? ob.height : (m.size?.height || 2340);
+		const sc = (b.height * 0.88) / Math.max(1, oh);
+		ov.scale.set(sc);
+		ov.position.set(b.x + b.width * 0.5, b.y + b.height * 0.85);
+		MT.flowSpine = ov;
+		stageRoot.addChild(ov);
+		stageRoot.addChild(bonesGfx);
+	} catch (err) {
+		console.warn("MT Flow load failed", err);
+		MT.flowOn = false;
+	} finally {
+		if (token === MT.seq) {
+			MT.flowLoading = false;
+			mtPaintBar();
+		}
+	}
+}
+
+function mtApplyRenderLayer() {
+	if (!spine?.state) return;
+	try {
+		if (MT.renderIdx < 0 || !MT.cfg?.renderAnims?.length) {
+			spine.state.clearTrack?.(3);
+			spine.skeleton?.setToSetupPose?.();
+			spine.update?.(0);
+			return;
+		}
+		const anim = MT.cfg.renderAnims[MT.renderIdx];
+		if (anim) spine.state.setAnimation(3, anim, true);
+	} catch { /* abaikan */ }
+}
+
+function mtPlayAnim(name, loop = true) {
+	if (!name || !spine?.state) return 0;
+	setAnimation(name, true);
+	const tr = spine.state.tracks?.[0];
+	if (tr) tr.loop = !!loop;
+	if (el.animSelect?.querySelector(`option[value="${CSS.escape(name)}"]`)) {
+		el.animSelect.value = name;
+	}
+	try {
+		const a = (spine.spineData || spine.skeleton?.data)?.findAnimation?.(name);
+		return a?.duration || 0;
+	} catch {
+		return 0;
+	}
+}
+
+function mtApplySkin(skinName) {
+	MT.skin = skinName || "default";
+	setSkin(MT.skin);
+	if (el.skinSelect?.querySelector(`option[value="${CSS.escape(MT.skin)}"]`)) {
+		el.skinSelect.value = MT.skin;
+	}
+	mtPaintBar();
+}
+
+function mtReturnToBase() {
+	if (!MT.active || !MT.cfg) return;
+	if (MT.cfg.kind === "front") {
+		const expr = MT.cfg.expressions?.[MT.exprIdx] || MT.cfg.expressions?.[0];
+		const target = (MT.talk && expr?.talkAnim) || expr?.anim || MT.cfg.idleAnim;
+		if (target) mtPlayAnim(target, true);
+	} else if (MT.cfg.kind === "back") {
+		if (MT.plugState === "in" && MT.cfg.plug?.inIdle) mtPlayAnim(MT.cfg.plug.inIdle, true);
+		else if (MT.plugState === "open" && MT.cfg.plug?.openIdle) mtPlayAnim(MT.cfg.plug.openIdle, true);
+		else if (MT.stance === "beg") mtPlayAnim("fight_beg", true);
+		else mtPlayAnim("fight_idle", true);
+	}
+}
+
+function mtTriggerOneShot(anim, { voices = [], sfx = [] } = {}) {
+	mtClearRevert();
+	if (!state.playing) setPlaying(true);
+	const dur = mtPlayAnim(anim, false);
+	if (voices?.length) mtPlayVoice(voices);
+	if (sfx?.length) mtPlaySfx(sfx);
+	const ms = Math.max(400, Math.min(6000, Math.round((dur || 1.6) * 1000) - 40));
+	MT.revertTimer = setTimeout(() => {
+		MT.revertTimer = 0;
+		mtReturnToBase();
+	}, ms);
+}
+
+function mtFrontZone(zoneKey) {
+	const z = MT.cfg?.zones?.[zoneKey];
+	if (!z) return;
+	let anim = z.anim;
+	if (!anim && Array.isArray(z.anims) && z.anims.length) {
+		anim = z.anims[MT.touchIdx % z.anims.length];
+		MT.touchIdx++;
+	}
+	if (!anim) return;
+	mtTriggerOneShot(anim, { voices: z.voices || [] });
+}
+
+function mtBackSpank() {
+	const sp = MT.cfg?.spank;
+	if (!sp) return;
+	const anim = MT.stance === "beg" ? (sp.begAnim || sp.anim) : sp.anim;
+	mtTriggerOneShot(anim, { voices: sp.voices || [], sfx: sp.sfx || [] });
+}
+
+function mtBackPlugCycle() {
+	const pl = MT.cfg?.plug;
+	if (!pl) return;
+	mtClearRevert();
+	if (!state.playing) setPlaying(true);
+	if (MT.plugState === "off") {
+		MT.plugState = "in";
+		const d = mtPlayAnim(pl.inAnim, false);
+		mtPlayVoice(pl.voicesIn);
+		mtPlaySfx(pl.sfxIn);
+		MT.revertTimer = setTimeout(() => { MT.revertTimer = 0; if (MT.plugState === "in") mtPlayAnim(pl.inIdle, true); }, Math.max(500, (d || 1) * 1000));
+	} else if (MT.plugState === "in") {
+		MT.plugState = "open";
+		const d = mtPlayAnim(pl.openAnim, false);
+		mtPlayVoice(pl.voicesSwitch);
+		mtPlaySfx(pl.sfxSwitch);
+		MT.revertTimer = setTimeout(() => { MT.revertTimer = 0; if (MT.plugState === "open") mtPlayAnim(pl.openIdle, true); }, Math.max(500, (d || 1) * 1000));
+	} else {
+		MT.plugState = "off";
+		mtPlayVoice(pl.voicesOut);
+		mtPlaySfx(pl.sfxOut);
+		if (pl.outAnim) {
+			const d = mtPlayAnim(pl.outAnim, false);
+			MT.revertTimer = setTimeout(() => { MT.revertTimer = 0; mtReturnToBase(); }, Math.max(500, (d || 1) * 1000));
+		} else {
+			mtReturnToBase();
+		}
+	}
+	mtPaintBar();
+}
+
+function mtCanvasTap(e) {
+	if (!MT.active || !MT.cfg) return false;
+	if (MT.cfg.kind === "front") {
+		const rect = el.canvasWrap.getBoundingClientRect();
+		const ry = (e.clientY - rect.top) / Math.max(1, rect.height);
+		if (ry < 0.34 && MT.cfg.zones?.head) { mtFrontZone("head"); return true; }
+		if (ry < 0.66 && MT.cfg.zones?.boob) { mtFrontZone("boob"); return true; }
+		if (MT.cfg.zones?.down) { mtFrontZone("down"); return true; }
+		if (MT.cfg.zones?.touch) { mtFrontZone("touch"); return true; }
+	} else if (MT.cfg.kind === "back" && MT.cfg.spank) {
+		mtBackSpank();
+		return true;
+	}
+	return false;
+}
+
+function mtTick(dt) {
+	if (MT.renderIdx >= 0 && state.playing && spine?.state?.tracks?.[3]) {
+		spine.state.tracks[3].trackTime += dt;
+		try { spine.update(0); } catch { /* abaikan */ }
+	}
+	if (MT.insideSpine?.state) {
+		let target = MT.insideMode;
+		if (target === "sync") {
+			const mainAnim = spine?.state?.tracks?.[0]?.animation?.name || "";
+			if (mainAnim === "h_1_2_in_move") target = "h_1_2_in_move1";
+			else if (mainAnim === "h_1_2_in_move_power") target = "h_1_2_in_move_power1";
+			else target = mainAnim;
+		}
+		if (target && MT.insideAnims.has(target) && target !== MT.insideLastAnim) {
+			const loop = !/finish$|_in$|_to_/.test(target);
+			try {
+				MT.insideSpine.state.setAnimation(0, target, loop);
+				MT.insideLastAnim = target;
+			} catch { /* abaikan */ }
+		}
+		try {
+			MT.insideSpine.update?.(dt);
+		} catch { /* abaikan */ }
+	}
+	if (MT.flowSpine?.state) {
+		try {
+			MT.flowSpine.update?.(dt);
+		} catch { /* abaikan */ }
+	}
+}
+
+function mtBtn(text, { on = false, cls = "", disabled = false, title = "", click } = {}) {
+	const b = document.createElement("button");
+	b.type = "button";
+	b.className = "mt-pill" + (cls ? " " + cls : "");
+	b.textContent = text;
+	b.dataset.on = String(!!on);
+	if (disabled) b.disabled = true;
+	if (title) b.title = title;
+	b.addEventListener("click", click);
+	return b;
+}
+
+function mtGroup(label, buttons) {
+	const g = document.createElement("div");
+	g.className = "mt-group";
+	if (label) {
+		const sp = document.createElement("span");
+		sp.className = "mt-label";
+		sp.textContent = label;
+		g.appendChild(sp);
+	}
+	for (const b of buttons) if (b) g.appendChild(b);
+	return g;
+}
+
+function mtSep() {
+	const s = document.createElement("span");
+	s.className = "mt-sep";
+	return s;
+}
+
+function mtPaintBar() {
+	const bar = el.mtBar;
+	if (!bar) return;
+	if (!MT.active || !MT.cfg) {
+		bar.hidden = true;
+		bar.innerHTML = "";
+		return;
+	}
+	bar.hidden = false;
+	bar.innerHTML = "";
+	const cfg = MT.cfg;
+
+	if (cfg.kind === "h") {
+		const ovBtns = [];
+		if (cfg.shadow) {
+			ovBtns.push(mtBtn(
+				MT.shadowOn ? `Shadow ${Math.round(MT.shadowOpacities[MT.shadowOpIdx] * 100)}%` : "Shadow",
+				{ on: MT.shadowOn, title: "Toggle bayangan pria (HSpineShadow)", click: () => {
+					if (!MT.shadowOn) { MT.shadowOn = true; MT.shadowOpIdx = 0; }
+					else if (MT.shadowOpIdx < MT.shadowOpacities.length - 1) MT.shadowOpIdx++;
+					else MT.shadowOn = false;
+					mtApplyShadow();
+					mtPaintBar();
+				}}
+			));
+		}
+		if (cfg.insideModelId) {
+			ovBtns.push(mtBtn(
+				MT.insideLoading ? "X-Ray…" : (MT.insideOn ? `X-Ray: ${MT.insideMode === "sync" ? "Sync" : MT.insideMode.replace("inside_", "")}` : "X-Ray"),
+				{ on: MT.insideOn, disabled: MT.insideLoading, title: "Toggle overlay X-Ray inside_10001", click: () => {
+					if (!MT.insideOn) { MT.insideOn = true; MT.insideMode = "sync"; mtEnsureInside(); }
+					else if (MT.insideMode === "sync") MT.insideMode = "inside_half";
+					else if (MT.insideMode === "inside_half") MT.insideMode = "inside_full";
+					else if (MT.insideMode === "inside_full") MT.insideMode = "inside_overflow";
+					else { MT.insideOn = false; mtDestroyOverlay("insideSpine"); }
+					mtPaintBar();
+				}}
+			));
+		}
+		if (cfg.flowModelId) {
+			ovBtns.push(mtBtn(
+				MT.flowLoading ? "Flow…" : (MT.flowOn ? `Flow ${MT.flowIdx + 1}` : "Flow"),
+				{ on: MT.flowOn, disabled: MT.flowLoading, title: "Toggle overlay cairan flow_10001", click: () => {
+					if (!MT.flowOn) { MT.flowOn = true; MT.flowIdx = 0; mtEnsureFlow(); }
+					else if (MT.flowIdx < (MT.flowAnims.length || 6) - 1) {
+						MT.flowIdx++;
+						const an = MT.flowAnims[MT.flowIdx];
+						if (an && MT.flowSpine?.state) MT.flowSpine.state.setAnimation(0, an, true);
+					} else { MT.flowOn = false; mtDestroyOverlay("flowSpine"); }
+					mtPaintBar();
+				}}
+			));
+		}
+		if (ovBtns.length) bar.appendChild(mtGroup("Overlay", ovBtns));
+
+		if (cfg.renderAnims?.length) {
+			if (bar.children.length) bar.appendChild(mtSep());
+			const rBtns = cfg.renderAnims.map((an, idx) =>
+				mtBtn(`R${idx}`, { on: MT.renderIdx === idx, title: an, click: () => {
+					MT.renderIdx = MT.renderIdx === idx ? -1 : idx;
+					mtApplyRenderLayer();
+					mtPaintBar();
+				}})
+			);
+			bar.appendChild(mtGroup("Layer", rBtns));
+		}
+		if (cfg.clickAnim) {
+			bar.appendChild(mtSep());
+			bar.appendChild(mtBtn("Click React", { cls: "mt-act", click: () => mtTriggerOneShot(cfg.clickAnim, { voices: cfg.clickVoices || [] }) }));
+		}
+		if (cfg.siblingH) {
+			bar.appendChild(mtBtn(cfg.siblingH.includes("hspecial_") ? "H Special ↗" : "H Front ↗", { click: () => switchVariant(cfg.siblingH) }));
+		}
+	} else if (cfg.kind === "front") {
+		const zBtns = [];
+		for (const [zk, lbl] of [["head", "Head"], ["boob", "Boob"], ["down", "Down"], ["touch", "Touch"]]) {
+			if (cfg.zones?.[zk]) zBtns.push(mtBtn(lbl, { cls: "mt-act", click: () => mtFrontZone(zk) }));
+		}
+		if (zBtns.length) bar.appendChild(mtGroup("Tap", zBtns));
+		if (cfg.expressions?.length) {
+			bar.appendChild(mtSep());
+			const eBtns = cfg.expressions.map((ex, idx) =>
+				mtBtn(ex.label, { on: MT.exprIdx === idx, click: () => {
+					MT.exprIdx = idx;
+					mtClearRevert();
+					mtReturnToBase();
+					mtPaintBar();
+				}})
+			);
+			eBtns.push(mtBtn("Talk", { on: MT.talk, click: () => {
+				MT.talk = !MT.talk;
+				mtClearRevert();
+				mtReturnToBase();
+				mtPaintBar();
+			}}));
+			bar.appendChild(mtGroup("Ekspresi", eBtns));
+		}
+		if (cfg.skins?.length > 1) {
+			bar.appendChild(mtSep());
+			const sBtns = cfg.skins.map((sn) =>
+				mtBtn(sn === "default" ? "Base" : sn, { on: MT.skin === sn, click: () => mtApplySkin(sn) })
+			);
+			bar.appendChild(mtGroup("Outfit", sBtns));
+		}
+		if (cfg.bgm) {
+			bar.appendChild(mtSep());
+			bar.appendChild(mtBtn("BGM", { on: MT.bgmOn, click: mtToggleBgm }));
+		}
+	} else if (cfg.kind === "back") {
+		const aBtns = [];
+		for (const act of cfg.actions || []) {
+			aBtns.push(mtBtn(act.label, {
+				on: act.loop && MT.stance === act.id && MT.plugState === "off",
+				cls: act.loop ? "" : "mt-act",
+				click: () => {
+					mtClearRevert();
+					if (act.loop) {
+						MT.stance = act.id;
+						MT.plugState = "off";
+						if (act.pre) {
+							const d = mtPlayAnim(act.pre, false);
+							MT.revertTimer = setTimeout(() => { MT.revertTimer = 0; mtPlayAnim(act.anim, true); }, Math.max(400, (d || 0.8) * 1000));
+						} else {
+							mtPlayAnim(act.anim, true);
+						}
+						mtPaintBar();
+					} else {
+						mtTriggerOneShot(act.anim, { voices: act.voices || [], sfx: act.sfx || [] });
+					}
+				},
+			}));
+		}
+		if (cfg.spank) aBtns.push(mtBtn("Spank", { cls: "mt-act", click: mtBackSpank }));
+		if (aBtns.length) bar.appendChild(mtGroup("Aksi", aBtns));
+		if (cfg.plug) {
+			bar.appendChild(mtSep());
+			const plLbl = MT.plugState === "off" ? "Plug: Off" : MT.plugState === "in" ? "Plug: In" : "Plug: Open";
+			bar.appendChild(mtBtn(plLbl, { on: MT.plugState !== "off", cls: "mt-act", click: mtBackPlugCycle }));
+		}
+		if (cfg.skins?.length > 1) {
+			bar.appendChild(mtSep());
+			const sBtns = cfg.skins.map((sn) =>
+				mtBtn(sn === "default" ? "Base" : sn, { on: MT.skin === sn, click: () => mtApplySkin(sn) })
+			);
+			bar.appendChild(mtGroup("Outfit", sBtns));
+		}
+		if (cfg.bgm) {
+			bar.appendChild(mtSep());
+			bar.appendChild(mtBtn("BGM", { on: MT.bgmOn, click: mtToggleBgm }));
+		}
+	} else if (cfg.kind === "part") {
+		if (cfg.actions?.length) {
+			bar.appendChild(mtGroup("Aksi", cfg.actions.map((act) =>
+				mtBtn(act.label, { cls: act.loop ? "" : "mt-act", click: () => {
+					mtClearRevert();
+					if (act.sfx?.length) mtPlaySfx(act.sfx);
+					mtPlayAnim(act.anim, act.loop);
+				}})
+			)));
+		}
+		if (cfg.skins?.length > 1) {
+			bar.appendChild(mtSep());
+			bar.appendChild(mtGroup("Skin", cfg.skins.map((sn) =>
+				mtBtn(sn === "default" ? "Base" : sn, { on: MT.skin === sn, click: () => mtApplySkin(sn) })
+			)));
+		}
+	}
+}
+
+function mtRender(model) {
+	mtDispose();
+	const cfg = model?.mtMode;
+	if (!cfg) return;
+	MT.active = true;
+	MT.cfg = cfg;
+	MT.model = model;
+	MT.exprIdx = 0;
+	MT.talk = false;
+	MT.skin = "default";
+	MT.stance = "idle";
+	MT.plugState = "off";
+	MT.renderIdx = -1;
+	mtPaintBar();
+}
 
 
 /**

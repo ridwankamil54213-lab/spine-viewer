@@ -557,6 +557,13 @@ const GAME_ROOTS = [
 	// premultiplies each texel against its own alpha on upload, so an alpha-0
 	// texel becomes black and stops contributing. See the PMA block in
 	// viewer.js and the spine-viewer-pma skill.
+	// 蜜桃乌托邦 (Peach Utopia) — Album CG gallery (34 high-res AddressBook CGs).
+	// Harus sebelum "mitao-utopia" (prefix match).
+	{
+		match: "mitao-utopia-cg",
+		key: "mitao-utopia-cg",
+		label: "Mitao Utopia — Album CG",
+	},
 	{
 		match: "mitao-utopia",
 		key: "mitao-utopia",
@@ -2369,6 +2376,7 @@ function scanModels() {
 	applyArkrecodeScenes(models);
 	applyPeepinghg2Scenes(models);
 	applyPeepingdmScenes(models);
+	applyMitaoInteractive(models);
 	applyKaijuHMode(models);
 	applyKaijuHcgScenes(models);
 	applyKaijuSssScenes(models);
@@ -2499,25 +2507,35 @@ function attachMitaoFamilies(models) {
 	const LABELS = {
 		front: "Utama", back: "Back", hfront: "H Front",
 		common: "Common", skill: "Skill", hspecial: "H Special",
+		avg: "AVG", cutin: "Cut-in", inside: "X-Ray", flow: "Cum Flow",
+		loadingnested: "Loading", shop: "Shop",
 	};
-	const ORDER = { front: 0, back: 1, hfront: 2, common: 3, skill: 4, hspecial: 5 };
+	const ORDER = {
+		front: 0, back: 1, hfront: 2, hspecial: 3, common: 4,
+		skill: 5, avg: 6, cutin: 7, inside: 8, flow: 9,
+		loadingnested: 10, shop: 11,
+	};
 	const groups = new Map();
 	for (const m of models) {
 		if ((m.game || "") !== "mitao-utopia" || m.family) continue;
 		const slug = String(m.id).slice("mitao-utopia/".length);
-		const mt = slug.match(/^(front|back|hfront|common|skill|hspecial)_(\d{4,6})$/);
+		const mt = slug.match(/^(front|back|hfront|common|skill|hspecial|avg|cutin|inside|flow|loadingnested|shop)_(\d{4,6})(?:_([A-Za-z0-9_]+))?$/);
 		if (!mt) continue;
-		const [, kind, num] = mt;
+		const [, kind, num, sub] = mt;
 		const g = groups.get(num) || [];
-		g.push({ id: m.id, kind });
+		g.push({ id: m.id, kind, sub: sub || "" });
 		groups.set(num, g);
 	}
 	for (const [num, raw] of groups) {
 		const rootId = `mitao-utopia/front_${num}`;
 		if (!byId.has(rootId) || raw.length < 2) continue;
 		raw.sort((a, b) => ORDER[a.kind] - ORDER[b.kind] ||
+			String(a.sub).localeCompare(String(b.sub)) ||
 			String(a.id).localeCompare(String(b.id)));
-		const members = raw.map((r) => ({ id: r.id, label: LABELS[r.kind] }));
+		const members = raw.map((r) => ({
+			id: r.id,
+			label: r.kind === "skill" && r.sub && /^\d+$/.test(r.sub) ? `Skill ${r.sub}` : LABELS[r.kind],
+		}));
 		for (const mem of members) {
 			const m = byId.get(mem.id);
 			if (m) m.family = { root: rootId, label: mem.label, members };
@@ -3293,6 +3311,48 @@ function applyPeepingdmScenes(models) {
 }
 
 /**
+ * Mitao Utopia: scene H ber-voice tanpa subtitle (ctScene + freeH) dari
+ * data/mitao-scenes.json dan kontrol interaktif (mtMode: shadow, X-Ray,
+ * flow, render layer, klik front/back/part) dari data/mitao-interactive.json.
+ */
+function applyMitaoInteractive(models) {
+	let scenes = {};
+	let inter = {};
+	try {
+		scenes = JSON.parse(fs.readFileSync(path.join(DATA, "mitao-scenes.json"), "utf8"));
+	} catch { /* belum dibuat */ }
+	try {
+		inter = JSON.parse(fs.readFileSync(path.join(DATA, "mitao-interactive.json"), "utf8"));
+	} catch { /* belum dibuat */ }
+	let sHits = 0;
+	let iHits = 0;
+	for (const m of models) {
+		if (m.game !== "mitao-utopia") continue;
+		const sc = scenes[m.id];
+		if (sc?.phases?.length) {
+			m.ctScene = {
+				phases: sc.phases,
+				bgm: sc.bgm || null,
+				touch: Array.isArray(sc.touch) ? sc.touch : [],
+				censor: sc.censor === true,
+				noSubtitle: sc.noSubtitle === true,
+				freeH: sc.freeH || null,
+			};
+			if (sc.audio?.tracks?.length) m.audio = sc.audio;
+			sHits++;
+		}
+		const mt = inter[m.id];
+		if (mt) {
+			m.mtMode = mt;
+			iHits++;
+		}
+	}
+	if (sHits || iHits) {
+		console.log(`  mitao int : ${sHits} ctScene (no-sub), ${iHits} rig interaktif`);
+	}
+}
+
+/**
  * The Arrogant Kaiju Princess and The Detective Servant: data H-Mode interaktif
  * (kostum/undress modular, 11 ekspresi wajah, FX, 43 SFX/voice/BGM, dialog EN/JA)
  * dari tools/kaijuprincess/build_hmode.py.
@@ -4043,6 +4103,7 @@ function getModels({ force = false } = {}) {
 			applyArkrecodeScenes(cache.models);
 			applyPeepinghg2Scenes(cache.models);
 			applyPeepingdmScenes(cache.models);
+			applyMitaoInteractive(cache.models);
 			applyKaijuHMode(cache.models);
 			applyKaijuHcgScenes(cache.models);
 			applyKaijuSssScenes(cache.models);
@@ -4893,6 +4954,7 @@ function attachCharacters(models) {
 		{ game: "peepinghg2", names: "peepinghg2-names.json", family: "peepinghg2-family.json" },
 		{ game: "peepinghg2-video", names: "peepinghg2-video-names.json", family: null },
 		{ game: "peepingdm", names: "peepingdm-names.json", family: "peepingdm-family.json" },
+		{ game: "mitao-utopia-cg", names: "mitao-utopia-cg-names.json", family: null },
 		{ game: "kaijuprincess-sss", names: "kaijuprincess-sss-names.json", family: "kaijuprincess-sss-family.json" },
 		{ game: "kaijuprincess2", names: "kaijuprincess2-names.json", family: "kaijuprincess2-family.json" },
 		{ game: "kaijuprincess", names: "kaijuprincess-names.json", family: "kaijuprincess-family.json" },
@@ -6803,6 +6865,24 @@ app.use(
 app.use(
 	"/peepingdm-audio",
 	express.static(path.join(ASSETS, "peepingdm-audio"), {
+		fallthrough: false,
+		maxAge: "7d",
+		immutable: true,
+	})
+);
+// Mitao Utopia voice, H-SFX, dan BGM (.opus).
+app.use(
+	"/mitao-utopia-audio",
+	express.static(path.join(ASSETS, "mitao-utopia-audio"), {
+		fallthrough: false,
+		maxAge: "7d",
+		immutable: true,
+	})
+);
+// Mitao Utopia overlay HSpineShadow PNG.
+app.use(
+	"/mitao-utopia-extra",
+	express.static(path.join(ASSETS, "mitao-utopia-extra"), {
 		fallthrough: false,
 		maxAge: "7d",
 		immutable: true,
