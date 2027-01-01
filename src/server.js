@@ -1535,6 +1535,21 @@ const GAME_ROOTS = [
 		spineRuntime: "4.1",
 		pmaDefault: true,
 	},
+	// Kaiju Princess (Original v2.1, Unity 2020.3.49f1 Mono) — CG & Backgrounds.
+	{
+		match: "kaijuprincess1-cg",
+		key: "kaijuprincess1-cg",
+		label: "Kaiju Princess (CG)",
+	},
+	// Kaiju Princess (Original v2.1, Unity 2020.3.49f1 Mono) — 20 Spine 4.0 rigs
+	// (Bed H-Mode, Bath Mode DLC, Cut-ins, Portraits, SD) dengan tekstur PMA.
+	{
+		match: "kaijuprincess1",
+		key: "kaijuprincess1",
+		label: "Kaiju Princess",
+		spineRuntime: "4.0",
+		pmaDefault: true,
+	},
 	// The Arrogant Kaiju Princess and The Detective Servant (Unity 2019.4.13f1).
 	// 42 model Spine 4.1.17 JSON (Portrait, H-Mode, HCG, SD) dengan tekstur PMA
 	// (_StraightAlphaInput: 0.0, atlas pma: true).
@@ -2428,6 +2443,8 @@ function scanModels() {
 	applyKaijuSssScenes(models);
 	applyKaiju2HMode(models);
 	applyKaiju2HcgScenes(models);
+	applyKaiju1HMode(models);
+	applyKaiju1Scenes(models);
 	applyArkrecodeLovetalk(models);
 	// Lost Sword: fold each character's unit + lobby + pet + cutscene videos
 	// into one family so the "Varian" dropdown carries them all. Videos stay in
@@ -3872,6 +3889,73 @@ function applyKaiju2HcgScenes(models) {
 }
 
 /**
+ * Kaiju Princess (Original v2.1) — Bed H-Mode (`HCG_01`) dan Bath Mode DLC
+ * (`Shower_Normal`, `Shower_Back`) dari tools/kaijuprincess1/build_interactive.py.
+ * Field per-model (bgm/sfx/voices/dialogues/speaker/skinScheme) menimpa default
+ * tingkat atas agar Bed H-Mode dan Bath Mode punya audio/voice/dialog masing-masing.
+ */
+function applyKaiju1HMode(models) {
+	let data;
+	try {
+		data = JSON.parse(fs.readFileSync(path.join(DATA, "kaijuprincess1-hmode.json"), "utf8"));
+	} catch {
+		return;
+	}
+	const modelMap = data?.models || {};
+	let hits = 0;
+	for (const m of models) {
+		if (m.game !== "kaijuprincess1") continue;
+		const cfg = modelMap[m.id];
+		if (!cfg) continue;
+		m.khMode = {
+			audioBase: data.audioBase || "/kaijuprincess1-audio",
+			speaker: data.speaker || "Xao",
+			skinScheme: data.skinScheme || "kp1",
+			bgm: data.bgm || null,
+			sfx: data.sfx || {},
+			voices: data.voices || {},
+			positions: data.positions || [],
+			dialogues: data.dialogues || {},
+			...cfg,
+		};
+		hits++;
+	}
+	if (hits) console.log(`  kaiju1 H  : ${hits} model punya Bed/Bath H-Mode interaktif`);
+}
+
+/**
+ * Kaiju Princess (Original v2.1) — timeline adegan cut-in ber-voice JP dan
+ * subtitle EN-only (tanpa CJK) dari tools/kaijuprincess1/build_interactive.py.
+ */
+function applyKaiju1Scenes(models) {
+	let map;
+	try {
+		map = JSON.parse(fs.readFileSync(path.join(DATA, "kaijuprincess1-scenes.json"), "utf8"));
+	} catch {
+		return;
+	}
+	let hits = 0;
+	for (const m of models) {
+		if (m.game !== "kaijuprincess1") continue;
+		const scene = map[m.id];
+		if (!scene?.phases?.length) continue;
+		m.ctScene = {
+			phases: scene.phases,
+			bgm: scene.bgm || null,
+			touch: Array.isArray(scene.touch) ? scene.touch : [],
+			altLang: null,
+			censor: scene.censor === true,
+			freeH: null,
+			slotPool: Array.isArray(scene.slotPool) ? scene.slotPool : [],
+			eventSfx: scene.eventSfx || null,
+		};
+		if (scene.audio?.tracks?.length) m.audio = scene.audio;
+		hits++;
+	}
+	if (hits) console.log(`  kaiju1 CG : ${hits} model punya timeline dialog/suara`);
+}
+
+/**
  * Ark Re:Code CG "LoveTalk": state kamera dari AnimatorController asli
  * (data/arkrecode-lovetalk.json, ditulis tools/extract-arkrecode-lovetalk.py).
  * Tiap state = posisi + skala node Align_Object; viewer menerapkannya ke
@@ -4469,6 +4553,8 @@ function getModels({ force = false } = {}) {
 			applyKaijuSssScenes(cache.models);
 			applyKaiju2HMode(cache.models);
 			applyKaiju2HcgScenes(cache.models);
+			applyKaiju1HMode(cache.models);
+			applyKaiju1Scenes(cache.models);
 			applyArkrecodeLovetalk(cache.models);
 			console.log(`[cache] memakai cache ${persisted.models.length} model`);
 			return cache.models;
@@ -5329,6 +5415,8 @@ function attachCharacters(models) {
 		{ game: "lostsword-cg", names: "lostsword-cg-names.json", family: null },
 		{ game: "kaijuprincess-sss", names: "kaijuprincess-sss-names.json", family: "kaijuprincess-sss-family.json" },
 		{ game: "kaijuprincess2", names: "kaijuprincess2-names.json", family: "kaijuprincess2-family.json" },
+		{ game: "kaijuprincess1", names: "kaijuprincess1-names.json", family: "kaijuprincess1-family.json" },
+		{ game: "kaijuprincess1-cg", names: "kaijuprincess1-cg-names.json", family: null },
 		{ game: "kaijuprincess", names: "kaijuprincess-names.json", family: "kaijuprincess-family.json" },
 		{ game: "kingofkinks", names: "kingofkinks-names.json", family: "kingofkinks-family.json" },
 		{ game: "kingofkinks-r18", names: "kingofkinks-r18-names.json", family: "kingofkinks-r18-family.json" },
@@ -7345,6 +7433,15 @@ app.use(
 app.use(
 	"/kaijuprincess2-audio",
 	express.static(path.join(ASSETS, "kaijuprincess2-audio"), {
+		fallthrough: false,
+		maxAge: "7d",
+		immutable: true,
+	})
+);
+// Kaiju Princess (Original v2.1) Bed H-Mode & Bath Mode voices, SFX, dan BGM (.mp3).
+app.use(
+	"/kaijuprincess1-audio",
+	express.static(path.join(ASSETS, "kaijuprincess1-audio"), {
 		fallthrough: false,
 		maxAge: "7d",
 		immutable: true,

@@ -5438,6 +5438,71 @@ function khComputeSkins(cfg) {
 	const c = (cfg.costumes || []).find((x) => x.key === KH.costume);
 	const act = KH.climaxing || KH.action;
 
+	if (cfg.skinScheme === "kp1") {
+		const prefix = KH.costume === "Nude" || !KH.cloth || !c ? "0" : c.prefix || "0";
+		const suffix =
+			KH.panties === 0 && KH.socks === "none"
+				? "0"
+				: KH.socks === "black" && has(`${prefix}05`)
+					? "5"
+					: c?.defaultUnder && has(`${prefix}0${c.defaultUnder}`)
+						? c.defaultUnder
+						: "0";
+		const code = `${prefix}0${suffix}`;
+		if (has(code)) push(code);
+		else if (has(`${prefix}00`)) push(`${prefix}00`);
+		else push("000");
+		return out;
+	}
+
+	if (cfg.skinScheme === "kp1-bath-front") {
+		const raised = act === "hard" || act === "femoral" || KH.oppaiL === "egg";
+		push(raised ? "Arm/Arm_Lv2" : "Arm/Arm_Lv1");
+		if (oppaiActive) {
+			const lickOppai = KH.oppaiL === "lick" || KH.oppaiR === "lick";
+			push(lickOppai ? "Man/Man_Lick_Oppai" : "Man/Man_TouchBreast");
+		} else {
+			push(raised ? "Oppai/Oppai_Lv2" : "Oppai/Oppai_Lv1");
+		}
+		if (act === "hands") {
+			push("Man/Man_Hand_Pussy");
+			push("Leg/Leg_Lv2");
+		} else if (act === "femoral") {
+			push("Man/Man_JJ_Arm");
+			push("Leg/Leg_Lv1");
+		} else if (act === "shallow" || act === "hard" || act === "orgasm" || act === "cum") {
+			push("Man/Man_JJ_Pussy");
+			push("Leg/Leg_Lv2");
+		} else if (KH.pussyTool === "lick") {
+			push("Man/Man_Lick_Pussy");
+			push("Leg/Leg_Lv2");
+		} else {
+			push("Leg/Leg_Lv1");
+		}
+		return out;
+	}
+
+	if (cfg.skinScheme === "kp1-bath-back") {
+		if (act === "hands") {
+			push("Man/Man_Hand_Ass");
+		} else if (act === "femoral") {
+			push("Body/Body_Normal");
+			push("Man/Man_Hand_Back");
+		} else if (act === "shallow") {
+			push("Body/Body_Normal");
+			push("Man/Man_JJ_Ass");
+		} else if (act === "hard" || act === "orgasm" || act === "cum") {
+			push("Body/Body_Normal");
+			push("Man/Man_JJ_Pussy");
+		} else {
+			push("Body/Body_Normal");
+			if (KH.pussyTool === "lick") push("Man/Man_Lick_Ass");
+		}
+		if (KH.oppaiL === "lick" || KH.oppaiR === "lick") push("Man/Man_Lick_Shoulder");
+		else if (KH.oppaiL === "grab" || KH.oppaiR === "grab") push("Man/Man_Hand_Shoulder");
+		return out;
+	}
+
 	if (cfg.skinScheme === "kp2") {
 		const hObj = (cfg.hairstyles || []).find((h) => h.key === KH.hair) || cfg.hairstyles?.[0];
 		if (hObj) {
@@ -5627,6 +5692,23 @@ function khComputeSlotMasks(cfg) {
 		for (const s of fx.jet || []) allowed.add(s);
 	}
 
+	if (cfg.actionSlots) {
+		const act = KH.climaxing || KH.action;
+		for (const s of cfg.actionSlots.managed || []) managed.add(s);
+		if (act === "hands") {
+			for (const s of cfg.actionSlots.hands || []) allowed.add(s);
+		}
+		if (["shallow", "hard", "femoral", "orgasm", "cum"].includes(act)) {
+			for (const s of cfg.actionSlots.insert || []) allowed.add(s);
+		}
+		if (cfg.actionSlots.panty?.length) {
+			for (const s of cfg.actionSlots.panty) managed.add(s);
+			if (KH.panties === 1) {
+				for (const s of cfg.actionSlots.panty) allowed.add(s);
+			}
+		}
+	}
+
 	const hidden = new Set();
 	for (const s of managed) {
 		if (!allowed.has(s)) hidden.add(s);
@@ -5798,8 +5880,25 @@ function khTick(dt, track) {
 					const pool = KH.cfg.sfx?.[evName];
 					const clip = Array.isArray(pool) ? khPick(pool) : pool;
 					if (clip) khPlaySfx(clip, evName === "Sound_03" ? 0.72 : 0.45);
-					if ((evName === "Sound_01" || evName === "JJNormal_Sound" || evName === "Hand_Ass_Sound") && Math.random() < 0.45) khSpawnOno("mid", 1);
-					else if ((evName === "Sound_02" || evName === "JJHard_Sound") && Math.random() < 0.65) khSpawnOno("high", 1);
+					if (
+						(evName === "Sound_01" ||
+							evName === "JJNormal_Sound" ||
+							evName === "Hand_Ass_Sound" ||
+							evName === "Hand_Pussy_SE" ||
+							evName === "Hand_Breast_SE" ||
+							evName === "Water_Start") &&
+						Math.random() < 0.45
+					)
+						khSpawnOno("mid", 1);
+					else if (
+						(evName === "Sound_02" ||
+							evName === "JJHard_Sound" ||
+							evName === "se504" ||
+							evName === "se507" ||
+							evName === "Act_JJ _SE") &&
+						Math.random() < 0.65
+					)
+						khSpawnOno("high", 1);
 				}
 			}
 		}
@@ -6024,14 +6123,14 @@ function khBindStaticUI() {
 		khPaintUI();
 	});
 	el.khReset?.addEventListener("click", () => {
-		KH.costume = "Kaiju";
+		KH.costume = KH.cfg?.costumes?.[0]?.key || "Nude";
 		KH.head = true;
 		KH.cloth = true;
 		KH.skirt = true;
 		KH.bra = true;
 		KH.panties = 1;
 		KH.socks = "set";
-		KH.hair = "B";
+		KH.hair = KH.cfg?.hairstyles?.[0]?.key || "B";
 		KH.oppaiL = "none";
 		KH.oppaiR = "none";
 		KH.pussyTool = "none";
@@ -6141,7 +6240,9 @@ function khAttach(model) {
 	if (cfg.hairstyles?.length && !cfg.hairstyles.some((h) => h.key === KH.hair)) {
 		KH.hair = cfg.hairstyles[0].key;
 	}
-	if (KH.costume !== "Nude" && cfg.costumes?.length && !cfg.costumes.some((c) => c.key === KH.costume)) {
+	if (cfg.skinScheme?.startsWith("kp1-bath")) {
+		KH.costume = "Nude";
+	} else if (KH.costume !== "Nude" && cfg.costumes?.length && !cfg.costumes.some((c) => c.key === KH.costume)) {
 		KH.costume = cfg.costumes[0].key;
 	}
 

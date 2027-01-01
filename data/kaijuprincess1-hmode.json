@@ -1,0 +1,2953 @@
+{
+  "audioBase": "/kaijuprincess1-audio",
+  "speaker": "Xao",
+  "skinScheme": "kp1",
+  "bgm": "/kaijuprincess1-audio/bgm12.mp3",
+  "sfx": {
+    "se504": [
+      "se504.mp3",
+      "se505.mp3",
+      "se506.mp3"
+    ],
+    "se507": [
+      "se507.mp3",
+      "se508.mp3"
+    ],
+    "se604": [
+      "se604.mp3",
+      "se605.mp3",
+      "se606.mp3"
+    ],
+    "Water_Start": [
+      "se503.mp3",
+      "se512.mp3"
+    ],
+    "Cum_Start": [
+      "se601.mp3",
+      "se602.mp3",
+      "se603.mp3",
+      "se604.mp3"
+    ],
+    "egg": "se521.mp3",
+    "wand": "se522.mp3",
+    "kiss": [
+      "se513.mp3",
+      "se514.mp3",
+      "se515.mp3"
+    ],
+    "spank": [
+      "se509.mp3",
+      "se510.mp3",
+      "se511.mp3"
+    ]
+  },
+  "voices": {
+    "low": [
+      "se1077_ja.mp3",
+      "se1079_ja.mp3"
+    ],
+    "mid": [
+      "se1080_ja.mp3",
+      "se1081_ja.mp3"
+    ],
+    "high": [
+      "se1082_ja.mp3",
+      "se1088_ja.mp3"
+    ],
+    "climax": [
+      "se1083_ja.mp3",
+      "se1084_ja.mp3",
+      "se1085_ja.mp3"
+    ]
+  },
+  "positions": [
+    {
+      "id": "kaijuprincess1/HCG_01",
+      "folder": "HCG_01",
+      "key": "Bed",
+      "label": "Bed (H-Mode)"
+    },
+    {
+      "id": "kaijuprincess1/Shower_Normal",
+      "folder": "Shower_Normal",
+      "key": "BathFront",
+      "label": "Bath: Front"
+    },
+    {
+      "id": "kaijuprincess1/Shower_Back",
+      "folder": "Shower_Back",
+      "key": "BathBack",
+      "label": "Bath: Back"
+    }
+  ],
+  "dialogues": {
+    "idle": [
+      {
+        "en": "\"Already finished...?\"",
+        "ja": ""
+      },
+      {
+        "en": "\"Sexual intercourse is the act of joining genitals, but... I can't obtain any pleasure from it.\"",
+        "ja": ""
+      },
+      {
+        "en": "I stop mid-thrust. Xao doesn't seem to be getting any pleasure from this.",
+        "ja": ""
+      },
+      {
+        "en": "\"Ooh... Ahh... Why don't you keep going...?\"",
+        "ja": ""
+      },
+      {
+        "en": "\"Mm, Hngh... It feels kind of nice. I don't hate this... Keep doing it.\"",
+        "ja": ""
+      },
+      {
+        "en": "I stop deliberately. I see Xao panting in a sultry, coquettish way.",
+        "ja": ""
+      },
+      {
+        "en": "Is that it? So you're satisfied just watching and not doing anything?",
+        "ja": ""
+      }
+    ],
+    "kiss": [
+      {
+        "en": "\"Ooh, I think I know what this means. It's what pets do to show friendship, right?\"",
+        "ja": ""
+      },
+      {
+        "en": "\"Why are you using your tongue to wrestle with mine?\"",
+        "ja": ""
+      },
+      {
+        "en": "I zoom close to Xao's face and kiss her clumsily... almost knocking against her teeth.",
+        "ja": ""
+      },
+      {
+        "en": "\"Mmmh mhnnghh... I never understood the purpose of exchanging saliva, but now I don't think it's so bad.\"",
+        "ja": ""
+      },
+      {
+        "en": "\"I think I'm starting to understand now. Is it like this?\"",
+        "ja": ""
+      },
+      {
+        "en": "\"Mm hmm nghh... mmuah...\"",
+        "ja": ""
+      },
+      {
+        "en": "\"Mmm... Nghh hnngh... ahh... Again.\"",
+        "ja": ""
+      },
+      {
+        "en": "\"Mm Hngh Mmuah... I didn't really get it at first, but I think I'm totally hooked.\"",
+        "ja": ""
+      },
+      {
+        "en": "\"Mmh, mmuah. Kissing makes my chest all warm. Hngh... Do it again.\"",
+        "ja": ""
+      },
+      {
+        "en": "It takes a moment for Xao to realize what's going on. She leans in awkwardly with a kiss.",
+        "ja": ""
+      }
+    ],
+    "breast": [
+      {
+        "en": "\"Is this... fun?\"",
+        "ja": ""
+      },
+      {
+        "en": "\"Do you like boobs that much? Hm? I'm not saying no. You can rub them as much as you like.\"",
+        "ja": ""
+      },
+      {
+        "en": "Xao barely has any reaction. She lets me rub against her soft boobs as if they were just any ordinary object to lend out.",
+        "ja": ""
+      },
+      {
+        "en": "\"Ahh... Hngh... It tickles if you keep doing that right there...\"",
+        "ja": ""
+      },
+      {
+        "en": "\"Ahh... Haa... My boobs feel tingly... I like it...\"",
+        "ja": ""
+      },
+      {
+        "en": "I flick and fondle her pink, erect nipples with my fingers.",
+        "ja": ""
+      },
+      {
+        "en": "\"Ahh... Ooh... You keep stimulating me there and I'll start to feel all weird...\"",
+        "ja": ""
+      },
+      {
+        "en": "\"Haahh! Ahh... My nipples...everything feels so good! Nghh! It feels so warm, so hot where you're pinching...\"",
+        "ja": ""
+      },
+      {
+        "en": "I fondle Xao's breasts. She's in rapture from the pleasure they now bring her.",
+        "ja": ""
+      },
+      {
+        "en": "\"Mm, ahh... You're so persistent about them. You like boobs that much...?\"",
+        "ja": ""
+      }
+    ],
+    "shallow": [
+      {
+        "en": "\"I feel it going inside me. Ahh... such a bizarre feeling.\"",
+        "ja": ""
+      },
+      {
+        "en": "\"I can feel it moving around inside me. It feels weird, like it's stretching me.\"",
+        "ja": ""
+      },
+      {
+        "en": "Xao's pussy hasn't adjusted to being entered by a cock yet.",
+        "ja": ""
+      },
+      {
+        "en": "\"Haa... ah, hngh... It makes me... make weird sounds...\"",
+        "ja": ""
+      },
+      {
+        "en": "\"Mmh, it's moving all around... Haahh, not that way, it feels better when you go deeper... Mm... ahh...\"",
+        "ja": ""
+      },
+      {
+        "en": "Xao moves her pelvis in rhythm with my thrusts. Her face looks so feminine, drunk with pleasure.",
+        "ja": ""
+      },
+      {
+        "en": "\"Ooh... ya ya... It feels so good... I love it...\"",
+        "ja": ""
+      },
+      {
+        "en": "\"Sex... ahh, is so nice... You keep pounding my pleasure spot... Oo! Oo yeah!\"",
+        "ja": ""
+      },
+      {
+        "en": "Whenever her erogenous zone is touched, her body trembles. Her fully aroused pussy readily takes my cock in, even moving up, as if inviting it in.",
+        "ja": ""
+      },
+      {
+        "en": "Her legs are spread open. Her pussy being penetrated is something she's grown accustomed to. The walls of her pussy quiver as if hungry for more.",
+        "ja": ""
+      }
+    ],
+    "hands": [
+      {
+        "en": "\"A better way is to lubricate with saliva.\"",
+        "ja": ""
+      },
+      {
+        "en": "\"It's weird to have a finger moving around in there.\"",
+        "ja": ""
+      },
+      {
+        "en": "I insert a finger into her vagina, but my awkward technique doesn't bring Xao any pleasure.",
+        "ja": ""
+      },
+      {
+        "en": "\"Mm, ahh... Haahh! Don't stop...\"",
+        "ja": ""
+      },
+      {
+        "en": "\"Hngh, mmh... That's not the right place. Hmm, ahh, oh yes—! That's that spot! Haangh!\"",
+        "ja": ""
+      },
+      {
+        "en": "I pause my exploration of her insides. My finger feels wet and sticky, covered with her love juices. Xao is panting heavily.",
+        "ja": ""
+      },
+      {
+        "en": "\"A finger inside...is a really odd sensation. But I can't call it pleasurable.\"",
+        "ja": ""
+      },
+      {
+        "en": "\"You're moving around inside... Don't be too rough. It hurts.\"",
+        "ja": ""
+      },
+      {
+        "en": "I insert a finger into her pussy, moving awkwardly.",
+        "ja": ""
+      },
+      {
+        "en": "\"Haa... Ahh! Hngh... It's tingly down there... It actually doesn't feel too bad doing this once in a while... Haahh...\"",
+        "ja": ""
+      }
+    ],
+    "femoral": [
+      {
+        "en": "\"Foreplay...? It doesn't matter to me. You can just stick it inside me.\"",
+        "ja": ""
+      },
+      {
+        "en": "\"Are you okay just feeling me over my panties?\"",
+        "ja": ""
+      },
+      {
+        "en": "Xao's calmness shows she's not really responsive to your caresses at all.",
+        "ja": ""
+      },
+      {
+        "en": "\"Ooh... Mm... I can kind of see why humans indulge in sexual acts.\"",
+        "ja": ""
+      },
+      {
+        "en": "\"Haahh! Ahh... Why are you touching me over my panties...? I'll have to change after this...\"",
+        "ja": ""
+      },
+      {
+        "en": "Her panties cling to the cleft of her crotch, creating a camel toe.",
+        "ja": ""
+      },
+      {
+        "en": "\"Nnngh... Ahh... I want you to stimulate me directly... Haahh!\"",
+        "ja": ""
+      },
+      {
+        "en": "\"My undies are totally soaked... Ngh! Hngh! Ahh! I can even feel your finger through it. Haahh...!\"",
+        "ja": ""
+      },
+      {
+        "en": "Her panties are caught in her slit. Even with a layer of fabric separating my finger from her, I can feel the soft and supple skin underneath, soaking wet and sticky. The feminine aroma of her nectar fills the air.",
+        "ja": ""
+      },
+      {
+        "en": "Her labia are swollen with excitement. Love juices are starting to drip out in silky threads. This wet pussy is ready to be penetrated.",
+        "ja": ""
+      }
+    ],
+    "hard": [
+      {
+        "en": "\"Ooh! Mm... Hngh...! This feels... This feels different than before... Ahh!\"",
+        "ja": ""
+      },
+      {
+        "en": "\"Ahh, it feels different... it's starting to feel good... so weird... Unhhh...\"",
+        "ja": ""
+      },
+      {
+        "en": "When I pound the deepest part of her pussy, Xao's body twitches like she's shocked by electricity. A strange pleasure and warmth emanate from deep within her.",
+        "ja": ""
+      },
+      {
+        "en": "\"It's too deep! Hngh, ahh... It hurts...\" \"Ahh, mmh... but... I don't want it to stop... Ahhh!\"",
+        "ja": ""
+      },
+      {
+        "en": "\"Ah ooh...! It's like your cock is kissing my cervix. Muah, muah, muah!!! Ahh! Hng!! I love it so much!\"",
+        "ja": ""
+      },
+      {
+        "en": "Xao's eyes look misty and ecstatic. Whenever my cock smashes her cervix, she lets out a high-pitch moan. Xao twists and gyrates her pelvis to meet my thrusts, as if craving more.",
+        "ja": ""
+      },
+      {
+        "en": "\"Mm, ahh... hngh... Don't stop...\"",
+        "ja": ""
+      },
+      {
+        "en": "\"Haahh, ah... hngh... It's taking over... all my senses. I can't... think of anything else...\"",
+        "ja": ""
+      },
+      {
+        "en": "I stop for a moment and Xao gyrates her hips to seek more pleasure.",
+        "ja": ""
+      },
+      {
+        "en": "The walls of her pussy pulsate as if alive. Xao is completely absorbed in the pleasures of sex.",
+        "ja": ""
+      }
+    ],
+    "orgasm": [
+      {
+        "en": "\"Ooh... Haa... I can feel it building... Ahh! It's so good! Hngh...\" Xao's body twitches from the electric current running through her. Her orgasm face looks like she's in a trance.",
+        "ja": ""
+      },
+      {
+        "en": "\"Haa! Ahh... What is this—ahh!? Haahh... This isn't like a normal orgasm... Hnghh! Xao moans and her delicate body shudders violently, losing all sense of herself. Two parts are being stimulated at the same time and the orgasm is exponentially enhanced. The overload of pleasure leaves her disoriented for a moment. \"Haa... Ooh... Ahh... This feels...so good.\"",
+        "ja": ""
+      },
+      {
+        "en": "\"Hnngh! Ahh... I'm coming... It's gonna be more explosive than ever... Ahh... The kind I can't control... Hnghh!\" Xao's whole body convulses and her toes curl. Volumes of clear fluid squirts out, making a mess of the bed sheets. \"Haa... Haa... That was awesome...\"",
+        "ja": ""
+      },
+      {
+        "en": "\"So it's...haa...like strenuous exercise. I'm so exhausted...ahh...but...I can't resist.\" \"I'm cumming, I'm really cumming! Ahh... Haa... Ahh...!\" Her mind completely blanks. Pulses of pleasure wash over her. Even a monster girl who can control kaiju succumbs to the pleasure of a quadruple orgasm.",
+        "ja": ""
+      },
+      {
+        "en": "\"Haa... Ooh... Wait—no... Ahh! Yeah! Waahh... Haa... Ahh!\" An orgasm so intense that words cannot describe the disorientation. An orgasm that could have been dangerous for any normal person. At this point, Xao's face looks unrecognizable, her whole body convulsing, her waist arching that it could break. \"Ooh... Haa... Ahh! Ahh... I...I'm cummingggg... I can't... stop!\"",
+        "ja": ""
+      },
+      {
+        "en": "\"Ahh... Ooh... Wait—no... Ahh! Yeah! Waahh... Haa... Ahh!\" She's gushing, unstoppable, like a broken faucet. \"Haa... Ahh... Hngh...\" Even a powerful alien invader could be rendered disoriented after an intense orgasm such as this. After a while, Xao regains consciousness. \"This...is even more amazing than amazing...\"",
+        "ja": ""
+      }
+    ],
+    "cum": [
+      {
+        "en": "I'm at my limit... Ahh!",
+        "ja": ""
+      },
+      {
+        "en": "I can't hold back anymore, I'm gonna cum!",
+        "ja": ""
+      },
+      {
+        "en": "I can't resist this pleasure anymore! I'm gonna blow my load...! *Splooge*...!",
+        "ja": ""
+      },
+      {
+        "en": "\"Some of the spunk from your cock got on me... You need to help me clean up later.\"",
+        "ja": ""
+      },
+      {
+        "en": "\"Is this some way of marking me as yours? Pleasure? No, it just kind of tickles.\"",
+        "ja": ""
+      },
+      {
+        "en": "I rub my rod against the ample fullness of her chest. Xao watches in silence, unable to understand the meaning behind this action.",
+        "ja": ""
+      },
+      {
+        "en": "I've run out of libido. I guess I'll stop here...",
+        "ja": ""
+      },
+      {
+        "en": "I'm all jizzed out. Let's get some rest tonight.",
+        "ja": ""
+      },
+      {
+        "en": "I'm all tapped out. But maybe if I maintain an erection... No, I can't do it. Let's just go to sleep.",
+        "ja": ""
+      },
+      {
+        "en": "The amount of semen pumped into Xao's body has exceeded the human limit. With all that man-milk in her, she could make a debut in fetish porn.",
+        "ja": ""
+      }
+    ],
+    "pause": [
+      {
+        "en": "\"Already finished...?\"",
+        "ja": ""
+      },
+      {
+        "en": "\"Sexual intercourse is the act of joining genitals, but... I can't obtain any pleasure from it.\"",
+        "ja": ""
+      },
+      {
+        "en": "I stop mid-thrust. Xao doesn't seem to be getting any pleasure from this.",
+        "ja": ""
+      },
+      {
+        "en": "\"Ooh... Ahh... Why don't you keep going...?\"",
+        "ja": ""
+      },
+      {
+        "en": "\"Mm, Hngh... It feels kind of nice. I don't hate this... Keep doing it.\"",
+        "ja": ""
+      },
+      {
+        "en": "I stop deliberately. I see Xao panting in a sultry, coquettish way.",
+        "ja": ""
+      },
+      {
+        "en": "Xao gives me a concerned look, but doesn't say anything... Even an alien invader knows not to harm a man's pride.",
+        "ja": ""
+      }
+    ]
+  },
+  "models": {
+    "kaijuprincess1/HCG_01": {
+      "skinScheme": "kp1",
+      "speaker": "Xao",
+      "bgm": "/kaijuprincess1-audio/bgm12.mp3",
+      "sfx": {
+        "se504": [
+          "se504.mp3",
+          "se505.mp3",
+          "se506.mp3"
+        ],
+        "se507": [
+          "se507.mp3",
+          "se508.mp3"
+        ],
+        "se604": [
+          "se604.mp3",
+          "se605.mp3",
+          "se606.mp3"
+        ],
+        "Water_Start": [
+          "se503.mp3",
+          "se512.mp3"
+        ],
+        "Cum_Start": [
+          "se601.mp3",
+          "se602.mp3",
+          "se603.mp3",
+          "se604.mp3"
+        ],
+        "egg": "se521.mp3",
+        "wand": "se522.mp3",
+        "kiss": [
+          "se513.mp3",
+          "se514.mp3",
+          "se515.mp3"
+        ],
+        "spank": [
+          "se509.mp3",
+          "se510.mp3",
+          "se511.mp3"
+        ]
+      },
+      "voices": {
+        "low": [
+          "se1077_ja.mp3",
+          "se1079_ja.mp3"
+        ],
+        "mid": [
+          "se1080_ja.mp3",
+          "se1081_ja.mp3"
+        ],
+        "high": [
+          "se1082_ja.mp3",
+          "se1088_ja.mp3"
+        ],
+        "climax": [
+          "se1083_ja.mp3",
+          "se1084_ja.mp3",
+          "se1085_ja.mp3"
+        ]
+      },
+      "dialogues": {
+        "idle": [
+          {
+            "en": "\"Already finished...?\"",
+            "ja": ""
+          },
+          {
+            "en": "\"Sexual intercourse is the act of joining genitals, but... I can't obtain any pleasure from it.\"",
+            "ja": ""
+          },
+          {
+            "en": "I stop mid-thrust. Xao doesn't seem to be getting any pleasure from this.",
+            "ja": ""
+          },
+          {
+            "en": "\"Ooh... Ahh... Why don't you keep going...?\"",
+            "ja": ""
+          },
+          {
+            "en": "\"Mm, Hngh... It feels kind of nice. I don't hate this... Keep doing it.\"",
+            "ja": ""
+          },
+          {
+            "en": "I stop deliberately. I see Xao panting in a sultry, coquettish way.",
+            "ja": ""
+          },
+          {
+            "en": "Is that it? So you're satisfied just watching and not doing anything?",
+            "ja": ""
+          }
+        ],
+        "kiss": [
+          {
+            "en": "\"Ooh, I think I know what this means. It's what pets do to show friendship, right?\"",
+            "ja": ""
+          },
+          {
+            "en": "\"Why are you using your tongue to wrestle with mine?\"",
+            "ja": ""
+          },
+          {
+            "en": "I zoom close to Xao's face and kiss her clumsily... almost knocking against her teeth.",
+            "ja": ""
+          },
+          {
+            "en": "\"Mmmh mhnnghh... I never understood the purpose of exchanging saliva, but now I don't think it's so bad.\"",
+            "ja": ""
+          },
+          {
+            "en": "\"I think I'm starting to understand now. Is it like this?\"",
+            "ja": ""
+          },
+          {
+            "en": "\"Mm hmm nghh... mmuah...\"",
+            "ja": ""
+          },
+          {
+            "en": "\"Mmm... Nghh hnngh... ahh... Again.\"",
+            "ja": ""
+          },
+          {
+            "en": "\"Mm Hngh Mmuah... I didn't really get it at first, but I think I'm totally hooked.\"",
+            "ja": ""
+          },
+          {
+            "en": "\"Mmh, mmuah. Kissing makes my chest all warm. Hngh... Do it again.\"",
+            "ja": ""
+          },
+          {
+            "en": "It takes a moment for Xao to realize what's going on. She leans in awkwardly with a kiss.",
+            "ja": ""
+          }
+        ],
+        "breast": [
+          {
+            "en": "\"Is this... fun?\"",
+            "ja": ""
+          },
+          {
+            "en": "\"Do you like boobs that much? Hm? I'm not saying no. You can rub them as much as you like.\"",
+            "ja": ""
+          },
+          {
+            "en": "Xao barely has any reaction. She lets me rub against her soft boobs as if they were just any ordinary object to lend out.",
+            "ja": ""
+          },
+          {
+            "en": "\"Ahh... Hngh... It tickles if you keep doing that right there...\"",
+            "ja": ""
+          },
+          {
+            "en": "\"Ahh... Haa... My boobs feel tingly... I like it...\"",
+            "ja": ""
+          },
+          {
+            "en": "I flick and fondle her pink, erect nipples with my fingers.",
+            "ja": ""
+          },
+          {
+            "en": "\"Ahh... Ooh... You keep stimulating me there and I'll start to feel all weird...\"",
+            "ja": ""
+          },
+          {
+            "en": "\"Haahh! Ahh... My nipples...everything feels so good! Nghh! It feels so warm, so hot where you're pinching...\"",
+            "ja": ""
+          },
+          {
+            "en": "I fondle Xao's breasts. She's in rapture from the pleasure they now bring her.",
+            "ja": ""
+          },
+          {
+            "en": "\"Mm, ahh... You're so persistent about them. You like boobs that much...?\"",
+            "ja": ""
+          }
+        ],
+        "shallow": [
+          {
+            "en": "\"I feel it going inside me. Ahh... such a bizarre feeling.\"",
+            "ja": ""
+          },
+          {
+            "en": "\"I can feel it moving around inside me. It feels weird, like it's stretching me.\"",
+            "ja": ""
+          },
+          {
+            "en": "Xao's pussy hasn't adjusted to being entered by a cock yet.",
+            "ja": ""
+          },
+          {
+            "en": "\"Haa... ah, hngh... It makes me... make weird sounds...\"",
+            "ja": ""
+          },
+          {
+            "en": "\"Mmh, it's moving all around... Haahh, not that way, it feels better when you go deeper... Mm... ahh...\"",
+            "ja": ""
+          },
+          {
+            "en": "Xao moves her pelvis in rhythm with my thrusts. Her face looks so feminine, drunk with pleasure.",
+            "ja": ""
+          },
+          {
+            "en": "\"Ooh... ya ya... It feels so good... I love it...\"",
+            "ja": ""
+          },
+          {
+            "en": "\"Sex... ahh, is so nice... You keep pounding my pleasure spot... Oo! Oo yeah!\"",
+            "ja": ""
+          },
+          {
+            "en": "Whenever her erogenous zone is touched, her body trembles. Her fully aroused pussy readily takes my cock in, even moving up, as if inviting it in.",
+            "ja": ""
+          },
+          {
+            "en": "Her legs are spread open. Her pussy being penetrated is something she's grown accustomed to. The walls of her pussy quiver as if hungry for more.",
+            "ja": ""
+          }
+        ],
+        "hands": [
+          {
+            "en": "\"A better way is to lubricate with saliva.\"",
+            "ja": ""
+          },
+          {
+            "en": "\"It's weird to have a finger moving around in there.\"",
+            "ja": ""
+          },
+          {
+            "en": "I insert a finger into her vagina, but my awkward technique doesn't bring Xao any pleasure.",
+            "ja": ""
+          },
+          {
+            "en": "\"Mm, ahh... Haahh! Don't stop...\"",
+            "ja": ""
+          },
+          {
+            "en": "\"Hngh, mmh... That's not the right place. Hmm, ahh, oh yes—! That's that spot! Haangh!\"",
+            "ja": ""
+          },
+          {
+            "en": "I pause my exploration of her insides. My finger feels wet and sticky, covered with her love juices. Xao is panting heavily.",
+            "ja": ""
+          },
+          {
+            "en": "\"A finger inside...is a really odd sensation. But I can't call it pleasurable.\"",
+            "ja": ""
+          },
+          {
+            "en": "\"You're moving around inside... Don't be too rough. It hurts.\"",
+            "ja": ""
+          },
+          {
+            "en": "I insert a finger into her pussy, moving awkwardly.",
+            "ja": ""
+          },
+          {
+            "en": "\"Haa... Ahh! Hngh... It's tingly down there... It actually doesn't feel too bad doing this once in a while... Haahh...\"",
+            "ja": ""
+          }
+        ],
+        "femoral": [
+          {
+            "en": "\"Foreplay...? It doesn't matter to me. You can just stick it inside me.\"",
+            "ja": ""
+          },
+          {
+            "en": "\"Are you okay just feeling me over my panties?\"",
+            "ja": ""
+          },
+          {
+            "en": "Xao's calmness shows she's not really responsive to your caresses at all.",
+            "ja": ""
+          },
+          {
+            "en": "\"Ooh... Mm... I can kind of see why humans indulge in sexual acts.\"",
+            "ja": ""
+          },
+          {
+            "en": "\"Haahh! Ahh... Why are you touching me over my panties...? I'll have to change after this...\"",
+            "ja": ""
+          },
+          {
+            "en": "Her panties cling to the cleft of her crotch, creating a camel toe.",
+            "ja": ""
+          },
+          {
+            "en": "\"Nnngh... Ahh... I want you to stimulate me directly... Haahh!\"",
+            "ja": ""
+          },
+          {
+            "en": "\"My undies are totally soaked... Ngh! Hngh! Ahh! I can even feel your finger through it. Haahh...!\"",
+            "ja": ""
+          },
+          {
+            "en": "Her panties are caught in her slit. Even with a layer of fabric separating my finger from her, I can feel the soft and supple skin underneath, soaking wet and sticky. The feminine aroma of her nectar fills the air.",
+            "ja": ""
+          },
+          {
+            "en": "Her labia are swollen with excitement. Love juices are starting to drip out in silky threads. This wet pussy is ready to be penetrated.",
+            "ja": ""
+          }
+        ],
+        "hard": [
+          {
+            "en": "\"Ooh! Mm... Hngh...! This feels... This feels different than before... Ahh!\"",
+            "ja": ""
+          },
+          {
+            "en": "\"Ahh, it feels different... it's starting to feel good... so weird... Unhhh...\"",
+            "ja": ""
+          },
+          {
+            "en": "When I pound the deepest part of her pussy, Xao's body twitches like she's shocked by electricity. A strange pleasure and warmth emanate from deep within her.",
+            "ja": ""
+          },
+          {
+            "en": "\"It's too deep! Hngh, ahh... It hurts...\" \"Ahh, mmh... but... I don't want it to stop... Ahhh!\"",
+            "ja": ""
+          },
+          {
+            "en": "\"Ah ooh...! It's like your cock is kissing my cervix. Muah, muah, muah!!! Ahh! Hng!! I love it so much!\"",
+            "ja": ""
+          },
+          {
+            "en": "Xao's eyes look misty and ecstatic. Whenever my cock smashes her cervix, she lets out a high-pitch moan. Xao twists and gyrates her pelvis to meet my thrusts, as if craving more.",
+            "ja": ""
+          },
+          {
+            "en": "\"Mm, ahh... hngh... Don't stop...\"",
+            "ja": ""
+          },
+          {
+            "en": "\"Haahh, ah... hngh... It's taking over... all my senses. I can't... think of anything else...\"",
+            "ja": ""
+          },
+          {
+            "en": "I stop for a moment and Xao gyrates her hips to seek more pleasure.",
+            "ja": ""
+          },
+          {
+            "en": "The walls of her pussy pulsate as if alive. Xao is completely absorbed in the pleasures of sex.",
+            "ja": ""
+          }
+        ],
+        "orgasm": [
+          {
+            "en": "\"Ooh... Haa... I can feel it building... Ahh! It's so good! Hngh...\" Xao's body twitches from the electric current running through her. Her orgasm face looks like she's in a trance.",
+            "ja": ""
+          },
+          {
+            "en": "\"Haa! Ahh... What is this—ahh!? Haahh... This isn't like a normal orgasm... Hnghh! Xao moans and her delicate body shudders violently, losing all sense of herself. Two parts are being stimulated at the same time and the orgasm is exponentially enhanced. The overload of pleasure leaves her disoriented for a moment. \"Haa... Ooh... Ahh... This feels...so good.\"",
+            "ja": ""
+          },
+          {
+            "en": "\"Hnngh! Ahh... I'm coming... It's gonna be more explosive than ever... Ahh... The kind I can't control... Hnghh!\" Xao's whole body convulses and her toes curl. Volumes of clear fluid squirts out, making a mess of the bed sheets. \"Haa... Haa... That was awesome...\"",
+            "ja": ""
+          },
+          {
+            "en": "\"So it's...haa...like strenuous exercise. I'm so exhausted...ahh...but...I can't resist.\" \"I'm cumming, I'm really cumming! Ahh... Haa... Ahh...!\" Her mind completely blanks. Pulses of pleasure wash over her. Even a monster girl who can control kaiju succumbs to the pleasure of a quadruple orgasm.",
+            "ja": ""
+          },
+          {
+            "en": "\"Haa... Ooh... Wait—no... Ahh! Yeah! Waahh... Haa... Ahh!\" An orgasm so intense that words cannot describe the disorientation. An orgasm that could have been dangerous for any normal person. At this point, Xao's face looks unrecognizable, her whole body convulsing, her waist arching that it could break. \"Ooh... Haa... Ahh! Ahh... I...I'm cummingggg... I can't... stop!\"",
+            "ja": ""
+          },
+          {
+            "en": "\"Ahh... Ooh... Wait—no... Ahh! Yeah! Waahh... Haa... Ahh!\" She's gushing, unstoppable, like a broken faucet. \"Haa... Ahh... Hngh...\" Even a powerful alien invader could be rendered disoriented after an intense orgasm such as this. After a while, Xao regains consciousness. \"This...is even more amazing than amazing...\"",
+            "ja": ""
+          }
+        ],
+        "cum": [
+          {
+            "en": "I'm at my limit... Ahh!",
+            "ja": ""
+          },
+          {
+            "en": "I can't hold back anymore, I'm gonna cum!",
+            "ja": ""
+          },
+          {
+            "en": "I can't resist this pleasure anymore! I'm gonna blow my load...! *Splooge*...!",
+            "ja": ""
+          },
+          {
+            "en": "\"Some of the spunk from your cock got on me... You need to help me clean up later.\"",
+            "ja": ""
+          },
+          {
+            "en": "\"Is this some way of marking me as yours? Pleasure? No, it just kind of tickles.\"",
+            "ja": ""
+          },
+          {
+            "en": "I rub my rod against the ample fullness of her chest. Xao watches in silence, unable to understand the meaning behind this action.",
+            "ja": ""
+          },
+          {
+            "en": "I've run out of libido. I guess I'll stop here...",
+            "ja": ""
+          },
+          {
+            "en": "I'm all jizzed out. Let's get some rest tonight.",
+            "ja": ""
+          },
+          {
+            "en": "I'm all tapped out. But maybe if I maintain an erection... No, I can't do it. Let's just go to sleep.",
+            "ja": ""
+          },
+          {
+            "en": "The amount of semen pumped into Xao's body has exceeded the human limit. With all that man-milk in her, she could make a debut in fetish porn.",
+            "ja": ""
+          }
+        ],
+        "pause": [
+          {
+            "en": "\"Already finished...?\"",
+            "ja": ""
+          },
+          {
+            "en": "\"Sexual intercourse is the act of joining genitals, but... I can't obtain any pleasure from it.\"",
+            "ja": ""
+          },
+          {
+            "en": "I stop mid-thrust. Xao doesn't seem to be getting any pleasure from this.",
+            "ja": ""
+          },
+          {
+            "en": "\"Ooh... Ahh... Why don't you keep going...?\"",
+            "ja": ""
+          },
+          {
+            "en": "\"Mm, Hngh... It feels kind of nice. I don't hate this... Keep doing it.\"",
+            "ja": ""
+          },
+          {
+            "en": "I stop deliberately. I see Xao panting in a sultry, coquettish way.",
+            "ja": ""
+          },
+          {
+            "en": "Xao gives me a concerned look, but doesn't say anything... Even an alien invader knows not to harm a man's pride.",
+            "ja": ""
+          }
+        ]
+      },
+      "costumes": [
+        {
+          "key": "Default",
+          "label": "Default",
+          "prefix": "1",
+          "defaultUnder": "1"
+        },
+        {
+          "key": "Miko",
+          "label": "Shrine Maiden",
+          "prefix": "2",
+          "defaultUnder": "2"
+        },
+        {
+          "key": "Maid",
+          "label": "Maid",
+          "prefix": "3",
+          "defaultUnder": "4"
+        },
+        {
+          "key": "Swimsuit",
+          "label": "Swimsuit",
+          "prefix": "4",
+          "defaultUnder": "0"
+        },
+        {
+          "key": "Magical",
+          "label": "Magical Girl",
+          "prefix": "5",
+          "defaultUnder": "7"
+        },
+        {
+          "key": "Bikini",
+          "label": "Bikini",
+          "prefix": "6",
+          "defaultUnder": "0"
+        }
+      ],
+      "hairstyles": [],
+      "actionAnims": {
+        "idle": "1",
+        "hands": "4",
+        "femoral": "2",
+        "shallow": "2",
+        "hard": "3",
+        "orgasm": "9",
+        "cum": "9"
+      },
+      "hasManHands": true,
+      "hasPussyToys": false,
+      "hasPussyLick": false,
+      "emotions": [
+        {
+          "idx": 1,
+          "label": "Default",
+          "slots": [
+            "F_Face_Default"
+          ]
+        },
+        {
+          "idx": 2,
+          "label": "Ignore",
+          "slots": [
+            "F_Face_Ignore"
+          ]
+        },
+        {
+          "idx": 3,
+          "label": "Closed",
+          "slots": [
+            "F_Face_Close",
+            "Shy_Lv1"
+          ]
+        },
+        {
+          "idx": 4,
+          "label": "Smile",
+          "slots": [
+            "F_Face_Smile",
+            "Shy_Lv1"
+          ]
+        },
+        {
+          "idx": 5,
+          "label": "Shock",
+          "slots": [
+            "F_Face_Shock",
+            "Shy_Lv1"
+          ]
+        },
+        {
+          "idx": 6,
+          "label": "Pant",
+          "slots": [
+            "F_Face_Pant",
+            "Shy_Lv2"
+          ]
+        },
+        {
+          "idx": 7,
+          "label": "Pant (Shy)",
+          "slots": [
+            "F_Face_Pant",
+            "Shy_Lv3"
+          ]
+        },
+        {
+          "idx": 8,
+          "label": "Heart (Small)",
+          "slots": [
+            "F_Face_Heart_S",
+            "Shy_Lv2"
+          ]
+        },
+        {
+          "idx": 9,
+          "label": "Heart (Big)",
+          "slots": [
+            "F_Face_Heart_B",
+            "Shy_Lv3"
+          ]
+        },
+        {
+          "idx": 10,
+          "label": "Orgasm",
+          "slots": [
+            "F_Face_Heart_B",
+            "F_Face_Pant",
+            "Shy_Lv3"
+          ]
+        }
+      ],
+      "managedEmotionSlots": [
+        "F_Face_Close",
+        "F_Face_Default",
+        "F_Face_Heart_B",
+        "F_Face_Heart_S",
+        "F_Face_Ignore",
+        "F_Face_Pant",
+        "F_Face_Shock",
+        "F_Face_Smile",
+        "Shy_Lv1",
+        "Shy_Lv2",
+        "Shy_Lv3"
+      ],
+      "actionSlots": {
+        "hands": [
+          "M_Man_Hand"
+        ],
+        "insert": [
+          "M_GG"
+        ],
+        "panty": [
+          "Panty"
+        ],
+        "managed": [
+          "M_Man_Hand",
+          "M_GG",
+          "Kiss"
+        ]
+      },
+      "fxSlots": {
+        "sweat1": [
+          "Sweat_Head_S",
+          "Sweat_Body_S",
+          "Sweat_Hip_S"
+        ],
+        "sweat2": [
+          "Sweat_Head_B",
+          "Sweat_Body_B",
+          "Sweat_Hip_B"
+        ],
+        "wet1": [
+          "Water_Pussy_S",
+          "Water_Pussy_M"
+        ],
+        "wet2": [
+          "Water_Pussy_Up",
+          "Water_Pussy_Dw"
+        ],
+        "semen": [
+          "Semen_Pussy",
+          "Semen_Hip",
+          "Semen_Body",
+          "Semen_Head",
+          "Semen_Hair"
+        ],
+        "jet": [
+          "Semen_Pussy"
+        ]
+      },
+      "keyedSlots": [
+        "Pant",
+        "Panty",
+        "Water_Pussy_S",
+        "Water_Pussy_Up",
+        "Water_Pussy_Dw"
+      ],
+      "availableSkins": [
+        "default",
+        "000",
+        "001",
+        "002",
+        "003",
+        "004",
+        "005",
+        "006",
+        "007",
+        "100",
+        "101",
+        "102",
+        "103",
+        "104",
+        "105",
+        "106",
+        "107",
+        "200",
+        "201",
+        "202",
+        "203",
+        "204",
+        "205",
+        "206",
+        "207",
+        "300",
+        "301",
+        "302",
+        "303",
+        "304",
+        "305",
+        "306",
+        "307",
+        "400",
+        "500",
+        "501",
+        "502",
+        "503",
+        "504",
+        "505",
+        "506",
+        "507",
+        "600"
+      ],
+      "availableSlots": [
+        "BG",
+        "ForeArm_R",
+        "C_Mitzu_ForeArm_R",
+        "C_Miko_ForeArm_R",
+        "C_Mei_ForeArm_R",
+        "C_Maho_ForeArm_R",
+        "C_Def_ForeArm_R",
+        "Clothe_12",
+        "Pillow",
+        "pillow",
+        "Clothe_13",
+        "Clothe_11",
+        "Clothe_10",
+        "Clothe_9",
+        "C_Mitzu_Pillow",
+        "C_Mitzu_Ribbon",
+        "C_Mitzu_Hat_Up",
+        "C_Mitzu_Hat",
+        "C_Miko_Ribbon",
+        "C_Mitzu_Hat_Clipping",
+        "C_Def_Shadow",
+        "C_Def_Hat_B",
+        "Hair_B",
+        "C_Maho_Skirt_B",
+        "C_Def_Hat_Ear",
+        "Chest",
+        "C_Suku_Chest",
+        "C_Mitzu_Chest",
+        "C_Miko_Chest",
+        "C_Mei_Chest_Lv2",
+        "C_Mei_Chest_Lv1",
+        "C_Maho_Chest",
+        "C_Def_Chest",
+        "Body_Lv2",
+        "Clothe_8",
+        "Kiss",
+        "Body",
+        "P_Suku_Body",
+        "P_OK_Body",
+        "P_Mitzu_Body",
+        "P_Miko_Body_Lv2",
+        "P_Miko_Body_Lv1",
+        "P_Mei_Body_Lv2",
+        "P_Mei_Body_Lv1",
+        "P_Maho_Body_Lv2",
+        "P_Maho_Body_Lv1",
+        "P_Def_Body",
+        "Body_Lv1",
+        "Clothe_underwear_5",
+        "C_Maho_Neck_Acc",
+        "Semen_Body",
+        "M_Nipple",
+        "M_Chikubi",
+        "ForeArm_L",
+        "C_Mitzu_ForeArm_L",
+        "C_Miko_ForeArm_L",
+        "C_Mei_ForeArm_L",
+        "C_Maho_ForeArm_L",
+        "C_Def_ForeArm_L",
+        "C_Mei_Skirt_B",
+        "Hair_L",
+        "C_Maho_Skirt_F",
+        "Clothe_7",
+        "Clothe_6",
+        "Clothe_5",
+        "M_Hip_Lv1",
+        "M_Hip_Lv2",
+        "panty_Suku_Pantsu",
+        "panty_OK_Pantsu",
+        "panty_Miko_Pantsu",
+        "panty_Mei_Pantsu",
+        "panty_Maho_Pantsu",
+        "panty_Def_Pantsu",
+        "Panty",
+        "U_Miko_Socks_L_Dw",
+        "U_Mei_Socks_W_Dw",
+        "U_Mei_Socks_B_Dw",
+        "U_Maho_Socks_L_Dw",
+        "Underwear_2",
+        "Underwear_6",
+        "Semen_Hip",
+        "M_Calf_Lv1",
+        "M_Calf_Lv2",
+        "Sweat_Hip_B",
+        "Underwear_7",
+        "U_Miko_Socks_S_Up",
+        "U_Miko_Socks_L_Up",
+        "U_Mei_Socks_W_Up",
+        "U_Mei_Socks_B_Up",
+        "U_Maho_Socks_S_Up",
+        "U_Maho_Socks_L_Up",
+        "Underwear_1",
+        "Clothe_underwear_4",
+        "Clothe_underwear_3",
+        "C_Mei_Ribbon_B",
+        "C_Mei_Skirt_Shodow",
+        "C_Mei_Skirt_F",
+        "Clothe_4",
+        "Clothe_3",
+        "Clothe_2",
+        "panty_Mitzu_Pantsu",
+        "Hair_M",
+        "Head",
+        "Shy_Lv1",
+        "Shy_Lv2",
+        "Shy_Lv3",
+        "Semen_Head",
+        "Hair_Shadow",
+        "F_Face_Close",
+        "F_Face_Default",
+        "F_Face_Heart_B",
+        "F_Face_Heart_S",
+        "F_Face_Ignore",
+        "F_Face_Pant",
+        "F_Face_Shock",
+        "F_Face_Smile",
+        "Sweat_Head_B",
+        "Sweat_Head_S",
+        "Sweat_Body_S",
+        "Sweat_Hip_S",
+        "Sweat_Body_B",
+        "Hair_F",
+        "Semen_Hair",
+        "C_Mei_Ribbon_F",
+        "C_Maho_Head_Acc",
+        "C_Def_Hat_F",
+        "Clothe_1",
+        "Pant",
+        "M_Pussy_Lv3",
+        "M_Pussy_Lv2",
+        "M_Pussy_Lv1",
+        "Semen_Pussy",
+        "Water_Pussy_M",
+        "Water_Pussy_Dw",
+        "Hair_B_R1_Path",
+        "Hair_L_Path",
+        "Hair_B_R2_Path",
+        "Hair_B_L2_Path",
+        "Hair_B_L1_Path",
+        "M_Man_Hand_Clipping",
+        "M_Man_Hand",
+        "M_GG_Clipping",
+        "M_GG",
+        "Water_Pussy_Up",
+        "Water_Pussy_S",
+        "GG_Path",
+        "Def_Hat_L_Path",
+        "Def_Hat_R_Path",
+        "M_Foot_R_Lv2",
+        "Underwear_8"
+      ]
+    },
+    "kaijuprincess1/Shower_Normal": {
+      "skinScheme": "kp1-bath-front",
+      "speaker": "Xao",
+      "bgm": "/kaijuprincess1-audio/bgm13.mp3",
+      "sfx": {
+        "Hand_Breast_SE": [
+          "se743.mp3",
+          "se744.mp3",
+          "se745.mp3",
+          "se746.mp3",
+          "se747.mp3",
+          "se748.mp3"
+        ],
+        "Hand_Leg_SE": [
+          "se743.mp3",
+          "se744.mp3",
+          "se745.mp3",
+          "se746.mp3",
+          "se747.mp3",
+          "se748.mp3"
+        ],
+        "Hand_Pussy_SE": [
+          "se743.mp3",
+          "se744.mp3",
+          "se745.mp3",
+          "se746.mp3",
+          "se747.mp3",
+          "se748.mp3"
+        ],
+        "Hand_Underarm_SE": [
+          "se743.mp3",
+          "se744.mp3",
+          "se745.mp3",
+          "se746.mp3",
+          "se747.mp3",
+          "se748.mp3"
+        ],
+        "Hand_Ass_SE": [
+          "se743.mp3",
+          "se744.mp3",
+          "se745.mp3",
+          "se746.mp3",
+          "se747.mp3",
+          "se748.mp3"
+        ],
+        "Hand_Back_SE": [
+          "se743.mp3",
+          "se744.mp3",
+          "se745.mp3",
+          "se746.mp3",
+          "se747.mp3",
+          "se748.mp3"
+        ],
+        "Hand_Shoulder_SE": [
+          "se743.mp3",
+          "se744.mp3",
+          "se745.mp3",
+          "se746.mp3",
+          "se747.mp3",
+          "se748.mp3"
+        ],
+        "JJ_Underarm_SE": [
+          "se743.mp3",
+          "se744.mp3",
+          "se745.mp3",
+          "se746.mp3",
+          "se747.mp3",
+          "se748.mp3"
+        ],
+        "JJ_Ass_Caress_SE": [
+          "se743.mp3",
+          "se744.mp3",
+          "se745.mp3",
+          "se746.mp3",
+          "se747.mp3",
+          "se748.mp3"
+        ],
+        "JJ_Back_Caress_SE": [
+          "se743.mp3",
+          "se744.mp3",
+          "se745.mp3",
+          "se746.mp3",
+          "se747.mp3",
+          "se748.mp3"
+        ],
+        "JJ_Shoulder_Caress_SE": [
+          "se743.mp3",
+          "se744.mp3",
+          "se745.mp3",
+          "se746.mp3",
+          "se747.mp3",
+          "se748.mp3"
+        ],
+        "Lick_SE": [
+          "se743.mp3",
+          "se744.mp3",
+          "se745.mp3",
+          "se746.mp3",
+          "se747.mp3",
+          "se748.mp3"
+        ],
+        "Water_Start": [
+          "se743.mp3",
+          "se744.mp3",
+          "se745.mp3",
+          "se746.mp3",
+          "se747.mp3",
+          "se748.mp3"
+        ],
+        "Cum_Start": [
+          "se749.mp3",
+          "se750.mp3"
+        ],
+        "Act_JJ _SE": [
+          "se504.mp3",
+          "se505.mp3",
+          "se506.mp3",
+          "se507.mp3",
+          "se508.mp3"
+        ],
+        "egg": "se521.mp3",
+        "wand": "se522.mp3",
+        "kiss": [
+          "se703_ja.mp3",
+          "se704_ja.mp3",
+          "se705_ja.mp3"
+        ],
+        "spank": [
+          "se740.mp3",
+          "se741.mp3",
+          "se742.mp3"
+        ]
+      },
+      "voices": {
+        "low": [
+          "se706_ja.mp3",
+          "se707_ja.mp3",
+          "se708_ja.mp3"
+        ],
+        "mid": [
+          "se709_ja.mp3",
+          "se710_ja.mp3",
+          "se711_ja.mp3",
+          "se715_ja.mp3",
+          "se716_ja.mp3"
+        ],
+        "high": [
+          "se712_ja.mp3",
+          "se713_ja.mp3",
+          "se714_ja.mp3",
+          "se717_ja.mp3"
+        ],
+        "climax": [
+          "se1083_ja.mp3",
+          "se1084_ja.mp3",
+          "se1085_ja.mp3"
+        ]
+      },
+      "dialogues": {
+        "idle": [
+          {
+            "en": "Staring at me isn't going to get me clean.",
+            "ja": ""
+          },
+          {
+            "en": "I'm sticky all over... Clean me up.",
+            "ja": ""
+          },
+          {
+            "en": "That feels good...but I'm no cleaner than before. Or is that on purpose?",
+            "ja": ""
+          },
+          {
+            "en": "What are you doing...? Is that all?",
+            "ja": ""
+          },
+          {
+            "en": "I know that wasn't enough for you, so...you can do more stuff to me if you want.",
+            "ja": ""
+          },
+          {
+            "en": "Nngh... Wash me, and then...touch me some more. You know where it feels good... Mm...",
+            "ja": ""
+          },
+          {
+            "en": "Nngh...ohh...haa... I want more... Showering...feels so good... I like it... More... I want more...",
+            "ja": ""
+          },
+          {
+            "en": "Ohh... Don't stop... Nngh... I don't care if I get dirty, I want more... Ohh, yeah!",
+            "ja": ""
+          }
+        ],
+        "kiss": [
+          {
+            "en": "Are we supposed to kiss while showering?",
+            "ja": ""
+          },
+          {
+            "en": "I'm going to get dirty... Never mind. That's not important.",
+            "ja": ""
+          },
+          {
+            "en": "Forgetting all about showering, Xao begins responding to your kiss.",
+            "ja": ""
+          },
+          {
+            "en": "Xao looks dazed as she loses herself in your kiss.",
+            "ja": ""
+          },
+          {
+            "en": "Is this...how Earthlings wash their face?",
+            "ja": ""
+          },
+          {
+            "en": "Xao is completely focused on the intertwining of her tongue and yours.",
+            "ja": ""
+          },
+          {
+            "en": "Nngh... *slurp*... Mmm...",
+            "ja": ""
+          },
+          {
+            "en": "Xao wears a blissed-out expression, her eyes hazy with desire.",
+            "ja": ""
+          },
+          {
+            "en": "Spit is supposed to be dirty. Isn't kissing just going to get me dirtier?",
+            "ja": ""
+          }
+        ],
+        "breast": [
+          {
+            "en": "Are you washing my chest? Or just playing with it?",
+            "ja": ""
+          },
+          {
+            "en": "You can wash me here some more... It feels good.",
+            "ja": ""
+          },
+          {
+            "en": "You knead...*a-hem*...wash Xao's enormous tits.",
+            "ja": ""
+          },
+          {
+            "en": "Your big hands knead her ample tits, squeezing their voluptuousness into different shapes.",
+            "ja": ""
+          },
+          {
+            "en": "It feels kind of different from when you touch them while I'm lying down.",
+            "ja": ""
+          },
+          {
+            "en": "The place you're touching...*moan*...feels so hot... So good...",
+            "ja": ""
+          },
+          {
+            "en": "Mmm... Ah... Hnnngh... Right there...keep washing right there...",
+            "ja": ""
+          },
+          {
+            "en": "As your hands play with her tits, squishing them into different shapes, Xao moans out loud in pleasure.",
+            "ja": ""
+          },
+          {
+            "en": "You want to touch them? We can spend a little longer in the shower.",
+            "ja": ""
+          },
+          {
+            "en": "Ahhh... That kind of tickles.",
+            "ja": ""
+          }
+        ],
+        "shallow": [
+          {
+            "en": "Xao experiences the pleasure of orgasm.",
+            "ja": ""
+          },
+          {
+            "en": "The pleasure of orgasm and the shower water simultaneously wash over Xao.",
+            "ja": ""
+          },
+          {
+            "en": "Xao trembles in the throes of orgasm.",
+            "ja": ""
+          },
+          {
+            "en": "Xao quivers as her pussy becomes soaking wet.",
+            "ja": ""
+          },
+          {
+            "en": "Xao's body tenses, spasming in orgasm.",
+            "ja": ""
+          },
+          {
+            "en": "Pleasure overwhelms Xao, body and soul.",
+            "ja": ""
+          }
+        ],
+        "hands": [
+          {
+            "en": "Does this part need massaging too?",
+            "ja": ""
+          },
+          {
+            "en": "I keep thinking you don't play fair... *moan*...",
+            "ja": ""
+          },
+          {
+            "en": "This isn't just helping me relax...it's also making me want to have sex.",
+            "ja": ""
+          },
+          {
+            "en": "After the massage, Xao's whole body is loose and relaxed.",
+            "ja": ""
+          },
+          {
+            "en": "Mm... Oh, my back feels looser now.",
+            "ja": ""
+          },
+          {
+            "en": "The sensation of her back trembling under your hands feels faintly suggestive.",
+            "ja": ""
+          },
+          {
+            "en": "As you massage her back, you can feel Xao's faint moans.",
+            "ja": ""
+          },
+          {
+            "en": "When Xao is turned on, even her back becomes an erogenous zone.",
+            "ja": ""
+          },
+          {
+            "en": "Can your back get stiff even if you're just lying down?",
+            "ja": ""
+          },
+          {
+            "en": "Mm...mmph...mmph.",
+            "ja": ""
+          }
+        ],
+        "femoral": [
+          {
+            "en": "Don't you think it's dirty, washing me like that?",
+            "ja": ""
+          },
+          {
+            "en": "Nn... Ohh... I'm getting wet again... Getting dirty again... Ahhh...",
+            "ja": ""
+          },
+          {
+            "en": "Xao's legs shift restlessly, sweet nectar flowing from her pussy.",
+            "ja": ""
+          },
+          {
+            "en": "The sensation of having her clit licked makes Xao's body shake as if electrocuted.",
+            "ja": ""
+          },
+          {
+            "en": "Ooo... Washing me with your tongue...is kind of weird.",
+            "ja": ""
+          },
+          {
+            "en": "Your tongue parts the softness of her lower lips. She's soaking wet inside, too.",
+            "ja": ""
+          },
+          {
+            "en": "With the tip of your tongue, you taste the sticky heat of her wetness.",
+            "ja": ""
+          },
+          {
+            "en": "Nngh...ahh...nn...haa! Ahh... Xao moans beautifully.",
+            "ja": ""
+          },
+          {
+            "en": "I don't think... Nngh... This is going to make me clean... Ah!",
+            "ja": ""
+          }
+        ],
+        "hard": [
+          {
+            "en": "Xao experiences the pleasure of orgasm.",
+            "ja": ""
+          },
+          {
+            "en": "The pleasure of orgasm and the shower water simultaneously wash over Xao.",
+            "ja": ""
+          },
+          {
+            "en": "Xao trembles in the throes of orgasm.",
+            "ja": ""
+          },
+          {
+            "en": "Xao quivers as her pussy becomes soaking wet.",
+            "ja": ""
+          },
+          {
+            "en": "Xao's body tenses, spasming in orgasm.",
+            "ja": ""
+          },
+          {
+            "en": "Pleasure overwhelms Xao, body and soul.",
+            "ja": ""
+          }
+        ],
+        "orgasm": [
+          {
+            "en": "Xao experiences the pleasure of orgasm.",
+            "ja": ""
+          },
+          {
+            "en": "The pleasure of orgasm and the shower water simultaneously wash over Xao.",
+            "ja": ""
+          },
+          {
+            "en": "Xao trembles in the throes of orgasm.",
+            "ja": ""
+          },
+          {
+            "en": "Xao quivers as her pussy becomes soaking wet.",
+            "ja": ""
+          },
+          {
+            "en": "Xao's body tenses, spasming in orgasm.",
+            "ja": ""
+          },
+          {
+            "en": "Pleasure overwhelms Xao, body and soul.",
+            "ja": ""
+          },
+          {
+            "en": "Orgasm after orgasm leaves Xao unable to catch her breath.",
+            "ja": ""
+          },
+          {
+            "en": "Xao shivers violently, wracked by one orgasm after another.",
+            "ja": ""
+          }
+        ],
+        "cum": [
+          {
+            "en": "Will this work as shower gel...? No? That's a shame...you always produce so much of it.",
+            "ja": ""
+          },
+          {
+            "en": "Oh! You got it on me. It's all hot and sticky... If you don't wash it off, I'll be dirtier than when we got in the shower.",
+            "ja": ""
+          },
+          {
+            "en": "Aren't you going to rinse me off? I mean the bubbles...and the other sticky stuff.",
+            "ja": ""
+          },
+          {
+            "en": "Thick white cum pours down over Xao.",
+            "ja": ""
+          },
+          {
+            "en": "In this moment, the essence of life is released.",
+            "ja": ""
+          },
+          {
+            "en": "Can't hold back any longer—I'm cumming!",
+            "ja": ""
+          }
+        ],
+        "pause": [
+          {
+            "en": "Will this work as shower gel...? No? That's a shame...you always produce so much of it.",
+            "ja": ""
+          },
+          {
+            "en": "Oh! You got it on me. It's all hot and sticky... If you don't wash it off, I'll be dirtier than when we got in the shower.",
+            "ja": ""
+          },
+          {
+            "en": "Aren't you going to rinse me off? I mean the bubbles...and the other sticky stuff.",
+            "ja": ""
+          },
+          {
+            "en": "Staring at me isn't going to get me clean.",
+            "ja": ""
+          },
+          {
+            "en": "I'm sticky all over... Clean me up.",
+            "ja": ""
+          },
+          {
+            "en": "That feels good...but I'm no cleaner than before. Or is that on purpose?",
+            "ja": ""
+          },
+          {
+            "en": "What are you doing...? Is that all?",
+            "ja": ""
+          },
+          {
+            "en": "I know that wasn't enough for you, so...you can do more stuff to me if you want.",
+            "ja": ""
+          },
+          {
+            "en": "Nngh... Wash me, and then...touch me some more. You know where it feels good... Mm...",
+            "ja": ""
+          },
+          {
+            "en": "Nngh...ohh...haa... I want more... Showering...feels so good... I like it... More... I want more...",
+            "ja": ""
+          }
+        ]
+      },
+      "costumes": [],
+      "hairstyles": [],
+      "actionAnims": {
+        "idle": "Act_Idle",
+        "hands": "Act_Caress",
+        "femoral": "Act_Caress",
+        "shallow": "Act_Caress",
+        "hard": "Act_Caress",
+        "orgasm": "Act_Orgasm",
+        "cum": "Act_Cum"
+      },
+      "hasManHands": true,
+      "hasPussyToys": false,
+      "hasPussyLick": true,
+      "emotions": [
+        {
+          "idx": 1,
+          "label": "Normal",
+          "slots": [
+            "Face_Normal"
+          ]
+        },
+        {
+          "idx": 2,
+          "label": "Confused",
+          "slots": [
+            "Face_Confuse"
+          ]
+        },
+        {
+          "idx": 3,
+          "label": "Smile",
+          "slots": [
+            "Face_Smile"
+          ]
+        },
+        {
+          "idx": 4,
+          "label": "Bliss",
+          "slots": [
+            "Face_EyesHalf",
+            "Blush"
+          ]
+        },
+        {
+          "idx": 5,
+          "label": "Annoyed",
+          "slots": [
+            "Face_Uhappy"
+          ]
+        },
+        {
+          "idx": 6,
+          "label": "Heart",
+          "slots": [
+            "Face_Heart",
+            "Heart",
+            "Blush"
+          ]
+        }
+      ],
+      "managedEmotionSlots": [
+        "Blush",
+        "Face_Confuse",
+        "Face_EyesHalf",
+        "Face_Heart",
+        "Face_Normal",
+        "Face_Smile",
+        "Face_Uhappy",
+        "Heart"
+      ],
+      "fxSlots": {
+        "sweat1": [
+          "Bubble_Arm_Lv1_Sd",
+          "Bubble_Arm_Lv2_Sd",
+          "Bubble_Body",
+          "Bubble_Body_Sd",
+          "Bubble_Calf_L_Lv2_Sd",
+          "Bubble_Calf_R_Lv2_Sd",
+          "Bubble_Lick_Oppai_Lv1_Sd",
+          "Bubble_Lick_Oppai_Lv2_Sd",
+          "Bubble_Man_Oppai_Sd",
+          "Bubble_Oppai_Lv1_Sd",
+          "Bubble_Oppai_Lv2_Sd",
+          "Bubble_Thigh_L_Lv2_Sd",
+          "Bubble_Thigh_R_Lv2_Sd"
+        ],
+        "sweat2": [
+          "Bubble_Arm_Lv1",
+          "Bubble_Arm_Lv2",
+          "Bubble_Calf_L_Lv1",
+          "Bubble_Calf_L_Lv2",
+          "Bubble_Calf_R_Lv1",
+          "Bubble_Calf_R_Lv2",
+          "Bubble_Foot_L_Lv1",
+          "Bubble_Foot_L_Lv2",
+          "Bubble_Foot_R_Lv1",
+          "Bubble_Foot_R_Lv2",
+          "Bubble_Head",
+          "Bubble_Lick_Oppai_Lv1",
+          "Bubble_Lick_Oppai_Lv2",
+          "Bubble_Man_Oppai",
+          "Bubble_Oppai_Lv1",
+          "Bubble_Oppai_Lv2",
+          "Bubble_Pussy",
+          "Bubble_Thigh_L_Lv2",
+          "Bubble_Thigh_R_Lv2"
+        ],
+        "wet1": [
+          "WaterDrop_Body",
+          "WaterDrop_Body_Sd",
+          "WaterDrop_Calf_L_Lv1_Sd",
+          "WaterDrop_Calf_L_Lv2_Sd",
+          "WaterDrop_Calf_R_Lv1_Sd",
+          "WaterDrop_Calf_R_Lv2_Sd",
+          "WaterDrop_Hair",
+          "WaterDrop_Lick_Oppai_Lv1_Sd",
+          "WaterDrop_Lick_Oppai_Lv2_Sd",
+          "WaterDrop_Man_Oppai_Sd",
+          "WaterDrop_Oppai_Lv1_Sd",
+          "WaterDrop_Oppai_Lv2_Sd",
+          "WaterDrop_Pussy_Sd",
+          "WaterDrop_Thigh_L_Lv2_Sd",
+          "WaterDrop_Thigh_R_Lv2_Sd"
+        ],
+        "wet2": [
+          "WaterDrop_Calf_L_Lv1",
+          "WaterDrop_Calf_L_Lv2",
+          "WaterDrop_Calf_R_Lv1",
+          "WaterDrop_Calf_R_Lv2",
+          "WaterDrop_Lick_Oppai_Lv1",
+          "WaterDrop_Lick_Oppai_Lv2",
+          "WaterDrop_Man_Oppai",
+          "WaterDrop_Oppai_Lv1",
+          "WaterDrop_Oppai_Lv2",
+          "WaterDrop_Pussy",
+          "WaterDrop_Thigh_L_Lv2",
+          "WaterDrop_Thigh_R_Lv2"
+        ],
+        "semen": [
+          "Semen_Arm_Lv2_B",
+          "Semen_Arm_Lv2_B_Sd",
+          "Semen_Arm_Lv2_S",
+          "Semen_Arm_Lv2_S_Sd",
+          "Semen_Face_B",
+          "Semen_Face_S",
+          "Semen_Foot_L_Lv1_B",
+          "Semen_Foot_L_Lv1_B_Sd",
+          "Semen_Foot_L_Lv1_S",
+          "Semen_Foot_L_Lv1_S_Sd",
+          "Semen_Foot_R_Lv1_B",
+          "Semen_Foot_R_Lv1_B_Sd",
+          "Semen_Foot_R_Lv1_S",
+          "Semen_Foot_R_Lv1_S_Sd",
+          "Semen_Lick_Oppai_Lv1_B",
+          "Semen_Lick_Oppai_Lv1_B_Sd",
+          "Semen_Lick_Oppai_Lv1_S",
+          "Semen_Lick_Oppai_Lv1_S_Sd",
+          "Semen_Lick_Oppai_Lv2_B",
+          "Semen_Lick_Oppai_Lv2_B_Sd",
+          "Semen_Lick_Oppai_Lv2_S",
+          "Semen_Lick_Oppai_Lv2_S_Sd",
+          "Semen_Man_Oppai_B",
+          "Semen_Man_Oppai_B_Sd",
+          "Semen_Man_Oppai_S",
+          "Semen_Man_Oppai_S_Sd",
+          "Semen_Oppai_B",
+          "Semen_Oppai_B_Sd",
+          "Semen_Oppai_S",
+          "Semen_Oppai_S_Sd",
+          "Semen_Pussy_B",
+          "Semen_Pussy_B_Sd",
+          "Semen_Pussy_S",
+          "Semen_Pussy_S_Sd",
+          "Semen_Shoot_Arm",
+          "Semen_Shoot_Leg",
+          "Semen_Shoot_Pussy"
+        ],
+        "jet": [
+          "Semen_Arm_Lv2_B",
+          "Semen_Arm_Lv2_B_Sd",
+          "Semen_Face_B",
+          "Semen_Foot_L_Lv1_B",
+          "Semen_Foot_L_Lv1_B_Sd",
+          "Semen_Foot_R_Lv1_B",
+          "Semen_Foot_R_Lv1_B_Sd",
+          "Semen_Lick_Oppai_Lv1_B",
+          "Semen_Lick_Oppai_Lv1_B_Sd",
+          "Semen_Lick_Oppai_Lv2_B",
+          "Semen_Lick_Oppai_Lv2_B_Sd",
+          "Semen_Man_Oppai_B",
+          "Semen_Man_Oppai_B_Sd",
+          "Semen_Oppai_B",
+          "Semen_Oppai_B_Sd",
+          "Semen_Pussy_B",
+          "Semen_Pussy_B_Sd",
+          "Semen_Shoot_Arm",
+          "Semen_Shoot_Leg",
+          "Semen_Shoot_Pussy"
+        ]
+      },
+      "keyedSlots": [],
+      "availableSkins": [
+        "default",
+        "Arm/Arm_Lv1",
+        "Arm/Arm_Lv2",
+        "Leg/Leg_Lv1",
+        "Leg/Leg_Lv2",
+        "Man/Man_Hand_Arm",
+        "Man/Man_Hand_Leg",
+        "Man/Man_Hand_Pussy",
+        "Man/Man_JJ_Arm",
+        "Man/Man_JJ_Leg",
+        "Man/Man_JJ_Pussy",
+        "Man/Man_Lick_Arm",
+        "Man/Man_Lick_Leg",
+        "Man/Man_Lick_Oppai",
+        "Man/Man_Lick_Pussy",
+        "Man/Man_TouchBreast",
+        "Oppai/Oppai_Lick_Lv1",
+        "Oppai/Oppai_Lick_Lv2",
+        "Oppai/Oppai_Lv1",
+        "Oppai/Oppai_Lv2"
+      ],
+      "availableSlots": [
+        "Arm_Lv1",
+        "Body_Lv1",
+        "Arm_Lv2",
+        "Bubble_Arm_Lv1_Sd",
+        "Bubble_Arm_Lv1",
+        "Bubble_Arm_Lv2_Sd",
+        "Bubble_Arm_Lv2",
+        "Body_Lv2",
+        "Bubble_Pussy",
+        "Semen_Pussy_S_Sd",
+        "Semen_Pussy_S",
+        "Semen_Pussy_B_Sd",
+        "Semen_Pussy_B",
+        "Semen_Arm_Lv2_S_Sd",
+        "Semen_Arm_Lv2_S",
+        "Semen_Arm_Lv2_B_Sd",
+        "Semen_Arm_Lv2_B",
+        "WaterDrop_Body_Sd",
+        "WaterDrop_Body",
+        "Bubble_Body_Sd",
+        "Bubble_Body",
+        "WaterDrop_Pussy_Sd",
+        "WaterDrop_Pussy",
+        "ArmDwL_Lv2",
+        "Oppai_Lv2",
+        "Man_Lick_Oppai_Lv2",
+        "Semen_Lick_Oppai_Lv2_B_Sd",
+        "Semen_Lick_Oppai_Lv2_S_Sd",
+        "Semen_Lick_Oppai_Lv2_B",
+        "Semen_Lick_Oppai_Lv2_S",
+        "WaterDrop_Lick_Oppai_Lv2_Sd",
+        "WaterDrop_Lick_Oppai_Lv2",
+        "Bubble_Oppai_Lv2_Sd",
+        "Bubble_Oppai_Lv2",
+        "Bubble_Lick_Oppai_Lv2_Sd",
+        "Bubble_Lick_Oppai_Lv2",
+        "WaterDrop_Oppai_Lv2_Sd",
+        "WaterDrop_Oppai_Lv2",
+        "Oppai_Lv1",
+        "Man_Lick_Oppai_Lv1",
+        "WaterDrop_Lick_Oppai_Lv1_Sd",
+        "WaterDrop_Lick_Oppai_Lv1",
+        "WaterDrop_Oppai_Lv1_Sd",
+        "WaterDrop_Oppai_Lv1",
+        "Bubble_Oppai_Lv1_Sd",
+        "Bubble_Oppai_Lv1",
+        "Bubble_Lick_Oppai_Lv1_Sd",
+        "Bubble_Lick_Oppai_Lv1",
+        "Man_Oppai",
+        "WaterDrop_Man_Oppai_Sd",
+        "WaterDrop_Man_Oppai",
+        "Bubble_Man_Oppai_Sd",
+        "Bubble_Man_Oppai",
+        "Semen_Man_Oppai_B_Sd",
+        "Semen_Man_Oppai_S_Sd",
+        "Semen_Man_Oppai_B",
+        "Semen_Man_Oppai_S",
+        "Semen_Oppai_B_Sd",
+        "Semen_Oppai_S_Sd",
+        "Semen_Oppai_B",
+        "Semen_Oppai_S",
+        "Semen_Lick_Oppai_Lv1_B_Sd",
+        "Semen_Lick_Oppai_Lv1_S_Sd",
+        "Semen_Lick_Oppai_Lv1_B",
+        "Semen_Lick_Oppai_Lv1_S",
+        "Thigh_R_Lv2",
+        "WaterDrop_Thigh_R_Lv2_Sd",
+        "WaterDrop_Thigh_R_Lv2",
+        "Bubble_Thigh_R_Lv2_Sd",
+        "Bubble_Thigh_R_Lv2",
+        "Thigh_L_Lv2",
+        "WaterDrop_Thigh_L_Lv2_Sd",
+        "WaterDrop_Thigh_L_Lv2",
+        "Bubble_Thigh_L_Lv2_Sd",
+        "Bubble_Thigh_L_Lv2",
+        "Thigh_R_Lv1",
+        "Thigh_L_Lv1",
+        "Leg_Man_JJ",
+        "Calf_L_Lv2",
+        "WaterDrop_Calf_L_Lv2_Sd",
+        "WaterDrop_Calf_L_Lv2",
+        "Bubble_Calf_L_Lv2_Sd",
+        "Bubble_Calf_L_Lv2",
+        "Bubble_Foot_L_Lv2",
+        "Calf_R_Lv2",
+        "WaterDrop_Calf_R_Lv2_Sd",
+        "Bubble_Calf_R_Lv2_Sd",
+        "Bubble_Calf_R_Lv2",
+        "Bubble_Foot_R_Lv2",
+        "WaterDrop_Calf_R_Lv2",
+        "Calf_R_Lv1",
+        "Semen_Foot_R_Lv1_B_Sd",
+        "Semen_Foot_R_Lv1_S_Sd",
+        "Semen_Foot_R_Lv1_B",
+        "Semen_Foot_R_Lv1_S",
+        "WaterDrop_Calf_R_Lv1_Sd",
+        "WaterDrop_Calf_R_Lv1",
+        "Bubble_Calf_R_Lv1",
+        "Bubble_Foot_R_Lv1",
+        "Calf_L_Lv1",
+        "WaterDrop_Calf_L_Lv1_Sd",
+        "WaterDrop_Calf_L_Lv1",
+        "Semen_Foot_L_Lv1_B_Sd",
+        "Semen_Foot_L_Lv1_S_Sd",
+        "Semen_Foot_L_Lv1_B",
+        "Semen_Foot_L_Lv1_S",
+        "Bubble_Foot_L_Lv1",
+        "Bubble_Calf_L_Lv1",
+        "Hair_B",
+        "Head",
+        "Semen_Face_S",
+        "Semen_Face_B",
+        "Bubble_Head",
+        "Blush",
+        "Hair_Sd",
+        "Hair_F",
+        "Face_Normal",
+        "Face_EyesHalf",
+        "Face_Heart",
+        "Heart",
+        "Face_Uhappy",
+        "Face_Confuse",
+        "Face_Smile",
+        "Hair_F2",
+        "WaterDrop_Hair",
+        "Man_Hand_Sd",
+        "Leg_Man_Hand",
+        "Leg_Man_Mouth",
+        "Arm_Man_Hand",
+        "Pussy_Man_Hand_Sd",
+        "Pussy_Man_Hand",
+        "Arm_Man_JJ",
+        "Pussy_Man_JJ",
+        "Semen_Shoot_Arm",
+        "Semen_Shoot_Pussy",
+        "Semen_Shoot_Leg",
+        "Arm_Man_Mouth",
+        "Oppai_Man_Mouth_Lv1",
+        "Pussy_Man_Mouth"
+      ]
+    },
+    "kaijuprincess1/Shower_Back": {
+      "skinScheme": "kp1-bath-back",
+      "speaker": "Xao",
+      "bgm": "/kaijuprincess1-audio/bgm13.mp3",
+      "sfx": {
+        "Hand_Breast_SE": [
+          "se743.mp3",
+          "se744.mp3",
+          "se745.mp3",
+          "se746.mp3",
+          "se747.mp3",
+          "se748.mp3"
+        ],
+        "Hand_Leg_SE": [
+          "se743.mp3",
+          "se744.mp3",
+          "se745.mp3",
+          "se746.mp3",
+          "se747.mp3",
+          "se748.mp3"
+        ],
+        "Hand_Pussy_SE": [
+          "se743.mp3",
+          "se744.mp3",
+          "se745.mp3",
+          "se746.mp3",
+          "se747.mp3",
+          "se748.mp3"
+        ],
+        "Hand_Underarm_SE": [
+          "se743.mp3",
+          "se744.mp3",
+          "se745.mp3",
+          "se746.mp3",
+          "se747.mp3",
+          "se748.mp3"
+        ],
+        "Hand_Ass_SE": [
+          "se743.mp3",
+          "se744.mp3",
+          "se745.mp3",
+          "se746.mp3",
+          "se747.mp3",
+          "se748.mp3"
+        ],
+        "Hand_Back_SE": [
+          "se743.mp3",
+          "se744.mp3",
+          "se745.mp3",
+          "se746.mp3",
+          "se747.mp3",
+          "se748.mp3"
+        ],
+        "Hand_Shoulder_SE": [
+          "se743.mp3",
+          "se744.mp3",
+          "se745.mp3",
+          "se746.mp3",
+          "se747.mp3",
+          "se748.mp3"
+        ],
+        "JJ_Underarm_SE": [
+          "se743.mp3",
+          "se744.mp3",
+          "se745.mp3",
+          "se746.mp3",
+          "se747.mp3",
+          "se748.mp3"
+        ],
+        "JJ_Ass_Caress_SE": [
+          "se743.mp3",
+          "se744.mp3",
+          "se745.mp3",
+          "se746.mp3",
+          "se747.mp3",
+          "se748.mp3"
+        ],
+        "JJ_Back_Caress_SE": [
+          "se743.mp3",
+          "se744.mp3",
+          "se745.mp3",
+          "se746.mp3",
+          "se747.mp3",
+          "se748.mp3"
+        ],
+        "JJ_Shoulder_Caress_SE": [
+          "se743.mp3",
+          "se744.mp3",
+          "se745.mp3",
+          "se746.mp3",
+          "se747.mp3",
+          "se748.mp3"
+        ],
+        "Lick_SE": [
+          "se743.mp3",
+          "se744.mp3",
+          "se745.mp3",
+          "se746.mp3",
+          "se747.mp3",
+          "se748.mp3"
+        ],
+        "Water_Start": [
+          "se743.mp3",
+          "se744.mp3",
+          "se745.mp3",
+          "se746.mp3",
+          "se747.mp3",
+          "se748.mp3"
+        ],
+        "Cum_Start": [
+          "se749.mp3",
+          "se750.mp3"
+        ],
+        "Act_JJ _SE": [
+          "se504.mp3",
+          "se505.mp3",
+          "se506.mp3",
+          "se507.mp3",
+          "se508.mp3"
+        ],
+        "egg": "se521.mp3",
+        "wand": "se522.mp3",
+        "kiss": [
+          "se703_ja.mp3",
+          "se704_ja.mp3",
+          "se705_ja.mp3"
+        ],
+        "spank": [
+          "se740.mp3",
+          "se741.mp3",
+          "se742.mp3"
+        ]
+      },
+      "voices": {
+        "low": [
+          "se706_ja.mp3",
+          "se707_ja.mp3",
+          "se708_ja.mp3"
+        ],
+        "mid": [
+          "se709_ja.mp3",
+          "se710_ja.mp3",
+          "se711_ja.mp3",
+          "se715_ja.mp3",
+          "se716_ja.mp3"
+        ],
+        "high": [
+          "se712_ja.mp3",
+          "se713_ja.mp3",
+          "se714_ja.mp3",
+          "se717_ja.mp3"
+        ],
+        "climax": [
+          "se1083_ja.mp3",
+          "se1084_ja.mp3",
+          "se1085_ja.mp3"
+        ]
+      },
+      "dialogues": {
+        "idle": [
+          {
+            "en": "Staring at me isn't going to get me clean.",
+            "ja": ""
+          },
+          {
+            "en": "I'm sticky all over... Clean me up.",
+            "ja": ""
+          },
+          {
+            "en": "That feels good...but I'm no cleaner than before. Or is that on purpose?",
+            "ja": ""
+          },
+          {
+            "en": "What are you doing...? Is that all?",
+            "ja": ""
+          },
+          {
+            "en": "I know that wasn't enough for you, so...you can do more stuff to me if you want.",
+            "ja": ""
+          },
+          {
+            "en": "Nngh... Wash me, and then...touch me some more. You know where it feels good... Mm...",
+            "ja": ""
+          },
+          {
+            "en": "Nngh...ohh...haa... I want more... Showering...feels so good... I like it... More... I want more...",
+            "ja": ""
+          },
+          {
+            "en": "Ohh... Don't stop... Nngh... I don't care if I get dirty, I want more... Ohh, yeah!",
+            "ja": ""
+          }
+        ],
+        "kiss": [
+          {
+            "en": "Are we supposed to kiss while showering?",
+            "ja": ""
+          },
+          {
+            "en": "I'm going to get dirty... Never mind. That's not important.",
+            "ja": ""
+          },
+          {
+            "en": "Forgetting all about showering, Xao begins responding to your kiss.",
+            "ja": ""
+          },
+          {
+            "en": "Xao looks dazed as she loses herself in your kiss.",
+            "ja": ""
+          },
+          {
+            "en": "Is this...how Earthlings wash their face?",
+            "ja": ""
+          },
+          {
+            "en": "Xao is completely focused on the intertwining of her tongue and yours.",
+            "ja": ""
+          },
+          {
+            "en": "Nngh... *slurp*... Mmm...",
+            "ja": ""
+          },
+          {
+            "en": "Xao wears a blissed-out expression, her eyes hazy with desire.",
+            "ja": ""
+          },
+          {
+            "en": "Spit is supposed to be dirty. Isn't kissing just going to get me dirtier?",
+            "ja": ""
+          }
+        ],
+        "breast": [
+          {
+            "en": "Are you washing my chest? Or just playing with it?",
+            "ja": ""
+          },
+          {
+            "en": "You can wash me here some more... It feels good.",
+            "ja": ""
+          },
+          {
+            "en": "You knead...*a-hem*...wash Xao's enormous tits.",
+            "ja": ""
+          },
+          {
+            "en": "Your big hands knead her ample tits, squeezing their voluptuousness into different shapes.",
+            "ja": ""
+          },
+          {
+            "en": "It feels kind of different from when you touch them while I'm lying down.",
+            "ja": ""
+          },
+          {
+            "en": "The place you're touching...*moan*...feels so hot... So good...",
+            "ja": ""
+          },
+          {
+            "en": "Mmm... Ah... Hnnngh... Right there...keep washing right there...",
+            "ja": ""
+          },
+          {
+            "en": "As your hands play with her tits, squishing them into different shapes, Xao moans out loud in pleasure.",
+            "ja": ""
+          },
+          {
+            "en": "You want to touch them? We can spend a little longer in the shower.",
+            "ja": ""
+          },
+          {
+            "en": "Ahhh... That kind of tickles.",
+            "ja": ""
+          }
+        ],
+        "shallow": [
+          {
+            "en": "Xao experiences the pleasure of orgasm.",
+            "ja": ""
+          },
+          {
+            "en": "The pleasure of orgasm and the shower water simultaneously wash over Xao.",
+            "ja": ""
+          },
+          {
+            "en": "Xao trembles in the throes of orgasm.",
+            "ja": ""
+          },
+          {
+            "en": "Xao quivers as her pussy becomes soaking wet.",
+            "ja": ""
+          },
+          {
+            "en": "Xao's body tenses, spasming in orgasm.",
+            "ja": ""
+          },
+          {
+            "en": "Pleasure overwhelms Xao, body and soul.",
+            "ja": ""
+          }
+        ],
+        "hands": [
+          {
+            "en": "Does this part need massaging too?",
+            "ja": ""
+          },
+          {
+            "en": "I keep thinking you don't play fair... *moan*...",
+            "ja": ""
+          },
+          {
+            "en": "This isn't just helping me relax...it's also making me want to have sex.",
+            "ja": ""
+          },
+          {
+            "en": "After the massage, Xao's whole body is loose and relaxed.",
+            "ja": ""
+          },
+          {
+            "en": "Mm... Oh, my back feels looser now.",
+            "ja": ""
+          },
+          {
+            "en": "The sensation of her back trembling under your hands feels faintly suggestive.",
+            "ja": ""
+          },
+          {
+            "en": "As you massage her back, you can feel Xao's faint moans.",
+            "ja": ""
+          },
+          {
+            "en": "When Xao is turned on, even her back becomes an erogenous zone.",
+            "ja": ""
+          },
+          {
+            "en": "Can your back get stiff even if you're just lying down?",
+            "ja": ""
+          },
+          {
+            "en": "Mm...mmph...mmph.",
+            "ja": ""
+          }
+        ],
+        "femoral": [
+          {
+            "en": "Don't you think it's dirty, washing me like that?",
+            "ja": ""
+          },
+          {
+            "en": "Nn... Ohh... I'm getting wet again... Getting dirty again... Ahhh...",
+            "ja": ""
+          },
+          {
+            "en": "Xao's legs shift restlessly, sweet nectar flowing from her pussy.",
+            "ja": ""
+          },
+          {
+            "en": "The sensation of having her clit licked makes Xao's body shake as if electrocuted.",
+            "ja": ""
+          },
+          {
+            "en": "Ooo... Washing me with your tongue...is kind of weird.",
+            "ja": ""
+          },
+          {
+            "en": "Your tongue parts the softness of her lower lips. She's soaking wet inside, too.",
+            "ja": ""
+          },
+          {
+            "en": "With the tip of your tongue, you taste the sticky heat of her wetness.",
+            "ja": ""
+          },
+          {
+            "en": "Nngh...ahh...nn...haa! Ahh... Xao moans beautifully.",
+            "ja": ""
+          },
+          {
+            "en": "I don't think... Nngh... This is going to make me clean... Ah!",
+            "ja": ""
+          }
+        ],
+        "hard": [
+          {
+            "en": "Xao experiences the pleasure of orgasm.",
+            "ja": ""
+          },
+          {
+            "en": "The pleasure of orgasm and the shower water simultaneously wash over Xao.",
+            "ja": ""
+          },
+          {
+            "en": "Xao trembles in the throes of orgasm.",
+            "ja": ""
+          },
+          {
+            "en": "Xao quivers as her pussy becomes soaking wet.",
+            "ja": ""
+          },
+          {
+            "en": "Xao's body tenses, spasming in orgasm.",
+            "ja": ""
+          },
+          {
+            "en": "Pleasure overwhelms Xao, body and soul.",
+            "ja": ""
+          }
+        ],
+        "orgasm": [
+          {
+            "en": "Xao experiences the pleasure of orgasm.",
+            "ja": ""
+          },
+          {
+            "en": "The pleasure of orgasm and the shower water simultaneously wash over Xao.",
+            "ja": ""
+          },
+          {
+            "en": "Xao trembles in the throes of orgasm.",
+            "ja": ""
+          },
+          {
+            "en": "Xao quivers as her pussy becomes soaking wet.",
+            "ja": ""
+          },
+          {
+            "en": "Xao's body tenses, spasming in orgasm.",
+            "ja": ""
+          },
+          {
+            "en": "Pleasure overwhelms Xao, body and soul.",
+            "ja": ""
+          },
+          {
+            "en": "Orgasm after orgasm leaves Xao unable to catch her breath.",
+            "ja": ""
+          },
+          {
+            "en": "Xao shivers violently, wracked by one orgasm after another.",
+            "ja": ""
+          }
+        ],
+        "cum": [
+          {
+            "en": "Will this work as shower gel...? No? That's a shame...you always produce so much of it.",
+            "ja": ""
+          },
+          {
+            "en": "Oh! You got it on me. It's all hot and sticky... If you don't wash it off, I'll be dirtier than when we got in the shower.",
+            "ja": ""
+          },
+          {
+            "en": "Aren't you going to rinse me off? I mean the bubbles...and the other sticky stuff.",
+            "ja": ""
+          },
+          {
+            "en": "Thick white cum pours down over Xao.",
+            "ja": ""
+          },
+          {
+            "en": "In this moment, the essence of life is released.",
+            "ja": ""
+          },
+          {
+            "en": "Can't hold back any longer—I'm cumming!",
+            "ja": ""
+          }
+        ],
+        "pause": [
+          {
+            "en": "Will this work as shower gel...? No? That's a shame...you always produce so much of it.",
+            "ja": ""
+          },
+          {
+            "en": "Oh! You got it on me. It's all hot and sticky... If you don't wash it off, I'll be dirtier than when we got in the shower.",
+            "ja": ""
+          },
+          {
+            "en": "Aren't you going to rinse me off? I mean the bubbles...and the other sticky stuff.",
+            "ja": ""
+          },
+          {
+            "en": "Staring at me isn't going to get me clean.",
+            "ja": ""
+          },
+          {
+            "en": "I'm sticky all over... Clean me up.",
+            "ja": ""
+          },
+          {
+            "en": "That feels good...but I'm no cleaner than before. Or is that on purpose?",
+            "ja": ""
+          },
+          {
+            "en": "What are you doing...? Is that all?",
+            "ja": ""
+          },
+          {
+            "en": "I know that wasn't enough for you, so...you can do more stuff to me if you want.",
+            "ja": ""
+          },
+          {
+            "en": "Nngh... Wash me, and then...touch me some more. You know where it feels good... Mm...",
+            "ja": ""
+          },
+          {
+            "en": "Nngh...ohh...haa... I want more... Showering...feels so good... I like it... More... I want more...",
+            "ja": ""
+          }
+        ]
+      },
+      "costumes": [],
+      "hairstyles": [],
+      "actionAnims": {
+        "idle": "Act_Idle",
+        "hands": "Act_Caress",
+        "femoral": "Act_Caress",
+        "shallow": "Act_Caress",
+        "hard": "Act_JJ",
+        "orgasm": "Act_Orgasm",
+        "cum": "Act_Cum"
+      },
+      "hasManHands": true,
+      "hasPussyToys": false,
+      "hasPussyLick": true,
+      "emotions": [
+        {
+          "idx": 1,
+          "label": "Normal",
+          "slots": [
+            "Face_Normal"
+          ]
+        },
+        {
+          "idx": 2,
+          "label": "Confused",
+          "slots": [
+            "Face_Confuse"
+          ]
+        },
+        {
+          "idx": 3,
+          "label": "Smile",
+          "slots": [
+            "Face_Smile"
+          ]
+        },
+        {
+          "idx": 4,
+          "label": "Bliss",
+          "slots": [
+            "Face_EyesHalf",
+            "Blush"
+          ]
+        },
+        {
+          "idx": 5,
+          "label": "Annoyed",
+          "slots": [
+            "Face_Uhappy"
+          ]
+        },
+        {
+          "idx": 6,
+          "label": "Heart",
+          "slots": [
+            "Face_Heart",
+            "Heart",
+            "Blush"
+          ]
+        }
+      ],
+      "managedEmotionSlots": [
+        "Blush",
+        "Face_Confuse",
+        "Face_EyesHalf",
+        "Face_Heart",
+        "Face_Normal",
+        "Face_Smile",
+        "Face_Uhappy",
+        "Heart"
+      ],
+      "fxSlots": {
+        "sweat1": [
+          "Bubble_Arm_L_Sd",
+          "Bubble_Body",
+          "Bubble_Body_Sd",
+          "Bubble_Butt_L_Sd",
+          "Bubble_Butt_R_Sd",
+          "Bubble_Face_Sd",
+          "Bubble_Man_HandBack_Sd",
+          "Bubble_Man_HandShoulder_Sd",
+          "Bubble_Man_Hand_L_Sd",
+          "Bubble_Man_Hand_R_Sd",
+          "Bubble_Shoulder_Sd"
+        ],
+        "sweat2": [
+          "Bubble_Arm_L",
+          "Bubble_Butt_L",
+          "Bubble_Butt_R",
+          "Bubble_Face",
+          "Bubble_Man_HandBack",
+          "Bubble_Man_HandShoulder",
+          "Bubble_Man_Hand_L",
+          "Bubble_Man_Hand_R",
+          "Bubble_Shoulder"
+        ],
+        "wet1": [
+          "WaterDrop_Arm_L_Sd",
+          "WaterDrop_Back_Sd",
+          "WaterDrop_Hair",
+          "WaterDrop_Leg_L_Sd",
+          "WaterDrop_Leg_R_Sd"
+        ],
+        "wet2": [
+          "WaterDrop_Arm_L",
+          "WaterDrop_Back",
+          "WaterDrop_Leg_L",
+          "WaterDrop_Leg_R"
+        ],
+        "semen": [
+          "Semen_Back_B",
+          "Semen_Back_B_Sd",
+          "Semen_Back_S",
+          "Semen_Back_S_Sd",
+          "Semen_Butt_L_B",
+          "Semen_Butt_L_B_Sd",
+          "Semen_Butt_L_S",
+          "Semen_Butt_L_S_Sd",
+          "Semen_Butt_R_B",
+          "Semen_Butt_R_B_Sd",
+          "Semen_Butt_R_S",
+          "Semen_Butt_R_S_Sd",
+          "Semen_Man_Hand_L_B",
+          "Semen_Man_Hand_L_B_Sd",
+          "Semen_Man_Hand_L_S",
+          "Semen_Man_Hand_L_S_Sd",
+          "Semen_Man_Hand_R_B",
+          "Semen_Man_Hand_R_B_Sd",
+          "Semen_Man_Hand_R_S",
+          "Semen_Man_Hand_R_S_Sd",
+          "Semen_Shoot_Ass",
+          "Semen_Shoot_Back",
+          "Semen_Shoot_Shoulder",
+          "Semen_Shoulder_B",
+          "Semen_Shoulder_B_Sd",
+          "Semen_Shoulder_S",
+          "Semen_Shoulder_S_Sd"
+        ],
+        "jet": [
+          "Semen_Back_B",
+          "Semen_Back_B_Sd",
+          "Semen_Back_S",
+          "Semen_Back_S_Sd",
+          "Semen_Butt_L_B",
+          "Semen_Butt_L_B_Sd",
+          "Semen_Butt_L_S",
+          "Semen_Butt_L_S_Sd",
+          "Semen_Butt_R_B",
+          "Semen_Butt_R_B_Sd",
+          "Semen_Butt_R_S",
+          "Semen_Butt_R_S_Sd",
+          "Semen_Man_Hand_L_B",
+          "Semen_Man_Hand_L_B_Sd",
+          "Semen_Man_Hand_R_B",
+          "Semen_Man_Hand_R_B_Sd",
+          "Semen_Shoot_Ass",
+          "Semen_Shoot_Back",
+          "Semen_Shoot_Shoulder",
+          "Semen_Shoulder_B",
+          "Semen_Shoulder_B_Sd"
+        ]
+      },
+      "keyedSlots": [],
+      "availableSkins": [
+        "default",
+        "Body/Body_Normal",
+        "Man/Man_Hand_Ass",
+        "Man/Man_Hand_Back",
+        "Man/Man_Hand_Shoulder",
+        "Man/Man_JJ_Ass",
+        "Man/Man_JJ_Back",
+        "Man/Man_JJ_Pussy",
+        "Man/Man_JJ_Shoulder",
+        "Man/Man_Lick_Ass",
+        "Man/Man_Lick_Back",
+        "Man/Man_Lick_Shoulder"
+      ],
+      "availableSlots": [
+        "Head",
+        "Bubble_Face_Sd",
+        "Bubble_Face",
+        "Blush",
+        "Hair_F",
+        "Face_Normal",
+        "Face_EyesHalf",
+        "Face_Heart",
+        "Heart",
+        "Face_Uhappy",
+        "Face_Confuse",
+        "Face_Smile",
+        "Hair_F2",
+        "Oppai",
+        "Man_HandBack_Dw",
+        "Man_HandShoulder_Dw",
+        "Body",
+        "Semen_Butt_R_B_Sd",
+        "Semen_Butt_R_S_Sd",
+        "Semen_Man_Hand_R_B_Sd",
+        "Semen_Man_Hand_R_S_Sd",
+        "Semen_Butt_R_B",
+        "Semen_Butt_R_S",
+        "Man_Hand_R",
+        "WaterDrop_Back_Sd",
+        "WaterDrop_Back",
+        "WaterDrop_Leg_R_Sd",
+        "WaterDrop_Leg_R",
+        "Bubble_Body_Sd",
+        "Bubble_Body",
+        "Bubble_Man_Hand_R_Sd",
+        "Bubble_Man_Hand_R",
+        "Bubble_Butt_R_Sd",
+        "Bubble_Butt_R",
+        "Semen_Man_Hand_R_B",
+        "Semen_Man_Hand_R_S",
+        "Arm_L",
+        "WaterDrop_Arm_L_Sd",
+        "WaterDrop_Arm_L",
+        "Bubble_Arm_L_Sd",
+        "Bubble_Arm_L",
+        "Bubble_Shoulder_Sd",
+        "Bubble_Shoulder",
+        "Semen_Back_B_Sd",
+        "Semen_Back_S_Sd",
+        "Semen_Shoulder_B_Sd",
+        "Semen_Shoulder_S_Sd",
+        "Semen_Back_B",
+        "Semen_Back_S",
+        "Semen_Shoulder_B",
+        "Semen_Shoulder_S",
+        "Semen_Shoot_Ass",
+        "Semen_Shoot_Back",
+        "Semen_Shoot_Shoulder",
+        "Ass_Man_JJ",
+        "Pussy_Man_JJ",
+        "Leg_L",
+        "Man_Hand_L",
+        "WaterDrop_Leg_L_Sd",
+        "WaterDrop_Leg_L",
+        "Bubble_Butt_L_Sd",
+        "Bubble_Butt_L",
+        "Semen_Butt_L_B_Sd",
+        "Semen_Butt_L_S_Sd",
+        "Semen_Butt_L_B",
+        "Semen_Butt_L_S",
+        "Semen_Man_Hand_L_B_Sd",
+        "Semen_Man_Hand_L_S_Sd",
+        "Semen_Man_Hand_L_B",
+        "Semen_Man_Hand_L_S",
+        "Bubble_Man_Hand_L_Sd",
+        "Bubble_Man_Hand_L",
+        "Man_HandShoulder_Up",
+        "Bubble_Man_HandShoulder_Sd",
+        "Bubble_Man_HandShoulder",
+        "Man_HandBack_Up",
+        "Bubble_Man_HandBack_Sd",
+        "Bubble_Man_HandBack",
+        "Back_Man_JJ",
+        "Hair_B",
+        "Shoulder_Man_JJ",
+        "WaterDrop_Hair",
+        "Ass_Man_Mouth",
+        "Back_Man_Mouth",
+        "Shouder_Man_Mouth"
+      ]
+    }
+  }
+}

@@ -1,0 +1,520 @@
+{
+  "kaijuprincess1/Shower_Spread_Face": {
+    "altLang": null,
+    "censor": false,
+    "bgm": "/kaijuprincess1-audio/bgm13.mp3",
+    "slotPool": [],
+    "eventSfx": {
+      "Hand_Face_SE": [
+        "/kaijuprincess1-audio/se743.mp3",
+        "/kaijuprincess1-audio/se744.mp3",
+        "/kaijuprincess1-audio/se745.mp3",
+        "/kaijuprincess1-audio/se746.mp3",
+        "/kaijuprincess1-audio/se747.mp3",
+        "/kaijuprincess1-audio/se748.mp3"
+      ],
+      "Kiss_Face_SE": [
+        "/kaijuprincess1-audio/se513.mp3",
+        "/kaijuprincess1-audio/se514.mp3"
+      ],
+      "BJ_SE": [
+        "/kaijuprincess1-audio/se504.mp3",
+        "/kaijuprincess1-audio/se505.mp3"
+      ],
+      "Water_Start": [
+        "/kaijuprincess1-audio/se743.mp3",
+        "/kaijuprincess1-audio/se744.mp3"
+      ],
+      "Cum_Start": [
+        "/kaijuprincess1-audio/se749.mp3",
+        "/kaijuprincess1-audio/se750.mp3"
+      ]
+    },
+    "touch": [],
+    "phases": [
+      {
+        "anim": "Act_Face_Wash",
+        "label": "Wash Face",
+        "speed": 1.0,
+        "seconds": 12.79,
+        "lines": [
+          {
+            "speaker": "Xao",
+            "text": "Does this part need massaging too?",
+            "voice": "/kaijuprincess1-audio/se706_ja.mp3",
+            "seconds": 8.65
+          },
+          {
+            "speaker": "Xao",
+            "text": "I keep thinking you don't play fair... *moan*...",
+            "voice": "/kaijuprincess1-audio/se720_ja.mp3",
+            "seconds": 4.14
+          }
+        ]
+      },
+      {
+        "anim": "Act_Face_Kiss",
+        "label": "Kiss",
+        "speed": 1.0,
+        "seconds": 22.97,
+        "lines": [
+          {
+            "speaker": "Xao",
+            "text": "Are we supposed to kiss while showering?",
+            "voice": "/kaijuprincess1-audio/se703_ja.mp3",
+            "seconds": 13.52
+          },
+          {
+            "speaker": "Xao",
+            "text": "Is this...how Earthlings wash their face?",
+            "voice": "/kaijuprincess1-audio/se704_ja.mp3",
+            "seconds": 9.45
+          }
+        ]
+      },
+      {
+        "anim": "Act_Face_BJ",
+        "label": "Blowjob",
+        "speed": 1.0,
+        "seconds": 19.65,
+        "lines": [
+          {
+            "speaker": "Xao",
+            "text": "Mmph... slurp...",
+            "voice": "/kaijuprincess1-audio/se700_ja.mp3",
+            "seconds": 10.58
+          },
+          {
+            "speaker": "Xao",
+            "text": "Xao wraps her lips warmly around you.",
+            "voice": "/kaijuprincess1-audio/se701_ja.mp3",
+            "seconds": 9.07
+          }
+        ]
+      },
+      {
+        "anim": "Act_Cum",
+        "label": "Climax",
+        "speed": 1.0,
+        "seconds": 12.21,
+        "lines": [
+          {
+            "speaker": "Xao",
+            "text": "Will this work as shower gel...? No? That's a shame...you always produce so much of it.",
+            "voice": "/kaijuprincess1-audio/se1083_ja.mp3",
+            "seconds": 4.09
+          },
+          {
+            "speaker": "Xao",
+            "text": "Oh! You got it on me. It's all hot and sticky... If you don't wash it off, I'll be dirtier than when we got in the shower.",
+            "voice": "/kaijuprincess1-audio/se724_ja.mp3",
+            "seconds": 8.12
+          }
+        ]
+      }
+    ]
+  },
+  "kaijuprincess1/Shower_Spread_Breast": {
+    "altLang": null,
+    "censor": false,
+    "bgm": "/kaijuprincess1-audio/bgm13.mp3",
+    "slotPool": [],
+    "eventSfx": {
+      "JJ_Breast_SE": [
+        "/kaijuprincess1-audio/se743.mp3",
+        "/kaijuprincess1-audio/se744.mp3",
+        "/kaijuprincess1-audio/se745.mp3",
+        "/kaijuprincess1-audio/se746.mp3",
+        "/kaijuprincess1-audio/se747.mp3",
+        "/kaijuprincess1-audio/se748.mp3"
+      ],
+      "Water_Start": [
+        "/kaijuprincess1-audio/se743.mp3",
+        "/kaijuprincess1-audio/se744.mp3"
+      ],
+      "Cum_Start": [
+        "/kaijuprincess1-audio/se749.mp3",
+        "/kaijuprincess1-audio/se750.mp3"
+      ]
+    },
+    "touch": [],
+    "phases": [
+      {
+        "anim": "Act_TitsJob",
+        "label": "Paizuri",
+        "speed": 1.0,
+        "seconds": 18.61,
+        "lines": [
+          {
+            "speaker": "Xao",
+            "text": "Are you washing my chest? Or just playing with it?",
+            "voice": "/kaijuprincess1-audio/se709_ja.mp3",
+            "seconds": 7.39
+          },
+          {
+            "speaker": "Xao",
+            "text": "You knead...*a-hem*...wash Xao's enormous tits.",
+            "voice": "/kaijuprincess1-audio/se710_ja.mp3",
+            "seconds": 11.22
+          }
+        ]
+      },
+      {
+        "anim": "Act_Cum",
+        "label": "Climax",
+        "speed": 1.0,
+        "seconds": 15.77,
+        "lines": [
+          {
+            "speaker": "Xao",
+            "text": "Will this work as shower gel...? No? That's a shame...you always produce so much of it.",
+            "voice": "/kaijuprincess1-audio/se1084_ja.mp3",
+            "seconds": 6.98
+          },
+          {
+            "speaker": "Xao",
+            "text": "Aren't you going to rinse me off? I mean the bubbles...and the other sticky stuff.",
+            "voice": "/kaijuprincess1-audio/se731_ja.mp3",
+            "seconds": 8.79
+          }
+        ]
+      }
+    ]
+  },
+  "kaijuprincess1/Shower_Spread_Foot": {
+    "altLang": null,
+    "censor": false,
+    "bgm": "/kaijuprincess1-audio/bgm13.mp3",
+    "slotPool": [],
+    "eventSfx": {
+      "Hand_Foot_SE": [
+        "/kaijuprincess1-audio/se743.mp3",
+        "/kaijuprincess1-audio/se744.mp3",
+        "/kaijuprincess1-audio/se745.mp3",
+        "/kaijuprincess1-audio/se746.mp3",
+        "/kaijuprincess1-audio/se747.mp3",
+        "/kaijuprincess1-audio/se748.mp3"
+      ],
+      "Lick_Foot_SE": [
+        "/kaijuprincess1-audio/se743.mp3",
+        "/kaijuprincess1-audio/se744.mp3",
+        "/kaijuprincess1-audio/se745.mp3",
+        "/kaijuprincess1-audio/se746.mp3",
+        "/kaijuprincess1-audio/se747.mp3",
+        "/kaijuprincess1-audio/se748.mp3"
+      ],
+      "JJ_Foot_SE": [
+        "/kaijuprincess1-audio/se743.mp3",
+        "/kaijuprincess1-audio/se744.mp3",
+        "/kaijuprincess1-audio/se745.mp3",
+        "/kaijuprincess1-audio/se746.mp3",
+        "/kaijuprincess1-audio/se747.mp3",
+        "/kaijuprincess1-audio/se748.mp3"
+      ],
+      "Water_Start": [
+        "/kaijuprincess1-audio/se743.mp3",
+        "/kaijuprincess1-audio/se744.mp3"
+      ],
+      "Cum_Start": [
+        "/kaijuprincess1-audio/se749.mp3",
+        "/kaijuprincess1-audio/se750.mp3"
+      ]
+    },
+    "touch": [],
+    "phases": [
+      {
+        "anim": "Act_TouchFoot",
+        "label": "Wash Feet",
+        "speed": 1.0,
+        "seconds": 8.65,
+        "lines": [
+          {
+            "speaker": "Xao",
+            "text": "Are you giving me a foot massage?",
+            "voice": "/kaijuprincess1-audio/se706_ja.mp3",
+            "seconds": 8.65
+          }
+        ]
+      },
+      {
+        "anim": "Act_KissFoot",
+        "label": "Kiss Feet",
+        "speed": 1.0,
+        "seconds": 7.39,
+        "lines": [
+          {
+            "speaker": "Xao",
+            "text": "Why are you staring at my feet like you're looking at a work of art?",
+            "voice": "/kaijuprincess1-audio/se709_ja.mp3",
+            "seconds": 7.39
+          }
+        ]
+      },
+      {
+        "anim": "Act_JJFoot",
+        "label": "Footjob",
+        "speed": 1.0,
+        "seconds": 12.61,
+        "lines": [
+          {
+            "speaker": "Xao",
+            "text": "Some Earthlings have a foot fetish. Is that what this is?",
+            "voice": "/kaijuprincess1-audio/se712_ja.mp3",
+            "seconds": 12.61
+          }
+        ]
+      },
+      {
+        "anim": "Act_Cum",
+        "label": "Climax",
+        "speed": 1.0,
+        "seconds": 4.29,
+        "lines": [
+          {
+            "speaker": "Xao",
+            "text": "Will this work as shower gel...? No? That's a shame...you always produce so much of it.",
+            "voice": "/kaijuprincess1-audio/se1085_ja.mp3",
+            "seconds": 4.29
+          }
+        ]
+      }
+    ]
+  },
+  "kaijuprincess1/Shower_Cut_JJ": {
+    "altLang": null,
+    "censor": false,
+    "bgm": "/kaijuprincess1-audio/bgm13.mp3",
+    "slotPool": [],
+    "eventSfx": {
+      "Cum_Sound": [
+        "/kaijuprincess1-audio/se749.mp3",
+        "/kaijuprincess1-audio/se750.mp3"
+      ]
+    },
+    "touch": [],
+    "phases": [
+      {
+        "anim": "Act_Back_JJ",
+        "label": "Thrusting",
+        "speed": 1.0,
+        "seconds": 45.01,
+        "lines": [
+          {
+            "speaker": "Xao",
+            "text": "Deep, wet strokes echoing across the bathroom.",
+            "voice": "/kaijuprincess1-audio/se713_ja.mp3",
+            "seconds": 13.24
+          },
+          {
+            "speaker": "Xao",
+            "text": "Xao gasps as every thrust hits deep inside.",
+            "voice": "/kaijuprincess1-audio/se716_ja.mp3",
+            "seconds": 31.77
+          }
+        ]
+      },
+      {
+        "anim": "Act_Cum",
+        "label": "Climax",
+        "speed": 1.0,
+        "seconds": 4.09,
+        "lines": [
+          {
+            "speaker": "Xao",
+            "text": "Will this work as shower gel...? No? That's a shame...you always produce so much of it.",
+            "voice": "/kaijuprincess1-audio/se1083_ja.mp3",
+            "seconds": 4.09
+          }
+        ]
+      }
+    ]
+  },
+  "kaijuprincess1/Cut_Oppai": {
+    "altLang": null,
+    "censor": false,
+    "bgm": "/kaijuprincess1-audio/bgm12.mp3",
+    "slotPool": [],
+    "eventSfx": {},
+    "touch": [],
+    "phases": [
+      {
+        "anim": "Oppai_Greb",
+        "label": "Fondle",
+        "speed": 1.0,
+        "seconds": 33.24,
+        "lines": [
+          {
+            "speaker": "Xao",
+            "text": "\"Is this... fun?\"",
+            "voice": "/kaijuprincess1-audio/se1077_ja.mp3",
+            "seconds": 33.24
+          }
+        ]
+      },
+      {
+        "anim": "Oppai_Tongue",
+        "label": "Lick",
+        "speed": 1.0,
+        "seconds": 34.37,
+        "lines": [
+          {
+            "speaker": "Xao",
+            "text": "\"Ahh... Hngh... It tickles if you keep doing that right there...\"",
+            "voice": "/kaijuprincess1-audio/se1080_ja.mp3",
+            "seconds": 34.37
+          }
+        ]
+      },
+      {
+        "anim": "Oppai_Egg",
+        "label": "Vibrator Egg",
+        "speed": 1.0,
+        "seconds": 35.33,
+        "lines": [
+          {
+            "speaker": "Xao",
+            "text": "\"Do you like boobs that much? Hm? I'm not saying no. You can rub them as much as you like.\"",
+            "voice": "/kaijuprincess1-audio/se1081_ja.mp3",
+            "seconds": 35.33
+          }
+        ]
+      },
+      {
+        "anim": "Oppai_GG",
+        "label": "Rubbing",
+        "speed": 1.0,
+        "seconds": 35.29,
+        "lines": [
+          {
+            "speaker": "Xao",
+            "text": "Xao barely has any reaction. She lets me rub against her soft boobs as if they were just any ordinary object to lend out.",
+            "voice": "/kaijuprincess1-audio/se1082_ja.mp3",
+            "seconds": 35.29
+          }
+        ]
+      }
+    ]
+  },
+  "kaijuprincess1/Cut_Hip": {
+    "altLang": null,
+    "censor": false,
+    "bgm": "/kaijuprincess1-audio/bgm12.mp3",
+    "slotPool": [],
+    "eventSfx": {
+      "521": [
+        "/kaijuprincess1-audio/se521.mp3"
+      ],
+      "522": [
+        "/kaijuprincess1-audio/se522.mp3"
+      ]
+    },
+    "touch": [],
+    "phases": [
+      {
+        "anim": "Hip_Hand",
+        "label": "Fingering",
+        "speed": 1.0,
+        "seconds": 33.24,
+        "lines": [
+          {
+            "speaker": "Xao",
+            "text": "\"A better way is to lubricate with saliva.\"",
+            "voice": "/kaijuprincess1-audio/se1077_ja.mp3",
+            "seconds": 33.24
+          }
+        ]
+      },
+      {
+        "anim": "Hip_Tongue",
+        "label": "Cunnilingus",
+        "speed": 1.0,
+        "seconds": 34.37,
+        "lines": [
+          {
+            "speaker": "Xao",
+            "text": "\"Foreplay...? It doesn't matter to me. You can just stick it inside me.\"",
+            "voice": "/kaijuprincess1-audio/se1080_ja.mp3",
+            "seconds": 34.37
+          }
+        ]
+      },
+      {
+        "anim": "Hip_Egg",
+        "label": "Vibrator Egg",
+        "speed": 1.0,
+        "seconds": 35.33,
+        "lines": [
+          {
+            "speaker": "Xao",
+            "text": "\"Are you okay just feeling me over my panties?\"",
+            "voice": "/kaijuprincess1-audio/se1081_ja.mp3",
+            "seconds": 35.33
+          }
+        ]
+      },
+      {
+        "anim": "Hip_Vibrator",
+        "label": "Magic Wand",
+        "speed": 1.0,
+        "seconds": 35.29,
+        "lines": [
+          {
+            "speaker": "Xao",
+            "text": "\"Ahh, it feels different... it's starting to feel good... so weird... Unhhh...\"",
+            "voice": "/kaijuprincess1-audio/se1082_ja.mp3",
+            "seconds": 35.29
+          }
+        ]
+      }
+    ]
+  },
+  "kaijuprincess1/Cut_JJ": {
+    "altLang": null,
+    "censor": false,
+    "bgm": "/kaijuprincess1-audio/bgm12.mp3",
+    "slotPool": [],
+    "eventSfx": {
+      "Cum_Sound": [
+        "/kaijuprincess1-audio/se601.mp3",
+        "/kaijuprincess1-audio/se604.mp3"
+      ]
+    },
+    "touch": [],
+    "phases": [
+      {
+        "anim": "Cut_Move",
+        "label": "Thrusting",
+        "speed": 1.0,
+        "seconds": 69.66,
+        "lines": [
+          {
+            "speaker": "Xao",
+            "text": "\"I feel it going inside me. Ahh... such a bizarre feeling.\"",
+            "voice": "/kaijuprincess1-audio/se1080_ja.mp3",
+            "seconds": 34.37
+          },
+          {
+            "speaker": "Xao",
+            "text": "\"Ooh! Mm... Hngh...! This feels... This feels different than before... Ahh!\"",
+            "voice": "/kaijuprincess1-audio/se1082_ja.mp3",
+            "seconds": 35.29
+          }
+        ]
+      },
+      {
+        "anim": "Cut_Cum",
+        "label": "Creampie",
+        "speed": 1.0,
+        "seconds": 4.09,
+        "lines": [
+          {
+            "speaker": "Xao",
+            "text": "I'm at my limit... Ahh!",
+            "voice": "/kaijuprincess1-audio/se1083_ja.mp3",
+            "seconds": 4.09
+          }
+        ]
+      }
+    ]
+  }
+}

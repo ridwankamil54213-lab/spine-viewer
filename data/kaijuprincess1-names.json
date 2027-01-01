@@ -1,0 +1,142 @@
+{
+  "HCG_01": {
+    "name": "Xao — H-Mode (Bed)",
+    "character": "Xao",
+    "skin": "H-Mode (Bed)",
+    "kind": "hmode",
+    "source": "kaijuprincess1"
+  },
+  "Shower_Normal": {
+    "name": "Xao — Bath Mode (Front)",
+    "character": "Xao",
+    "skin": "Bath Mode (Front)",
+    "kind": "hmode",
+    "source": "kaijuprincess1"
+  },
+  "Shower_Back": {
+    "name": "Xao — Bath Mode (Back)",
+    "character": "Xao",
+    "skin": "Bath Mode (Back)",
+    "kind": "hmode",
+    "source": "kaijuprincess1"
+  },
+  "Shower_BackBreast": {
+    "name": "Xao — Bath Cut-in (Back Chest)",
+    "character": "Xao",
+    "skin": "Bath Cut-in (Back Chest)",
+    "kind": "hcg",
+    "source": "kaijuprincess1"
+  },
+  "Shower_Spread_Breast": {
+    "name": "Xao — Bath Cut-in (Paizuri)",
+    "character": "Xao",
+    "skin": "Bath Cut-in (Paizuri)",
+    "kind": "hcg",
+    "source": "kaijuprincess1"
+  },
+  "Shower_Spread_Face": {
+    "name": "Xao — Bath Cut-in (Face & Blowjob)",
+    "character": "Xao",
+    "skin": "Bath Cut-in (Face & Blowjob)",
+    "kind": "hcg",
+    "source": "kaijuprincess1"
+  },
+  "Shower_Spread_Foot": {
+    "name": "Xao — Bath Cut-in (Footjob)",
+    "character": "Xao",
+    "skin": "Bath Cut-in (Footjob)",
+    "kind": "hcg",
+    "source": "kaijuprincess1"
+  },
+  "Shower_Cut_JJ": {
+    "name": "Xao — Bath Cut-in (Insertion)",
+    "character": "Xao",
+    "skin": "Bath Cut-in (Insertion)",
+    "kind": "hcg",
+    "source": "kaijuprincess1"
+  },
+  "Q_Shower_F": {
+    "name": "Xao — Bath Chibi (Front)",
+    "character": "Xao",
+    "skin": "Bath Chibi (Front)",
+    "kind": "sd",
+    "source": "kaijuprincess1"
+  },
+  "Q_Shower_B": {
+    "name": "Xao — Bath Chibi (Back)",
+    "character": "Xao",
+    "skin": "Bath Chibi (Back)",
+    "kind": "sd",
+    "source": "kaijuprincess1"
+  },
+  "Cut_Oppai": {
+    "name": "Xao — H-Mode Cut-in (Chest)",
+    "character": "Xao",
+    "skin": "H-Mode Cut-in (Chest)",
+    "kind": "hcg",
+    "source": "kaijuprincess1"
+  },
+  "Cut_Hip": {
+    "name": "Xao — H-Mode Cut-in (Pussy)",
+    "character": "Xao",
+    "skin": "H-Mode Cut-in (Pussy)",
+    "kind": "hcg",
+    "source": "kaijuprincess1"
+  },
+  "Cut_JJ": {
+    "name": "Xao — H-Mode Cut-in (Insertion)",
+    "character": "Xao",
+    "skin": "H-Mode Cut-in (Insertion)",
+    "kind": "hcg",
+    "source": "kaijuprincess1"
+  },
+  "MP_stand": {
+    "name": "Xao — Standing Portrait",
+    "character": "Xao",
+    "skin": "Standing Portrait",
+    "kind": "portrait",
+    "source": "kaijuprincess1"
+  },
+  "MP_IA": {
+    "name": "Xao — Room Interactive",
+    "character": "Xao",
+    "skin": "Room Interactive",
+    "kind": "interactive",
+    "source": "kaijuprincess1"
+  },
+  "MP_main": {
+    "name": "Xao — Main Lobby",
+    "character": "Xao",
+    "skin": "Main Lobby",
+    "kind": "portrait",
+    "source": "kaijuprincess1"
+  },
+  "Attack_show_1": {
+    "name": "Xao — Kaiju Attack Cut-in 1",
+    "character": "Xao",
+    "skin": "Kaiju Attack Cut-in 1",
+    "kind": "attack",
+    "source": "kaijuprincess1"
+  },
+  "Attack_show_2": {
+    "name": "Xao — Kaiju Attack Cut-in 2",
+    "character": "Xao",
+    "skin": "Kaiju Attack Cut-in 2",
+    "kind": "attack",
+    "source": "kaijuprincess1"
+  },
+  "ED_Xao": {
+    "name": "Xao — Chibi SD",
+    "character": "Xao",
+    "skin": "Chibi SD",
+    "kind": "sd",
+    "source": "kaijuprincess1"
+  },
+  "ED_me": {
+    "name": "Protagonist — Chibi SD",
+    "character": "Protagonist",
+    "skin": "Chibi SD",
+    "kind": "sd",
+    "source": "kaijuprincess1"
+  }
+}
