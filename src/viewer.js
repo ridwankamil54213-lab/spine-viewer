@@ -2889,7 +2889,7 @@ app.ticker.add(() => {
 		const tracks = spine.state.tracks;
 		for (let ti = 1; ti < tracks.length; ti++) {
 			const ot = tracks[ti];
-			if (ot) ot.trackTime += dt;
+			if (ot) ot.trackTime += dt * (ot.timeScale ?? 1);
 		}
 		clock.syncTo(track.trackTime);
 	}
@@ -13806,10 +13806,23 @@ function ccApplyEvent(ev) {
 	}
 }
 
+function ccTx() {
+	const t = CCI.entry?.tx;
+	if (!Array.isArray(t) || t.length < 4) return [0, 0, 1, 1];
+	const rx = Number(t[0]) || 0;
+	const ry = Number(t[1]) || 0;
+	const sx = Math.abs(Number(t[2])) > 1e-6 ? Number(t[2]) : 1;
+	const sy = Math.abs(Number(t[3])) > 1e-6 ? Number(t[3]) : 1;
+	return [rx, ry, sx, sy];
+}
+
 function ccHitAt(clientX, clientY) {
 	if (!CCI.on || !CCI.controller) return null;
 	const p = toStagePoint(clientX, clientY);
-	return CCI.controller.hit(p.x, -p.y);
+	const [rx, ry, sx, sy] = ccTx();
+	const sceneX = rx + p.x * sx;
+	const sceneY = ry + (-p.y) * sy;
+	return CCI.controller.hit(sceneX, sceneY);
 }
 
 function ccTrigger(index, force = false) {
@@ -13819,7 +13832,11 @@ function ccTrigger(index, force = false) {
 
 function ccDrawZones() {
 	if (!CCI.zonesOn || !CCI.on || !CCI.controller || !spine) {
-		if (CCI.zonesCanvas) CCI.zonesCanvas.hidden = true;
+		if (CCI.zonesCanvas) {
+			const ctx0 = CCI.zonesCanvas.getContext("2d");
+			ctx0?.clearRect(0, 0, CCI.zonesCanvas.width, CCI.zonesCanvas.height);
+			CCI.zonesCanvas.hidden = true;
+		}
 		return;
 	}
 	const c = ccEnsureZonesCanvas();
@@ -13837,12 +13854,13 @@ function ccDrawZones() {
 	ctx.save();
 	ctx.scale(dpr, dpr);
 
+	const [rx, ry, sx, sy] = ccTx();
 	for (const a of CCI.entry?.actions || []) {
 		if (!CCI.controller.active.get(a.index)) continue;
 		const isDrag = (a.gesture || 0) >= 1;
 		const isAsmr = !!a.content?.asmr;
 		const stroke = isAsmr ? "#fbbf24" : isDrag ? "#a78bfa" : "#22d3ee";
-		const fill = isAsmr ? "rgba(251,191,36,0.14)" : isDrag ? "rgba(167,139,250,0.14)" : "rgba(34,211,238,0.12)";
+		const fill = isAsmr ? "rgba(251,191,36,0.16)" : isDrag ? "rgba(167,139,250,0.16)" : "rgba(34,211,238,0.14)";
 		for (const area of a.areas || []) {
 			if (!area || area.length < 5 || area[2] <= 0 || area[3] <= 0) continue;
 			const [cx, cy, w, h, deg] = area;
@@ -13857,7 +13875,7 @@ function ccDrawZones() {
 			].map(([lx, ly]) => {
 				const mx = cx + lx * cos - ly * sin;
 				const my = cy + lx * sin + ly * cos;
-				const vp = fromStagePoint(mx, -my);
+				const vp = fromStagePoint((mx - rx) / sx, -((my - ry) / sy));
 				return [vp.x - r.left, vp.y - r.top];
 			});
 			ctx.beginPath();
@@ -13866,17 +13884,22 @@ function ccDrawZones() {
 			ctx.closePath();
 			ctx.fillStyle = fill;
 			ctx.fill();
-			ctx.lineWidth = 1.5;
+			ctx.lineWidth = 2;
 			ctx.strokeStyle = stroke;
 			ctx.stroke();
 
-			const center = fromStagePoint(cx, -cy);
+			const center = fromStagePoint((cx - rx) / sx, -((cy - ry) / sy));
+			const tx = center.x - r.left;
+			const ty = center.y - r.top;
 			const lbl = isAsmr ? "ASMR" : (a.sName || `#${a.index}`);
 			ctx.font = "600 10px ui-monospace, monospace";
+			const tw = ctx.measureText(lbl).width;
+			ctx.fillStyle = "rgba(8, 19, 26, 0.82)";
+			ctx.fillRect(tx - tw / 2 - 4, ty - 7, tw + 8, 14);
 			ctx.fillStyle = stroke;
 			ctx.textAlign = "center";
 			ctx.textBaseline = "middle";
-			ctx.fillText(lbl, center.x - r.left, center.y - r.top);
+			ctx.fillText(lbl, tx, ty);
 		}
 	}
 	ctx.restore();
@@ -13978,9 +14001,8 @@ function ccPaintBar() {
 				title: "Tampilkan kotak sentuh aktif",
 				click: () => {
 					CCI.zonesOn = !CCI.zonesOn;
-					if (!CCI.zonesOn && CCI.zonesCanvas) CCI.zonesCanvas.hidden = true;
-					else ccDrawZones();
 					ccPaintBar();
+					ccDrawZones();
 				},
 			}),
 			mtBtn("Reset", {
@@ -14162,6 +14184,7 @@ async function ccRender(model) {
 			CCI.asmrOpen = true;
 		}
 		ccPaintBar();
+		if (CCI.zonesOn) ccDrawZones();
 	} catch (err) {
 		console.warn("CrossCore polish init failed:", err);
 		ccPaintBar();

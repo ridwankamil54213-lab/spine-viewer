@@ -89,6 +89,7 @@ def main() -> int:
     raw_cues = catalog.get("cues") or {}
     raw_models = catalog.get("models") or []
     raw_asmrs = catalog.get("asmrs") or {}
+    raw_prefabs = {k.lower(): v for k, v in (catalog.get("prefabs") or {}).items()}
 
     models_out = []
     used_cue_ids: set[str] = set()
@@ -149,6 +150,20 @@ def main() -> int:
         display_name = clean_label(nm_rec.get("name"), prefab)
         display_title = clean_label(nm_rec.get("label"), "")
 
+        pf_meta = raw_prefabs.get(prefab.lower()) or {}
+        layers = pf_meta.get("layers") or []
+        ml = pf_meta.get("mainLayer") or 0
+        layer = layers[ml] if 0 <= ml < len(layers) else (layers[0] if layers else {})
+        r = layer.get("render") or {}
+        rx = float(r.get("x", layer.get("x", 0.0)) or 0.0)
+        ry = float(r.get("y", layer.get("y", 0.0)) or 0.0)
+        sx = float(r.get("scaleX", layer.get("sx", 1.0)) or 1.0)
+        sy = float(r.get("scaleY", layer.get("sy", 1.0)) or 1.0)
+        if abs(sx) < 1e-6:
+            sx = 1.0
+        if abs(sy) < 1e-6:
+            sy = 1.0
+
         models_out.append({
             "id": str(m.get("id")),
             "name": display_name,
@@ -156,6 +171,7 @@ def main() -> int:
             "group": "skin" if m.get("group") == "角色皮肤" else "scene",
             "prefab": prefab,
             "idle": idle,
+            "tx": [round(rx, 4), round(ry, 4), round(sx, 6), round(sy, 6)],
             "variants": variants,
             "actions": actions_out,
         })
