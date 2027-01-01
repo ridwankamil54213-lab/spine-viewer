@@ -1,0 +1,395 @@
+{
+  "BigTentacles_clean": {
+    "name": "Big Tentacles",
+    "character": "Tentacles",
+    "type": "Monster",
+    "source": "Take Me to the Dungeon!! v1.7.6"
+  },
+  "Boss_Stand_Clean": {
+    "name": "Mona (Portrait)",
+    "character": "Mona",
+    "type": "Portrait",
+    "source": "Take Me to the Dungeon!! v1.7.6",
+    "defaultSkin": "cloth01",
+    "defaultAnim": "idle_lv1_01"
+  },
+  "CG-10100_a": {
+    "name": "First Meeting With Una (BG)",
+    "character": "Una",
+    "type": "CG",
+    "source": "Take Me to the Dungeon!! v1.7.6"
+  },
+  "CG-10100_b": {
+    "name": "First Meeting With Una (CG)",
+    "character": "Una",
+    "type": "CG",
+    "source": "Take Me to the Dungeon!! v1.7.6"
+  },
+  "CG-10103N": {
+    "name": "Una — After Tentacle Field",
+    "character": "Una",
+    "type": "CG",
+    "source": "Take Me to the Dungeon!! v1.7.6"
+  },
+  "CG-10650_clean": {
+    "name": "Vampire Queen (CG)",
+    "character": "Vampire Queen",
+    "type": "CG",
+    "source": "Take Me to the Dungeon!! v1.7.6"
+  },
+  "CG_00101_clean": {
+    "name": "Una — Title Screen",
+    "character": "Una",
+    "type": "CG",
+    "source": "Take Me to the Dungeon!! v1.7.6"
+  },
+  "CG_10201_clean_size50_": {
+    "name": "Una — Vampire Bat HCG",
+    "character": "Una",
+    "type": "HCG",
+    "source": "Take Me to the Dungeon!! v1.7.6",
+    "defaultAnim": "animation01"
+  },
+  "CG_10202_clean_50_": {
+    "name": "Una & Vampire Queen HCG",
+    "character": "Una & Vampire Queen",
+    "type": "HCG",
+    "source": "Take Me to the Dungeon!! v1.7.6",
+    "defaultAnim": "ani01"
+  },
+  "CG_10204_clean_50": {
+    "name": "Una & Vampire Queen (Normal)",
+    "character": "Una & Vampire Queen",
+    "type": "CG",
+    "source": "Take Me to the Dungeon!! v1.7.6"
+  },
+  "CG_10301_clean_50": {
+    "name": "Pamela — Defeat HCG",
+    "character": "Pamela",
+    "type": "HCG",
+    "source": "Take Me to the Dungeon!! v1.7.6",
+    "defaultAnim": "ani01"
+  },
+  "CG_10302_clean_steam_50": {
+    "name": "Pamela — Bondage HCG",
+    "character": "Pamela",
+    "type": "HCG",
+    "source": "Take Me to the Dungeon!! v1.7.6",
+    "defaultAnim": "idle01"
+  },
+  "CG_10303_clean": {
+    "name": "Pamela (CG)",
+    "character": "Pamela",
+    "type": "CG",
+    "source": "Take Me to the Dungeon!! v1.7.6"
+  },
+  "CG_10402_clean": {
+    "name": "Mona — Defeat HCG",
+    "character": "Mona",
+    "type": "HCG",
+    "source": "Take Me to the Dungeon!! v1.7.6",
+    "defaultAnim": "ani01_fin"
+  },
+  "CG_10403_clean_50": {
+    "name": "Mona — Restraint HCG",
+    "character": "Mona",
+    "type": "HCG",
+    "source": "Take Me to the Dungeon!! v1.7.6",
+    "defaultAnim": "ani01_fin"
+  },
+  "CG_10404_clean": {
+    "name": "Mona (CG)",
+    "character": "Mona",
+    "type": "CG",
+    "source": "Take Me to the Dungeon!! v1.7.6"
+  },
+  "CG_10500_clean": {
+    "name": "Una — Wedding (CG)",
+    "character": "Una",
+    "type": "CG",
+    "source": "Take Me to the Dungeon!! v1.7.6"
+  },
+  "CG_10502_clean_50": {
+    "name": "Mona — Mistress HCG",
+    "character": "Mona",
+    "type": "HCG",
+    "source": "Take Me to the Dungeon!! v1.7.6",
+    "defaultAnim": "idle01"
+  },
+  "CG_10503N": {
+    "name": "Mona — Wedding (CG)",
+    "character": "Mona",
+    "type": "CG",
+    "source": "Take Me to the Dungeon!! v1.7.6"
+  },
+  "CG_10510_clean_50": {
+    "name": "Una — Wedding Night HCG",
+    "character": "Una",
+    "type": "HCG",
+    "source": "Take Me to the Dungeon!! v1.7.6",
+    "defaultAnim": "ani01a"
+  },
+  "CG_10601_part1_clean": {
+    "name": "Vampire Queen — Climax HCG (Part 1)",
+    "character": "Vampire Queen",
+    "type": "HCG",
+    "source": "Take Me to the Dungeon!! v1.7.6",
+    "defaultAnim": "animation01"
+  },
+  "CG_10601_part2_clean": {
+    "name": "Vampire Queen — Climax HCG (Part 2)",
+    "character": "Vampire Queen",
+    "type": "HCG",
+    "source": "Take Me to the Dungeon!! v1.7.6",
+    "defaultAnim": "animation04"
+  },
+  "CG_10700_clean": {
+    "name": "Group Portrait (CG)",
+    "character": "Cast",
+    "type": "CG",
+    "source": "Take Me to the Dungeon!! v1.7.6"
+  },
+  "CG_10701_clean": {
+    "name": "Group Finale HCG",
+    "character": "Una & Mona",
+    "type": "HCG",
+    "source": "Take Me to the Dungeon!! v1.7.6",
+    "defaultAnim": "idle01"
+  },
+  "CG_N20103_clean": {
+    "name": "Succubus Queen (CG)",
+    "character": "Succubus Queen",
+    "type": "CG",
+    "source": "Take Me to the Dungeon!! v1.7.6"
+  },
+  "Char_Noah_clean": {
+    "name": "Noah (Portrait)",
+    "character": "Noah",
+    "type": "Portrait",
+    "source": "Take Me to the Dungeon!! v1.7.6",
+    "defaultSkin": "skin_normal",
+    "defaultAnim": "idle"
+  },
+  "Char_Una": {
+    "name": "Una (Portrait)",
+    "character": "Una",
+    "type": "Portrait",
+    "source": "Take Me to the Dungeon!! v1.7.6",
+    "defaultAnim": "Una_Home_idle01"
+  },
+  "Char_Una_wedding": {
+    "name": "Una — Wedding (Portrait)",
+    "character": "Una",
+    "type": "Portrait",
+    "source": "Take Me to the Dungeon!! v1.7.6",
+    "defaultAnim": "Una_wedding_idle"
+  },
+  "Chibi_clean_v2": {
+    "name": "Una (Chibi)",
+    "character": "Una",
+    "type": "Chibi",
+    "source": "Take Me to the Dungeon!! v1.7.6",
+    "defaultAnim": "Una_idle0_lv1"
+  },
+  "Miniboss_Stand_steam_clean": {
+    "name": "Pamela (Portrait)",
+    "character": "Pamela",
+    "type": "Portrait",
+    "source": "Take Me to the Dungeon!! v1.7.6",
+    "defaultSkin": "Lv1",
+    "defaultAnim": "idle_lv12"
+  },
+  "Nekomata_Black": {
+    "name": "Nekomata (Black)",
+    "character": "Nekomata",
+    "type": "Monster",
+    "source": "Take Me to the Dungeon!! v1.7.6"
+  },
+  "Nekomata_White": {
+    "name": "Nekomata (White)",
+    "character": "Nekomata",
+    "type": "Monster",
+    "source": "Take Me to the Dungeon!! v1.7.6"
+  },
+  "Nekomata_Yellow": {
+    "name": "Nekomata (Yellow)",
+    "character": "Nekomata",
+    "type": "Monster",
+    "source": "Take Me to the Dungeon!! v1.7.6"
+  },
+  "Queen_clean_v1": {
+    "name": "Succubus Queen (Portrait)",
+    "character": "Succubus Queen",
+    "type": "Portrait",
+    "source": "Take Me to the Dungeon!! v1.7.6",
+    "defaultSkin": "Skin_Normal",
+    "defaultAnim": "idle_N"
+  },
+  "SmallTentacles_clean": {
+    "name": "Small Tentacles",
+    "character": "Tentacles",
+    "type": "Monster",
+    "source": "Take Me to the Dungeon!! v1.7.6"
+  },
+  "SmallTentacles_green": {
+    "name": "Small Tentacles (Green)",
+    "character": "Tentacles",
+    "type": "Monster",
+    "source": "Take Me to the Dungeon!! v1.7.6"
+  },
+  "Succubus_clean": {
+    "name": "Succubus Sisters (Chibi)",
+    "character": "Succubus Sisters",
+    "type": "Chibi",
+    "source": "Take Me to the Dungeon!! v1.7.6",
+    "defaultSkin": "Succubus_Black",
+    "defaultAnim": "idle_black",
+    "defaultHideSlots": [
+      "EyeHeart"
+    ]
+  },
+  "Succubusqueen_clean": {
+    "name": "Succubus Queen (Chibi)",
+    "character": "Succubus Queen",
+    "type": "Chibi",
+    "source": "Take Me to the Dungeon!! v1.7.6"
+  },
+  "VampireQueen_clean": {
+    "name": "Vampire Queen (Chibi)",
+    "character": "Vampire Queen",
+    "type": "Chibi",
+    "source": "Take Me to the Dungeon!! v1.7.6"
+  },
+  "black_clean_v1": {
+    "name": "Blackey (Portrait)",
+    "character": "Blackey",
+    "type": "Portrait",
+    "source": "Take Me to the Dungeon!! v1.7.6",
+    "defaultAnim": "idle_no_face_N"
+  },
+  "blue_clean": {
+    "name": "Bluey (Portrait)",
+    "character": "Bluey",
+    "type": "Portrait",
+    "source": "Take Me to the Dungeon!! v1.7.6",
+    "defaultAnim": "idle_no_face_N"
+  },
+  "cg_10101_clean_20211012": {
+    "name": "Una — Tentacle Field HCG",
+    "character": "Una",
+    "type": "HCG",
+    "source": "Take Me to the Dungeon!! v1.7.6",
+    "defaultAnim": "CG10101_A1a"
+  },
+  "cg_10102_clean": {
+    "name": "Una — Tentacle Monster HCG",
+    "character": "Una",
+    "type": "HCG",
+    "source": "Take Me to the Dungeon!! v1.7.6",
+    "defaultAnim": "animation_01_final"
+  },
+  "crazy_clean": {
+    "name": "Vampire Queen (Crazy Chibi)",
+    "character": "Vampire Queen",
+    "type": "Chibi",
+    "source": "Take Me to the Dungeon!! v1.7.6"
+  },
+  "lionking": {
+    "name": "Lion King",
+    "character": "Lion King",
+    "type": "Monster",
+    "source": "Take Me to the Dungeon!! v1.7.6"
+  },
+  "mimic_clean": {
+    "name": "Chest Monster (Mimic)",
+    "character": "Mimic",
+    "type": "Monster",
+    "source": "Take Me to the Dungeon!! v1.7.6"
+  },
+  "mona_50": {
+    "name": "Mona (Cut-In)",
+    "character": "Mona",
+    "type": "Cut-In",
+    "source": "Take Me to the Dungeon!! v1.7.6"
+  },
+  "mona_chibi_clean": {
+    "name": "Mona (Chibi)",
+    "character": "Mona",
+    "type": "Chibi",
+    "source": "Take Me to the Dungeon!! v1.7.6",
+    "defaultSkin": "Lv_1",
+    "defaultAnim": "Lv1_idle"
+  },
+  "monster_goburin": {
+    "name": "Orc",
+    "character": "Orc",
+    "type": "Monster",
+    "source": "Take Me to the Dungeon!! v1.7.6"
+  },
+  "noah_chibi": {
+    "name": "Noah (Chibi)",
+    "character": "Noah",
+    "type": "Chibi",
+    "source": "Take Me to the Dungeon!! v1.7.6",
+    "defaultAnim": "idle_a"
+  },
+  "pamela_chibi_clean": {
+    "name": "Pamela (Chibi)",
+    "character": "Pamela",
+    "type": "Chibi",
+    "source": "Take Me to the Dungeon!! v1.7.6",
+    "defaultSkin": "skin_lv1",
+    "defaultAnim": "idle_lv1"
+  },
+  "pink_clean_v1": {
+    "name": "Pinky (Portrait)",
+    "character": "Pinky",
+    "type": "Portrait",
+    "source": "Take Me to the Dungeon!! v1.7.6",
+    "defaultAnim": "idle_no_face_N"
+  },
+  "pml_50": {
+    "name": "Pamela (Cut-In)",
+    "character": "Pamela",
+    "type": "Cut-In",
+    "source": "Take Me to the Dungeon!! v1.7.6"
+  },
+  "sus_50": {
+    "name": "Succubus Queen (Cut-In)",
+    "character": "Succubus Queen",
+    "type": "Cut-In",
+    "source": "Take Me to the Dungeon!! v1.7.6"
+  },
+  "ui_little_una": {
+    "name": "Una (Mini Run)",
+    "character": "Una",
+    "type": "Chibi",
+    "source": "Take Me to the Dungeon!! v1.7.6"
+  },
+  "una_50": {
+    "name": "Una (Cut-In)",
+    "character": "Una",
+    "type": "Cut-In",
+    "source": "Take Me to the Dungeon!! v1.7.6"
+  },
+  "vam_50": {
+    "name": "Vampire Queen (Cut-In)",
+    "character": "Vampire Queen",
+    "type": "Cut-In",
+    "source": "Take Me to the Dungeon!! v1.7.6"
+  },
+  "vampirequeen_clean_v1": {
+    "name": "Vampire Queen (Portrait)",
+    "character": "Vampire Queen",
+    "type": "Portrait",
+    "source": "Take Me to the Dungeon!! v1.7.6",
+    "defaultAnim": "idle_noface_Lv1"
+  },
+  "yellow_clean_v1": {
+    "name": "Yello (Portrait)",
+    "character": "Yello",
+    "type": "Portrait",
+    "source": "Take Me to the Dungeon!! v1.7.6",
+    "defaultAnim": "idle_no_face_N"
+  }
+}

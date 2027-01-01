@@ -1,0 +1,1292 @@
+{
+  "takemedungeon-cg/bg/cg_40101_cg_40101_alpha1": {
+    "name": "Background — Cg 40101 Alpha1"
+  },
+  "takemedungeon-cg/bg/cg_40101_cg_40101_alpha2": {
+    "name": "Background — Cg 40101 Alpha2"
+  },
+  "takemedungeon-cg/bg/cg_40101_cg_40101_alpha3": {
+    "name": "Background — Cg 40101 Alpha3"
+  },
+  "takemedungeon-cg/bg/cg_40101_cg_40101_alpha4": {
+    "name": "Background — Cg 40101 Alpha4"
+  },
+  "takemedungeon-cg/bg/dbg_dbg_0002": {
+    "name": "Background — DBG 0002"
+  },
+  "takemedungeon-cg/bg/dbg_dbg_0003": {
+    "name": "Background — DBG 0003"
+  },
+  "takemedungeon-cg/bg/dbg_dbg_0004": {
+    "name": "Background — DBG 0004"
+  },
+  "takemedungeon-cg/bg/dbg_dbg_0006": {
+    "name": "Background — DBG 0006"
+  },
+  "takemedungeon-cg/bg/dbg_dbg_0008_withoutlight": {
+    "name": "Background — DBG 0008 WITHOUTLIGHT"
+  },
+  "takemedungeon-cg/bg/dbg_dbg_0009": {
+    "name": "Background — DBG 0009"
+  },
+  "takemedungeon-cg/bg/dbg_dbg_0011": {
+    "name": "Background — DBG 0011"
+  },
+  "takemedungeon-cg/bg/dbg_dbg_0012": {
+    "name": "Background — DBG 0012"
+  },
+  "takemedungeon-cg/bg/dbg_dbg_0014": {
+    "name": "Background — DBG 0014"
+  },
+  "takemedungeon-cg/bg/sbg_corridor": {
+    "name": "Background — Corridor"
+  },
+  "takemedungeon-cg/bg/sbg_sbg_1000_a": {
+    "name": "Background — SBG 1000 A"
+  },
+  "takemedungeon-cg/bg/sbg_sbg_1001": {
+    "name": "Background — SBG 1001"
+  },
+  "takemedungeon-cg/bg/sbg_sbg_1002_a": {
+    "name": "Background — SBG 1002 A"
+  },
+  "takemedungeon-cg/bg/sbg_sbg_1002_b": {
+    "name": "Background — SBG 1002 B"
+  },
+  "takemedungeon-cg/bg/sbg_sbg_1002_c": {
+    "name": "Background — SBG 1002 C"
+  },
+  "takemedungeon-cg/bg/sbg_sbg_1002_d": {
+    "name": "Background — SBG 1002 D"
+  },
+  "takemedungeon-cg/bg/sbg_sbg_1002_e": {
+    "name": "Background — SBG 1002 E"
+  },
+  "takemedungeon-cg/bg/sbg_sbg_1003_a": {
+    "name": "Background — SBG 1003 A"
+  },
+  "takemedungeon-cg/bg/sbg_sbg_1003_b": {
+    "name": "Background — SBG 1003 B"
+  },
+  "takemedungeon-cg/bg/sbg_sbg_1003_c": {
+    "name": "Background — SBG 1003 C"
+  },
+  "takemedungeon-cg/bg/sbg_sbg_1004_a": {
+    "name": "Background — SBG 1004 A"
+  },
+  "takemedungeon-cg/bg/sbg_sbg_1004_b": {
+    "name": "Background — SBG 1004 B"
+  },
+  "takemedungeon-cg/bg/sbg_sbg_1004_c": {
+    "name": "Background — SBG 1004 C"
+  },
+  "takemedungeon-cg/bg/sbg_sbg_1005_a": {
+    "name": "Background — SBG 1005 A"
+  },
+  "takemedungeon-cg/bg/sbg_sbg_1005_b": {
+    "name": "Background — SBG 1005 B"
+  },
+  "takemedungeon-cg/bg/sbg_sbg_1005_c": {
+    "name": "Background — SBG 1005 C"
+  },
+  "takemedungeon-cg/bg/sbg_sbg_1006_a": {
+    "name": "Background — SBG 1006 A"
+  },
+  "takemedungeon-cg/bg/sbg_sbg_1006_b": {
+    "name": "Background — SBG 1006 B"
+  },
+  "takemedungeon-cg/bg/sbg_sbg_1006_c": {
+    "name": "Background — SBG 1006 C"
+  },
+  "takemedungeon-cg/bg/sbg_sbg_1007_a": {
+    "name": "Background — SBG 1007 A"
+  },
+  "takemedungeon-cg/bg/sbg_sbg_1007_b": {
+    "name": "Background — SBG 1007 B"
+  },
+  "takemedungeon-cg/bg/sbg_sbg_1007_c": {
+    "name": "Background — SBG 1007 C"
+  },
+  "takemedungeon-cg/bg/sbg_sbg_1008_a": {
+    "name": "Background — SBG 1008 A"
+  },
+  "takemedungeon-cg/bg/sbg_sbg_1008_b": {
+    "name": "Background — SBG 1008 B"
+  },
+  "takemedungeon-cg/bg/sbg_sbg_1009_a": {
+    "name": "Background — SBG 1009 A"
+  },
+  "takemedungeon-cg/bg/sbg_sbg_1009_b": {
+    "name": "Background — SBG 1009 B"
+  },
+  "takemedungeon-cg/bg/sbg_sbg_1009_c": {
+    "name": "Background — SBG 1009 C"
+  },
+  "takemedungeon-cg/bg/sbg_sbg_1009_d": {
+    "name": "Background — SBG 1009 D"
+  },
+  "takemedungeon-cg/bg/sbg_sbg_1010_a": {
+    "name": "Background — SBG 1010 A"
+  },
+  "takemedungeon-cg/bg/sbg_sbg_1010_b": {
+    "name": "Background — SBG 1010 B"
+  },
+  "takemedungeon-cg/bg/sbg_sbg_1010_c": {
+    "name": "Background — SBG 1010 C"
+  },
+  "takemedungeon-cg/bg/sbg_sbg_1010_d": {
+    "name": "Background — SBG 1010 D"
+  },
+  "takemedungeon-cg/bg/sbg_sbg_1010_e": {
+    "name": "Background — SBG 1010 E"
+  },
+  "takemedungeon-cg/bg/sbg_sbg_1010_f": {
+    "name": "Background — SBG 1010 F"
+  },
+  "takemedungeon-cg/bg/sbg_sbg_1010_g": {
+    "name": "Background — SBG 1010 G"
+  },
+  "takemedungeon-cg/bg/sbg_sbg_1010_h": {
+    "name": "Background — SBG 1010 H"
+  },
+  "takemedungeon-cg/bg/sbg_sbg_1011_a": {
+    "name": "Background — SBG 1011 A"
+  },
+  "takemedungeon-cg/bg/sbg_sbg_1011_b": {
+    "name": "Background — SBG 1011 B"
+  },
+  "takemedungeon-cg/bg/sbg_sbg_1011_c": {
+    "name": "Background — SBG 1011 C"
+  },
+  "takemedungeon-cg/bg/sbg_sbg_1011_d": {
+    "name": "Background — SBG 1011 D"
+  },
+  "takemedungeon-cg/bg/sbg_sbg_1012_a": {
+    "name": "Background — SBG 1012 A"
+  },
+  "takemedungeon-cg/bg/sbg_sbg_1012_b": {
+    "name": "Background — SBG 1012 B"
+  },
+  "takemedungeon-cg/bg/sbg_sbg_1012_c": {
+    "name": "Background — SBG 1012 C"
+  },
+  "takemedungeon-cg/bg/sbg_sbg_1012_d": {
+    "name": "Background — SBG 1012 D"
+  },
+  "takemedungeon-cg/bg/sbg_sbg_1013_a": {
+    "name": "Background — SBG 1013 A"
+  },
+  "takemedungeon-cg/bg/sbg_sbg_1013_b": {
+    "name": "Background — SBG 1013 B"
+  },
+  "takemedungeon-cg/bg/sbg_sbg_1014_a": {
+    "name": "Background — SBG 1014 A"
+  },
+  "takemedungeon-cg/bg/sbg_sbg_1014_b": {
+    "name": "Background — SBG 1014 B"
+  },
+  "takemedungeon-cg/bg/sbg_sbg_1015_a": {
+    "name": "Background — SBG 1015 A"
+  },
+  "takemedungeon-cg/bg/sbg_sbg_1016_a": {
+    "name": "Background — SBG 1016 A"
+  },
+  "takemedungeon-cg/bg/sbg_sbg_1017_a": {
+    "name": "Background — SBG 1017 A"
+  },
+  "takemedungeon-cg/bg/sbg_sbg_1018_a": {
+    "name": "Background — SBG 1018 A"
+  },
+  "takemedungeon-cg/bg/sbg_sbg_1019_a": {
+    "name": "Background — SBG 1019 A"
+  },
+  "takemedungeon-cg/bg/sbg_sbg_1020_a": {
+    "name": "Background — SBG 1020 A"
+  },
+  "takemedungeon-cg/bg/sbg_sbg_1021_a": {
+    "name": "Background — SBG 1021 A"
+  },
+  "takemedungeon-cg/bg/sbg_sbg_1021_b": {
+    "name": "Background — SBG 1021 B"
+  },
+  "takemedungeon-cg/bg/sbg_sbg_1021_c": {
+    "name": "Background — SBG 1021 C"
+  },
+  "takemedungeon-cg/bg/sbg_sbg_1022_a": {
+    "name": "Background — SBG 1022 A"
+  },
+  "takemedungeon-cg/bg/sbg_sbg_1022_b": {
+    "name": "Background — SBG 1022 B"
+  },
+  "takemedungeon-cg/bg/sbg_sbg_1022_c": {
+    "name": "Background — SBG 1022 C"
+  },
+  "takemedungeon-cg/bg/sbg_sbg_1023_a": {
+    "name": "Background — SBG 1023 A"
+  },
+  "takemedungeon-cg/bg/sbg_sbg_1024_a": {
+    "name": "Background — SBG 1024 A"
+  },
+  "takemedungeon-cg/bg/sbg_sbg_1024_b": {
+    "name": "Background — SBG 1024 B"
+  },
+  "takemedungeon-cg/bg/sbg_sbg_1025_a": {
+    "name": "Background — SBG 1025 A"
+  },
+  "takemedungeon-cg/bg/sbg_sbg_1026_c": {
+    "name": "Background — SBG 1026 C"
+  },
+  "takemedungeon-cg/bg/sbg_sbg_1027_a": {
+    "name": "Background — SBG 1027 A"
+  },
+  "takemedungeon-cg/bg/sbg_sbg_1028_a": {
+    "name": "Background — SBG 1028 A"
+  },
+  "takemedungeon-cg/bg/sbg_sbg_2001_a": {
+    "name": "Background — SBG 2001 A"
+  },
+  "takemedungeon-cg/bg/sbg_sbg_2001_b": {
+    "name": "Background — SBG 2001 B"
+  },
+  "takemedungeon-cg/bg/sbg_sbg_2001_c": {
+    "name": "Background — SBG 2001 C"
+  },
+  "takemedungeon-cg/bg/sbg_sbg_2002_a": {
+    "name": "Background — SBG 2002 A"
+  },
+  "takemedungeon-cg/bg/sbg_sbg_2002_b": {
+    "name": "Background — SBG 2002 B"
+  },
+  "takemedungeon-cg/bg/sbg_sbg_2003_a": {
+    "name": "Background — SBG 2003 A"
+  },
+  "takemedungeon-cg/bg/sbg_sbg_2003_b": {
+    "name": "Background — SBG 2003 B"
+  },
+  "takemedungeon-cg/bg/sbg_sbg_2003_c": {
+    "name": "Background — SBG 2003 C"
+  },
+  "takemedungeon-cg/bg/sbg_sbg_2004_a": {
+    "name": "Background — SBG 2004 A"
+  },
+  "takemedungeon-cg/bg/sbg_sbg_2005_a": {
+    "name": "Background — SBG 2005 A"
+  },
+  "takemedungeon-cg/bg/sbg_sbg_2005_b": {
+    "name": "Background — SBG 2005 B"
+  },
+  "takemedungeon-cg/bg/sbg_sbg_2006_a": {
+    "name": "Background — SBG 2006 A"
+  },
+  "takemedungeon-cg/bg/sbg_sbg_2006_b": {
+    "name": "Background — SBG 2006 B"
+  },
+  "takemedungeon-cg/bg/sbg_sbg_2006_c": {
+    "name": "Background — SBG 2006 C"
+  },
+  "takemedungeon-cg/bg/sbg_sbg_2006_d": {
+    "name": "Background — SBG 2006 D"
+  },
+  "takemedungeon-cg/bg/sbg_sbg_2007_a": {
+    "name": "Background — SBG 2007 A"
+  },
+  "takemedungeon-cg/bg/sbg_sbg_2008_a": {
+    "name": "Background — SBG 2008 A"
+  },
+  "takemedungeon-cg/bg/sbg_sbg_2009_a": {
+    "name": "Background — SBG 2009 A"
+  },
+  "takemedungeon-cg/bg/sbg_sbg_2010_a": {
+    "name": "Background — SBG 2010 A"
+  },
+  "takemedungeon-cg/bg/sbg_sbg_2011_a": {
+    "name": "Background — SBG 2011 A"
+  },
+  "takemedungeon-cg/bg/sbg_sbg_2012_a": {
+    "name": "Background — SBG 2012 A"
+  },
+  "takemedungeon-cg/bg/sbg_sbg_2012_b": {
+    "name": "Background — SBG 2012 B"
+  },
+  "takemedungeon-cg/bg/sbg_sbg_2013_a": {
+    "name": "Background — SBG 2013 A"
+  },
+  "takemedungeon-cg/bg/sbg_sbg_2014_a": {
+    "name": "Background — SBG 2014 A"
+  },
+  "takemedungeon-cg/bg/sbg_sbg_2015_a": {
+    "name": "Background — SBG 2015 A"
+  },
+  "takemedungeon-cg/bg/sbg_sbg_2016_a": {
+    "name": "Background — SBG 2016 A"
+  },
+  "takemedungeon-cg/bg/sbg_sbg_2017_a": {
+    "name": "Background — SBG 2017 A"
+  },
+  "takemedungeon-cg/bg/sbg_sbg_2018": {
+    "name": "Background — SBG 2018"
+  },
+  "takemedungeon-cg/bg/sbg_sbg_2019": {
+    "name": "Background — SBG 2019"
+  },
+  "takemedungeon-cg/bg/sbg_sbg_2020": {
+    "name": "Background — SBG 2020"
+  },
+  "takemedungeon-cg/bg/sbg_sbg_9001": {
+    "name": "Background — SBG 9001"
+  },
+  "takemedungeon-cg/bg/sbg_sbg_9003": {
+    "name": "Background — SBG 9003"
+  },
+  "takemedungeon-cg/bg/sbg_sbg_9004": {
+    "name": "Background — SBG 9004"
+  },
+  "takemedungeon-cg/bg/sbg_sbg_9004_b": {
+    "name": "Background — SBG 9004 B"
+  },
+  "takemedungeon-cg/bg/sbg_sbg_9004_c": {
+    "name": "Background — SBG 9004 C"
+  },
+  "takemedungeon-cg/bg/sbg_sbg_9004_d": {
+    "name": "Background — SBG 9004 D"
+  },
+  "takemedungeon-cg/bg/sbg_sbg_9004_e": {
+    "name": "Background — SBG 9004 E"
+  },
+  "takemedungeon-cg/bg/sbg_sbg_9005": {
+    "name": "Background — SBG 9005"
+  },
+  "takemedungeon-cg/bg/sbg_sbg_finalhome_dusk": {
+    "name": "Background — SBG FINALHOME DUSK"
+  },
+  "takemedungeon-cg/bg/sbg_sbg_finalhome_earlymorning": {
+    "name": "Background — SBG FINALHOME EARLYMORNING"
+  },
+  "takemedungeon-cg/bg/sbg_sbg_finalhome_morning": {
+    "name": "Background — SBG FINALHOME MORNING"
+  },
+  "takemedungeon-cg/bg/sbg_sbg_finalhome_night": {
+    "name": "Background — SBG FINALHOME NIGHT"
+  },
+  "takemedungeon-cg/bg/sbg_sbg_finalhome_nightnolight": {
+    "name": "Background — SBG FINALHOME NIGHTNOLIGHT"
+  },
+  "takemedungeon-cg/cg/0/0": {
+    "name": "CG 0 — 0"
+  },
+  "takemedungeon-cg/cg/00101/0": {
+    "name": "Una (Title Screen) — 0"
+  },
+  "takemedungeon-cg/cg/00101/1": {
+    "name": "Una (Title Screen) — 1"
+  },
+  "takemedungeon-cg/cg/00101/2": {
+    "name": "Una (Title Screen) — 2"
+  },
+  "takemedungeon-cg/cg/00101/3": {
+    "name": "Una (Title Screen) — 3"
+  },
+  "takemedungeon-cg/cg/00101/4": {
+    "name": "Una (Title Screen) — 4"
+  },
+  "takemedungeon-cg/cg/00101/5": {
+    "name": "Una (Title Screen) — 5"
+  },
+  "takemedungeon-cg/cg/00101/6": {
+    "name": "Una (Title Screen) — 6"
+  },
+  "takemedungeon-cg/cg/10100/0": {
+    "name": "First Meeting With Una — 0"
+  },
+  "takemedungeon-cg/cg/10100/1": {
+    "name": "First Meeting With Una — 1"
+  },
+  "takemedungeon-cg/cg/10100/2": {
+    "name": "First Meeting With Una — 2"
+  },
+  "takemedungeon-cg/cg/10101/0": {
+    "name": "Una — Tentacle Field Defeat — 0"
+  },
+  "takemedungeon-cg/cg/10101/1": {
+    "name": "Una — Tentacle Field Defeat — 1"
+  },
+  "takemedungeon-cg/cg/10101/10": {
+    "name": "Una — Tentacle Field Defeat — 10"
+  },
+  "takemedungeon-cg/cg/10101/11": {
+    "name": "Una — Tentacle Field Defeat — 11"
+  },
+  "takemedungeon-cg/cg/10101/12": {
+    "name": "Una — Tentacle Field Defeat — 12"
+  },
+  "takemedungeon-cg/cg/10101/13": {
+    "name": "Una — Tentacle Field Defeat — 13"
+  },
+  "takemedungeon-cg/cg/10101/14": {
+    "name": "Una — Tentacle Field Defeat — 14"
+  },
+  "takemedungeon-cg/cg/10101/15": {
+    "name": "Una — Tentacle Field Defeat — 15"
+  },
+  "takemedungeon-cg/cg/10101/16": {
+    "name": "Una — Tentacle Field Defeat — 16"
+  },
+  "takemedungeon-cg/cg/10101/17": {
+    "name": "Una — Tentacle Field Defeat — 17"
+  },
+  "takemedungeon-cg/cg/10101/18": {
+    "name": "Una — Tentacle Field Defeat — 18"
+  },
+  "takemedungeon-cg/cg/10101/19": {
+    "name": "Una — Tentacle Field Defeat — 19"
+  },
+  "takemedungeon-cg/cg/10101/2": {
+    "name": "Una — Tentacle Field Defeat — 2"
+  },
+  "takemedungeon-cg/cg/10101/20": {
+    "name": "Una — Tentacle Field Defeat — 20"
+  },
+  "takemedungeon-cg/cg/10101/21": {
+    "name": "Una — Tentacle Field Defeat — 21"
+  },
+  "takemedungeon-cg/cg/10101/3": {
+    "name": "Una — Tentacle Field Defeat — 3"
+  },
+  "takemedungeon-cg/cg/10101/4": {
+    "name": "Una — Tentacle Field Defeat — 4"
+  },
+  "takemedungeon-cg/cg/10101/5": {
+    "name": "Una — Tentacle Field Defeat — 5"
+  },
+  "takemedungeon-cg/cg/10101/6": {
+    "name": "Una — Tentacle Field Defeat — 6"
+  },
+  "takemedungeon-cg/cg/10101/7": {
+    "name": "Una — Tentacle Field Defeat — 7"
+  },
+  "takemedungeon-cg/cg/10101/8": {
+    "name": "Una — Tentacle Field Defeat — 8"
+  },
+  "takemedungeon-cg/cg/10101/9": {
+    "name": "Una — Tentacle Field Defeat — 9"
+  },
+  "takemedungeon-cg/cg/10102/0": {
+    "name": "Una — Tentacle Monster Defeat — 0"
+  },
+  "takemedungeon-cg/cg/10102/1": {
+    "name": "Una — Tentacle Monster Defeat — 1"
+  },
+  "takemedungeon-cg/cg/10102/2": {
+    "name": "Una — Tentacle Monster Defeat — 2"
+  },
+  "takemedungeon-cg/cg/10102/3": {
+    "name": "Una — Tentacle Monster Defeat — 3"
+  },
+  "takemedungeon-cg/cg/10102/4": {
+    "name": "Una — Tentacle Monster Defeat — 4"
+  },
+  "takemedungeon-cg/cg/10102/5": {
+    "name": "Una — Tentacle Monster Defeat — 5"
+  },
+  "takemedungeon-cg/cg/10102/6": {
+    "name": "Una — Tentacle Monster Defeat — 6"
+  },
+  "takemedungeon-cg/cg/10102/7": {
+    "name": "Una — Tentacle Monster Defeat — 7"
+  },
+  "takemedungeon-cg/cg/10102/8": {
+    "name": "Una — Tentacle Monster Defeat — 8"
+  },
+  "takemedungeon-cg/cg/10102/9": {
+    "name": "Una — Tentacle Monster Defeat — 9"
+  },
+  "takemedungeon-cg/cg/10103/0": {
+    "name": "Una — After Tentacle Field — 0"
+  },
+  "takemedungeon-cg/cg/10103/cg_10103_1": {
+    "name": "Una — After Tentacle Field — cg 10103 1"
+  },
+  "takemedungeon-cg/cg/10103/cg_10103_2": {
+    "name": "Una — After Tentacle Field — cg 10103 2"
+  },
+  "takemedungeon-cg/cg/10201/0": {
+    "name": "Una — Vampire Bat Attack — 0"
+  },
+  "takemedungeon-cg/cg/10201/1": {
+    "name": "Una — Vampire Bat Attack — 1"
+  },
+  "takemedungeon-cg/cg/10201/10": {
+    "name": "Una — Vampire Bat Attack — 10"
+  },
+  "takemedungeon-cg/cg/10201/2": {
+    "name": "Una — Vampire Bat Attack — 2"
+  },
+  "takemedungeon-cg/cg/10201/3": {
+    "name": "Una — Vampire Bat Attack — 3"
+  },
+  "takemedungeon-cg/cg/10201/4": {
+    "name": "Una — Vampire Bat Attack — 4"
+  },
+  "takemedungeon-cg/cg/10201/5": {
+    "name": "Una — Vampire Bat Attack — 5"
+  },
+  "takemedungeon-cg/cg/10201/6": {
+    "name": "Una — Vampire Bat Attack — 6"
+  },
+  "takemedungeon-cg/cg/10201/7": {
+    "name": "Una — Vampire Bat Attack — 7"
+  },
+  "takemedungeon-cg/cg/10201/8": {
+    "name": "Una — Vampire Bat Attack — 8"
+  },
+  "takemedungeon-cg/cg/10201/9": {
+    "name": "Una — Vampire Bat Attack — 9"
+  },
+  "takemedungeon-cg/cg/10202/0": {
+    "name": "Una & Vampire Queen — 0"
+  },
+  "takemedungeon-cg/cg/10202/1": {
+    "name": "Una & Vampire Queen — 1"
+  },
+  "takemedungeon-cg/cg/10202/2": {
+    "name": "Una & Vampire Queen — 2"
+  },
+  "takemedungeon-cg/cg/10202/3": {
+    "name": "Una & Vampire Queen — 3"
+  },
+  "takemedungeon-cg/cg/10202/4": {
+    "name": "Una & Vampire Queen — 4"
+  },
+  "takemedungeon-cg/cg/10202/5": {
+    "name": "Una & Vampire Queen — 5"
+  },
+  "takemedungeon-cg/cg/10202/6": {
+    "name": "Una & Vampire Queen — 6"
+  },
+  "takemedungeon-cg/cg/10202/7": {
+    "name": "Una & Vampire Queen — 7"
+  },
+  "takemedungeon-cg/cg/10202/8": {
+    "name": "Una & Vampire Queen — 8"
+  },
+  "takemedungeon-cg/cg/10203/0": {
+    "name": "Vampire Castle — 0"
+  },
+  "takemedungeon-cg/cg/10203/cg_10203_1": {
+    "name": "Vampire Castle — cg 10203 1"
+  },
+  "takemedungeon-cg/cg/10203/cg_10203_2": {
+    "name": "Vampire Castle — cg 10203 2"
+  },
+  "takemedungeon-cg/cg/10203/cg_10203_3": {
+    "name": "Vampire Castle — cg 10203 3"
+  },
+  "takemedungeon-cg/cg/10204/0": {
+    "name": "Una & Vampire Queen (Normal) — 0"
+  },
+  "takemedungeon-cg/cg/10204/cg_10204_1": {
+    "name": "Una & Vampire Queen (Normal) — cg 10204 1"
+  },
+  "takemedungeon-cg/cg/10204/cg_10204_2": {
+    "name": "Una & Vampire Queen (Normal) — cg 10204 2"
+  },
+  "takemedungeon-cg/cg/10301/0": {
+    "name": "Pamela — Defeat — 0"
+  },
+  "takemedungeon-cg/cg/10301/1": {
+    "name": "Pamela — Defeat — 1"
+  },
+  "takemedungeon-cg/cg/10301/10": {
+    "name": "Pamela — Defeat — 10"
+  },
+  "takemedungeon-cg/cg/10301/11": {
+    "name": "Pamela — Defeat — 11"
+  },
+  "takemedungeon-cg/cg/10301/12": {
+    "name": "Pamela — Defeat — 12"
+  },
+  "takemedungeon-cg/cg/10301/13": {
+    "name": "Pamela — Defeat — 13"
+  },
+  "takemedungeon-cg/cg/10301/2": {
+    "name": "Pamela — Defeat — 2"
+  },
+  "takemedungeon-cg/cg/10301/3": {
+    "name": "Pamela — Defeat — 3"
+  },
+  "takemedungeon-cg/cg/10301/4": {
+    "name": "Pamela — Defeat — 4"
+  },
+  "takemedungeon-cg/cg/10301/5": {
+    "name": "Pamela — Defeat — 5"
+  },
+  "takemedungeon-cg/cg/10301/6": {
+    "name": "Pamela — Defeat — 6"
+  },
+  "takemedungeon-cg/cg/10301/7": {
+    "name": "Pamela — Defeat — 7"
+  },
+  "takemedungeon-cg/cg/10301/8": {
+    "name": "Pamela — Defeat — 8"
+  },
+  "takemedungeon-cg/cg/10301/9": {
+    "name": "Pamela — Defeat — 9"
+  },
+  "takemedungeon-cg/cg/10302/0": {
+    "name": "Pamela — Bondage — 0"
+  },
+  "takemedungeon-cg/cg/10302/cg_10302_1": {
+    "name": "Pamela — Bondage — cg 10302 1"
+  },
+  "takemedungeon-cg/cg/10302/cg_10302_10": {
+    "name": "Pamela — Bondage — cg 10302 10"
+  },
+  "takemedungeon-cg/cg/10302/cg_10302_11": {
+    "name": "Pamela — Bondage — cg 10302 11"
+  },
+  "takemedungeon-cg/cg/10302/cg_10302_12": {
+    "name": "Pamela — Bondage — cg 10302 12"
+  },
+  "takemedungeon-cg/cg/10302/cg_10302_13": {
+    "name": "Pamela — Bondage — cg 10302 13"
+  },
+  "takemedungeon-cg/cg/10302/cg_10302_14": {
+    "name": "Pamela — Bondage — cg 10302 14"
+  },
+  "takemedungeon-cg/cg/10302/cg_10302_15": {
+    "name": "Pamela — Bondage — cg 10302 15"
+  },
+  "takemedungeon-cg/cg/10302/cg_10302_16": {
+    "name": "Pamela — Bondage — cg 10302 16"
+  },
+  "takemedungeon-cg/cg/10302/cg_10302_2": {
+    "name": "Pamela — Bondage — cg 10302 2"
+  },
+  "takemedungeon-cg/cg/10302/cg_10302_3": {
+    "name": "Pamela — Bondage — cg 10302 3"
+  },
+  "takemedungeon-cg/cg/10302/cg_10302_4": {
+    "name": "Pamela — Bondage — cg 10302 4"
+  },
+  "takemedungeon-cg/cg/10302/cg_10302_5": {
+    "name": "Pamela — Bondage — cg 10302 5"
+  },
+  "takemedungeon-cg/cg/10302/cg_10302_6": {
+    "name": "Pamela — Bondage — cg 10302 6"
+  },
+  "takemedungeon-cg/cg/10302/cg_10302_7": {
+    "name": "Pamela — Bondage — cg 10302 7"
+  },
+  "takemedungeon-cg/cg/10302/cg_10302_8": {
+    "name": "Pamela — Bondage — cg 10302 8"
+  },
+  "takemedungeon-cg/cg/10302/cg_10302_9": {
+    "name": "Pamela — Bondage — cg 10302 9"
+  },
+  "takemedungeon-cg/cg/10303/0": {
+    "name": "Pamela (Normal) — 0"
+  },
+  "takemedungeon-cg/cg/10303/cg_10303_1": {
+    "name": "Pamela (Normal) — cg 10303 1"
+  },
+  "takemedungeon-cg/cg/10401/0": {
+    "name": "Mona — Introduction — 0"
+  },
+  "takemedungeon-cg/cg/10401/cg_10401_0000_0": {
+    "name": "Mona — Introduction — cg 10401 0000 0"
+  },
+  "takemedungeon-cg/cg/10401/cg_10401_0001_1": {
+    "name": "Mona — Introduction — cg 10401 0001 1"
+  },
+  "takemedungeon-cg/cg/10401/cg_10401_0002_2": {
+    "name": "Mona — Introduction — cg 10401 0002 2"
+  },
+  "takemedungeon-cg/cg/10401/cg_10401_0003_4": {
+    "name": "Mona — Introduction — cg 10401 0003 4"
+  },
+  "takemedungeon-cg/cg/10401/cg_10401_0004_3": {
+    "name": "Mona — Introduction — cg 10401 0004 3"
+  },
+  "takemedungeon-cg/cg/10402/0": {
+    "name": "Mona — Defeat — 0"
+  },
+  "takemedungeon-cg/cg/10402/1": {
+    "name": "Mona — Defeat — 1"
+  },
+  "takemedungeon-cg/cg/10402/10": {
+    "name": "Mona — Defeat — 10"
+  },
+  "takemedungeon-cg/cg/10402/11": {
+    "name": "Mona — Defeat — 11"
+  },
+  "takemedungeon-cg/cg/10402/2": {
+    "name": "Mona — Defeat — 2"
+  },
+  "takemedungeon-cg/cg/10402/3": {
+    "name": "Mona — Defeat — 3"
+  },
+  "takemedungeon-cg/cg/10402/4": {
+    "name": "Mona — Defeat — 4"
+  },
+  "takemedungeon-cg/cg/10402/5": {
+    "name": "Mona — Defeat — 5"
+  },
+  "takemedungeon-cg/cg/10402/6": {
+    "name": "Mona — Defeat — 6"
+  },
+  "takemedungeon-cg/cg/10402/7": {
+    "name": "Mona — Defeat — 7"
+  },
+  "takemedungeon-cg/cg/10402/8": {
+    "name": "Mona — Defeat — 8"
+  },
+  "takemedungeon-cg/cg/10402/9": {
+    "name": "Mona — Defeat — 9"
+  },
+  "takemedungeon-cg/cg/10403/0": {
+    "name": "Mona — Restraint — 0"
+  },
+  "takemedungeon-cg/cg/10403/1": {
+    "name": "Mona — Restraint — 1"
+  },
+  "takemedungeon-cg/cg/10403/2": {
+    "name": "Mona — Restraint — 2"
+  },
+  "takemedungeon-cg/cg/10403/3": {
+    "name": "Mona — Restraint — 3"
+  },
+  "takemedungeon-cg/cg/10403/4": {
+    "name": "Mona — Restraint — 4"
+  },
+  "takemedungeon-cg/cg/10403/5": {
+    "name": "Mona — Restraint — 5"
+  },
+  "takemedungeon-cg/cg/10403/6": {
+    "name": "Mona — Restraint — 6"
+  },
+  "takemedungeon-cg/cg/10403/7": {
+    "name": "Mona — Restraint — 7"
+  },
+  "takemedungeon-cg/cg/10403/8": {
+    "name": "Mona — Restraint — 8"
+  },
+  "takemedungeon-cg/cg/10403/9": {
+    "name": "Mona — Restraint — 9"
+  },
+  "takemedungeon-cg/cg/10404/0": {
+    "name": "Mona (Normal) — 0"
+  },
+  "takemedungeon-cg/cg/10404/cg_10404_1": {
+    "name": "Mona (Normal) — cg 10404 1"
+  },
+  "takemedungeon-cg/cg/10404/cg_10404_2": {
+    "name": "Mona (Normal) — cg 10404 2"
+  },
+  "takemedungeon-cg/cg/10500/0": {
+    "name": "Una — Wedding (Normal) — 0"
+  },
+  "takemedungeon-cg/cg/10500/1": {
+    "name": "Una — Wedding (Normal) — 1"
+  },
+  "takemedungeon-cg/cg/10500/2": {
+    "name": "Una — Wedding (Normal) — 2"
+  },
+  "takemedungeon-cg/cg/10500/3": {
+    "name": "Una — Wedding (Normal) — 3"
+  },
+  "takemedungeon-cg/cg/10501/0": {
+    "name": "Una — Wedding Night — 0"
+  },
+  "takemedungeon-cg/cg/10501/1": {
+    "name": "Una — Wedding Night — 1"
+  },
+  "takemedungeon-cg/cg/10501/10": {
+    "name": "Una — Wedding Night — 10"
+  },
+  "takemedungeon-cg/cg/10501/2": {
+    "name": "Una — Wedding Night — 2"
+  },
+  "takemedungeon-cg/cg/10501/3": {
+    "name": "Una — Wedding Night — 3"
+  },
+  "takemedungeon-cg/cg/10501/4": {
+    "name": "Una — Wedding Night — 4"
+  },
+  "takemedungeon-cg/cg/10501/5": {
+    "name": "Una — Wedding Night — 5"
+  },
+  "takemedungeon-cg/cg/10501/6": {
+    "name": "Una — Wedding Night — 6"
+  },
+  "takemedungeon-cg/cg/10501/7": {
+    "name": "Una — Wedding Night — 7"
+  },
+  "takemedungeon-cg/cg/10501/8": {
+    "name": "Una — Wedding Night — 8"
+  },
+  "takemedungeon-cg/cg/10501/9": {
+    "name": "Una — Wedding Night — 9"
+  },
+  "takemedungeon-cg/cg/10502/0": {
+    "name": "Mona — Mistress — 0"
+  },
+  "takemedungeon-cg/cg/10502/1": {
+    "name": "Mona — Mistress — 1"
+  },
+  "takemedungeon-cg/cg/10502/10": {
+    "name": "Mona — Mistress — 10"
+  },
+  "takemedungeon-cg/cg/10502/11": {
+    "name": "Mona — Mistress — 11"
+  },
+  "takemedungeon-cg/cg/10502/2": {
+    "name": "Mona — Mistress — 2"
+  },
+  "takemedungeon-cg/cg/10502/3": {
+    "name": "Mona — Mistress — 3"
+  },
+  "takemedungeon-cg/cg/10502/4": {
+    "name": "Mona — Mistress — 4"
+  },
+  "takemedungeon-cg/cg/10502/5": {
+    "name": "Mona — Mistress — 5"
+  },
+  "takemedungeon-cg/cg/10502/6": {
+    "name": "Mona — Mistress — 6"
+  },
+  "takemedungeon-cg/cg/10502/7": {
+    "name": "Mona — Mistress — 7"
+  },
+  "takemedungeon-cg/cg/10502/8": {
+    "name": "Mona — Mistress — 8"
+  },
+  "takemedungeon-cg/cg/10502/9": {
+    "name": "Mona — Mistress — 9"
+  },
+  "takemedungeon-cg/cg/10503/0": {
+    "name": "Mona — Wedding (Normal) — 0"
+  },
+  "takemedungeon-cg/cg/10503/cg_10503_1": {
+    "name": "Mona — Wedding (Normal) — cg 10503 1"
+  },
+  "takemedungeon-cg/cg/10601/0": {
+    "name": "Vampire Queen — Climax — 0"
+  },
+  "takemedungeon-cg/cg/10601/cg_10601_1": {
+    "name": "Vampire Queen — Climax — cg 10601 1"
+  },
+  "takemedungeon-cg/cg/10601/cg_10601_10": {
+    "name": "Vampire Queen — Climax — cg 10601 10"
+  },
+  "takemedungeon-cg/cg/10601/cg_10601_11": {
+    "name": "Vampire Queen — Climax — cg 10601 11"
+  },
+  "takemedungeon-cg/cg/10601/cg_10601_12": {
+    "name": "Vampire Queen — Climax — cg 10601 12"
+  },
+  "takemedungeon-cg/cg/10601/cg_10601_13": {
+    "name": "Vampire Queen — Climax — cg 10601 13"
+  },
+  "takemedungeon-cg/cg/10601/cg_10601_14": {
+    "name": "Vampire Queen — Climax — cg 10601 14"
+  },
+  "takemedungeon-cg/cg/10601/cg_10601_2": {
+    "name": "Vampire Queen — Climax — cg 10601 2"
+  },
+  "takemedungeon-cg/cg/10601/cg_10601_3": {
+    "name": "Vampire Queen — Climax — cg 10601 3"
+  },
+  "takemedungeon-cg/cg/10601/cg_10601_4": {
+    "name": "Vampire Queen — Climax — cg 10601 4"
+  },
+  "takemedungeon-cg/cg/10601/cg_10601_5": {
+    "name": "Vampire Queen — Climax — cg 10601 5"
+  },
+  "takemedungeon-cg/cg/10601/cg_10601_6": {
+    "name": "Vampire Queen — Climax — cg 10601 6"
+  },
+  "takemedungeon-cg/cg/10601/cg_10601_7": {
+    "name": "Vampire Queen — Climax — cg 10601 7"
+  },
+  "takemedungeon-cg/cg/10601/cg_10601_8": {
+    "name": "Vampire Queen — Climax — cg 10601 8"
+  },
+  "takemedungeon-cg/cg/10601/cg_10601_9": {
+    "name": "Vampire Queen — Climax — cg 10601 9"
+  },
+  "takemedungeon-cg/cg/10650/0": {
+    "name": "Vampire Queen (Normal) — 0"
+  },
+  "takemedungeon-cg/cg/10650/cg_10650_1": {
+    "name": "Vampire Queen (Normal) — cg 10650 1"
+  },
+  "takemedungeon-cg/cg/10700/0": {
+    "name": "Group Portrait — 0"
+  },
+  "takemedungeon-cg/cg/10700/10700_story_use": {
+    "name": "Group Portrait — 10700 story use"
+  },
+  "takemedungeon-cg/cg/10700/cg_10700_1": {
+    "name": "Group Portrait — cg 10700 1"
+  },
+  "takemedungeon-cg/cg/10701/0": {
+    "name": "Group Finale H-Scene — 0"
+  },
+  "takemedungeon-cg/cg/10701/cg_10701_1": {
+    "name": "Group Finale H-Scene — cg 10701 1"
+  },
+  "takemedungeon-cg/cg/10701/cg_10701_10": {
+    "name": "Group Finale H-Scene — cg 10701 10"
+  },
+  "takemedungeon-cg/cg/10701/cg_10701_11": {
+    "name": "Group Finale H-Scene — cg 10701 11"
+  },
+  "takemedungeon-cg/cg/10701/cg_10701_12": {
+    "name": "Group Finale H-Scene — cg 10701 12"
+  },
+  "takemedungeon-cg/cg/10701/cg_10701_13": {
+    "name": "Group Finale H-Scene — cg 10701 13"
+  },
+  "takemedungeon-cg/cg/10701/cg_10701_14": {
+    "name": "Group Finale H-Scene — cg 10701 14"
+  },
+  "takemedungeon-cg/cg/10701/cg_10701_15": {
+    "name": "Group Finale H-Scene — cg 10701 15"
+  },
+  "takemedungeon-cg/cg/10701/cg_10701_16": {
+    "name": "Group Finale H-Scene — cg 10701 16"
+  },
+  "takemedungeon-cg/cg/10701/cg_10701_17": {
+    "name": "Group Finale H-Scene — cg 10701 17"
+  },
+  "takemedungeon-cg/cg/10701/cg_10701_18": {
+    "name": "Group Finale H-Scene — cg 10701 18"
+  },
+  "takemedungeon-cg/cg/10701/cg_10701_19": {
+    "name": "Group Finale H-Scene — cg 10701 19"
+  },
+  "takemedungeon-cg/cg/10701/cg_10701_2": {
+    "name": "Group Finale H-Scene — cg 10701 2"
+  },
+  "takemedungeon-cg/cg/10701/cg_10701_20": {
+    "name": "Group Finale H-Scene — cg 10701 20"
+  },
+  "takemedungeon-cg/cg/10701/cg_10701_3": {
+    "name": "Group Finale H-Scene — cg 10701 3"
+  },
+  "takemedungeon-cg/cg/10701/cg_10701_4": {
+    "name": "Group Finale H-Scene — cg 10701 4"
+  },
+  "takemedungeon-cg/cg/10701/cg_10701_5": {
+    "name": "Group Finale H-Scene — cg 10701 5"
+  },
+  "takemedungeon-cg/cg/10701/cg_10701_6": {
+    "name": "Group Finale H-Scene — cg 10701 6"
+  },
+  "takemedungeon-cg/cg/10701/cg_10701_7": {
+    "name": "Group Finale H-Scene — cg 10701 7"
+  },
+  "takemedungeon-cg/cg/10701/cg_10701_8": {
+    "name": "Group Finale H-Scene — cg 10701 8"
+  },
+  "takemedungeon-cg/cg/10701/cg_10701_9": {
+    "name": "Group Finale H-Scene — cg 10701 9"
+  },
+  "takemedungeon-cg/cg/20103/0": {
+    "name": "Succubus Sisters — 0"
+  },
+  "takemedungeon-cg/cg/20103/cg_20103_0000_1": {
+    "name": "Succubus Sisters — cg 20103 0000 1"
+  },
+  "takemedungeon-cg/cg/20103/cg_20103_0001_2": {
+    "name": "Succubus Sisters — cg 20103 0001 2"
+  },
+  "takemedungeon-cg/cg/20103/cg_20103_0002_3": {
+    "name": "Succubus Sisters — cg 20103 0002 3"
+  },
+  "takemedungeon-cg/cg/20103/cg_20103_0003_4": {
+    "name": "Succubus Sisters — cg 20103 0003 4"
+  },
+  "takemedungeon-cg/cg/20103/cg_20103_0004_5": {
+    "name": "Succubus Sisters — cg 20103 0004 5"
+  },
+  "takemedungeon-cg/cg/20103/cg_20103_0005_6": {
+    "name": "Succubus Sisters — cg 20103 0005 6"
+  },
+  "takemedungeon-cg/cg/20103/cg_20103_0006_7": {
+    "name": "Succubus Sisters — cg 20103 0006 7"
+  },
+  "takemedungeon-cg/cg/20103/cg_20103_0007_8": {
+    "name": "Succubus Sisters — cg 20103 0007 8"
+  },
+  "takemedungeon-cg/cg/20103/cg_20103_0008_9": {
+    "name": "Succubus Sisters — cg 20103 0008 9"
+  },
+  "takemedungeon-cg/cg/20103/cg_20103_0009_10": {
+    "name": "Succubus Sisters — cg 20103 0009 10"
+  },
+  "takemedungeon-cg/cg/20103/cg_20103_0010_11": {
+    "name": "Succubus Sisters — cg 20103 0010 11"
+  },
+  "takemedungeon-cg/cg/20103/cg_20103_0011_12": {
+    "name": "Succubus Sisters — cg 20103 0011 12"
+  },
+  "takemedungeon-cg/cg/20103/cg_20103_0012_13": {
+    "name": "Succubus Sisters — cg 20103 0012 13"
+  },
+  "takemedungeon-cg/cg/20104/0": {
+    "name": "Succubus Queen — 0"
+  },
+  "takemedungeon-cg/cg/20104/cg_20104_1": {
+    "name": "Succubus Queen — cg 20104 1"
+  },
+  "takemedungeon-cg/cg/20104/cg_20104_2": {
+    "name": "Succubus Queen — cg 20104 2"
+  },
+  "takemedungeon-cg/cg/20104/cg_20104_3": {
+    "name": "Succubus Queen — cg 20104 3"
+  },
+  "takemedungeon-cg/cg/30103/0": {
+    "name": "Trap — Slime — 0"
+  },
+  "takemedungeon-cg/cg/30103/0000_lv0_1": {
+    "name": "Trap — Slime — 0000 lv0 1"
+  },
+  "takemedungeon-cg/cg/30103/0001_lv0_2": {
+    "name": "Trap — Slime — 0001 lv0 2"
+  },
+  "takemedungeon-cg/cg/30103/0002_lv0_3": {
+    "name": "Trap — Slime — 0002 lv0 3"
+  },
+  "takemedungeon-cg/cg/30103/0003_lv0_4": {
+    "name": "Trap — Slime — 0003 lv0 4"
+  },
+  "takemedungeon-cg/cg/30103/0004_lv0_5": {
+    "name": "Trap — Slime — 0004 lv0 5"
+  },
+  "takemedungeon-cg/cg/30103/cg_30103__0000_lv1_1": {
+    "name": "Trap — Slime — cg 30103  0000 lv1 1"
+  },
+  "takemedungeon-cg/cg/30103/cg_30103__0001_lv1_2": {
+    "name": "Trap — Slime — cg 30103  0001 lv1 2"
+  },
+  "takemedungeon-cg/cg/30103/cg_30103__0002_lv1_3": {
+    "name": "Trap — Slime — cg 30103  0002 lv1 3"
+  },
+  "takemedungeon-cg/cg/30103/cg_30103__0003_lv1_4": {
+    "name": "Trap — Slime — cg 30103  0003 lv1 4"
+  },
+  "takemedungeon-cg/cg/30103/cg_30103__0004_lv2_1": {
+    "name": "Trap — Slime — cg 30103  0004 lv2 1"
+  },
+  "takemedungeon-cg/cg/30103/cg_30103__0005_lv2_2": {
+    "name": "Trap — Slime — cg 30103  0005 lv2 2"
+  },
+  "takemedungeon-cg/cg/30103/cg_30103__0006_lv2_3": {
+    "name": "Trap — Slime — cg 30103  0006 lv2 3"
+  },
+  "takemedungeon-cg/cg/30103/cg_30103__0007_lv2_4": {
+    "name": "Trap — Slime — cg 30103  0007 lv2 4"
+  },
+  "takemedungeon-cg/cg/30103/cg_30103__0008_lv3_1": {
+    "name": "Trap — Slime — cg 30103  0008 lv3 1"
+  },
+  "takemedungeon-cg/cg/30103/cg_30103__0009_lv3_2": {
+    "name": "Trap — Slime — cg 30103  0009 lv3 2"
+  },
+  "takemedungeon-cg/cg/30103/cg_30103__0010_lv3_3": {
+    "name": "Trap — Slime — cg 30103  0010 lv3 3"
+  },
+  "takemedungeon-cg/cg/30103/cg_30103__0011_lv3_4": {
+    "name": "Trap — Slime — cg 30103  0011 lv3 4"
+  },
+  "takemedungeon-cg/cg/30103/cg_30103__0012_lv3_5": {
+    "name": "Trap — Slime — cg 30103  0012 lv3 5"
+  },
+  "takemedungeon-cg/cg/30103/cg_30103__0013_lv3_6": {
+    "name": "Trap — Slime — cg 30103  0013 lv3 6"
+  },
+  "takemedungeon-cg/cg/30103/cg_30103__0014_lv3_7": {
+    "name": "Trap — Slime — cg 30103  0014 lv3 7"
+  },
+  "takemedungeon-cg/cg/30103/cg_30103__0015_lv3_8": {
+    "name": "Trap — Slime — cg 30103  0015 lv3 8"
+  },
+  "takemedungeon-cg/cg/30103/cg_30103__0016_lv4_1": {
+    "name": "Trap — Slime — cg 30103  0016 lv4 1"
+  },
+  "takemedungeon-cg/cg/30106/0": {
+    "name": "Trap — Spike Pit — 0"
+  },
+  "takemedungeon-cg/cg/30106/1": {
+    "name": "Trap — Spike Pit — 1"
+  },
+  "takemedungeon-cg/cg/30106/2": {
+    "name": "Trap — Spike Pit — 2"
+  },
+  "takemedungeon-cg/cg/30106/3": {
+    "name": "Trap — Spike Pit — 3"
+  },
+  "takemedungeon-cg/cg/30106/4": {
+    "name": "Trap — Spike Pit — 4"
+  },
+  "takemedungeon-cg/cg/30106/5": {
+    "name": "Trap — Spike Pit — 5"
+  },
+  "takemedungeon-cg/cg/30106/6": {
+    "name": "Trap — Spike Pit — 6"
+  },
+  "takemedungeon-cg/cg/30106/7": {
+    "name": "Trap — Spike Pit — 7"
+  },
+  "takemedungeon-cg/cg/40101/0": {
+    "name": "Trap — Mimic Chest — 0"
+  },
+  "takemedungeon-cg/cg/40101/1": {
+    "name": "Trap — Mimic Chest — 1"
+  },
+  "takemedungeon-cg/cg/40101/2": {
+    "name": "Trap — Mimic Chest — 2"
+  },
+  "takemedungeon-cg/cg/40101/3": {
+    "name": "Trap — Mimic Chest — 3"
+  },
+  "takemedungeon-cg/cg/40101/4": {
+    "name": "Trap — Mimic Chest — 4"
+  },
+  "takemedungeon-cg/cg/40101/5": {
+    "name": "Trap — Mimic Chest — 5"
+  },
+  "takemedungeon-cg/cg/40101/6": {
+    "name": "Trap — Mimic Chest — 6"
+  },
+  "takemedungeon-cg/cg/40101/7": {
+    "name": "Trap — Mimic Chest — 7"
+  },
+  "takemedungeon-cg/cg/40101/8": {
+    "name": "Trap — Mimic Chest — 8"
+  },
+  "takemedungeon-cg/cg/40101/9": {
+    "name": "Trap — Mimic Chest — 9"
+  },
+  "takemedungeon-cg/cg/40102/cg_40102_cat": {
+    "name": "Hot Spring — Una — cg 40102 cat"
+  },
+  "takemedungeon-cg/cg/40102/cg_40102_mona": {
+    "name": "Hot Spring — Una — cg 40102 mona"
+  },
+  "takemedungeon-cg/cg/40102/cg_40102_pamela_steam": {
+    "name": "Hot Spring — Una — cg 40102 pamela steam"
+  },
+  "takemedungeon-cg/cg/40102/cg_40102_succubus": {
+    "name": "Hot Spring — Una — cg 40102 succubus"
+  },
+  "takemedungeon-cg/cg/40102/cg_40102_una_1": {
+    "name": "Hot Spring — Una — cg 40102 una 1"
+  },
+  "takemedungeon-cg/cg/40102/cg_40102_una_2": {
+    "name": "Hot Spring — Una — cg 40102 una 2"
+  },
+  "takemedungeon-cg/cg/40102/cg_40102_una_3": {
+    "name": "Hot Spring — Una — cg 40102 una 3"
+  },
+  "takemedungeon-cg/cg/40102/cg_40102_una_4": {
+    "name": "Hot Spring — Una — cg 40102 una 4"
+  },
+  "takemedungeon-cg/cg/40102/cg_40102_una_5": {
+    "name": "Hot Spring — Una — cg 40102 una 5"
+  },
+  "takemedungeon-cg/cg/40102/cg_40102_una_6": {
+    "name": "Hot Spring — Una — cg 40102 una 6"
+  },
+  "takemedungeon-cg/cg/40102/cg_40102_vampire_1": {
+    "name": "Hot Spring — Una — cg 40102 vampire 1"
+  },
+  "takemedungeon-cg/cg/40102/preview/0": {
+    "name": "Hot Spring — Una — 0"
+  },
+  "takemedungeon-cg/cg/40102/preview/all": {
+    "name": "Hot Spring — Una — all"
+  },
+  "takemedungeon-cg/cg/40102/preview/cat": {
+    "name": "Hot Spring — Una — cat"
+  },
+  "takemedungeon-cg/cg/40102/preview/mona": {
+    "name": "Hot Spring — Una — mona"
+  },
+  "takemedungeon-cg/cg/40102/preview/mona_pamela_steam": {
+    "name": "Hot Spring — Una — mona pamela steam"
+  },
+  "takemedungeon-cg/cg/40102/preview/pamela_steam": {
+    "name": "Hot Spring — Una — pamela steam"
+  },
+  "takemedungeon-cg/cg/40102/preview/succubus": {
+    "name": "Hot Spring — Una — succubus"
+  },
+  "takemedungeon-cg/cg/40102/preview/una_1": {
+    "name": "Hot Spring — Una — una 1"
+  },
+  "takemedungeon-cg/cg/40102/preview/una_2": {
+    "name": "Hot Spring — Una — una 2"
+  },
+  "takemedungeon-cg/cg/40102/preview/una_3": {
+    "name": "Hot Spring — Una — una 3"
+  },
+  "takemedungeon-cg/cg/40102/preview/una_4": {
+    "name": "Hot Spring — Una — una 4"
+  },
+  "takemedungeon-cg/cg/40102/preview/una_5": {
+    "name": "Hot Spring — Una — una 5"
+  },
+  "takemedungeon-cg/cg/40102/preview/una_6": {
+    "name": "Hot Spring — Una — una 6"
+  },
+  "takemedungeon-cg/cg/40102/preview/vampire": {
+    "name": "Hot Spring — Una — vampire"
+  },
+  "takemedungeon-cg/cg/40103/lv1/0": {
+    "name": "Rest Camp — 0"
+  },
+  "takemedungeon-cg/cg/40103/lv1/1": {
+    "name": "Rest Camp — 1"
+  },
+  "takemedungeon-cg/cg/40103/lv1/2": {
+    "name": "Rest Camp — 2"
+  },
+  "takemedungeon-cg/cg/40103/lv1/3": {
+    "name": "Rest Camp — 3"
+  },
+  "takemedungeon-cg/cg/40103/lv1/4": {
+    "name": "Rest Camp — 4"
+  },
+  "takemedungeon-cg/cg/40103/lv2/0": {
+    "name": "Rest Camp — 0"
+  },
+  "takemedungeon-cg/cg/40103/lv2/1": {
+    "name": "Rest Camp — 1"
+  },
+  "takemedungeon-cg/cg/40103/lv2/2": {
+    "name": "Rest Camp — 2"
+  },
+  "takemedungeon-cg/cg/40103/lv2/3": {
+    "name": "Rest Camp — 3"
+  },
+  "takemedungeon-cg/cg/40103/lv2/4": {
+    "name": "Rest Camp — 4"
+  },
+  "takemedungeon-cg/cg/40103/lv3/0": {
+    "name": "Rest Camp — 0"
+  },
+  "takemedungeon-cg/cg/40103/lv3/1": {
+    "name": "Rest Camp — 1"
+  },
+  "takemedungeon-cg/cg/40103/lv3/2": {
+    "name": "Rest Camp — 2"
+  },
+  "takemedungeon-cg/cg/40103/lv3/3": {
+    "name": "Rest Camp — 3"
+  },
+  "takemedungeon-cg/cg/40103/lv3/4": {
+    "name": "Rest Camp — 4"
+  }
+}

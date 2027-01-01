@@ -1535,6 +1535,27 @@ const GAME_ROOTS = [
 		spineRuntime: "4.1",
 		pmaDefault: true,
 	},
+	// Take Me to the Dungeon!! (v1.7.6, Unity 2022.3.62f3 IL2CPP, Steam 1793250).
+	// Urutan penting: suffix -video / -cg harus sebelum nama dasar.
+	{
+		match: "takemedungeon-video",
+		key: "takemedungeon-video",
+		label: "Take Me to the Dungeon!! — Video",
+	},
+	{
+		match: "takemedungeon-cg",
+		key: "takemedungeon-cg",
+		label: "Take Me to the Dungeon!! (CG)",
+	},
+	// Spine 4.0 rigs dengan campuran PMA & Straight Alpha — setiap .atlas
+	// membawa baris `pma:true` / `pma:false` eksplisit per halaman.
+	{
+		match: "takemedungeon",
+		key: "takemedungeon",
+		label: "Take Me to the Dungeon!!",
+		spineRuntime: "4.0",
+		pmaDefault: false,
+	},
 	// Kaiju Princess (Original v2.1, Unity 2020.3.49f1 Mono) — CG & Backgrounds.
 	{
 		match: "kaijuprincess1-cg",
@@ -2446,6 +2467,9 @@ function scanModels() {
 	applyKaiju1HMode(models);
 	applyKaiju1Scenes(models);
 	applyKaiju1Defaults(models);
+	applyTakeMeDungeonScenes(models);
+	applyTakeMeDungeonInteractive(models);
+	applyTakeMeDungeonDefaults(models);
 	applyArkrecodeLovetalk(models);
 	// Lost Sword: fold each character's unit + lobby + pet + cutscene videos
 	// into one family so the "Varian" dropdown carries them all. Videos stay in
@@ -2665,6 +2689,8 @@ function scanVideos(models) {
 	scanVideoFolder(models, "shoujoukaisen-video", "Shoujou Kaisen — Video BG");
 	// Mirai's Midnight Stream WebM loops & comic prologue MP4.
 	scanVideoFolder(models, "mirai-stream-video", "Mirai's Midnight Stream — Video");
+	// Take Me to the Dungeon!! Ending & Hot Spring WebM videos.
+	scanVideoFolder(models, "takemedungeon-video", "Take Me to the Dungeon!! — Video");
 }
 
 /**
@@ -3983,6 +4009,99 @@ function applyKaiju1Defaults(models) {
 }
 
 /**
+ * Take Me to the Dungeon!! (v1.7.6) — timeline HCG ber-voice JP dan subtitle
+ * EN-only dari tools/takemedungeon/build_interactive.py.
+ */
+function applyTakeMeDungeonScenes(models) {
+	let map;
+	try {
+		map = JSON.parse(fs.readFileSync(path.join(DATA, "takemedungeon-scenes.json"), "utf8"));
+	} catch {
+		return;
+	}
+	let hits = 0;
+	for (const m of models) {
+		if (m.game !== "takemedungeon") continue;
+		const scene = map[m.id];
+		if (!scene?.phases?.length) continue;
+		m.ctScene = {
+			phases: scene.phases,
+			bgm: scene.bgm || null,
+			touch: Array.isArray(scene.touch) ? scene.touch : [],
+			altLang: null,
+			censor: scene.censor === true,
+			freeH: null,
+		};
+		if (scene.audio?.tracks?.length) m.audio = scene.audio;
+		hits++;
+	}
+	if (hits) console.log(`  tmd CG    : ${hits} model punya timeline dialog/suara`);
+}
+
+/**
+ * Take Me to the Dungeon!! — portrait interaktif (mtMode kind="front":
+ * pose body, ekspresi Face_* di Track 1, skin, voice JP, BGM).
+ */
+function applyTakeMeDungeonInteractive(models) {
+	let map;
+	try {
+		map = JSON.parse(fs.readFileSync(path.join(DATA, "takemedungeon-interactive.json"), "utf8"));
+	} catch {
+		return;
+	}
+	let hits = 0;
+	for (const m of models) {
+		if (m.game !== "takemedungeon") continue;
+		const cfg = map[m.id];
+		if (!cfg) continue;
+		m.mtMode = cfg;
+		hits++;
+	}
+	if (hits) console.log(`  tmd int   : ${hits} portrait interaktif`);
+}
+
+/**
+ * Take Me to the Dungeon!! — defaultSkin/defaultAnim/defaultHideSlots serta
+ * judul EN penuh untuk takemedungeon-cg (keyed by full m.id agar tak bentrok).
+ */
+function applyTakeMeDungeonDefaults(models) {
+	let nameMap = {};
+	let cgMap = {};
+	try {
+		nameMap = JSON.parse(fs.readFileSync(path.join(DATA, "takemedungeon-names.json"), "utf8"));
+	} catch { /* belum dibuat */ }
+	try {
+		cgMap = JSON.parse(fs.readFileSync(path.join(DATA, "takemedungeon-cg-names.json"), "utf8"));
+	} catch { /* belum dibuat */ }
+	let hits = 0;
+	let cgHits = 0;
+	for (const m of models) {
+		if (m.game === "takemedungeon") {
+			const leaf = String(m.id).split("/").pop().split("#")[0];
+			const rec = nameMap[leaf];
+			if (!rec) continue;
+			if (rec.defaultSkin) m.defaultSkin = rec.defaultSkin;
+			if (rec.defaultAnim) m.defaultAnim = rec.defaultAnim;
+			if (Array.isArray(rec.defaultHideSlots) && rec.defaultHideSlots.length) {
+				m.defaultHideSlots = rec.defaultHideSlots;
+			}
+			if (rec.defaultSkin || rec.defaultAnim || rec.defaultHideSlots?.length) hits++;
+		} else if (m.game === "takemedungeon-cg") {
+			const rec = cgMap[m.id];
+			if (rec?.name) {
+				m.name = rec.name;
+				cgHits++;
+			}
+		} else if (m.game === "takemedungeon-video") {
+			const leaf = String(m.id).split("/").pop();
+			if (leaf === "Ending_Movie") m.name = "Ending Movie";
+			else if (leaf === "Hot_Spring_Loop") m.name = "Hot Spring Loop";
+		}
+	}
+	if (hits || cgHits) console.log(`  tmd def   : ${hits} rig default, ${cgHits} CG bernama EN`);
+}
+
+/**
  * Ark Re:Code CG "LoveTalk": state kamera dari AnimatorController asli
  * (data/arkrecode-lovetalk.json, ditulis tools/extract-arkrecode-lovetalk.py).
  * Tiap state = posisi + skala node Align_Object; viewer menerapkannya ke
@@ -4583,6 +4702,9 @@ function getModels({ force = false } = {}) {
 			applyKaiju1HMode(cache.models);
 			applyKaiju1Scenes(cache.models);
 			applyKaiju1Defaults(cache.models);
+			applyTakeMeDungeonScenes(cache.models);
+			applyTakeMeDungeonInteractive(cache.models);
+			applyTakeMeDungeonDefaults(cache.models);
 			applyArkrecodeLovetalk(cache.models);
 			console.log(`[cache] memakai cache ${persisted.models.length} model`);
 			return cache.models;
@@ -5445,6 +5567,7 @@ function attachCharacters(models) {
 		{ game: "kaijuprincess2", names: "kaijuprincess2-names.json", family: "kaijuprincess2-family.json" },
 		{ game: "kaijuprincess1", names: "kaijuprincess1-names.json", family: "kaijuprincess1-family.json" },
 		{ game: "kaijuprincess1-cg", names: "kaijuprincess1-cg-names.json", family: null },
+		{ game: "takemedungeon", names: "takemedungeon-names.json", family: "takemedungeon-family.json" },
 		{ game: "kaijuprincess", names: "kaijuprincess-names.json", family: "kaijuprincess-family.json" },
 		{ game: "kingofkinks", names: "kingofkinks-names.json", family: "kingofkinks-family.json" },
 		{ game: "kingofkinks-r18", names: "kingofkinks-r18-names.json", family: "kingofkinks-r18-family.json" },
@@ -7474,6 +7597,24 @@ app.use(
 app.use(
 	"/kaijuprincess1-audio",
 	express.static(path.join(ASSETS, "kaijuprincess1-audio"), {
+		fallthrough: false,
+		maxAge: "7d",
+		immutable: true,
+	})
+);
+// Take Me to the Dungeon!! (v1.7.6) HCG voices, portrait voices, dan BGM (.mp3).
+app.use(
+	"/takemedungeon-audio",
+	express.static(path.join(ASSETS, "takemedungeon-audio"), {
+		fallthrough: false,
+		maxAge: "7d",
+		immutable: true,
+	})
+);
+// Take Me to the Dungeon!! (v1.7.6) Ending & Hot Spring WebM videos.
+app.use(
+	"/takemedungeon-video",
+	express.static(path.join(ASSETS, "takemedungeon-video"), {
 		fallthrough: false,
 		maxAge: "7d",
 		immutable: true,

@@ -3374,17 +3374,89 @@ function makeAtlas(key, atlasText, pageCache) {
 		return Promise.resolve(ta);
 	}
 
-	return new Promise((resolve, reject) => {
-		const ta = new TextureAtlas(atlasText, (line, callback) => {
-			const pageName = String(line).trim();
-			const bt = pageCache.get(pageName);
-			if (!bt) {
-				reject(new Error(`Halaman atlas “${pageName}” tidak tersedia.`));
-				return;
+	// Parse declared atlas page sizes so Unity NPOT/MaxSize-resized PNGs (where
+	// actual BaseTexture dimensions differ from `.atlas` `size:`) produce exact
+	// normalized UVs without throwing "frame does not fit" or distorting meshes.
+	const declaredSizes = new Map();
+	{
+		const lines = String(atlasText || "").split(/\r?\n/);
+		for (let i = 0; i < lines.length; i++) {
+			const s = lines[i].trim();
+			if (!s || s.includes(":")) continue;
+			for (let j = i + 1; j < lines.length; j++) {
+				const l2 = lines[j].trim();
+				if (!l2) break;
+				const m = l2.match(/^size\s*:\s*(\d+)\s*,\s*(\d+)/i);
+				if (m) {
+					declaredSizes.set(s, [parseInt(m[1], 10), parseInt(m[2], 10)]);
+					break;
+				}
+				if (!l2.includes(":")) break;
 			}
-			callback(bt);
-		}, resolve);
-		if (!ta) reject(new Error("Atlas tidak bisa diurai."));
+		}
+	}
+	const scaledPages = new Map();
+	const restoreScaledPages = () => {
+		for (const info of scaledPages.values()) {
+			info.bt.width = info.origW;
+			info.bt.height = info.origH;
+		}
+	};
+
+	return new Promise((resolve, reject) => {
+		try {
+			const ta = new TextureAtlas(atlasText, (line, callback) => {
+				const pageName = String(line).trim();
+				const bt = pageCache.get(pageName);
+				if (!bt) {
+					restoreScaledPages();
+					reject(new Error(`Halaman atlas “${pageName}” tidak tersedia.`));
+					return;
+				}
+				const decl = declaredSizes.get(pageName);
+				if (decl && bt.valid && decl[0] > 0 && decl[1] > 0 && (bt.width !== decl[0] || bt.height !== decl[1])) {
+					scaledPages.set(pageName, {
+						bt,
+						origW: bt.width,
+						origH: bt.height,
+						declW: decl[0],
+						declH: decl[1],
+					});
+					bt.width = decl[0];
+					bt.height = decl[1];
+				}
+				callback(bt);
+			}, (atlas) => {
+				try {
+					restoreScaledPages();
+					if (atlas && scaledPages.size) {
+						for (const reg of atlas.regions || []) {
+							const info = scaledPages.get(reg?.page?.name);
+							if (!info || !reg?.texture?._frame) continue;
+							const sx = info.origW / info.declW;
+							const sy = info.origH / info.declH;
+							const f = reg.texture._frame;
+							f.x = Math.max(0, Math.min(info.origW, f.x * sx));
+							f.y = Math.max(0, Math.min(info.origH, f.y * sy));
+							f.width = Math.max(0, Math.min(info.origW - f.x, f.width * sx));
+							f.height = Math.max(0, Math.min(info.origH - f.y, f.height * sy));
+							reg.texture.updateUvs();
+						}
+					}
+					resolve(atlas);
+				} catch (err) {
+					restoreScaledPages();
+					reject(err);
+				}
+			});
+			if (!ta) {
+				restoreScaledPages();
+				reject(new Error("Atlas tidak bisa diurai."));
+			}
+		} catch (err) {
+			restoreScaledPages();
+			reject(err);
+		}
 	});
 }
 
@@ -4565,7 +4637,13 @@ async function loadModelBody(model) {
 
 		const anims = skeletonData.animations.map((a) => a.name);
 		if (!anims.length) throw new Error("Model ini tidak punya animasi.");
-		fillSelect(el.animSelect, anims, anims.includes("idle") ? "idle" : anims[0]);
+		const initAnim =
+			model?.defaultAnim && anims.includes(model.defaultAnim)
+				? model.defaultAnim
+				: anims.includes("idle")
+					? "idle"
+					: anims[0];
+		fillSelect(el.animSelect, anims, initAnim);
 
 		const skins = (skeletonData.skins || []).map((s) => s.name);
 		const initSkin =
@@ -4605,6 +4683,7 @@ async function loadModelBody(model) {
 		}
 
 		setAnimation(el.animSelect.value, true);
+		if (MT.active && MT.cfg?.kind === "front" && MT.cfg.autoOverlay) mtApplyFrontOverlays();
 		applyModelDefaultHiddenSlots(model);
 		fitModel();
 		el.empty.hidden = true;
@@ -7473,6 +7552,7 @@ const MT = {
 	model: null,
 	seq: 0,
 	exprIdx: 0,
+	poseIdx: 0,
 	talk: false,
 	skin: "default",
 	stance: "idle",
@@ -7787,12 +7867,13 @@ function mtApplySkin(skinName) {
 function mtApplyFrontOverlays() {
 	if (!MT.active || MT.cfg?.kind !== "front" || !spine?.state) return;
 	if (!state.playing) setPlaying(true);
-	if (!MT.revertTimer && MT.cfg.idleAnim && spine.state.tracks?.[0]?.animation?.name !== MT.cfg.idleAnim) {
-		mtPlayAnim(MT.cfg.idleAnim, true);
+	const poseAnim = MT.cfg.poses?.[MT.poseIdx]?.anim || MT.cfg.idleAnim;
+	if (!MT.revertTimer && poseAnim && spine.state.tracks?.[0]?.animation?.name !== poseAnim) {
+		mtPlayAnim(poseAnim, true);
 	}
 	const expr = MT.cfg.expressions?.[MT.exprIdx] || MT.cfg.expressions?.[0];
 	try {
-		if (expr?.anim && expr.anim !== MT.cfg.idleAnim) {
+		if (expr?.anim && expr.anim !== poseAnim) {
 			spine.state.setAnimation(1, expr.anim, true);
 		} else {
 			spine.state.clearTrack?.(1);
@@ -8035,8 +8116,21 @@ function mtPaintBar() {
 			if (cfg.zones?.[zk]) zBtns.push(mtBtn(lbl, { cls: "mt-act", click: () => mtFrontZone(zk) }));
 		}
 		if (zBtns.length) bar.appendChild(mtGroup("Tap", zBtns));
+		if (cfg.poses?.length > 1) {
+			if (bar.children.length) bar.appendChild(mtSep());
+			const pBtns = cfg.poses.map((ps, idx) =>
+				mtBtn(ps.label, { on: MT.poseIdx === idx, click: () => {
+					MT.poseIdx = idx;
+					mtClearRevert();
+					mtPlayAnim(ps.anim, true);
+					mtApplyFrontOverlays();
+					mtPaintBar();
+				}})
+			);
+			bar.appendChild(mtGroup("Pose", pBtns));
+		}
 		if (cfg.expressions?.length) {
-			bar.appendChild(mtSep());
+			if (bar.children.length) bar.appendChild(mtSep());
 			const eBtns = cfg.expressions.map((ex, idx) =>
 				mtBtn(ex.label, { on: MT.exprIdx === idx, click: () => {
 					MT.exprIdx = idx;
@@ -8044,12 +8138,18 @@ function mtPaintBar() {
 					mtPaintBar();
 				}})
 			);
-			eBtns.push(mtBtn("Talk", { on: MT.talk, click: () => {
-				MT.talk = !MT.talk;
-				mtApplyFrontOverlays();
-				mtPaintBar();
-			}}));
+			if (cfg.expressions.some((ex) => ex.talkAnim)) {
+				eBtns.push(mtBtn("Talk", { on: MT.talk, click: () => {
+					MT.talk = !MT.talk;
+					mtApplyFrontOverlays();
+					mtPaintBar();
+				}}));
+			}
 			bar.appendChild(mtGroup("Ekspresi", eBtns));
+		}
+		if (cfg.voices?.length) {
+			if (bar.children.length) bar.appendChild(mtSep());
+			bar.appendChild(mtBtn("Voice", { cls: "mt-act", click: () => mtPlayVoice(cfg.voices) }));
 		}
 		if (cfg.skins?.length > 1) {
 			bar.appendChild(mtSep());
@@ -8131,8 +8231,9 @@ function mtRender(model) {
 	MT.cfg = cfg;
 	MT.model = model;
 	MT.exprIdx = 0;
+	MT.poseIdx = 0;
 	MT.talk = false;
-	MT.skin = "default";
+	MT.skin = model?.defaultSkin || (cfg.skins?.[0] || "default");
 	MT.stance = "idle";
 	MT.plugState = "off";
 	MT.renderIdx = -1;

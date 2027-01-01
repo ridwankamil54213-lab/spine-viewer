@@ -1,0 +1,836 @@
+{
+  "takemedungeon/Char_Una": {
+    "kind": "front",
+    "autoOverlay": true,
+    "speaker": "Una",
+    "idleAnim": "Una_Home_idle01",
+    "poses": [
+      {
+        "id": "home",
+        "label": "Home",
+        "anim": "Una_Home_idle01"
+      },
+      {
+        "id": "lv1",
+        "label": "Lv1",
+        "anim": "Una_lv1_idle"
+      },
+      {
+        "id": "lv1_alt",
+        "label": "Lv1 Alt",
+        "anim": "Una_lv1_idle01"
+      },
+      {
+        "id": "lv2",
+        "label": "Lv2",
+        "anim": "Una_lv2_idle"
+      },
+      {
+        "id": "lv2_alt",
+        "label": "Lv2 Alt",
+        "anim": "Una_lv2_idle01"
+      },
+      {
+        "id": "lv3",
+        "label": "Lv3",
+        "anim": "Una_lv3_idle"
+      },
+      {
+        "id": "lv3_alt",
+        "label": "Lv3 Alt",
+        "anim": "Una_lv3_idle01"
+      }
+    ],
+    "expressions": [
+      {
+        "label": "Normal",
+        "anim": "Face_normal"
+      },
+      {
+        "label": "Afraid",
+        "anim": "Face_afraid"
+      },
+      {
+        "label": "Angry",
+        "anim": "Face_angry"
+      },
+      {
+        "label": "Black",
+        "anim": "Face_black"
+      },
+      {
+        "label": "Cry",
+        "anim": "Face_cry"
+      },
+      {
+        "label": "Drunken Cry",
+        "anim": "Face_drunken_cry"
+      },
+      {
+        "label": "Drunken Happy",
+        "anim": "Face_drunken_happy"
+      },
+      {
+        "label": "Erotic",
+        "anim": "Face_erotic"
+      },
+      {
+        "label": "Force Smile",
+        "anim": "Face_force_smile"
+      },
+      {
+        "label": "Force Smile2",
+        "anim": "Face_force_smile2"
+      },
+      {
+        "label": "Grudging",
+        "anim": "Face_grudging"
+      },
+      {
+        "label": "Happy",
+        "anim": "Face_happy"
+      },
+      {
+        "label": "Happy Big",
+        "anim": "Face_happy_big"
+      },
+      {
+        "label": "Hurt",
+        "anim": "Face_hurt"
+      },
+      {
+        "label": "Hurt2",
+        "anim": "Face_hurt2"
+      },
+      {
+        "label": "Hurt3",
+        "anim": "Face_hurt3"
+      },
+      {
+        "label": "Proud",
+        "anim": "Face_proud"
+      },
+      {
+        "label": "Sad",
+        "anim": "Face_sad"
+      },
+      {
+        "label": "Screem",
+        "anim": "Face_screem"
+      },
+      {
+        "label": "Serious",
+        "anim": "Face_serious"
+      },
+      {
+        "label": "Shy",
+        "anim": "Face_shy"
+      },
+      {
+        "label": "Shy2",
+        "anim": "Face_shy2"
+      },
+      {
+        "label": "Shy Angry Eye",
+        "anim": "Face_shy_angry_eye"
+      },
+      {
+        "label": "Sleep",
+        "anim": "Face_sleep"
+      },
+      {
+        "label": "Sleepy",
+        "anim": "Face_sleepy"
+      },
+      {
+        "label": "Star Eye",
+        "anim": "Face_star_eye"
+      }
+    ],
+    "skins": [],
+    "voices": [
+      "/takemedungeon-audio/una_city_idle_01.mp3",
+      "/takemedungeon-audio/una_city_idle_02.mp3",
+      "/takemedungeon-audio/una_city_idle_03.mp3",
+      "/takemedungeon-audio/una_city_idle_04.mp3",
+      "/takemedungeon-audio/una_city_idle_05.mp3",
+      "/takemedungeon-audio/una_city_idle_06.mp3",
+      "/takemedungeon-audio/una_city_idle_07.mp3",
+      "/takemedungeon-audio/una_city_idle_08.mp3",
+      "/takemedungeon-audio/una_city_idle_09.mp3",
+      "/takemedungeon-audio/una_dungeon_normal_01.mp3",
+      "/takemedungeon-audio/una_dungeon_normal_02.mp3",
+      "/takemedungeon-audio/una_dungeon_normal_03.mp3",
+      "/takemedungeon-audio/una_dungeon_normal_04.mp3",
+      "/takemedungeon-audio/una_dungeon_normal_05.mp3",
+      "/takemedungeon-audio/una_dungeon_normal_06.mp3",
+      "/takemedungeon-audio/una_dungeon_normal_07.mp3"
+    ],
+    "bgm": "/takemedungeon-audio/BGM01.mp3"
+  },
+  "takemedungeon/Char_Una_wedding": {
+    "kind": "front",
+    "autoOverlay": true,
+    "speaker": "Una (Wedding)",
+    "idleAnim": "Una_wedding_idle",
+    "poses": [
+      {
+        "id": "wedding",
+        "label": "Wedding",
+        "anim": "Una_wedding_idle"
+      }
+    ],
+    "expressions": [
+      {
+        "label": "Normal",
+        "anim": "Face_normal"
+      },
+      {
+        "label": "Drunken Happy",
+        "anim": "Face_drunken_happy"
+      },
+      {
+        "label": "Happy",
+        "anim": "Face_happy"
+      },
+      {
+        "label": "Happy Big",
+        "anim": "Face_happy_big"
+      },
+      {
+        "label": "Screem",
+        "anim": "Face_screem"
+      },
+      {
+        "label": "Shy",
+        "anim": "Face_shy"
+      },
+      {
+        "label": "Shy2",
+        "anim": "Face_shy2"
+      },
+      {
+        "label": "Star Eye",
+        "anim": "Face_star_eye"
+      }
+    ],
+    "skins": [],
+    "voices": [
+      "/takemedungeon-audio/una_city_idle_01.mp3",
+      "/takemedungeon-audio/una_city_idle_02.mp3",
+      "/takemedungeon-audio/una_city_idle_03.mp3",
+      "/takemedungeon-audio/una_city_idle_04.mp3",
+      "/takemedungeon-audio/una_city_idle_05.mp3",
+      "/takemedungeon-audio/una_city_idle_06.mp3",
+      "/takemedungeon-audio/una_city_idle_07.mp3",
+      "/takemedungeon-audio/una_city_idle_08.mp3",
+      "/takemedungeon-audio/una_city_idle_09.mp3",
+      "/takemedungeon-audio/una_win_with_ally_mona_01.mp3",
+      "/takemedungeon-audio/una_win_with_ally_pamela_01.mp3",
+      "/takemedungeon-audio/una_win_with_ally_succ_queen_01.mp3",
+      "/takemedungeon-audio/una_win_with_ally_vamp_queen_01.mp3"
+    ],
+    "bgm": "/takemedungeon-audio/BGM01.mp3"
+  },
+  "takemedungeon/Char_Noah_clean": {
+    "kind": "front",
+    "autoOverlay": true,
+    "speaker": "Noah",
+    "idleAnim": "idle",
+    "poses": [
+      {
+        "id": "idle",
+        "label": "Idle",
+        "anim": "idle"
+      }
+    ],
+    "expressions": [
+      {
+        "label": "Normal",
+        "anim": "face_normal"
+      },
+      {
+        "label": "Angry",
+        "anim": "face_angry"
+      },
+      {
+        "label": "Grudging",
+        "anim": "face_grudging"
+      },
+      {
+        "label": "Hurt",
+        "anim": "face_hurt"
+      },
+      {
+        "label": "Sad",
+        "anim": "face_sad"
+      },
+      {
+        "label": "Surprise",
+        "anim": "face_surprise"
+      },
+      {
+        "label": "Think",
+        "anim": "face_think"
+      }
+    ],
+    "skins": [
+      "skin_normal",
+      "skin_normal2",
+      "skin_broken"
+    ],
+    "voices": [
+      "/takemedungeon-audio/noah_120f_battle_start.mp3",
+      "/takemedungeon-audio/noah_120f_retreat.mp3",
+      "/takemedungeon-audio/noah_120f_victory.mp3",
+      "/takemedungeon-audio/noah_130f_battle_start.mp3",
+      "/takemedungeon-audio/noah_130f_dead.mp3",
+      "/takemedungeon-audio/noah_130f_victory.mp3",
+      "/takemedungeon-audio/noah_strong_attack_01.mp3",
+      "/takemedungeon-audio/noah_strong_attack_02.mp3"
+    ],
+    "bgm": "/takemedungeon-audio/BGM03.mp3"
+  },
+  "takemedungeon/Boss_Stand_Clean": {
+    "kind": "front",
+    "autoOverlay": true,
+    "speaker": "Mona",
+    "idleAnim": "idle_lv1_01",
+    "poses": [
+      {
+        "id": "lv1_a",
+        "label": "Lv1 A",
+        "anim": "idle_lv1_01"
+      },
+      {
+        "id": "lv1_b",
+        "label": "Lv1 B",
+        "anim": "idle_lv1_02"
+      },
+      {
+        "id": "lv1_c",
+        "label": "Lv1 C",
+        "anim": "idle_lv1_03_for_lv1"
+      },
+      {
+        "id": "lv1_d",
+        "label": "Lv1 D",
+        "anim": "idle_lv1_04"
+      },
+      {
+        "id": "lv2",
+        "label": "Lv2",
+        "anim": "idle_lv2_01"
+      },
+      {
+        "id": "lv3",
+        "label": "Lv3",
+        "anim": "idle_lv3_01"
+      }
+    ],
+    "expressions": [
+      {
+        "label": "Normal",
+        "anim": "Face_normal"
+      },
+      {
+        "label": "Angry",
+        "anim": "Face_angry"
+      },
+      {
+        "label": "Crazy",
+        "anim": "Face_crazy"
+      },
+      {
+        "label": "Erotic",
+        "anim": "Face_erotic"
+      },
+      {
+        "label": "Happy",
+        "anim": "Face_happy"
+      },
+      {
+        "label": "Hurt",
+        "anim": "Face_hurt"
+      },
+      {
+        "label": "Sad",
+        "anim": "Face_sad"
+      },
+      {
+        "label": "Shy Happy",
+        "anim": "Face_shy_happy"
+      },
+      {
+        "label": "Surprise",
+        "anim": "Face_surprise"
+      },
+      {
+        "label": "Think",
+        "anim": "Face_think"
+      }
+    ],
+    "skins": [
+      "cloth01",
+      "cloth02",
+      "cloth03"
+    ],
+    "voices": [
+      "/takemedungeon-audio/ally_mona_card_action.mp3",
+      "/takemedungeon-audio/ally_mona_defeat.mp3",
+      "/takemedungeon-audio/ally_mona_summon.mp3",
+      "/takemedungeon-audio/ally_mona_support_una.mp3",
+      "/takemedungeon-audio/ally_mona_win_with_una_01.mp3",
+      "/takemedungeon-audio/mona_city_idle_01.mp3",
+      "/takemedungeon-audio/mona_city_idle_02.mp3",
+      "/takemedungeon-audio/mona_city_idle_03.mp3",
+      "/takemedungeon-audio/mona_city_idle_04.mp3",
+      "/takemedungeon-audio/mona_city_idle_05.mp3",
+      "/takemedungeon-audio/mona_city_idle_06.mp3",
+      "/takemedungeon-audio/mona_city_idle_07.mp3",
+      "/takemedungeon-audio/mona_city_idle_08.mp3",
+      "/takemedungeon-audio/mona_city_idle_09.mp3",
+      "/takemedungeon-audio/mona_city_idle_10.mp3"
+    ],
+    "bgm": "/takemedungeon-audio/BGM02.mp3"
+  },
+  "takemedungeon/Miniboss_Stand_steam_clean": {
+    "kind": "front",
+    "autoOverlay": true,
+    "speaker": "Pamela",
+    "idleAnim": "idle_lv12",
+    "poses": [
+      {
+        "id": "lv1-2",
+        "label": "Lv1-2",
+        "anim": "idle_lv12"
+      },
+      {
+        "id": "lv3",
+        "label": "Lv3",
+        "anim": "idle_lv3"
+      }
+    ],
+    "expressions": [
+      {
+        "label": "Normal",
+        "anim": "face_normal"
+      },
+      {
+        "label": "Angry",
+        "anim": "face_angry"
+      },
+      {
+        "label": "Cry",
+        "anim": "face_cry"
+      },
+      {
+        "label": "Happy",
+        "anim": "face_happy"
+      },
+      {
+        "label": "Hurt Angry",
+        "anim": "face_hurt_angry"
+      },
+      {
+        "label": "Hurt Cry",
+        "anim": "face_hurt_cry"
+      },
+      {
+        "label": "Hurt Smirk",
+        "anim": "face_hurt_smirk"
+      },
+      {
+        "label": "Painful",
+        "anim": "face_painful"
+      },
+      {
+        "label": "Sad",
+        "anim": "face_sad"
+      },
+      {
+        "label": "Scare",
+        "anim": "face_scare"
+      },
+      {
+        "label": "Serious",
+        "anim": "face_serious"
+      },
+      {
+        "label": "Shy",
+        "anim": "face_shy"
+      },
+      {
+        "label": "Shy2",
+        "anim": "face_shy2"
+      },
+      {
+        "label": "Smirk",
+        "anim": "face_smirk"
+      },
+      {
+        "label": "Surprise",
+        "anim": "face_surprise"
+      },
+      {
+        "label": "Sweat",
+        "anim": "face_sweat"
+      }
+    ],
+    "skins": [
+      "Lv1",
+      "Lv2",
+      "Lv3"
+    ],
+    "voices": [
+      "/takemedungeon-audio/ally_pamela_card_action.mp3",
+      "/takemedungeon-audio/ally_pamela_defeat.mp3",
+      "/takemedungeon-audio/ally_pamela_summon.mp3",
+      "/takemedungeon-audio/ally_pamela_support_una.mp3",
+      "/takemedungeon-audio/ally_pamela_win_with_una_01.mp3",
+      "/takemedungeon-audio/pamela_city_idle_01.mp3",
+      "/takemedungeon-audio/pamela_city_idle_02.mp3",
+      "/takemedungeon-audio/pamela_city_idle_03.mp3",
+      "/takemedungeon-audio/pamela_city_idle_04.mp3",
+      "/takemedungeon-audio/pamela_city_idle_05.mp3",
+      "/takemedungeon-audio/pamela_city_idle_06.mp3",
+      "/takemedungeon-audio/pamela_city_idle_07.mp3",
+      "/takemedungeon-audio/pamela_city_idle_08.mp3",
+      "/takemedungeon-audio/pamela_city_idle_09.mp3",
+      "/takemedungeon-audio/pamela_city_idle_10.mp3"
+    ],
+    "bgm": "/takemedungeon-audio/BGM02.mp3"
+  },
+  "takemedungeon/Queen_clean_v1": {
+    "kind": "front",
+    "autoOverlay": true,
+    "speaker": "Succubus Queen",
+    "idleAnim": "idle_N",
+    "poses": [
+      {
+        "id": "normal",
+        "label": "Normal",
+        "anim": "idle_N"
+      },
+      {
+        "id": "h",
+        "label": "H",
+        "anim": "idle_H"
+      }
+    ],
+    "expressions": [
+      {
+        "label": "Smile",
+        "anim": "Face_smile"
+      },
+      {
+        "label": "Angry",
+        "anim": "Face_angry"
+      },
+      {
+        "label": "Ero",
+        "anim": "Face_ero"
+      },
+      {
+        "label": "Happy",
+        "anim": "Face_happy"
+      },
+      {
+        "label": "Hurt",
+        "anim": "Face_hurt"
+      },
+      {
+        "label": "Serious",
+        "anim": "Face_serious"
+      },
+      {
+        "label": "Surprise",
+        "anim": "Face_surprise"
+      }
+    ],
+    "skins": [
+      "Skin_Normal",
+      "Skin_Broken"
+    ],
+    "voices": [
+      "/takemedungeon-audio/ally_succ_queen_card_action.mp3",
+      "/takemedungeon-audio/ally_succ_queen_defeat.mp3",
+      "/takemedungeon-audio/ally_succ_queen_summon.mp3",
+      "/takemedungeon-audio/ally_succ_queen_support_una.mp3",
+      "/takemedungeon-audio/ally_succ_queen_win_with_una_01.mp3",
+      "/takemedungeon-audio/succ_queen_city_idle_01.mp3",
+      "/takemedungeon-audio/succ_queen_city_idle_02.mp3",
+      "/takemedungeon-audio/succ_queen_city_idle_03.mp3",
+      "/takemedungeon-audio/succ_queen_city_idle_04.mp3",
+      "/takemedungeon-audio/succ_queen_city_idle_05.mp3",
+      "/takemedungeon-audio/succ_queen_city_idle_06.mp3",
+      "/takemedungeon-audio/succ_queen_city_idle_07.mp3",
+      "/takemedungeon-audio/succ_queen_city_idle_08.mp3",
+      "/takemedungeon-audio/succ_queen_city_idle_09.mp3",
+      "/takemedungeon-audio/succ_queen_city_idle_10.mp3"
+    ],
+    "bgm": "/takemedungeon-audio/BGM04.mp3"
+  },
+  "takemedungeon/vampirequeen_clean_v1": {
+    "kind": "front",
+    "autoOverlay": true,
+    "speaker": "Vampire Queen",
+    "idleAnim": "idle_noface_Lv1",
+    "poses": [
+      {
+        "id": "lv1",
+        "label": "Lv1",
+        "anim": "idle_noface_Lv1"
+      },
+      {
+        "id": "lv1_crazy",
+        "label": "Lv1 Crazy",
+        "anim": "idle_noface_Lv1_crazy"
+      },
+      {
+        "id": "lv2",
+        "label": "Lv2",
+        "anim": "idle_noface_Lv2"
+      },
+      {
+        "id": "lv2_crazy",
+        "label": "Lv2 Crazy",
+        "anim": "idle_noface_Lv2_crazy"
+      }
+    ],
+    "expressions": [
+      {
+        "label": "Normal",
+        "anim": "face_normal"
+      },
+      {
+        "label": "Angry",
+        "anim": "face_angry"
+      },
+      {
+        "label": "Ero",
+        "anim": "face_ero"
+      },
+      {
+        "label": "Happy",
+        "anim": "face_happy"
+      },
+      {
+        "label": "Hurt",
+        "anim": "face_hurt"
+      },
+      {
+        "label": "Serious",
+        "anim": "face_serious"
+      },
+      {
+        "label": "Touching",
+        "anim": "face_touching"
+      }
+    ],
+    "skins": [],
+    "voices": [
+      "/takemedungeon-audio/ally_vamp_queen_card_action.mp3",
+      "/takemedungeon-audio/ally_vamp_queen_defeat.mp3",
+      "/takemedungeon-audio/ally_vamp_queen_summon.mp3",
+      "/takemedungeon-audio/ally_vamp_queen_support_una.mp3",
+      "/takemedungeon-audio/ally_vamp_queen_win_with_una_01.mp3",
+      "/takemedungeon-audio/vamp_queen_city_idle_01.mp3",
+      "/takemedungeon-audio/vamp_queen_city_idle_02.mp3",
+      "/takemedungeon-audio/vamp_queen_city_idle_03.mp3",
+      "/takemedungeon-audio/vamp_queen_city_idle_04.mp3",
+      "/takemedungeon-audio/vamp_queen_city_idle_05.mp3",
+      "/takemedungeon-audio/vamp_queen_city_idle_06.mp3",
+      "/takemedungeon-audio/vamp_queen_city_idle_07.mp3",
+      "/takemedungeon-audio/vamp_queen_city_idle_08.mp3",
+      "/takemedungeon-audio/vamp_queen_city_idle_09.mp3",
+      "/takemedungeon-audio/vamp_queen_city_idle_10.mp3"
+    ],
+    "bgm": "/takemedungeon-audio/BGM04.mp3"
+  },
+  "takemedungeon/black_clean_v1": {
+    "kind": "front",
+    "autoOverlay": true,
+    "speaker": "Blackey",
+    "idleAnim": "idle_no_face_N",
+    "poses": [
+      {
+        "id": "normal",
+        "label": "Normal",
+        "anim": "idle_no_face_N"
+      },
+      {
+        "id": "h",
+        "label": "H",
+        "anim": "idle_no_face_H"
+      }
+    ],
+    "expressions": [
+      {
+        "label": "Normal",
+        "anim": "Face_normal"
+      },
+      {
+        "label": "Excited",
+        "anim": "Face_Excited"
+      },
+      {
+        "label": "Happy",
+        "anim": "Face_Happy"
+      }
+    ],
+    "skins": [],
+    "voices": [
+      "/takemedungeon-audio/succ_blackey_attack.mp3",
+      "/takemedungeon-audio/succ_blackey_battle_start.mp3",
+      "/takemedungeon-audio/succ_blackey_damage_01.mp3",
+      "/takemedungeon-audio/succ_blackey_damage_02.mp3",
+      "/takemedungeon-audio/succ_blackey_dead.mp3",
+      "/takemedungeon-audio/succ_blackey_summon.mp3"
+    ],
+    "bgm": "/takemedungeon-audio/BGM04.mp3"
+  },
+  "takemedungeon/blue_clean": {
+    "kind": "front",
+    "autoOverlay": true,
+    "speaker": "Bluey",
+    "idleAnim": "idle_no_face_N",
+    "poses": [
+      {
+        "id": "normal",
+        "label": "Normal",
+        "anim": "idle_no_face_N"
+      },
+      {
+        "id": "h",
+        "label": "H",
+        "anim": "idle_no_face_H"
+      }
+    ],
+    "expressions": [
+      {
+        "label": "Open",
+        "anim": "face_open"
+      },
+      {
+        "label": "Close",
+        "anim": "face_close"
+      },
+      {
+        "label": "Hurt",
+        "anim": "face_hurt"
+      },
+      {
+        "label": "Sad",
+        "anim": "face_sad"
+      },
+      {
+        "label": "Shock",
+        "anim": "face_shock"
+      }
+    ],
+    "skins": [],
+    "voices": [
+      "/takemedungeon-audio/succ_bluey_attack_1.mp3",
+      "/takemedungeon-audio/succ_bluey_attack_2.mp3",
+      "/takemedungeon-audio/succ_bluey_battle_start.mp3",
+      "/takemedungeon-audio/succ_bluey_damage_01.mp3",
+      "/takemedungeon-audio/succ_bluey_damage_02.mp3",
+      "/takemedungeon-audio/succ_bluey_dead.mp3",
+      "/takemedungeon-audio/succ_bluey_summon.mp3"
+    ],
+    "bgm": "/takemedungeon-audio/BGM04.mp3"
+  },
+  "takemedungeon/pink_clean_v1": {
+    "kind": "front",
+    "autoOverlay": true,
+    "speaker": "Pinky",
+    "idleAnim": "idle_no_face_N",
+    "poses": [
+      {
+        "id": "normal",
+        "label": "Normal",
+        "anim": "idle_no_face_N"
+      },
+      {
+        "id": "h",
+        "label": "H",
+        "anim": "idle_no_face_H"
+      }
+    ],
+    "expressions": [
+      {
+        "label": "Normal",
+        "anim": "face_normal"
+      },
+      {
+        "label": "Hurt",
+        "anim": "face_hurt"
+      },
+      {
+        "label": "Shock",
+        "anim": "face_shock"
+      },
+      {
+        "label": "Shy",
+        "anim": "face_shy"
+      },
+      {
+        "label": "Shy2",
+        "anim": "face_shy2"
+      }
+    ],
+    "skins": [],
+    "voices": [
+      "/takemedungeon-audio/succ_pinky_attack.mp3",
+      "/takemedungeon-audio/succ_pinky_battle_start.mp3",
+      "/takemedungeon-audio/succ_pinky_damage_01.mp3",
+      "/takemedungeon-audio/succ_pinky_damage_02.mp3",
+      "/takemedungeon-audio/succ_pinky_dead.mp3",
+      "/takemedungeon-audio/succ_pinky_summon.mp3"
+    ],
+    "bgm": "/takemedungeon-audio/BGM04.mp3"
+  },
+  "takemedungeon/yellow_clean_v1": {
+    "kind": "front",
+    "autoOverlay": true,
+    "speaker": "Yello",
+    "idleAnim": "idle_no_face_N",
+    "poses": [
+      {
+        "id": "normal",
+        "label": "Normal",
+        "anim": "idle_no_face_N"
+      },
+      {
+        "id": "h",
+        "label": "H",
+        "anim": "idle_no_face_H"
+      }
+    ],
+    "expressions": [
+      {
+        "label": "Normal",
+        "anim": "Face_normal"
+      },
+      {
+        "label": "Sleep",
+        "anim": "Face_sleep"
+      },
+      {
+        "label": "Sleepy",
+        "anim": "Face_sleepy"
+      }
+    ],
+    "skins": [],
+    "voices": [
+      "/takemedungeon-audio/succ_yellow_attack.mp3",
+      "/takemedungeon-audio/succ_yellow_battle_start.mp3",
+      "/takemedungeon-audio/succ_yellow_damage_01.mp3",
+      "/takemedungeon-audio/succ_yellow_damage_02.mp3",
+      "/takemedungeon-audio/succ_yellow_dead.mp3",
+      "/takemedungeon-audio/succ_yellow_summon.mp3"
+    ],
+    "bgm": "/takemedungeon-audio/BGM04.mp3"
+  }
+}
