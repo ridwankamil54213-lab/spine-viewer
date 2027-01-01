@@ -1473,6 +1473,25 @@ const GAME_ROOTS = [
 		spineRuntime: "4.2",
 		pmaDefault: "upload",
 	},
+	// Mirai's Midnight Stream (Fox House / Mango Party, Unity 2022.3.62f2 IL2CPP).
+	// 47 Spine 4.1 straight-alpha + 19 videos + WebP CG/Photo/BG gallery + 2,621 Opus audio.
+	// Urutan penting: "mirai-stream-*" HARUS sebelum "mirai-cg" dan "mirai".
+	{
+		match: "mirai-stream-video",
+		key: "mirai-stream-video",
+		label: "Mirai's Midnight Stream — Video",
+	},
+	{
+		match: "mirai-stream-cg",
+		key: "mirai-stream-cg",
+		label: "Mirai's Midnight Stream — CG",
+	},
+	{
+		match: "mirai-stream",
+		key: "mirai-stream",
+		label: "Mirai's Midnight Stream",
+		pmaDefault: false,
+	},
 	// Mirai's Midnight Training (Fox House / Mango Party, Unity Mono).
 	// 3 Spine 4.2.43 straight-alpha + 4 Live2D Cubism 4 + 7 Story CG + 154 Opus audio.
 	// Urutan penting: "mirai-cg" HARUS sebelum "mirai".
@@ -2401,6 +2420,7 @@ function scanModels() {
 	applyPeepinghg2Scenes(models);
 	applyPeepingdmScenes(models);
 	applyMiraiMeta(models);
+	applyMiraiStreamMeta(models);
 	applyMitaoInteractive(models);
 	applyShoujoukaisenInteractive(models);
 	applyKaijuHMode(models);
@@ -2625,6 +2645,8 @@ function scanVideos(models) {
 	scanVideoFolder(models, "peepinghg2-video", "Peeping Office Worker — Video");
 	// Shoujou Kaisen loopable video background MP4.
 	scanVideoFolder(models, "shoujoukaisen-video", "Shoujou Kaisen — Video BG");
+	// Mirai's Midnight Stream WebM loops & comic prologue MP4.
+	scanVideoFolder(models, "mirai-stream-video", "Mirai's Midnight Stream — Video");
 }
 
 /**
@@ -3385,6 +3407,66 @@ function applyMiraiMeta(models) {
 		}
 	}
 	if (hits) console.log(`  mirai     : ${hits} model/CG diberi nama, suara JP & timeline H-scene`);
+}
+
+function applyMiraiStreamMeta(models) {
+	let data;
+	try {
+		data = JSON.parse(fs.readFileSync(path.join(DATA, "mirai-stream-meta.json"), "utf8"));
+	} catch {
+		return;
+	}
+	const modMap = data.models || {};
+	const cgMap = data.cgs || {};
+	const vidMap = data.videos || {};
+	let hits = 0;
+	for (const m of models) {
+		if (m.game === "mirai-stream") {
+			const rec = modMap[m.id];
+			if (!rec) continue;
+			if (rec.name) m.name = rec.name;
+			m.character = {
+				name: "Kanou Mirai",
+				plain: "Kanou Mirai",
+				source: "mirai-stream",
+				rarity: null,
+				class: "Spine",
+				element: null,
+				skin: rec.name || null,
+				code: String(m.id).split("/").pop(),
+				rig: rec.rig || "spine",
+			};
+			if (rec.audio?.tracks?.length) m.audio = rec.audio;
+			if (rec.ctScene?.phases?.length) m.ctScene = rec.ctScene;
+			hits++;
+		} else if (m.game === "mirai-stream-cg") {
+			const rec = cgMap[m.id];
+			if (!rec) continue;
+			if (rec.name) m.name = rec.name;
+			m.character = {
+				name: rec.name || m.name,
+				skin: null,
+				source: "mirai-stream-cg",
+				rarity: null,
+				type: rec.group || "cg",
+			};
+			if (rec.audio?.tracks?.length) m.audio = rec.audio;
+			hits++;
+		} else if (m.game === "mirai-stream-video") {
+			const rec = vidMap[m.id];
+			if (!rec) continue;
+			if (rec.name) m.name = rec.name;
+			m.character = {
+				name: rec.name || m.name,
+				skin: null,
+				source: "mirai-stream-video",
+				rarity: null,
+				type: "video",
+			};
+			hits++;
+		}
+	}
+	if (hits) console.log(`  mirai-str : ${hits} model/CG/video diberi nama, suara JP & timeline EN`);
 }
 
 function applyPeepingdmScenes(models) {
@@ -4377,6 +4459,7 @@ function getModels({ force = false } = {}) {
 			applyPeepinghg2Scenes(cache.models);
 			applyPeepingdmScenes(cache.models);
 			applyMiraiMeta(cache.models);
+			applyMiraiStreamMeta(cache.models);
 			applyMitaoInteractive(cache.models);
 			applyShoujoukaisenInteractive(cache.models);
 			applyLostSwordPolish(cache.models);
@@ -7226,6 +7309,24 @@ app.use(
 app.use(
 	"/mirai-audio",
 	express.static(path.join(ASSETS, "mirai-audio"), {
+		fallthrough: false,
+		maxAge: "7d",
+		immutable: true,
+	})
+);
+// Mirai's Midnight Stream voice JP, BGM, dan H-SFX (.opus).
+app.use(
+	"/mirai-stream-audio",
+	express.static(path.join(ASSETS, "mirai-stream-audio"), {
+		fallthrough: false,
+		maxAge: "7d",
+		immutable: true,
+	})
+);
+// Mirai's Midnight Stream loop WebM & Comic Prologue MP4.
+app.use(
+	"/mirai-stream-video",
+	express.static(path.join(ASSETS, "mirai-stream-video"), {
 		fallthrough: false,
 		maxAge: "7d",
 		immutable: true,
