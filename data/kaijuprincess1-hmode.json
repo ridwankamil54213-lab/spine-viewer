@@ -1053,18 +1053,99 @@
       ],
       "actionSlots": {
         "hands": [
-          "M_Man_Hand"
+          "M_Man_Hand",
+          "M_Man_Hand_Clipping"
         ],
         "insert": [
-          "M_GG"
+          "M_GG",
+          "M_GG_Clipping"
+        ],
+        "lv1": [
+          "M_Hip_Lv1",
+          "M_Calf_Lv1",
+          "Underwear_1",
+          "Underwear_2"
+        ],
+        "lv2": [
+          "M_Hip_Lv2",
+          "M_Calf_Lv2",
+          "M_Foot_R_Lv2",
+          "Underwear_6",
+          "Underwear_7",
+          "Underwear_8"
+        ],
+        "pussy1": [
+          "M_Pussy_Lv1"
+        ],
+        "pussy2": [
+          "M_Pussy_Lv2"
+        ],
+        "pussy3": [
+          "M_Pussy_Lv3"
+        ],
+        "nippleRest": [
+          "M_Chikubi"
+        ],
+        "nippleHard": [
+          "M_Nipple"
         ],
         "panty": [
           "Panty"
         ],
+        "headSlots": [
+          "Clothe_1",
+          "Clothe_9",
+          "Clothe_10",
+          "Clothe_11",
+          "Clothe_13"
+        ],
+        "braSlots": [
+          "Clothe_8"
+        ],
+        "braOffSlots": [
+          "Body_Lv2"
+        ],
+        "skirtSlots": [
+          "Clothe_underwear_3",
+          "Clothe_underwear_4",
+          "Clothe_underwear_5"
+        ],
+        "bodyOverlay": [
+          "Body_Lv1"
+        ],
         "managed": [
           "M_Man_Hand",
+          "M_Man_Hand_Clipping",
           "M_GG",
-          "Kiss"
+          "M_GG_Clipping",
+          "Kiss",
+          "M_Hip_Lv1",
+          "M_Hip_Lv2",
+          "M_Calf_Lv1",
+          "M_Calf_Lv2",
+          "M_Foot_R_Lv2",
+          "Underwear_1",
+          "Underwear_2",
+          "Underwear_6",
+          "Underwear_7",
+          "Underwear_8",
+          "M_Pussy_Lv1",
+          "M_Pussy_Lv2",
+          "M_Pussy_Lv3",
+          "M_Nipple",
+          "M_Chikubi",
+          "Body_Lv1",
+          "Body_Lv2",
+          "Panty",
+          "Clothe_1",
+          "Clothe_8",
+          "Clothe_9",
+          "Clothe_10",
+          "Clothe_11",
+          "Clothe_13",
+          "Clothe_underwear_3",
+          "Clothe_underwear_4",
+          "Clothe_underwear_5"
         ]
       },
       "fxSlots": {
@@ -1983,10 +2064,7 @@
           "Semen_Pussy_B",
           "Semen_Pussy_B_Sd",
           "Semen_Pussy_S",
-          "Semen_Pussy_S_Sd",
-          "Semen_Shoot_Arm",
-          "Semen_Shoot_Leg",
-          "Semen_Shoot_Pussy"
+          "Semen_Pussy_S_Sd"
         ],
         "jet": [
           "Semen_Arm_Lv2_B",
@@ -2814,9 +2892,6 @@
           "Semen_Man_Hand_R_B_Sd",
           "Semen_Man_Hand_R_S",
           "Semen_Man_Hand_R_S_Sd",
-          "Semen_Shoot_Ass",
-          "Semen_Shoot_Back",
-          "Semen_Shoot_Shoulder",
           "Semen_Shoulder_B",
           "Semen_Shoulder_B_Sd",
           "Semen_Shoulder_S",

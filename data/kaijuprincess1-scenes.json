@@ -3,7 +3,24 @@
     "altLang": null,
     "censor": false,
     "bgm": "/kaijuprincess1-audio/bgm13.mp3",
-    "slotPool": [],
+    "slotPool": [
+      "Face_Normal",
+      "Face_EyesHalf",
+      "Face_Heart",
+      "Heart",
+      "Face_Confuse",
+      "Face_Uhappy",
+      "Face_Smile",
+      "Face_BJ",
+      "Face_Kiss",
+      "Blush",
+      "Semen_B_Sd",
+      "Semen_S_Sd",
+      "Semen_B",
+      "Semen_S",
+      "Semen_Shoot_BJ_Sd",
+      "Semen_Shoot_BJ"
+    ],
     "eventSfx": {
       "Hand_Face_SE": [
         "/kaijuprincess1-audio/se743.mp3",
@@ -50,6 +67,9 @@
             "voice": "/kaijuprincess1-audio/se720_ja.mp3",
             "seconds": 4.14
           }
+        ],
+        "showSlots": [
+          "Face_Confuse"
         ]
       },
       {
@@ -70,6 +90,11 @@
             "voice": "/kaijuprincess1-audio/se704_ja.mp3",
             "seconds": 9.45
           }
+        ],
+        "showSlots": [
+          "Face_EyesHalf",
+          "Blush",
+          "Face_Kiss"
         ]
       },
       {
@@ -90,6 +115,11 @@
             "voice": "/kaijuprincess1-audio/se701_ja.mp3",
             "seconds": 9.07
           }
+        ],
+        "showSlots": [
+          "Face_BJ",
+          "Face_EyesHalf",
+          "Blush"
         ]
       },
       {
@@ -110,6 +140,17 @@
             "voice": "/kaijuprincess1-audio/se724_ja.mp3",
             "seconds": 8.12
           }
+        ],
+        "showSlots": [
+          "Face_Heart",
+          "Heart",
+          "Blush",
+          "Semen_B_Sd",
+          "Semen_S_Sd",
+          "Semen_B",
+          "Semen_S",
+          "Semen_Shoot_BJ_Sd",
+          "Semen_Shoot_BJ"
         ]
       }
     ]
@@ -118,7 +159,24 @@
     "altLang": null,
     "censor": false,
     "bgm": "/kaijuprincess1-audio/bgm13.mp3",
-    "slotPool": [],
+    "slotPool": [
+      "Semen_JJ_B",
+      "Semen_JJ_B_Sd",
+      "Semen_JJ_S",
+      "Semen_JJ_S_Sd",
+      "Semen_Oppai_L_B",
+      "Semen_Oppai_L_B_Sd",
+      "Semen_Oppai_L_S",
+      "Semen_Oppai_L_S_Sd",
+      "Semen_Oppai_R_B",
+      "Semen_Oppai_R_B_Sd",
+      "Semen_Oppai_R_S",
+      "Semen_Oppai_R_S_Sd",
+      "Semen_Shoot_1",
+      "Semen_Shoot_2",
+      "Semen_Shoot_2_Sd",
+      "Semen_Shoot_3"
+    ],
     "eventSfx": {
       "JJ_Breast_SE": [
         "/kaijuprincess1-audio/se743.mp3",
@@ -157,7 +215,8 @@
             "voice": "/kaijuprincess1-audio/se710_ja.mp3",
             "seconds": 11.22
           }
-        ]
+        ],
+        "showSlots": []
       },
       {
         "anim": "Act_Cum",
@@ -177,6 +236,24 @@
             "voice": "/kaijuprincess1-audio/se731_ja.mp3",
             "seconds": 8.79
           }
+        ],
+        "showSlots": [
+          "Semen_JJ_B",
+          "Semen_JJ_B_Sd",
+          "Semen_JJ_S",
+          "Semen_JJ_S_Sd",
+          "Semen_Oppai_L_B",
+          "Semen_Oppai_L_B_Sd",
+          "Semen_Oppai_L_S",
+          "Semen_Oppai_L_S_Sd",
+          "Semen_Oppai_R_B",
+          "Semen_Oppai_R_B_Sd",
+          "Semen_Oppai_R_S",
+          "Semen_Oppai_R_S_Sd",
+          "Semen_Shoot_1",
+          "Semen_Shoot_2",
+          "Semen_Shoot_2_Sd",
+          "Semen_Shoot_3"
         ]
       }
     ]
@@ -185,7 +262,19 @@
     "altLang": null,
     "censor": false,
     "bgm": "/kaijuprincess1-audio/bgm13.mp3",
-    "slotPool": [],
+    "slotPool": [
+      "Semen_Foot_L_B",
+      "Semen_Foot_L_B_Sd",
+      "Semen_Foot_L_S",
+      "Semen_Foot_L_S_Sd",
+      "Semen_JJ_B",
+      "Semen_JJ_B_Sd",
+      "Semen_JJ_S",
+      "Semen_JJ_S_Sd",
+      "Semen_Shoot_1",
+      "Semen_Shoot_1_Sd",
+      "Semen_Shoot_2"
+    ],
     "eventSfx": {
       "Hand_Foot_SE": [
         "/kaijuprincess1-audio/se743.mp3",
@@ -234,7 +323,8 @@
             "voice": "/kaijuprincess1-audio/se706_ja.mp3",
             "seconds": 8.65
           }
-        ]
+        ],
+        "showSlots": []
       },
       {
         "anim": "Act_KissFoot",
@@ -248,7 +338,8 @@
             "voice": "/kaijuprincess1-audio/se709_ja.mp3",
             "seconds": 7.39
           }
-        ]
+        ],
+        "showSlots": []
       },
       {
         "anim": "Act_JJFoot",
@@ -262,7 +353,8 @@
             "voice": "/kaijuprincess1-audio/se712_ja.mp3",
             "seconds": 12.61
           }
-        ]
+        ],
+        "showSlots": []
       },
       {
         "anim": "Act_Cum",
@@ -276,6 +368,19 @@
             "voice": "/kaijuprincess1-audio/se1085_ja.mp3",
             "seconds": 4.29
           }
+        ],
+        "showSlots": [
+          "Semen_Foot_L_B",
+          "Semen_Foot_L_B_Sd",
+          "Semen_Foot_L_S",
+          "Semen_Foot_L_S_Sd",
+          "Semen_JJ_B",
+          "Semen_JJ_B_Sd",
+          "Semen_JJ_S",
+          "Semen_JJ_S_Sd",
+          "Semen_Shoot_1",
+          "Semen_Shoot_1_Sd",
+          "Semen_Shoot_2"
         ]
       }
     ]

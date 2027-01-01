@@ -2445,6 +2445,7 @@ function scanModels() {
 	applyKaiju2HcgScenes(models);
 	applyKaiju1HMode(models);
 	applyKaiju1Scenes(models);
+	applyKaiju1Defaults(models);
 	applyArkrecodeLovetalk(models);
 	// Lost Sword: fold each character's unit + lobby + pet + cutscene videos
 	// into one family so the "Varian" dropdown carries them all. Videos stay in
@@ -3956,6 +3957,32 @@ function applyKaiju1Scenes(models) {
 }
 
 /**
+ * Terapkan defaultSkin & defaultHideSlots dari data/kaijuprincess1-names.json
+ * agar tetap aktif baik saat scan penuh maupun hidrasi dari models-cache.json.
+ */
+function applyKaiju1Defaults(models) {
+	let nameMap;
+	try {
+		nameMap = JSON.parse(fs.readFileSync(path.join(DATA, "kaijuprincess1-names.json"), "utf8"));
+	} catch {
+		return;
+	}
+	let hits = 0;
+	for (const m of models) {
+		if (m.game !== "kaijuprincess1") continue;
+		const leaf = String(m.id).split("/").pop().split("#")[0];
+		const rec = nameMap[leaf];
+		if (!rec) continue;
+		if (rec.defaultSkin) m.defaultSkin = rec.defaultSkin;
+		if (Array.isArray(rec.defaultHideSlots) && rec.defaultHideSlots.length) {
+			m.defaultHideSlots = rec.defaultHideSlots;
+		}
+		if (rec.defaultSkin || rec.defaultHideSlots?.length) hits++;
+	}
+	if (hits) console.log(`  kaiju1 def: ${hits} model punya defaultSkin/hideSlots`);
+}
+
+/**
  * Ark Re:Code CG "LoveTalk": state kamera dari AnimatorController asli
  * (data/arkrecode-lovetalk.json, ditulis tools/extract-arkrecode-lovetalk.py).
  * Tiap state = posisi + skala node Align_Object; viewer menerapkannya ke
@@ -4555,6 +4582,7 @@ function getModels({ force = false } = {}) {
 			applyKaiju2HcgScenes(cache.models);
 			applyKaiju1HMode(cache.models);
 			applyKaiju1Scenes(cache.models);
+			applyKaiju1Defaults(cache.models);
 			applyArkrecodeLovetalk(cache.models);
 			console.log(`[cache] memakai cache ${persisted.models.length} model`);
 			return cache.models;
@@ -5449,6 +5477,10 @@ function attachCharacters(models) {
 				rarity: rec.rarity ?? null,
 				type: rec.type ?? rec.kind ?? null,
 			};
+			if (rec.defaultSkin) m.defaultSkin = rec.defaultSkin;
+			if (Array.isArray(rec.defaultHideSlots) && rec.defaultHideSlots.length) {
+				m.defaultHideSlots = rec.defaultHideSlots;
+			}
 			hits++;
 		}
 		let famHits = 0;

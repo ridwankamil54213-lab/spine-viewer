@@ -447,8 +447,8 @@ def main():
     )
     sn_bub1, sn_bub2 = split_fx(sn_slots, "Bubble_")
     sn_wat1, sn_wat2 = split_fx(sn_slots, "WaterDrop_")
-    sn_sem_all = sorted(s for s in sn_slots if s.startswith("Semen_"))
-    sn_sem_b = sorted(s for s in sn_sem_all if "_B" in s or "Shoot" in s)
+    sn_sem_all = sorted(s for s in sn_slots if s.startswith("Semen_") and not s.startswith("Semen_Shoot_"))
+    sn_sem_b = sorted(s for s in sn_slots if s.startswith("Semen_") and ("_B" in s or "Shoot" in s))
 
     sb_slots = sk_info["Shower_Back"]["slots"]
     sb_emos, sb_managed = build_bath_emotions(
@@ -456,8 +456,8 @@ def main():
     )
     sb_bub1, sb_bub2 = split_fx(sb_slots, "Bubble_")
     sb_wat1, sb_wat2 = split_fx(sb_slots, "WaterDrop_")
-    sb_sem_all = sorted(s for s in sb_slots if s.startswith("Semen_"))
-    sb_sem_b = sorted(s for s in sb_sem_all if "_B" in s or "Shoot" in s)
+    sb_sem_all = sorted(s for s in sb_slots if s.startswith("Semen_") and not s.startswith("Semen_Shoot_"))
+    sb_sem_b = sorted(s for s in sb_slots if s.startswith("Semen_") and ("_B" in s or "Shoot" in s))
 
     bed_sfx = {
         "se504": ["se504.mp3", "se505.mp3", "se506.mp3"],
@@ -550,10 +550,30 @@ def main():
                 "emotions": h1_emotions,
                 "managedEmotionSlots": h1_managed_emo,
                 "actionSlots": {
-                    "hands": [s for s in ("M_Man_Hand",) if s in h1_slots],
-                    "insert": [s for s in ("M_GG",) if s in h1_slots],
+                    "hands": [s for s in ("M_Man_Hand", "M_Man_Hand_Clipping") if s in h1_slots],
+                    "insert": [s for s in ("M_GG", "M_GG_Clipping") if s in h1_slots],
+                    "lv1": [s for s in ("M_Hip_Lv1", "M_Calf_Lv1", "Underwear_1", "Underwear_2") if s in h1_slots],
+                    "lv2": [s for s in ("M_Hip_Lv2", "M_Calf_Lv2", "M_Foot_R_Lv2", "Underwear_6", "Underwear_7", "Underwear_8") if s in h1_slots],
+                    "pussy1": [s for s in ("M_Pussy_Lv1",) if s in h1_slots],
+                    "pussy2": [s for s in ("M_Pussy_Lv2",) if s in h1_slots],
+                    "pussy3": [s for s in ("M_Pussy_Lv3",) if s in h1_slots],
+                    "nippleRest": [s for s in ("M_Chikubi",) if s in h1_slots],
+                    "nippleHard": [s for s in ("M_Nipple",) if s in h1_slots],
                     "panty": [s for s in ("Panty",) if s in h1_slots],
-                    "managed": [s for s in ("M_Man_Hand", "M_GG", "Kiss") if s in h1_slots],
+                    "headSlots": [s for s in ("Clothe_1", "Clothe_9", "Clothe_10", "Clothe_11", "Clothe_13") if s in h1_slots],
+                    "braSlots": [s for s in ("Clothe_8",) if s in h1_slots],
+                    "braOffSlots": [s for s in ("Body_Lv2",) if s in h1_slots],
+                    "skirtSlots": [s for s in ("Clothe_underwear_3", "Clothe_underwear_4", "Clothe_underwear_5") if s in h1_slots],
+                    "bodyOverlay": [s for s in ("Body_Lv1",) if s in h1_slots],
+                    "managed": [s for s in (
+                        "M_Man_Hand", "M_Man_Hand_Clipping", "M_GG", "M_GG_Clipping", "Kiss",
+                        "M_Hip_Lv1", "M_Hip_Lv2", "M_Calf_Lv1", "M_Calf_Lv2", "M_Foot_R_Lv2",
+                        "Underwear_1", "Underwear_2", "Underwear_6", "Underwear_7", "Underwear_8",
+                        "M_Pussy_Lv1", "M_Pussy_Lv2", "M_Pussy_Lv3", "M_Nipple", "M_Chikubi",
+                        "Body_Lv1", "Body_Lv2", "Panty",
+                        "Clothe_1", "Clothe_8", "Clothe_9", "Clothe_10", "Clothe_11", "Clothe_13",
+                        "Clothe_underwear_3", "Clothe_underwear_4", "Clothe_underwear_5",
+                    ) if s in h1_slots],
                 },
                 "fxSlots": {
                     "sweat1": [s for s in ("Sweat_Head_S", "Sweat_Body_S", "Sweat_Hip_S") if s in h1_slots],
@@ -658,12 +678,20 @@ def main():
         arr = bed_dialogues.get(key) or []
         return arr[idx]["en"] if idx < len(arr) else fallback
 
+    breast_sem = sorted(s for s in sk_info["Shower_Spread_Breast"]["slots"] if s.startswith("Semen_"))
+    foot_sem = sorted(s for s in sk_info["Shower_Spread_Foot"]["slots"] if s.startswith("Semen_"))
+    face_pool = [
+        "Face_Normal", "Face_EyesHalf", "Face_Heart", "Heart",
+        "Face_Confuse", "Face_Uhappy", "Face_Smile", "Face_BJ", "Face_Kiss",
+        "Blush", "Semen_B_Sd", "Semen_S_Sd", "Semen_B", "Semen_S",
+        "Semen_Shoot_BJ_Sd", "Semen_Shoot_BJ",
+    ]
     scenes = {
         "kaijuprincess1/Shower_Spread_Face": {
             "altLang": None,
             "censor": False,
             "bgm": f"{AUDIO_BASE}/bgm13.mp3",
-            "slotPool": [],
+            "slotPool": [s for s in face_pool if s in sk_info["Shower_Spread_Face"]["slots"]],
             "eventSfx": {
                 "Hand_Face_SE": [f"{AUDIO_BASE}/se{i}.mp3" for i in range(743, 749)],
                 "Kiss_Face_SE": [f"{AUDIO_BASE}/se513.mp3", f"{AUDIO_BASE}/se514.mp3"],
@@ -673,29 +701,29 @@ def main():
             },
             "touch": [],
             "phases": [
-                make_phase("Act_Face_Wash", "Wash Face", sk_info["Shower_Spread_Face"]["anims"], [
+                {**make_phase("Act_Face_Wash", "Wash Face", sk_info["Shower_Spread_Face"]["anims"], [
                     ln(pick_txt(bath_raw["hands"], 0, "Mm...mmph...mmph."), "se706_ja.mp3"),
                     ln(pick_txt(bath_raw["hands"], 1, "I don't think you're trying to wash my face at all."), "se720_ja.mp3"),
-                ]),
-                make_phase("Act_Face_Kiss", "Kiss", sk_info["Shower_Spread_Face"]["anims"], [
+                ]), "showSlots": ["Face_Confuse"]},
+                {**make_phase("Act_Face_Kiss", "Kiss", sk_info["Shower_Spread_Face"]["anims"], [
                     ln(pick_txt(bath_raw["kiss"], 0, "Are we supposed to kiss while showering?"), "se703_ja.mp3"),
                     ln(pick_txt(bath_raw["kiss"], 4, "Xao loses herself in your kiss."), "se704_ja.mp3"),
-                ]),
-                make_phase("Act_Face_BJ", "Blowjob", sk_info["Shower_Spread_Face"]["anims"], [
+                ]), "showSlots": ["Face_EyesHalf", "Blush", "Face_Kiss"]},
+                {**make_phase("Act_Face_BJ", "Blowjob", sk_info["Shower_Spread_Face"]["anims"], [
                     ln(pick_txt(bath_raw["bj"], 0, "Mmph... slurp..."), "se700_ja.mp3"),
                     ln(pick_txt(bath_raw["bj"], 1, "Xao wraps her lips warmly around you."), "se701_ja.mp3"),
-                ]),
-                make_phase("Act_Cum", "Climax", sk_info["Shower_Spread_Face"]["anims"], [
+                ]), "showSlots": ["Face_BJ", "Face_EyesHalf", "Blush"]},
+                {**make_phase("Act_Cum", "Climax", sk_info["Shower_Spread_Face"]["anims"], [
                     ln(pick_txt(bath_raw["cum"], 0, "Thick white cum pours down over Xao."), "se1083_ja.mp3"),
                     ln(pick_txt(bath_raw["cum"], 1, "Can't hold back any longer!"), "se724_ja.mp3"),
-                ]),
+                ]), "showSlots": ["Face_Heart", "Heart", "Blush", "Semen_B_Sd", "Semen_S_Sd", "Semen_B", "Semen_S", "Semen_Shoot_BJ_Sd", "Semen_Shoot_BJ"]},
             ],
         },
         "kaijuprincess1/Shower_Spread_Breast": {
             "altLang": None,
             "censor": False,
             "bgm": f"{AUDIO_BASE}/bgm13.mp3",
-            "slotPool": [],
+            "slotPool": breast_sem,
             "eventSfx": {
                 "JJ_Breast_SE": [f"{AUDIO_BASE}/se{i}.mp3" for i in range(743, 749)],
                 "Water_Start": [f"{AUDIO_BASE}/se743.mp3", f"{AUDIO_BASE}/se744.mp3"],
@@ -703,21 +731,21 @@ def main():
             },
             "touch": [],
             "phases": [
-                make_phase("Act_TitsJob", "Paizuri", sk_info["Shower_Spread_Breast"]["anims"], [
+                {**make_phase("Act_TitsJob", "Paizuri", sk_info["Shower_Spread_Breast"]["anims"], [
                     ln(pick_txt(bath_raw["breast"], 0, "This is quite slippery with all the soap..."), "se709_ja.mp3"),
                     ln(pick_txt(bath_raw["breast"], 2, "Does it feel good between them?"), "se710_ja.mp3"),
-                ]),
-                make_phase("Act_Cum", "Climax", sk_info["Shower_Spread_Breast"]["anims"], [
+                ]), "showSlots": []},
+                {**make_phase("Act_Cum", "Climax", sk_info["Shower_Spread_Breast"]["anims"], [
                     ln(pick_txt(bath_raw["cum"], 0, "Thick white cum pours down over Xao."), "se1084_ja.mp3"),
                     ln(pick_txt(bath_raw["cum"], 2, "You're making her chest even messier!"), "se731_ja.mp3"),
-                ]),
+                ]), "showSlots": breast_sem},
             ],
         },
         "kaijuprincess1/Shower_Spread_Foot": {
             "altLang": None,
             "censor": False,
             "bgm": f"{AUDIO_BASE}/bgm13.mp3",
-            "slotPool": [],
+            "slotPool": foot_sem,
             "eventSfx": {
                 "Hand_Foot_SE": [f"{AUDIO_BASE}/se{i}.mp3" for i in range(743, 749)],
                 "Lick_Foot_SE": [f"{AUDIO_BASE}/se{i}.mp3" for i in range(743, 749)],
@@ -727,18 +755,18 @@ def main():
             },
             "touch": [],
             "phases": [
-                make_phase("Act_TouchFoot", "Wash Feet", sk_info["Shower_Spread_Foot"]["anims"], [
+                {**make_phase("Act_TouchFoot", "Wash Feet", sk_info["Shower_Spread_Foot"]["anims"], [
                     ln(pick_txt(bath_raw["foot"], 0, "Washing between her toes with warm foam..."), "se706_ja.mp3"),
-                ]),
-                make_phase("Act_KissFoot", "Kiss Feet", sk_info["Shower_Spread_Foot"]["anims"], [
+                ]), "showSlots": []},
+                {**make_phase("Act_KissFoot", "Kiss Feet", sk_info["Shower_Spread_Foot"]["anims"], [
                     ln(pick_txt(bath_raw["foot"], 1, "Tickles... what are you doing down there?"), "se709_ja.mp3"),
-                ]),
-                make_phase("Act_JJFoot", "Footjob", sk_info["Shower_Spread_Foot"]["anims"], [
+                ]), "showSlots": []},
+                {**make_phase("Act_JJFoot", "Footjob", sk_info["Shower_Spread_Foot"]["anims"], [
                     ln(pick_txt(bath_raw["foot"], 2, "Xao slowly strokes you with her wet feet."), "se712_ja.mp3"),
-                ]),
-                make_phase("Act_Cum", "Climax", sk_info["Shower_Spread_Foot"]["anims"], [
+                ]), "showSlots": []},
+                {**make_phase("Act_Cum", "Climax", sk_info["Shower_Spread_Foot"]["anims"], [
                     ln(pick_txt(bath_raw["cum"], 0, "Thick white cum pours over her feet."), "se1085_ja.mp3"),
-                ]),
+                ]), "showSlots": foot_sem},
             ],
         },
         "kaijuprincess1/Shower_Cut_JJ": {

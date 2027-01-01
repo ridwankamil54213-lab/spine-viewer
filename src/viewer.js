@@ -4568,7 +4568,11 @@ async function loadModelBody(model) {
 		fillSelect(el.animSelect, anims, anims.includes("idle") ? "idle" : anims[0]);
 
 		const skins = (skeletonData.skins || []).map((s) => s.name);
-		fillSelect(el.skinSelect, ["default", ...skins.filter((s) => s !== "default")], "default");
+		const initSkin =
+			!model?.khMode && model?.defaultSkin && skins.includes(model.defaultSkin)
+				? model.defaultSkin
+				: "default";
+		fillSelect(el.skinSelect, ["default", ...skins.filter((s) => s !== "default")], initSkin);
 
 		renderVariants(model);
 		renderAudio(model, { auto: !model?.ctScene });
@@ -4586,9 +4590,10 @@ async function loadModelBody(model) {
 		if (!el.timeline.hidden) renderTimeline();
 
 		// refresh the slot inspector for the new skeleton
-		insp.skin = "default";
+		insp.skin = initSkin;
 		insp.hidden.clear(); // model baru = tanpa slot tersembunyi
 		insp.prevVisible.clear();
+		if (initSkin !== "default") setSkin(initSkin);
 		// Indeks slot hanya bermakna untuk model sebelumnya — sorotan dan
 		// fokus harus ikut direset, kalau tidak baris slot nomor sama di
 		// model baru akan tersorot tanpa alasan.
@@ -4600,6 +4605,7 @@ async function loadModelBody(model) {
 		}
 
 		setAnimation(el.animSelect.value, true);
+		applyModelDefaultHiddenSlots(model);
 		fitModel();
 		el.empty.hidden = true;
 		setActive(model.id);
@@ -5440,16 +5446,17 @@ function khComputeSkins(cfg) {
 
 	if (cfg.skinScheme === "kp1") {
 		const prefix = KH.costume === "Nude" || !KH.cloth || !c ? "0" : c.prefix || "0";
-		const suffix =
-			KH.panties === 0 && KH.socks === "none"
-				? "0"
-				: KH.socks === "black" && has(`${prefix}05`)
-					? "5"
-					: c?.defaultUnder && has(`${prefix}0${c.defaultUnder}`)
-						? c.defaultUnder
-						: "0";
+		const wantUnder = KH.panties === 1 || KH.socks !== "none";
+		const suffix = !wantUnder
+			? "0"
+			: KH.socks === "black" && has(`${prefix}05`)
+				? "5"
+				: c?.defaultUnder && has(`${prefix}0${c.defaultUnder}`)
+					? c.defaultUnder
+					: "0";
 		const code = `${prefix}0${suffix}`;
-		if (has(code)) push(code);
+		if (!wantUnder && has(`${prefix}00`)) push(`${prefix}00`);
+		else if (has(code)) push(code);
 		else if (has(`${prefix}00`)) push(`${prefix}00`);
 		else push("000");
 		return out;
@@ -5460,7 +5467,12 @@ function khComputeSkins(cfg) {
 		push(raised ? "Arm/Arm_Lv2" : "Arm/Arm_Lv1");
 		if (oppaiActive) {
 			const lickOppai = KH.oppaiL === "lick" || KH.oppaiR === "lick";
-			push(lickOppai ? "Man/Man_Lick_Oppai" : "Man/Man_TouchBreast");
+			if (lickOppai) {
+				push(raised ? "Oppai/Oppai_Lick_Lv2" : "Oppai/Oppai_Lick_Lv1");
+				push("Man/Man_Lick_Oppai");
+			} else {
+				push("Man/Man_TouchBreast");
+			}
 		} else {
 			push(raised ? "Oppai/Oppai_Lv2" : "Oppai/Oppai_Lv1");
 		}
@@ -5652,12 +5664,49 @@ function khPickEmotion(cfg) {
 	return emos.find((e) => e.idx === want) || emos[emos.length - 1];
 }
 
+function khBathSlotMatchesSkins(slotName, activeSet, scheme) {
+	if (scheme === "kp1-bath-front") {
+		if (slotName.includes("_Arm_Lv1")) return activeSet.has("Arm/Arm_Lv1");
+		if (slotName.includes("_Arm_Lv2")) return activeSet.has("Arm/Arm_Lv2");
+		if (slotName.includes("_Lick_Oppai_Lv1")) return activeSet.has("Oppai/Oppai_Lick_Lv1");
+		if (slotName.includes("_Lick_Oppai_Lv2")) return activeSet.has("Oppai/Oppai_Lick_Lv2");
+		if (slotName.includes("_Man_Oppai")) return activeSet.has("Man/Man_TouchBreast");
+		if (slotName.includes("_Oppai_Lv1")) return activeSet.has("Oppai/Oppai_Lv1");
+		if (slotName.includes("_Oppai_Lv2")) return activeSet.has("Oppai/Oppai_Lv2");
+		if (slotName.startsWith("Semen_Oppai_")) {
+			return activeSet.has("Oppai/Oppai_Lv1") || activeSet.has("Oppai/Oppai_Lv2");
+		}
+		if (/(Thigh|Calf|Foot)_.*_Lv1/.test(slotName)) return activeSet.has("Leg/Leg_Lv1");
+		if (/(Thigh|Calf|Foot)_.*_Lv2/.test(slotName)) return activeSet.has("Leg/Leg_Lv2");
+		return true;
+	}
+	if (scheme === "kp1-bath-back") {
+		if (slotName.includes("_Man_Hand_R") || slotName.includes("_Man_Hand_L")) {
+			return activeSet.has("Man/Man_Hand_Ass");
+		}
+		if (slotName.includes("_Man_HandShoulder")) return activeSet.has("Man/Man_Hand_Shoulder");
+		if (slotName.includes("_Man_HandBack")) return activeSet.has("Man/Man_Hand_Back");
+		if (slotName.includes("_Butt_R") || slotName.includes("_Body")) {
+			return activeSet.has("Body/Body_Normal");
+		}
+		return true;
+	}
+	return true;
+}
+
 function khComputeSlotMasks(cfg) {
 	const emo = khPickEmotion(cfg);
 	KH.currentEmoIdx = emo ? emo.idx : 1;
 	const allowed = new Set(emo?.slots || []);
 	const managed = new Set(cfg.managedEmotionSlots || []);
 	const fx = cfg.fxSlots || {};
+	const isBath = cfg.skinScheme === "kp1-bath-front" || cfg.skinScheme === "kp1-bath-back";
+	const activeSet = new Set(KH.activeSkins || []);
+	const allowFx = (list) => {
+		for (const s of list || []) {
+			if (!isBath || khBathSlotMatchesSkins(s, activeSet, cfg.skinScheme)) allowed.add(s);
+		}
+	};
 
 	for (const k of ["sweat1", "sweat2", "wet1", "wet2", "semen", "jet"]) {
 		for (const s of fx[k] || []) managed.add(s);
@@ -5671,8 +5720,8 @@ function khComputeSlotMasks(cfg) {
 					? 1
 					: 0
 			: Number(KH.sweat);
-	if (sweatLv >= 1) for (const s of fx.sweat1 || []) allowed.add(s);
-	if (sweatLv >= 2) for (const s of fx.sweat2 || []) allowed.add(s);
+	if (sweatLv >= 1) allowFx(fx.sweat1);
+	if (sweatLv >= 2) allowFx(fx.sweat2);
 
 	const wetLv =
 		KH.wet === "auto"
@@ -5682,29 +5731,58 @@ function khComputeSlotMasks(cfg) {
 					? 1
 					: 0
 			: Number(KH.wet);
-	if (wetLv >= 1) for (const s of fx.wet1 || []) allowed.add(s);
-	if (wetLv >= 2) for (const s of fx.wet2 || []) allowed.add(s);
+	if (wetLv >= 1) allowFx(fx.wet1);
+	if (wetLv >= 2) allowFx(fx.wet2);
 
 	if (KH.semen || KH.climaxing === "cum") {
-		for (const s of fx.semen || []) allowed.add(s);
+		allowFx(fx.semen);
 	}
 	if (KH.climaxing === "cum" || (KH.climaxing === "orgasm" && KH.semen)) {
-		for (const s of fx.jet || []) allowed.add(s);
+		allowFx(fx.jet);
 	}
 
 	if (cfg.actionSlots) {
+		const a = cfg.actionSlots;
 		const act = KH.climaxing || KH.action;
-		for (const s of cfg.actionSlots.managed || []) managed.add(s);
+		const isLv2 = act === "hard" || act === "orgasm" || act === "cum";
+		const dressed = KH.costume !== "Nude" && KH.cloth;
+		const oppaiActive = KH.oppaiL !== "none" || KH.oppaiR !== "none";
+		for (const s of a.managed || []) managed.add(s);
+		for (const s of isLv2 ? a.lv2 || [] : a.lv1 || []) allowed.add(s);
+		const pussyList = isLv2
+			? a.pussy3 || []
+			: ["hands", "shallow", "femoral"].includes(act)
+				? a.pussy2 || []
+				: a.pussy1 || [];
+		for (const s of pussyList) allowed.add(s);
+		const nippleHard = KH.pleasure >= 35 || oppaiActive || isLv2;
+		for (const s of nippleHard ? a.nippleHard || [] : a.nippleRest || []) allowed.add(s);
 		if (act === "hands") {
-			for (const s of cfg.actionSlots.hands || []) allowed.add(s);
+			for (const s of a.hands || []) allowed.add(s);
 		}
 		if (["shallow", "hard", "femoral", "orgasm", "cum"].includes(act)) {
-			for (const s of cfg.actionSlots.insert || []) allowed.add(s);
+			for (const s of a.insert || []) allowed.add(s);
 		}
-		if (cfg.actionSlots.panty?.length) {
-			for (const s of cfg.actionSlots.panty) managed.add(s);
+		if (a.panty?.length) {
+			for (const s of a.panty) managed.add(s);
 			if (KH.panties === 1) {
-				for (const s of cfg.actionSlots.panty) allowed.add(s);
+				for (const s of a.panty) allowed.add(s);
+			}
+		}
+		if (KH.panties === 1) {
+			for (const s of a.bodyOverlay || []) allowed.add(s);
+		}
+		if (KH.head && dressed) {
+			for (const s of a.headSlots || []) allowed.add(s);
+		}
+		if (KH.skirt && dressed) {
+			for (const s of a.skirtSlots || []) allowed.add(s);
+		}
+		if (dressed) {
+			if (KH.bra && !oppaiActive) {
+				for (const s of a.braSlots || []) allowed.add(s);
+			} else {
+				for (const s of a.braOffSlots || []) allowed.add(s);
 			}
 		}
 	}
@@ -5773,6 +5851,9 @@ function khApplyVisuals() {
 	}
 	khComputeSlotMasks(KH.cfg);
 	khApplySlotMasksImmediate();
+	if (el.skinSelect && names.length === 1 && el.skinSelect.querySelector(`option[value="${CSS.escape(names[0])}"]`)) {
+		el.skinSelect.value = names[0];
+	}
 	try {
 		spine.state?.apply?.(sk);
 		khEnforceKeyedSlots();
@@ -10017,12 +10098,35 @@ el.abOnion?.addEventListener("change", () => {
 });
 }
 
+function applyModelDefaultHiddenSlots(model) {
+	if (!spine?.skeleton || !Array.isArray(model?.defaultHideSlots) || !model.defaultHideSlots.length) return;
+	for (const sName of model.defaultHideSlots) {
+		insp.hidden.add(sName);
+		const sl = spine.skeleton.findSlot?.(sName);
+		if (sl) sl.setAttachment(null);
+	}
+	try {
+		spine.skeleton.updateWorldTransform?.();
+	} catch {
+		/* abaikan */
+	}
+}
+
 function setSkin(name) {
 	if (!spine?.skeleton) return;
 	try {
 		if (name) spine.skeleton.setSkinByName(name);
 		else spine.skeleton.setSkin(null); // back to the setup pose
 		spine.skeleton.setSlotsToSetupPose();
+		for (const sName of insp.hidden) {
+			const sl = spine.skeleton.findSlot?.(sName);
+			if (sl) sl.setAttachment(null);
+		}
+		if (KH.active && KH.cfg) {
+			khComputeSlotMasks(KH.cfg);
+			khApplySlotMasksImmediate();
+			khEnforceKeyedSlots();
+		}
 	} catch (err) {
 		console.warn("skin", err);
 	}

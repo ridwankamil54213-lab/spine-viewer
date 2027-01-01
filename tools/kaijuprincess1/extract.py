@@ -80,6 +80,26 @@ TARGETS = [
     ("ED_me", "spine/ed_me/ed_me", "Protagonist — Chibi SD", "Protagonist", "Chibi SD", "sd"),
 ]
 
+DEFAULT_OVERRIDES = {
+    "MP_stand": {
+        "defaultSkin": "101",
+        "defaultHideSlots": [f"Face_{i:02d}" for i in range(2, 11)],
+    },
+    "MP_IA": {
+        "defaultSkin": "100",
+        "defaultHideSlots": [f"face_{i}" for i in range(2, 9)],
+    },
+    "Shower_BackBreast": {
+        "defaultHideSlots": [
+            "Semen_Oppai_R_S_Sd", "Semen_Oppai_R_S", "Semen_Oppai_R_B_Sd", "Semen_Oppai_R_B",
+            "Semen_Oppai_L_S_Sd", "Semen_Oppai_L_S", "Semen_Oppai_L_B_Sd", "Semen_Oppai_L_B",
+        ],
+    },
+    "ED_Xao": {
+        "defaultHideSlots": ["EyeCloseL", "EyeCloseR", "Mouthopen", "Smile", "Blush"],
+    },
+}
+
 EVENT_FALLBACK_TITLES = {
     "end": "Ending",
     "badend": "Bad Ending",
@@ -310,6 +330,7 @@ def main():
             "skin": skin_label,
             "kind": kind,
             "source": "kaijuprincess1",
+            **DEFAULT_OVERRIDES.get(folder, {}),
         }
         if character == "Xao":
             family_members.append({"id": f"kaijuprincess1/{folder}", "label": skin_label})

@@ -25,7 +25,17 @@
     "character": "Xao",
     "skin": "Bath Cut-in (Back Chest)",
     "kind": "hcg",
-    "source": "kaijuprincess1"
+    "source": "kaijuprincess1",
+    "defaultHideSlots": [
+      "Semen_Oppai_R_S_Sd",
+      "Semen_Oppai_R_S",
+      "Semen_Oppai_R_B_Sd",
+      "Semen_Oppai_R_B",
+      "Semen_Oppai_L_S_Sd",
+      "Semen_Oppai_L_S",
+      "Semen_Oppai_L_B_Sd",
+      "Semen_Oppai_L_B"
+    ]
   },
   "Shower_Spread_Breast": {
     "name": "Xao — Bath Cut-in (Paizuri)",
@@ -95,14 +105,36 @@
     "character": "Xao",
     "skin": "Standing Portrait",
     "kind": "portrait",
-    "source": "kaijuprincess1"
+    "source": "kaijuprincess1",
+    "defaultSkin": "101",
+    "defaultHideSlots": [
+      "Face_02",
+      "Face_03",
+      "Face_04",
+      "Face_05",
+      "Face_06",
+      "Face_07",
+      "Face_08",
+      "Face_09",
+      "Face_10"
+    ]
   },
   "MP_IA": {
     "name": "Xao — Room Interactive",
     "character": "Xao",
     "skin": "Room Interactive",
     "kind": "interactive",
-    "source": "kaijuprincess1"
+    "source": "kaijuprincess1",
+    "defaultSkin": "100",
+    "defaultHideSlots": [
+      "face_2",
+      "face_3",
+      "face_4",
+      "face_5",
+      "face_6",
+      "face_7",
+      "face_8"
+    ]
   },
   "MP_main": {
     "name": "Xao — Main Lobby",
@@ -130,7 +162,14 @@
     "character": "Xao",
     "skin": "Chibi SD",
     "kind": "sd",
-    "source": "kaijuprincess1"
+    "source": "kaijuprincess1",
+    "defaultHideSlots": [
+      "EyeCloseL",
+      "EyeCloseR",
+      "Mouthopen",
+      "Smile",
+      "Blush"
+    ]
   },
   "ED_me": {
     "name": "Protagonist — Chibi SD",
