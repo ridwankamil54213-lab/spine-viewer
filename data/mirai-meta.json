@@ -1,0 +1,814 @@
+{
+  "models": {
+    "mirai/Special_CG01": {
+      "name": "Kanou Mirai — Special H-Scene 1 (Spine)",
+      "rig": "spine",
+      "audio": {
+        "lang": "JP",
+        "tracks": [
+          "/mirai-audio/voice/Dirtytalk1.opus",
+          "/mirai-audio/voice/Dirtytalk10.opus",
+          "/mirai-audio/voice/Dirtytalk11.opus",
+          "/mirai-audio/voice/Dirtytalk12.opus",
+          "/mirai-audio/voice/Dirtytalk13.opus",
+          "/mirai-audio/voice/Dirtytalk14.opus",
+          "/mirai-audio/voice/Dirtytalk15.opus",
+          "/mirai-audio/voice/Dirtytalk16.opus",
+          "/mirai-audio/voice/Dirtytalk17.opus",
+          "/mirai-audio/voice/Dirtytalk18.opus",
+          "/mirai-audio/voice/Dirtytalk19.opus",
+          "/mirai-audio/voice/Dirtytalk2.opus",
+          "/mirai-audio/voice/Dirtytalk20.opus",
+          "/mirai-audio/voice/Dirtytalk21.opus",
+          "/mirai-audio/voice/Dirtytalk22.opus",
+          "/mirai-audio/voice/Dirtytalk23.opus",
+          "/mirai-audio/voice/Dirtytalk24.opus",
+          "/mirai-audio/voice/Dirtytalk25.opus"
+        ]
+      },
+      "ctScene": {
+        "bgm": "/mirai-audio/bgm/BGM06_B.opus",
+        "phases": [
+          {
+            "label": "Intro",
+            "anim": "Special_CG01/Live_CG02-5_1_0",
+            "speed": 1.0,
+            "seconds": 4.0,
+            "skins": [
+              "stocking/vegina"
+            ],
+            "mix": [
+              "emotion/1",
+              "nipple/Erected"
+            ],
+            "sfx": [],
+            "lines": [
+              {
+                "speaker": "Kanou Mirai",
+                "text": "",
+                "voice": "/mirai-audio/voice/Dirtytalk1.opus",
+                "seconds": 6.63,
+                "sfx": []
+              }
+            ]
+          },
+          {
+            "label": "Tease",
+            "anim": "Special_CG01/Live_CG02-5_2_0",
+            "speed": 1.0,
+            "seconds": 4.5,
+            "skins": [
+              "stocking/vegina"
+            ],
+            "mix": [
+              "emotion/3",
+              "nipple/Erected"
+            ],
+            "sfx": [
+              "/mirai-audio/sfx/SFX_fuckWater2.opus"
+            ],
+            "lines": [
+              {
+                "speaker": "Kanou Mirai",
+                "text": "",
+                "voice": "/mirai-audio/voice/Dirtytalk2.opus",
+                "seconds": 8.28,
+                "sfx": []
+              }
+            ]
+          },
+          {
+            "label": "Vaginal Insert",
+            "anim": "Special_CG01/Live_CG02-5_3_1 vegina",
+            "speed": 1.0,
+            "seconds": 4.0,
+            "skins": [
+              "stocking/vegina"
+            ],
+            "mix": [
+              "emotion/4",
+              "nipple/Erected",
+              "liquid/sweat"
+            ],
+            "sfx": [
+              "/mirai-audio/sfx/Insert.opus"
+            ],
+            "lines": [
+              {
+                "speaker": "Kanou Mirai",
+                "text": "",
+                "voice": "/mirai-audio/voice/Dirtytalk3.opus",
+                "seconds": 5.75,
+                "sfx": []
+              }
+            ]
+          },
+          {
+            "label": "Vaginal Slow",
+            "anim": "Special_CG01/Live_CG02-5_4_0_1 vegina",
+            "speed": 1.0,
+            "seconds": 5.0,
+            "skins": [
+              "stocking/vegina"
+            ],
+            "mix": [
+              "emotion/7",
+              "nipple/Erected",
+              "liquid/sweat"
+            ],
+            "sfx": [
+              "/mirai-audio/sfx/SFX_fuckWater3.opus"
+            ],
+            "lines": [
+              {
+                "speaker": "Kanou Mirai",
+                "text": "",
+                "voice": "/mirai-audio/voice/Dirtytalk4.opus",
+                "seconds": 5.93,
+                "sfx": []
+              }
+            ]
+          },
+          {
+            "label": "Vaginal Fast",
+            "anim": "Special_CG01/Live_CG02-5_5_0_1 vegina2",
+            "speed": 1.0,
+            "seconds": 5.0,
+            "skins": [
+              "stocking/vegina"
+            ],
+            "mix": [
+              "emotion/11",
+              "nipple/Erected",
+              "liquid/sweat"
+            ],
+            "sfx": [
+              "/mirai-audio/sfx/SFX_fuckCollide9.opus"
+            ],
+            "lines": [
+              {
+                "speaker": "Kanou Mirai",
+                "text": "",
+                "voice": "/mirai-audio/voice/Dirtytalk5.opus",
+                "seconds": 7.4,
+                "sfx": []
+              }
+            ]
+          },
+          {
+            "label": "Vaginal Climax",
+            "anim": "Special_CG01/Live_CG02-5_6_1 vegina",
+            "speed": 1.0,
+            "seconds": 5.0,
+            "skins": [
+              "stocking/vegina"
+            ],
+            "mix": [
+              "emotion/11",
+              "nipple/Erected",
+              "liquid/sweat",
+              "liquid/zmaen"
+            ],
+            "sfx": [
+              "/mirai-audio/sfx/Creampie.opus"
+            ],
+            "lines": [
+              {
+                "speaker": "Kanou Mirai",
+                "text": "",
+                "voice": "/mirai-audio/voice/Dirtytalk6.opus",
+                "seconds": 6.22,
+                "sfx": []
+              }
+            ]
+          },
+          {
+            "label": "Vaginal After",
+            "anim": "Special_CG01/Live_CG02-5_7_1 vegina",
+            "speed": 1.0,
+            "seconds": 4.5,
+            "skins": [
+              "stocking/vegina"
+            ],
+            "mix": [
+              "emotion/7",
+              "liquid/sweat",
+              "liquid/zmaen"
+            ],
+            "sfx": [
+              "/mirai-audio/sfx/PullOut.opus"
+            ],
+            "lines": [
+              {
+                "speaker": "Kanou Mirai",
+                "text": "",
+                "voice": "/mirai-audio/voice/Dirtytalk7.opus",
+                "seconds": 7.67,
+                "sfx": []
+              }
+            ]
+          },
+          {
+            "label": "Anal Insert",
+            "anim": "Special_CG01/Live_CG02-5_3_2 anal",
+            "speed": 1.0,
+            "seconds": 4.0,
+            "skins": [
+              "stocking/anal"
+            ],
+            "mix": [
+              "emotion/4",
+              "nipple/Erected",
+              "liquid/sweat"
+            ],
+            "sfx": [
+              "/mirai-audio/sfx/Insert.opus"
+            ],
+            "lines": [
+              {
+                "speaker": "Kanou Mirai",
+                "text": "",
+                "voice": "/mirai-audio/voice/Dirtytalk8.opus",
+                "seconds": 7.56,
+                "sfx": []
+              }
+            ]
+          },
+          {
+            "label": "Anal Fast",
+            "anim": "Special_CG01/Live_CG02-5_5_0_2 anal2",
+            "speed": 1.0,
+            "seconds": 5.0,
+            "skins": [
+              "stocking/anal"
+            ],
+            "mix": [
+              "emotion/11",
+              "nipple/Erected",
+              "liquid/sweat"
+            ],
+            "sfx": [
+              "/mirai-audio/sfx/SFX_fuckCollide9.opus"
+            ],
+            "lines": [
+              {
+                "speaker": "Kanou Mirai",
+                "text": "",
+                "voice": "/mirai-audio/voice/Dirtytalk9.opus",
+                "seconds": 7.08,
+                "sfx": []
+              }
+            ]
+          },
+          {
+            "label": "Anal Climax",
+            "anim": "Special_CG01/Live_CG02-5_6_2 anal",
+            "speed": 1.0,
+            "seconds": 5.0,
+            "skins": [
+              "stocking/anal"
+            ],
+            "mix": [
+              "emotion/11",
+              "nipple/Erected",
+              "liquid/sweat",
+              "liquid/zmaen"
+            ],
+            "sfx": [
+              "/mirai-audio/sfx/Creampie.opus"
+            ],
+            "lines": [
+              {
+                "speaker": "Kanou Mirai",
+                "text": "",
+                "voice": "/mirai-audio/voice/Dirtytalk10.opus",
+                "seconds": 6.89,
+                "sfx": []
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "mirai/Special_CG02": {
+      "name": "Kanou Mirai — Special H-Scene 2 (Spine)",
+      "rig": "spine",
+      "audio": {
+        "lang": "JP",
+        "tracks": [
+          "/mirai-audio/voice/Dirtytalk26.opus",
+          "/mirai-audio/voice/Dirtytalk27.opus",
+          "/mirai-audio/voice/Dirtytalk28.opus",
+          "/mirai-audio/voice/Dirtytalk29.opus",
+          "/mirai-audio/voice/Dirtytalk3.opus",
+          "/mirai-audio/voice/Dirtytalk30.opus",
+          "/mirai-audio/voice/Dirtytalk31.opus",
+          "/mirai-audio/voice/Dirtytalk32.opus",
+          "/mirai-audio/voice/Dirtytalk33.opus",
+          "/mirai-audio/voice/Dirtytalk34.opus",
+          "/mirai-audio/voice/Dirtytalk35.opus",
+          "/mirai-audio/voice/Dirtytalk36.opus",
+          "/mirai-audio/voice/Dirtytalk37.opus",
+          "/mirai-audio/voice/Dirtytalk38.opus",
+          "/mirai-audio/voice/Dirtytalk39.opus",
+          "/mirai-audio/voice/Dirtytalk4.opus",
+          "/mirai-audio/voice/Dirtytalk40.opus",
+          "/mirai-audio/voice/Dirtytalk41.opus"
+        ]
+      },
+      "ctScene": {
+        "bgm": "/mirai-audio/bgm/BGM06_B.opus",
+        "phases": [
+          {
+            "label": "Stage 1",
+            "anim": "Special_CG02/Special_CG02_1",
+            "speed": 1.0,
+            "seconds": 4.0,
+            "skins": [
+              "breast/breast erected"
+            ],
+            "mix": [
+              "emotion/eye1",
+              "emotion/mouth1"
+            ],
+            "sfx": [],
+            "lines": [
+              {
+                "speaker": "Kanou Mirai",
+                "text": "",
+                "voice": "/mirai-audio/voice/Dirtytalk11.opus",
+                "seconds": 6.78,
+                "sfx": []
+              }
+            ]
+          },
+          {
+            "label": "Stage 2",
+            "anim": "Special_CG02/Special_CG02_2",
+            "speed": 1.0,
+            "seconds": 4.5,
+            "skins": [
+              "breast/breast play/breast play"
+            ],
+            "mix": [
+              "emotion/eye1",
+              "emotion/mouth2",
+              "liquid/sweat"
+            ],
+            "sfx": [
+              "/mirai-audio/sfx/SFX_fuckWater4.opus"
+            ],
+            "lines": [
+              {
+                "speaker": "Kanou Mirai",
+                "text": "",
+                "voice": "/mirai-audio/voice/Dirtytalk12.opus",
+                "seconds": 8.04,
+                "sfx": []
+              }
+            ]
+          },
+          {
+            "label": "Stage 3",
+            "anim": "Special_CG02/Special_CG02_3",
+            "speed": 1.0,
+            "seconds": 4.5,
+            "skins": [
+              "breast/nipple play/erected nipple play"
+            ],
+            "mix": [
+              "emotion/eye2",
+              "emotion/mouth4",
+              "liquid/sweat"
+            ],
+            "sfx": [
+              "/mirai-audio/sfx/SFX_fuckWater5.opus"
+            ],
+            "lines": [
+              {
+                "speaker": "Kanou Mirai",
+                "text": "",
+                "voice": "/mirai-audio/voice/Dirtytalk13.opus",
+                "seconds": 6.14,
+                "sfx": []
+              }
+            ]
+          },
+          {
+            "label": "Stage 4",
+            "anim": "Special_CG02/Special_CG02_4",
+            "speed": 1.0,
+            "seconds": 5.0,
+            "skins": [
+              "breast/nipple play/erected nipple kiss playL"
+            ],
+            "mix": [
+              "emotion/eye2",
+              "emotion/mouth5",
+              "emotion/kiss",
+              "liquid/sweat"
+            ],
+            "sfx": [
+              "/mirai-audio/sfx/Slap.opus"
+            ],
+            "lines": [
+              {
+                "speaker": "Kanou Mirai",
+                "text": "",
+                "voice": "/mirai-audio/voice/Dirtytalk14.opus",
+                "seconds": 6.68,
+                "sfx": []
+              }
+            ]
+          },
+          {
+            "label": "Stage 5",
+            "anim": "Special_CG02/Special_CG02_5",
+            "speed": 1.0,
+            "seconds": 5.0,
+            "skins": [
+              "breast/breast play/breast play sweat"
+            ],
+            "mix": [
+              "emotion/eye2",
+              "emotion/mouth6",
+              "emotion/tongue",
+              "liquid/sweat"
+            ],
+            "sfx": [
+              "/mirai-audio/sfx/Cumoutside.opus"
+            ],
+            "lines": [
+              {
+                "speaker": "Kanou Mirai",
+                "text": "",
+                "voice": "/mirai-audio/voice/Dirtytalk15.opus",
+                "seconds": 6.2,
+                "sfx": []
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "mirai/Cover_CG01": {
+      "name": "Kanou Mirai — Cover (Spine)",
+      "rig": "spine",
+      "audio": {
+        "lang": "JP",
+        "tracks": [
+          "/mirai-audio/voice/Voice1.opus",
+          "/mirai-audio/voice/Voice10.opus",
+          "/mirai-audio/voice/Voice11.opus",
+          "/mirai-audio/voice/Voice12.opus",
+          "/mirai-audio/voice/Voice13.opus",
+          "/mirai-audio/voice/Voice14.opus",
+          "/mirai-audio/voice/Voice15.opus",
+          "/mirai-audio/voice/Voice16.opus",
+          "/mirai-audio/voice/Voice17.opus",
+          "/mirai-audio/voice/Voice18.opus",
+          "/mirai-audio/voice/Voice19.opus",
+          "/mirai-audio/voice/Voice2.opus"
+        ]
+      },
+      "ctScene": {
+        "bgm": "/mirai-audio/bgm/BGM06_B.opus",
+        "phases": [
+          {
+            "label": "Idle",
+            "anim": "cover/1_idle",
+            "speed": 1.0,
+            "seconds": 4.0,
+            "skins": [],
+            "mix": [],
+            "sfx": [],
+            "lines": [
+              {
+                "speaker": "Kanou Mirai",
+                "text": "",
+                "voice": "/mirai-audio/voice/Voice1.opus",
+                "seconds": 4.12,
+                "sfx": []
+              }
+            ]
+          },
+          {
+            "label": "Cloth Off",
+            "anim": "cover/2_0_cloth off",
+            "speed": 1.0,
+            "seconds": 3.5,
+            "skins": [],
+            "mix": [],
+            "sfx": [],
+            "lines": [
+              {
+                "speaker": "Kanou Mirai",
+                "text": "",
+                "voice": "/mirai-audio/voice/Voice2.opus",
+                "seconds": 4.94,
+                "sfx": []
+              }
+            ]
+          },
+          {
+            "label": "Touch Face 1",
+            "anim": "cover/3_touching face1",
+            "speed": 1.0,
+            "seconds": 3.5,
+            "skins": [],
+            "mix": [],
+            "sfx": [],
+            "lines": [
+              {
+                "speaker": "Kanou Mirai",
+                "text": "",
+                "voice": "/mirai-audio/voice/Voice3.opus",
+                "seconds": 4.86,
+                "sfx": []
+              }
+            ]
+          },
+          {
+            "label": "Touch Face 2",
+            "anim": "cover/3_touching face2",
+            "speed": 1.0,
+            "seconds": 3.5,
+            "skins": [],
+            "mix": [],
+            "sfx": [],
+            "lines": [
+              {
+                "speaker": "Kanou Mirai",
+                "text": "",
+                "voice": "/mirai-audio/voice/Voice4.opus",
+                "seconds": 10.56,
+                "sfx": []
+              }
+            ]
+          },
+          {
+            "label": "Nipple Play 1",
+            "anim": "cover/5_0_cloth re face1 nipple1",
+            "speed": 1.0,
+            "seconds": 4.0,
+            "skins": [],
+            "mix": [],
+            "sfx": [
+              "/mirai-audio/sfx/SFX_fuckWater2.opus"
+            ],
+            "lines": [
+              {
+                "speaker": "Kanou Mirai",
+                "text": "",
+                "voice": "/mirai-audio/voice/Voice5.opus",
+                "seconds": 10.49,
+                "sfx": []
+              }
+            ]
+          },
+          {
+            "label": "Nipple Play 2",
+            "anim": "cover/5_0_cloth re face2 nipple2",
+            "speed": 1.0,
+            "seconds": 4.0,
+            "skins": [],
+            "mix": [],
+            "sfx": [
+              "/mirai-audio/sfx/SFX_fuckWater4.opus"
+            ],
+            "lines": [
+              {
+                "speaker": "Kanou Mirai",
+                "text": "",
+                "voice": "/mirai-audio/voice/Voice6.opus",
+                "seconds": 12.34,
+                "sfx": []
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "mirai/Scene1_Live": {
+      "name": "Kanou Mirai — Midnight Training 1 (Live2D)",
+      "rig": "live2d",
+      "audio": {
+        "lang": "JP",
+        "tracks": [
+          "/mirai-audio/voice/Voice4.opus",
+          "/mirai-audio/voice/Voice5.opus",
+          "/mirai-audio/voice/Voice6.opus",
+          "/mirai-audio/voice/Voice23.opus",
+          "/mirai-audio/voice/Voice24.opus",
+          "/mirai-audio/voice/Voice25.opus",
+          "/mirai-audio/voice/Voice26.opus",
+          "/mirai-audio/voice/Voice27.opus",
+          "/mirai-audio/voice/Voice28.opus",
+          "/mirai-audio/voice/Dirtytalk55.opus",
+          "/mirai-audio/voice/Dirtytalk56.opus",
+          "/mirai-audio/voice/Dirtytalk57.opus",
+          "/mirai-audio/voice/Dirtytalk60.opus",
+          "/mirai-audio/voice/Voice30.opus",
+          "/mirai-audio/voice/Voice31.opus",
+          "/mirai-audio/voice/Voice32.opus",
+          "/mirai-audio/voice/Voice33.opus",
+          "/mirai-audio/voice/Dirtytalk59.opus",
+          "/mirai-audio/voice/Dirtytalk64.opus",
+          "/mirai-audio/voice/Voice16.opus",
+          "/mirai-audio/voice/Voice17.opus",
+          "/mirai-audio/voice/Voice18.opus",
+          "/mirai-audio/voice/Voice51.opus",
+          "/mirai-audio/voice/Voice52.opus",
+          "/mirai-audio/voice/Voice53.opus",
+          "/mirai-audio/voice/Voice54.opus",
+          "/mirai-audio/voice/Voice55.opus",
+          "/mirai-audio/voice/Voice56.opus",
+          "/mirai-audio/voice/Voice57.opus",
+          "/mirai-audio/voice/Voice58.opus",
+          "/mirai-audio/voice/Voice59.opus",
+          "/mirai-audio/voice/Voice35.opus",
+          "/mirai-audio/voice/Voice36.opus",
+          "/mirai-audio/voice/Voice37.opus",
+          "/mirai-audio/voice/Voice38.opus",
+          "/mirai-audio/voice/Voice39.opus",
+          "/mirai-audio/voice/Voice40.opus",
+          "/mirai-audio/voice/Voice41.opus",
+          "/mirai-audio/voice/Voice43.opus"
+        ]
+      }
+    },
+    "mirai/Scene3_Training": {
+      "name": "Kanou Mirai — Midnight Training 3 (Live2D)",
+      "rig": "live2d",
+      "audio": {
+        "lang": "JP",
+        "tracks": [
+          "/mirai-audio/voice/Voice4.opus",
+          "/mirai-audio/voice/Voice5.opus",
+          "/mirai-audio/voice/Voice6.opus",
+          "/mirai-audio/voice/Voice23.opus",
+          "/mirai-audio/voice/Voice24.opus",
+          "/mirai-audio/voice/Voice25.opus",
+          "/mirai-audio/voice/Voice26.opus",
+          "/mirai-audio/voice/Voice27.opus",
+          "/mirai-audio/voice/Voice28.opus",
+          "/mirai-audio/voice/Dirtytalk55.opus",
+          "/mirai-audio/voice/Dirtytalk56.opus",
+          "/mirai-audio/voice/Dirtytalk57.opus",
+          "/mirai-audio/voice/Dirtytalk58.opus",
+          "/mirai-audio/voice/Voice30.opus",
+          "/mirai-audio/voice/Voice31.opus",
+          "/mirai-audio/voice/Voice32.opus",
+          "/mirai-audio/voice/Voice33.opus",
+          "/mirai-audio/voice/Voice16.opus",
+          "/mirai-audio/voice/Voice17.opus",
+          "/mirai-audio/voice/Voice18.opus",
+          "/mirai-audio/voice/Dirtytalk59.opus",
+          "/mirai-audio/voice/Dirtytalk64.opus",
+          "/mirai-audio/voice/Voice35.opus",
+          "/mirai-audio/voice/Voice36.opus",
+          "/mirai-audio/voice/Voice37.opus",
+          "/mirai-audio/voice/Voice38.opus",
+          "/mirai-audio/voice/Voice39.opus",
+          "/mirai-audio/voice/Voice40.opus",
+          "/mirai-audio/voice/Voice41.opus",
+          "/mirai-audio/voice/Voice43.opus"
+        ]
+      }
+    },
+    "mirai/Scene2_Training": {
+      "name": "Kanou Mirai — Midnight Training 2 (Live2D)",
+      "rig": "live2d",
+      "audio": {
+        "lang": "JP",
+        "tracks": [
+          "/mirai-audio/voice/Voice4.opus",
+          "/mirai-audio/voice/Voice5.opus",
+          "/mirai-audio/voice/Voice6.opus",
+          "/mirai-audio/voice/Voice23.opus",
+          "/mirai-audio/voice/Voice24.opus",
+          "/mirai-audio/voice/Voice25.opus",
+          "/mirai-audio/voice/Voice26.opus",
+          "/mirai-audio/voice/Voice27.opus",
+          "/mirai-audio/voice/Voice28.opus",
+          "/mirai-audio/voice/Dirtytalk55.opus",
+          "/mirai-audio/voice/Dirtytalk56.opus",
+          "/mirai-audio/voice/Dirtytalk57.opus",
+          "/mirai-audio/voice/Dirtytalk58.opus",
+          "/mirai-audio/voice/Voice30.opus",
+          "/mirai-audio/voice/Voice31.opus",
+          "/mirai-audio/voice/Voice32.opus",
+          "/mirai-audio/voice/Voice33.opus",
+          "/mirai-audio/voice/Voice16.opus",
+          "/mirai-audio/voice/Voice17.opus",
+          "/mirai-audio/voice/Voice18.opus",
+          "/mirai-audio/voice/Dirtytalk59.opus",
+          "/mirai-audio/voice/Dirtytalk64.opus",
+          "/mirai-audio/voice/Voice35.opus",
+          "/mirai-audio/voice/Voice36.opus",
+          "/mirai-audio/voice/Voice37.opus",
+          "/mirai-audio/voice/Voice38.opus",
+          "/mirai-audio/voice/Voice39.opus",
+          "/mirai-audio/voice/Voice40.opus",
+          "/mirai-audio/voice/Voice41.opus",
+          "/mirai-audio/voice/Voice43.opus"
+        ]
+      }
+    },
+    "mirai/Scene4_Training": {
+      "name": "Kanou Mirai — Midnight Training 4 (Live2D)",
+      "rig": "live2d",
+      "audio": {
+        "lang": "JP",
+        "tracks": [
+          "/mirai-audio/voice/Voice4.opus",
+          "/mirai-audio/voice/Voice5.opus",
+          "/mirai-audio/voice/Voice6.opus",
+          "/mirai-audio/voice/Voice23.opus",
+          "/mirai-audio/voice/Voice24.opus",
+          "/mirai-audio/voice/Voice25.opus",
+          "/mirai-audio/voice/Voice26.opus",
+          "/mirai-audio/voice/Voice27.opus",
+          "/mirai-audio/voice/Voice28.opus",
+          "/mirai-audio/voice/Voice46.opus",
+          "/mirai-audio/voice/Voice47.opus",
+          "/mirai-audio/voice/Voice16.opus",
+          "/mirai-audio/voice/Voice17.opus",
+          "/mirai-audio/voice/Voice18.opus"
+        ]
+      }
+    }
+  },
+  "cgs": {
+    "mirai-cg/CG01-1": {
+      "name": "Intro Story — CG01-1",
+      "textEn": "You are the mighty exorcist who managed to defeat the two-tailed fox spirit of legend and lore—Kanou Mirai.",
+      "audio": {
+        "lang": "JP",
+        "tracks": [
+          "/mirai-audio/voice/Main1.opus"
+        ]
+      }
+    },
+    "mirai-cg/CG01-2": {
+      "name": "Intro Story — CG01-2",
+      "textEn": "And yet...the more time you spent with her, the more you realized she was not as evil as everyone said. In fact, you found her to be a pure, kind-hearted woman.",
+      "audio": {
+        "lang": "JP",
+        "tracks": [
+          "/mirai-audio/voice/Main2.opus"
+        ]
+      }
+    },
+    "mirai-cg/CG01-3": {
+      "name": "Intro Story — CG01-3",
+      "textEn": "Before you realized what was happening, you had already fallen madly in love with her.",
+      "audio": {
+        "lang": "JP",
+        "tracks": [
+          "/mirai-audio/voice/Main3.opus"
+        ]
+      }
+    },
+    "mirai-cg/CG01-4": {
+      "name": "Intro Story — CG01-4",
+      "textEn": "After that, the two of you could face any criticism the world could throw at you.",
+      "audio": {
+        "lang": "JP",
+        "tracks": [
+          "/mirai-audio/voice/Main4.opus"
+        ]
+      }
+    },
+    "mirai-cg/CG01-5": {
+      "name": "Intro Story — CG01-5",
+      "textEn": "For it was you two who stopped the world from ending.",
+      "audio": {
+        "lang": "JP",
+        "tracks": [
+          "/mirai-audio/voice/Main5.opus"
+        ]
+      }
+    },
+    "mirai-cg/CG01-6": {
+      "name": "Intro Story — CG01-6",
+      "textEn": "It was you who successfully drove away the divine beast who vowed to slay your lover.",
+      "audio": {
+        "lang": "JP",
+        "tracks": [
+          "/mirai-audio/voice/Main6.opus"
+        ]
+      }
+    },
+    "mirai-cg/CG01-7": {
+      "name": "Intro Story — CG01-7",
+      "textEn": "The fox spirit and the exorcist who set out to destroy her fell helplessly in love, and lived happily ever after.",
+      "audio": {
+        "lang": "JP",
+        "tracks": [
+          "/mirai-audio/voice/Main7.opus"
+        ]
+      }
+    }
+  }
+}

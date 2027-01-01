@@ -1473,6 +1473,20 @@ const GAME_ROOTS = [
 		spineRuntime: "4.2",
 		pmaDefault: "upload",
 	},
+	// Mirai's Midnight Training (Fox House / Mango Party, Unity Mono).
+	// 3 Spine 4.2.43 straight-alpha + 4 Live2D Cubism 4 + 7 Story CG + 154 Opus audio.
+	// Urutan penting: "mirai-cg" HARUS sebelum "mirai".
+	{
+		match: "mirai-cg",
+		key: "mirai-cg",
+		label: "Mirai's Midnight Training — CG",
+	},
+	{
+		match: "mirai",
+		key: "mirai",
+		label: "Mirai's Midnight Training",
+		pmaDefault: false,
+	},
 	// Peeping Dorm Manager (Horny Doge, Unity 2021.3.45f2 IL2CPP).
 	// 49 model Spine 4.1 (CG/HCG, X-Ray & Portrait). Mayoritas PMA (atlas `pma: true`),
 	// kecuali CG_A_01 straight-alpha (`pma: false` di atlas-nya sehingga Auto mengikuti).
@@ -2386,6 +2400,7 @@ function scanModels() {
 	applyArkrecodeScenes(models);
 	applyPeepinghg2Scenes(models);
 	applyPeepingdmScenes(models);
+	applyMiraiMeta(models);
 	applyMitaoInteractive(models);
 	applyShoujoukaisenInteractive(models);
 	applyKaijuHMode(models);
@@ -3325,6 +3340,53 @@ function applyPeepinghg2Scenes(models) {
  * (fase animasi + layer Mix + skin outfit + dialog EN/JA + voice JP +
  * SFX H-scene + BGM + mode Free H) dari tools/peepingdm/build_scenes.py.
  */
+function applyMiraiMeta(models) {
+	let data;
+	try {
+		data = JSON.parse(fs.readFileSync(path.join(DATA, "mirai-meta.json"), "utf8"));
+	} catch {
+		return;
+	}
+	const modMap = data.models || {};
+	const cgMap = data.cgs || {};
+	let hits = 0;
+	for (const m of models) {
+		if (m.game === "mirai") {
+			const rec = modMap[m.id];
+			if (!rec) continue;
+			if (rec.name) m.name = rec.name;
+			m.character = {
+				name: "Kanou Mirai",
+				plain: "Kanou Mirai",
+				source: "mirai",
+				rarity: null,
+				class: rec.rig === "live2d" ? "Live2D" : "Spine",
+				element: null,
+				skin: rec.name || null,
+				code: String(m.id).split("/").pop(),
+				rig: rec.rig || "spine",
+			};
+			if (rec.audio?.tracks?.length) m.audio = rec.audio;
+			if (rec.ctScene?.phases?.length) m.ctScene = rec.ctScene;
+			hits++;
+		} else if (m.game === "mirai-cg") {
+			const rec = cgMap[m.id];
+			if (!rec) continue;
+			if (rec.name) m.name = rec.name;
+			m.character = {
+				name: rec.name || m.name,
+				skin: null,
+				source: "mirai-cg",
+				rarity: null,
+				type: "story-cg",
+			};
+			if (rec.audio?.tracks?.length) m.audio = rec.audio;
+			hits++;
+		}
+	}
+	if (hits) console.log(`  mirai     : ${hits} model/CG diberi nama, suara JP & timeline H-scene`);
+}
+
 function applyPeepingdmScenes(models) {
 	let map;
 	try {
@@ -4314,6 +4376,7 @@ function getModels({ force = false } = {}) {
 			applyArkrecodeScenes(cache.models);
 			applyPeepinghg2Scenes(cache.models);
 			applyPeepingdmScenes(cache.models);
+			applyMiraiMeta(cache.models);
 			applyMitaoInteractive(cache.models);
 			applyShoujoukaisenInteractive(cache.models);
 			applyLostSwordPolish(cache.models);
@@ -7154,6 +7217,15 @@ app.use(
 app.use(
 	"/kaijuprincess-audio",
 	express.static(path.join(ASSETS, "kaijuprincess-audio"), {
+		fallthrough: false,
+		maxAge: "7d",
+		immutable: true,
+	})
+);
+// Mirai's Midnight Training voice JP, BGM, dan H-SFX (.opus).
+app.use(
+	"/mirai-audio",
+	express.static(path.join(ASSETS, "mirai-audio"), {
 		fallthrough: false,
 		maxAge: "7d",
 		immutable: true,
