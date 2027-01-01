@@ -412,6 +412,7 @@ const GAME_ROOTS = [
 	{ match: "lostsword-cg", key: "lostsword-cg", label: "Lost Sword — CG" },
 	{ match: "lostsword", key: "lostsword", label: "Lost Sword" },
 	{ match: "talesofangels", key: "talesofangels", label: "Tales of Angels" },
+	{ match: "crosscore-cg", key: "crosscore-cg", label: "CrossCore — CG" },
 	{ match: "crosscore", key: "crosscore", label: "CrossCore" },
 	{ match: "kink", key: "kink", label: "异种啪乐町 (Kink)" },
 	{ match: "blissful", key: "blissful", label: "极乐深渊 (Blissful Abyss)", spineRuntime: "2.1.27", pmaDefault: false },
@@ -2402,6 +2403,7 @@ function scanModels() {
 		applyNikkiNames(attachCharacters(attachNikkiFamilies(attachFamilies(sorted)))),
 		lsVideos);
 	applyLostSwordPolish(out);
+	applyCrosscorePolish(out);
 	// Prydwen: rarity/kelas/elemen/posisi untuk filter Lost Sword.
 	attachPrydwenMeta(out);
 	// Prydwen: rarity/class/element/weapon/manufacturer/burst untuk NIKKE.
@@ -2780,11 +2782,25 @@ function attachCrosscoreFamilies(models) {
  * static — dipakai attachCrosscoreFamilies() untuk grouping varian.
  */
 function applyCrosscoreNames(models) {
-	let map;
+	let map = {};
 	try {
 		map = JSON.parse(fs.readFileSync(path.join(ASSETS, "crosscore", "_names.json"), "utf8"));
 	} catch {
-		return; // katalog belum ada — kartu tetap memakai nama folder
+		/* katalog utama belum ada — lanjutkan dengan extra names */
+	}
+	try {
+		const extra = JSON.parse(fs.readFileSync(path.join(DATA, "crosscore-extra-names.json"), "utf8"));
+		for (const [k, v] of Object.entries(extra)) {
+			if (!(k in map)) map[k] = v;
+		}
+	} catch {
+		/* belum ada extra names */
+	}
+	let cgMap = {};
+	try {
+		cgMap = JSON.parse(fs.readFileSync(path.join(DATA, "crosscore-cg-names.json"), "utf8"));
+	} catch {
+		/* belum ada cg names */
 	}
 	// import-extras.py menulis nama model EFEK dan peta AUDIO di berkas
 	// terpisah supaya import-art.py tidak menimpanya saat --apply berikutnya.
@@ -2802,6 +2818,20 @@ function applyCrosscoreNames(models) {
 		catch { return String(u).split("/").pop(); }
 	};
 	for (const m of models) {
+		if (m.game === "crosscore-cg") {
+			const cgr = cgMap[m.id];
+			if (cgr && cgr.name) {
+				m.name = cgr.name;
+				m.character = {
+					name: cgr.name,
+					skin: null,
+					source: cgr.source || "crosscore-cg",
+					rarity: null,
+					type: cgr.type || "plot-cg",
+				};
+			}
+			continue;
+		}
 		// Folder dengan beberapa skeleton diberi id "<folder>#<stem>" oleh
 		// scanModels(); katalog dikunci per folder, jadi fallback ke id dasar.
 		const baseId = String(m.id).split("#")[0];
@@ -3453,6 +3483,84 @@ function applyLostSwordPolish(models) {
 		}
 	}
 	if (hits) console.log(`  ls polish : ${hits} rig interaktif (Memorial/Lobby/Standing/Chibi/Pet)`);
+}
+
+let ccPolishCache = { interMtime: 0, voiceMtime: 0, interByPrefab: new Map(), asmrByPrefab: {}, voiceSets: {}, bySlug: {} };
+function loadCrosscorePolishData() {
+	const interFile = path.join(DATA, "cc-interaction.json");
+	const voiceFile = path.join(DATA, "crosscore-voices.json");
+	let interMtime = 0, voiceMtime = 0;
+	try { interMtime = fs.statSync(interFile).mtimeMs; } catch { /* absent */ }
+	try { voiceMtime = fs.statSync(voiceFile).mtimeMs; } catch { /* absent */ }
+	if (interMtime !== ccPolishCache.interMtime) {
+		const interByPrefab = new Map();
+		let asmrByPrefab = {};
+		if (interMtime) {
+			try {
+				const d = JSON.parse(fs.readFileSync(interFile, "utf8"));
+				asmrByPrefab = d.asmrByPrefab || {};
+				for (const m of d.models || []) {
+					if (!m.prefab) continue;
+					const hasAsmr = (m.actions || []).some((a) => a.content?.asmr?.id);
+					const asmrAct = (m.actions || []).find((a) => a.content?.asmr?.id);
+					interByPrefab.set(String(m.prefab).toLowerCase(), {
+						actionCount: (m.actions || []).length,
+						hasAsmr,
+						asmrId: asmrAct ? String(asmrAct.content.asmr.id) : null,
+					});
+				}
+			} catch { /* ignore */ }
+		}
+		ccPolishCache.interMtime = interMtime;
+		ccPolishCache.interByPrefab = interByPrefab;
+		ccPolishCache.asmrByPrefab = asmrByPrefab;
+	}
+	if (voiceMtime !== ccPolishCache.voiceMtime) {
+		let voiceSets = {}, bySlug = {};
+		if (voiceMtime) {
+			try {
+				const v = JSON.parse(fs.readFileSync(voiceFile, "utf8"));
+				voiceSets = v.voiceSets || {};
+				bySlug = v.bySlug || {};
+			} catch { /* ignore */ }
+		}
+		ccPolishCache.voiceMtime = voiceMtime;
+		ccPolishCache.voiceSets = voiceSets;
+		ccPolishCache.bySlug = bySlug;
+	}
+	return ccPolishCache;
+}
+
+/**
+ * CrossCore polish: lampirkan ringkasan ringan `m.ccMode` (interaksi v2,
+ * ASMR, dan jumlah klip voice CV) ke setiap rig CrossCore.
+ */
+function applyCrosscorePolish(models) {
+	const cc = loadCrosscorePolishData();
+	const asmrLow = new Map(Object.entries(cc.asmrByPrefab).map(([k, v]) => [k.toLowerCase(), String(v)]));
+	const bySlugLow = new Map(Object.entries(cc.bySlug).map(([k, v]) => [k.toLowerCase(), v]));
+	let hits = 0;
+	for (const m of models) {
+		if (m.game !== "crosscore") continue;
+		const slug = String(m.id || "").split("/").pop().split("#")[0];
+		const key = slug.toLowerCase();
+		const inter = cc.interByPrefab.get(key) || null;
+		const asmrId = asmrLow.get(key) || inter?.asmrId || null;
+		const vsKey = bySlugLow.get(key) || null;
+		const cvCount = vsKey ? (cc.voiceSets[vsKey]?.length || 0) : 0;
+		if (inter || asmrId || cvCount) {
+			m.ccMode = {
+				interactive: !!inter,
+				actionCount: inter?.actionCount || 0,
+				hasAsmr: !!asmrId,
+				asmrId,
+				cvCount,
+				heroKey: vsKey ? String(vsKey).split("/").pop() : null,
+			};
+			hits++;
+		}
+	}
+	if (hits) console.log(`  cc polish : ${hits} rig (interaksi/ASMR/CV)`);
 }
 
 /**
@@ -4209,6 +4317,7 @@ function getModels({ force = false } = {}) {
 			applyMitaoInteractive(cache.models);
 			applyShoujoukaisenInteractive(cache.models);
 			applyLostSwordPolish(cache.models);
+			applyCrosscorePolish(cache.models);
 			applyKaijuHMode(cache.models);
 			applyKaijuHcgScenes(cache.models);
 			applyKaijuSssScenes(cache.models);
@@ -4411,6 +4520,15 @@ app.get("/api/interaction/:game", (req, res) => {
 		res.type("application/json").send(raw);
 	} catch (err) {
 		res.status(500).json({ error: err.message });
+	}
+});
+
+app.get("/api/crosscore/voices", (req, res) => {
+	try {
+		const raw = fs.readFileSync(path.join(DATA, "crosscore-voices.json"), "utf8");
+		res.type("application/json").send(raw);
+	} catch (err) {
+		res.status(404).json({ error: err.message });
 	}
 });
 
@@ -7020,6 +7138,15 @@ app.use(
 	express.static(path.join(ASSETS, "lostsword-audio"), {
 		fallthrough: false,
 		maxAge: "7d",
+		immutable: true,
+	})
+);
+// CrossCore interactive voices, full ASMR tracks, dan CV voices (.ogg).
+app.use(
+	"/crosscore-audio",
+	express.static(path.join(ASSETS, "crosscore-audio"), {
+		fallthrough: false,
+		maxAge: "30d",
 		immutable: true,
 	})
 );

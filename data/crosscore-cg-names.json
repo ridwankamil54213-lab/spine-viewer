@@ -1,0 +1,3402 @@
+{
+  "crosscore-cg/multi_a_narrow_escape": {
+    "name": "Multi CG A Narrow Escape",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 2048,
+    "h": 1336
+  },
+  "crosscore-cg/multi_a_night_in_scarlet": {
+    "name": "Multi CG A Night In Scarlet",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 2048,
+    "h": 1488
+  },
+  "crosscore-cg/multi_a_sweet_moment": {
+    "name": "Multi CG A Sweet Moment",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 2048,
+    "h": 1352
+  },
+  "crosscore-cg/multi_ahuatian": {
+    "name": "Multi CG Ahuatian",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 2048,
+    "h": 1296
+  },
+  "crosscore-cg/multi_alley_corner_crisis": {
+    "name": "Multi CG Alley Corner Crisis",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 2048,
+    "h": 1264
+  },
+  "crosscore-cg/multi_alluring_set": {
+    "name": "Multi CG Alluring Set",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 2048,
+    "h": 1224
+  },
+  "crosscore-cg/multi_anniversary_party": {
+    "name": "Multi CG Anniversary Party",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 2048,
+    "h": 1456
+  },
+  "crosscore-cg/multi_annual_celebration": {
+    "name": "Multi CG Annual Celebration",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 2048,
+    "h": 1096
+  },
+  "crosscore-cg/multi_arrogance": {
+    "name": "Multi CG Arrogance",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 2048,
+    "h": 1336
+  },
+  "crosscore-cg/multi_awaited_delicacy": {
+    "name": "Multi CG Awaited Delicacy",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 2048,
+    "h": 1360
+  },
+  "crosscore-cg/multi_bar_waitress": {
+    "name": "Multi CG Bar Waitress",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 2048,
+    "h": 1152
+  },
+  "crosscore-cg/multi_base_check": {
+    "name": "Multi CG Base Check",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 2048,
+    "h": 1318
+  },
+  "crosscore-cg/multi_beach_holidays": {
+    "name": "Multi CG Beach Holidays",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 2048,
+    "h": 1352
+  },
+  "crosscore-cg/multi_beach_picnic": {
+    "name": "Multi CG Beach Picnic",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 2048,
+    "h": 1136
+  },
+  "crosscore-cg/multi_beach_playtime": {
+    "name": "Multi CG Beach Playtime",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 2048,
+    "h": 1416
+  },
+  "crosscore-cg/multi_bestie_agent": {
+    "name": "Multi CG Bestie Agent",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 2048,
+    "h": 1216
+  },
+  "crosscore-cg/multi_black_cocoon_rebecca": {
+    "name": "Multi CG Black Cocoon Rebecca",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 2048,
+    "h": 1616
+  },
+  "crosscore-cg/multi_bounce_prank": {
+    "name": "Multi CG Bounce Prank",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 2048,
+    "h": 1144
+  },
+  "crosscore-cg/multi_brilliant_mirror_image": {
+    "name": "Multi CG Brilliant Mirror Image",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 2048,
+    "h": 1264
+  },
+  "crosscore-cg/multi_brilliant_night": {
+    "name": "Multi CG Brilliant Night",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1771,
+    "h": 2048
+  },
+  "crosscore-cg/multi_busy_journey": {
+    "name": "Multi CG Busy Journey",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 2048,
+    "h": 1536
+  },
+  "crosscore-cg/multi_calm_soak": {
+    "name": "Multi CG Calm Soak",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 2048,
+    "h": 1184
+  },
+  "crosscore-cg/multi_camping_with_fireworks": {
+    "name": "Multi CG Camping With Fireworks",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 2048,
+    "h": 1240
+  },
+  "crosscore-cg/multi_capturing_the_streets": {
+    "name": "Multi CG Capturing The Streets",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1784,
+    "h": 2048
+  },
+  "crosscore-cg/multi_changing_moment": {
+    "name": "Multi CG Changing Moment",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 2048,
+    "h": 1272
+  },
+  "crosscore-cg/multi_changing_room_shenanigans": {
+    "name": "Multi CG Changing Room Shenanigans",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 2048,
+    "h": 1464
+  },
+  "crosscore-cg/multi_chinese_music_party": {
+    "name": "Multi CG Chinese Music Party",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 2048,
+    "h": 1320
+  },
+  "crosscore-cg/multi_chisui": {
+    "name": "Multi CG Chisui",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 2048,
+    "h": 1624
+  },
+  "crosscore-cg/multi_contention_arena": {
+    "name": "Multi CG Contention Arena",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 2048,
+    "h": 1272
+  },
+  "crosscore-cg/multi_cool_bright_summer": {
+    "name": "Multi CG Cool Bright Summer",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 2048,
+    "h": 1352
+  },
+  "crosscore-cg/multi_coolness_of_summer": {
+    "name": "Multi CG Coolness Of Summer",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 2048,
+    "h": 1288
+  },
+  "crosscore-cg/multi_cozy_cooking": {
+    "name": "Multi CG Cozy Cooking",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 2048,
+    "h": 1384
+  },
+  "crosscore-cg/multi_curated_indulgence": {
+    "name": "Multi CG Curated Indulgence",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 2048,
+    "h": 1120
+  },
+  "crosscore-cg/multi_dance_for_joy": {
+    "name": "Multi CG Dance For Joy",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 2048,
+    "h": 1440
+  },
+  "crosscore-cg/multi_decisiv_moment": {
+    "name": "Multi CG Decisiv Moment",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 2048,
+    "h": 1528
+  },
+  "crosscore-cg/multi_difficult_choice": {
+    "name": "Multi CG Difficult Choice",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1796,
+    "h": 2048
+  },
+  "crosscore-cg/multi_double_feature": {
+    "name": "Multi CG Double Feature",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 2048,
+    "h": 1472
+  },
+  "crosscore-cg/multi_dreamlike_picture": {
+    "name": "Multi CG Dreamlike Picture",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 2048,
+    "h": 1848
+  },
+  "crosscore-cg/multi_dress_up_game": {
+    "name": "Multi CG Dress Up Game",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 2048,
+    "h": 1544
+  },
+  "crosscore-cg/multi_dusk_of_summer": {
+    "name": "Multi CG Dusk Of Summer",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 2048,
+    "h": 1256
+  },
+  "crosscore-cg/multi_dusk_shore": {
+    "name": "Multi CG Dusk Shore",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 2048,
+    "h": 1280
+  },
+  "crosscore-cg/multi_ephemeral_indulgence": {
+    "name": "Multi CG Ephemeral Indulgence",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 2048,
+    "h": 1432
+  },
+  "crosscore-cg/multi_escape_clause": {
+    "name": "Multi CG Escape Clause",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 2048,
+    "h": 1152
+  },
+  "crosscore-cg/multi_fantastic_curtain_raiser": {
+    "name": "Multi CG Fantastic Curtain Raiser",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 2048,
+    "h": 1384
+  },
+  "crosscore-cg/multi_feeding_with_affection": {
+    "name": "Multi CG Feeding With Affection",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 2048,
+    "h": 1480
+  },
+  "crosscore-cg/multi_fireworks_ioient": {
+    "name": "Multi CG Fireworks Ioient",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 2048,
+    "h": 1152
+  },
+  "crosscore-cg/multi_foot_fashion": {
+    "name": "Multi CG Foot Fashion",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 2048,
+    "h": 1240
+  },
+  "crosscore-cg/multi_fun_with_mew": {
+    "name": "Multi CG Fun With Mew",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1765,
+    "h": 2048
+  },
+  "crosscore-cg/multi_gold_flight_attendant": {
+    "name": "Multi CG Gold Flight Attendant",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 2048,
+    "h": 1152
+  },
+  "crosscore-cg/multi_golden_celebration": {
+    "name": "Multi CG Golden Celebration",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 2048,
+    "h": 1360
+  },
+  "crosscore-cg/multi_greenhouse": {
+    "name": "Multi CG Greenhouse",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 2048,
+    "h": 880
+  },
+  "crosscore-cg/multi_guard_of_iron_bastion": {
+    "name": "Multi CG Guard Of Iron Bastion",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 2048,
+    "h": 1024
+  },
+  "crosscore-cg/multi_half_picture_1": {
+    "name": "Multi CG Half Picture 1",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1112,
+    "h": 2048
+  },
+  "crosscore-cg/multi_half_picture_10": {
+    "name": "Multi CG Half Picture 10",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1112,
+    "h": 2048
+  },
+  "crosscore-cg/multi_half_picture_11": {
+    "name": "Multi CG Half Picture 11",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1112,
+    "h": 2048
+  },
+  "crosscore-cg/multi_half_picture_12": {
+    "name": "Multi CG Half Picture 12",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1112,
+    "h": 2048
+  },
+  "crosscore-cg/multi_half_picture_13": {
+    "name": "Multi CG Half Picture 13",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1112,
+    "h": 2048
+  },
+  "crosscore-cg/multi_half_picture_14": {
+    "name": "Multi CG Half Picture 14",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1112,
+    "h": 2048
+  },
+  "crosscore-cg/multi_half_picture_15": {
+    "name": "Multi CG Half Picture 15",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1112,
+    "h": 2048
+  },
+  "crosscore-cg/multi_half_picture_16": {
+    "name": "Multi CG Half Picture 16",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1112,
+    "h": 2048
+  },
+  "crosscore-cg/multi_half_picture_17": {
+    "name": "Multi CG Half Picture 17",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1112,
+    "h": 2048
+  },
+  "crosscore-cg/multi_half_picture_18": {
+    "name": "Multi CG Half Picture 18",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1112,
+    "h": 2048
+  },
+  "crosscore-cg/multi_half_picture_19": {
+    "name": "Multi CG Half Picture 19",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1112,
+    "h": 2048
+  },
+  "crosscore-cg/multi_half_picture_2": {
+    "name": "Multi CG Half Picture 2",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1112,
+    "h": 2048
+  },
+  "crosscore-cg/multi_half_picture_20": {
+    "name": "Multi CG Half Picture 20",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1112,
+    "h": 2048
+  },
+  "crosscore-cg/multi_half_picture_21": {
+    "name": "Multi CG Half Picture 21",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1112,
+    "h": 2048
+  },
+  "crosscore-cg/multi_half_picture_22": {
+    "name": "Multi CG Half Picture 22",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1112,
+    "h": 2048
+  },
+  "crosscore-cg/multi_half_picture_23": {
+    "name": "Multi CG Half Picture 23",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1112,
+    "h": 2048
+  },
+  "crosscore-cg/multi_half_picture_24": {
+    "name": "Multi CG Half Picture 24",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1112,
+    "h": 2048
+  },
+  "crosscore-cg/multi_half_picture_25": {
+    "name": "Multi CG Half Picture 25",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1112,
+    "h": 2048
+  },
+  "crosscore-cg/multi_half_picture_26": {
+    "name": "Multi CG Half Picture 26",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1112,
+    "h": 2048
+  },
+  "crosscore-cg/multi_half_picture_27": {
+    "name": "Multi CG Half Picture 27",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 2048,
+    "h": 3776
+  },
+  "crosscore-cg/multi_half_picture_28": {
+    "name": "Multi CG Half Picture 28",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 2048,
+    "h": 3776
+  },
+  "crosscore-cg/multi_half_picture_3": {
+    "name": "Multi CG Half Picture 3",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1112,
+    "h": 2048
+  },
+  "crosscore-cg/multi_half_picture_4": {
+    "name": "Multi CG Half Picture 4",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1112,
+    "h": 2048
+  },
+  "crosscore-cg/multi_half_picture_5": {
+    "name": "Multi CG Half Picture 5",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1112,
+    "h": 2048
+  },
+  "crosscore-cg/multi_half_picture_6": {
+    "name": "Multi CG Half Picture 6",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1112,
+    "h": 2048
+  },
+  "crosscore-cg/multi_half_picture_7": {
+    "name": "Multi CG Half Picture 7",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1112,
+    "h": 2048
+  },
+  "crosscore-cg/multi_half_picture_8": {
+    "name": "Multi CG Half Picture 8",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1112,
+    "h": 2048
+  },
+  "crosscore-cg/multi_half_picture_9": {
+    "name": "Multi CG Half Picture 9",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1112,
+    "h": 2048
+  },
+  "crosscore-cg/multi_halloween_revelry_night": {
+    "name": "Multi CG Halloween Revelry Night",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 2048,
+    "h": 1296
+  },
+  "crosscore-cg/multi_hang_out_in_lotus": {
+    "name": "Multi CG Hang Out In Lotus",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 2048,
+    "h": 1568
+  },
+  "crosscore-cg/multi_happy_live_stream": {
+    "name": "Multi CG Happy Live Stream",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 2048,
+    "h": 1232
+  },
+  "crosscore-cg/multi_hot_spring_night_talk": {
+    "name": "Multi CG Hot Spring Night Talk",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 2048,
+    "h": 1424
+  },
+  "crosscore-cg/multi_idol_dressing_room": {
+    "name": "Multi CG Idol Dressing Room",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 2048,
+    "h": 1512
+  },
+  "crosscore-cg/multi_intoxicated_shadow": {
+    "name": "Multi CG Intoxicated Shadow",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 2048,
+    "h": 1304
+  },
+  "crosscore-cg/multi_jiguang_1": {
+    "name": "Multi CG Jiguang 1",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 2048,
+    "h": 1504
+  },
+  "crosscore-cg/multi_jump_for_joy": {
+    "name": "Multi CG Jump For Joy",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 2048,
+    "h": 1744
+  },
+  "crosscore-cg/multi_kadya_liedown": {
+    "name": "Multi CG Kadya Liedown",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 2048,
+    "h": 1160
+  },
+  "crosscore-cg/multi_knockout": {
+    "name": "Multi CG Knockout",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 2048,
+    "h": 1040
+  },
+  "crosscore-cg/multi_labor_leisure": {
+    "name": "Multi CG Labor Leisure",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 2048,
+    "h": 1352
+  },
+  "crosscore-cg/multi_law_of_the_streets": {
+    "name": "Multi CG Law Of The Streets",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1949,
+    "h": 2048
+  },
+  "crosscore-cg/multi_leisurely_picnic": {
+    "name": "Multi CG Leisurely Picnic",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 2048,
+    "h": 1432
+  },
+  "crosscore-cg/multi_locker_room_party": {
+    "name": "Multi CG Locker Room Party",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 2048,
+    "h": 1280
+  },
+  "crosscore-cg/multi_makeup_time": {
+    "name": "Multi CG Makeup Time",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 2048,
+    "h": 1944
+  },
+  "crosscore-cg/multi_master_of_tides": {
+    "name": "Multi CG Master Of Tides",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 2048,
+    "h": 1160
+  },
+  "crosscore-cg/multi_mianyu": {
+    "name": "Multi CG Mianyu",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 2048,
+    "h": 1248
+  },
+  "crosscore-cg/multi_mirage_of_splendor": {
+    "name": "Multi CG Mirage Of Splendor",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 2048,
+    "h": 1600
+  },
+  "crosscore-cg/multi_moonlight_sharing": {
+    "name": "Multi CG Moonlight Sharing",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 2048,
+    "h": 1432
+  },
+  "crosscore-cg/multi_nocturnal_mystery_gift": {
+    "name": "Multi CG Nocturnal Mystery Gift",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 2048,
+    "h": 1424
+  },
+  "crosscore-cg/multi_person_on_the_darknet": {
+    "name": "Multi CG Person On The Darknet",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 2048,
+    "h": 1096
+  },
+  "crosscore-cg/multi_pink_love": {
+    "name": "Multi CG Pink Love",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 2048,
+    "h": 1136
+  },
+  "crosscore-cg/multi_play_time": {
+    "name": "Multi CG Play Time",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 2048,
+    "h": 1296
+  },
+  "crosscore-cg/multi_private_consultation": {
+    "name": "Multi CG Private Consultation",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 2048,
+    "h": 1288
+  },
+  "crosscore-cg/multi_private_inspection": {
+    "name": "Multi CG Private Inspection",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 2048,
+    "h": 1928
+  },
+  "crosscore-cg/multi_quiet_nook": {
+    "name": "Multi CG Quiet Nook",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1542,
+    "h": 2048
+  },
+  "crosscore-cg/multi_radiant_summer_sojourn": {
+    "name": "Multi CG Radiant Summer Sojourn",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 2048,
+    "h": 1456
+  },
+  "crosscore-cg/multi_rainbow_in_the_sky": {
+    "name": "Multi CG Rainbow In The Sky",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 2048,
+    "h": 1224
+  },
+  "crosscore-cg/multi_rainy_night_jeopardy": {
+    "name": "Multi CG Rainy Night Jeopardy",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 2048,
+    "h": 1464
+  },
+  "crosscore-cg/multi_rebuilding_together": {
+    "name": "Multi CG Rebuilding Together",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 2048,
+    "h": 944
+  },
+  "crosscore-cg/multi_relaxing_afternoon": {
+    "name": "Multi CG Relaxing Afternoon",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 2048,
+    "h": 1384
+  },
+  "crosscore-cg/multi_resplendent_days": {
+    "name": "Multi CG Resplendent Days",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 2048,
+    "h": 1384
+  },
+  "crosscore-cg/multi_sands_of_summer_heat": {
+    "name": "Multi CG Sands Of Summer Heat",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 2048,
+    "h": 1576
+  },
+  "crosscore-cg/multi_seashore": {
+    "name": "Multi CG Seashore",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 2048,
+    "h": 1096
+  },
+  "crosscore-cg/multi_seaside_cycling_tour": {
+    "name": "Multi CG Seaside Cycling Tour",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 2048,
+    "h": 1592
+  },
+  "crosscore-cg/multi_seductive_makeup": {
+    "name": "Multi CG Seductive Makeup",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1307,
+    "h": 2048
+  },
+  "crosscore-cg/multi_shimmering_feast": {
+    "name": "Multi CG Shimmering Feast",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 2048,
+    "h": 1384
+  },
+  "crosscore-cg/multi_sign_of_mutation": {
+    "name": "Multi CG Sign Of Mutation",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 2048,
+    "h": 1040
+  },
+  "crosscore-cg/multi_silhouette_in_a_moment": {
+    "name": "Multi CG Silhouette In A Moment",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 2048,
+    "h": 1360
+  },
+  "crosscore-cg/multi_snowland_gods": {
+    "name": "Multi CG Snowland Gods",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 2048,
+    "h": 1280
+  },
+  "crosscore-cg/multi_soul_confession": {
+    "name": "Multi CG Soul Confession",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 2048,
+    "h": 1560
+  },
+  "crosscore-cg/multi_soul_searching_consultation": {
+    "name": "Multi CG Soul-Searching Consultation",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 2048,
+    "h": 1408
+  },
+  "crosscore-cg/multi_spring_festival_revels": {
+    "name": "Multi CG Spring Festival Revels",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 2048,
+    "h": 1208
+  },
+  "crosscore-cg/multi_starry_lotus_fire": {
+    "name": "Multi CG Starry Lotus Fire",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 2048,
+    "h": 1512
+  },
+  "crosscore-cg/multi_starry_night": {
+    "name": "Multi CG Starry Night",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 2048,
+    "h": 1384
+  },
+  "crosscore-cg/multi_starting_raid": {
+    "name": "Multi CG Starting Raid",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 2048,
+    "h": 1536
+  },
+  "crosscore-cg/multi_summer_rendezvous": {
+    "name": "Multi CG Summer Rendezvous",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 2048,
+    "h": 864
+  },
+  "crosscore-cg/multi_summer_swimming_party": {
+    "name": "Multi CG Summer Swimming Party",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 2048,
+    "h": 1208
+  },
+  "crosscore-cg/multi_summer_waterscape": {
+    "name": "Multi CG Summer Waterscape",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 2048,
+    "h": 1152
+  },
+  "crosscore-cg/multi_swimmer_assemble": {
+    "name": "Multi CG Swimmer Assemble",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 2048,
+    "h": 1272
+  },
+  "crosscore-cg/multi_symphony_of_opulence": {
+    "name": "Multi CG Symphony Of Opulence",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 2048,
+    "h": 1320
+  },
+  "crosscore-cg/multi_tea_time": {
+    "name": "Multi CG Tea Time",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 2048,
+    "h": 1352
+  },
+  "crosscore-cg/multi_tender_dream": {
+    "name": "Multi CG Tender Dream",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 2048,
+    "h": 1128
+  },
+  "crosscore-cg/multi_the_care_in_check_ups": {
+    "name": "Multi CG The Care In Check-Ups",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 2048,
+    "h": 1360
+  },
+  "crosscore-cg/multi_thin_gorgeous_snow": {
+    "name": "Multi CG Thin Gorgeous Snow",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 2048,
+    "h": 1288
+  },
+  "crosscore-cg/multi_three_people": {
+    "name": "Multi CG Three People",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 2048,
+    "h": 1208
+  },
+  "crosscore-cg/multi_trail_of_cases": {
+    "name": "Multi CG Trail Of Cases",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 2048,
+    "h": 1176
+  },
+  "crosscore-cg/multi_trip_in_the_milky_way": {
+    "name": "Multi CG Trip In The Milky Way",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 2048,
+    "h": 1160
+  },
+  "crosscore-cg/multi_trytomoveforward": {
+    "name": "Multi CG Trytomoveforward",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1964,
+    "h": 2048
+  },
+  "crosscore-cg/multi_tuoer": {
+    "name": "Multi CG Tuoer",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 2048,
+    "h": 1136
+  },
+  "crosscore-cg/multi_twilight_invitation": {
+    "name": "Multi CG Twilight Invitation",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 2048,
+    "h": 1240
+  },
+  "crosscore-cg/multi_twinstar": {
+    "name": "Multi CG Twinstar",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 2048,
+    "h": 1096
+  },
+  "crosscore-cg/multi_two_fairies_of_the_inkwish": {
+    "name": "Multi CG Two Fairies Of The Inkwish",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 2048,
+    "h": 1165
+  },
+  "crosscore-cg/multi_under_the_moonlight": {
+    "name": "Multi CG Under The Moonlight",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 2048,
+    "h": 1320
+  },
+  "crosscore-cg/multi_voice_of_the_wild": {
+    "name": "Multi CG Voice Of The Wild",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1879,
+    "h": 2048
+  },
+  "crosscore-cg/multi_wake_up": {
+    "name": "Multi CG Wake Up",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 2048,
+    "h": 1152
+  },
+  "crosscore-cg/multi_warm_summer": {
+    "name": "Multi CG Warm Summer",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 2048,
+    "h": 1280
+  },
+  "crosscore-cg/multi_wave_and_vortex": {
+    "name": "Multi CG Wave And Vortex",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 2048,
+    "h": 1400
+  },
+  "crosscore-cg/multi_waves_tumble": {
+    "name": "Multi CG Waves Tumble",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 2048,
+    "h": 1400
+  },
+  "crosscore-cg/multi_weightless_space": {
+    "name": "Multi CG Weightless Space",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1613,
+    "h": 2048
+  },
+  "crosscore-cg/multi_whole_family_have_fun": {
+    "name": "Multi CG Whole Family Have Fun",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 2048,
+    "h": 1456
+  },
+  "crosscore-cg/multi_wide_awake": {
+    "name": "Multi CG Wide Awake",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 2048,
+    "h": 1624
+  },
+  "crosscore-cg/multi_wilderness_adventure": {
+    "name": "Multi CG Wilderness Adventure",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 2048,
+    "h": 1400
+  },
+  "crosscore-cg/multi_winter_bustle": {
+    "name": "Multi CG Winter Bustle",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 2048,
+    "h": 1152
+  },
+  "crosscore-cg/multi_woodland_search": {
+    "name": "Multi CG Woodland Search",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 2048,
+    "h": 1152
+  },
+  "crosscore-cg/multi_xingliang": {
+    "name": "Multi CG Xingliang",
+    "type": "multi-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 2048,
+    "h": 1777
+  },
+  "crosscore-cg/plot_cg_0001": {
+    "name": "Plot CG 0001",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1334,
+    "h": 750
+  },
+  "crosscore-cg/plot_cg_0002": {
+    "name": "Plot CG 0002",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1334,
+    "h": 750
+  },
+  "crosscore-cg/plot_cg_0003": {
+    "name": "Plot CG 0003",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1334,
+    "h": 750
+  },
+  "crosscore-cg/plot_cg_0004": {
+    "name": "Plot CG 0004",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1334,
+    "h": 750
+  },
+  "crosscore-cg/plot_cg_0005": {
+    "name": "Plot CG 0005",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1334,
+    "h": 750
+  },
+  "crosscore-cg/plot_cg_0006": {
+    "name": "Plot CG 0006",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1334,
+    "h": 750
+  },
+  "crosscore-cg/plot_cg_0007": {
+    "name": "Plot CG 0007",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_0008": {
+    "name": "Plot CG 0008",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1334,
+    "h": 750
+  },
+  "crosscore-cg/plot_cg_009": {
+    "name": "Plot CG 009",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_0101": {
+    "name": "Plot CG 0101",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1334,
+    "h": 750
+  },
+  "crosscore-cg/plot_cg_0102": {
+    "name": "Plot CG 0102",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1334,
+    "h": 750
+  },
+  "crosscore-cg/plot_cg_0103": {
+    "name": "Plot CG 0103",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_0104": {
+    "name": "Plot CG 0104",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_0105": {
+    "name": "Plot CG 0105",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1334,
+    "h": 750
+  },
+  "crosscore-cg/plot_cg_0106": {
+    "name": "Plot CG 0106",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_0108": {
+    "name": "Plot CG 0108",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_0111": {
+    "name": "Plot CG 0111",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_012": {
+    "name": "Plot CG 012",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_0201": {
+    "name": "Plot CG 0201",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1334,
+    "h": 750
+  },
+  "crosscore-cg/plot_cg_0202": {
+    "name": "Plot CG 0202",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_0203": {
+    "name": "Plot CG 0203",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1334,
+    "h": 750
+  },
+  "crosscore-cg/plot_cg_0204": {
+    "name": "Plot CG 0204",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_0205": {
+    "name": "Plot CG 0205",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_0206": {
+    "name": "Plot CG 0206",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_0207": {
+    "name": "Plot CG 0207",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_0301": {
+    "name": "Plot CG 0301",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_0302": {
+    "name": "Plot CG 0302",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_0303": {
+    "name": "Plot CG 0303",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_0304": {
+    "name": "Plot CG 0304",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_0305": {
+    "name": "Plot CG 0305",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_0306": {
+    "name": "Plot CG 0306",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_0307": {
+    "name": "Plot CG 0307",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_0308": {
+    "name": "Plot CG 0308",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_0309": {
+    "name": "Plot CG 0309",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_0401": {
+    "name": "Plot CG 0401",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_0402": {
+    "name": "Plot CG 0402",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_0403": {
+    "name": "Plot CG 0403",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_0404": {
+    "name": "Plot CG 0404",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_0405": {
+    "name": "Plot CG 0405",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_0406": {
+    "name": "Plot CG 0406",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_0407": {
+    "name": "Plot CG 0407",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_0408": {
+    "name": "Plot CG 0408",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_0409": {
+    "name": "Plot CG 0409",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_0410": {
+    "name": "Plot CG 0410",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_0411": {
+    "name": "Plot CG 0411",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_0501": {
+    "name": "Plot CG 0501",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_0502": {
+    "name": "Plot CG 0502",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_0503": {
+    "name": "Plot CG 0503",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_0504": {
+    "name": "Plot CG 0504",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_0505": {
+    "name": "Plot CG 0505",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_0506": {
+    "name": "Plot CG 0506",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_0507": {
+    "name": "Plot CG 0507",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_0508": {
+    "name": "Plot CG 0508",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_0509": {
+    "name": "Plot CG 0509",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_0510": {
+    "name": "Plot CG 0510",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_0511": {
+    "name": "Plot CG 0511",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_0512": {
+    "name": "Plot CG 0512",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_0513": {
+    "name": "Plot CG 0513",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_0514": {
+    "name": "Plot CG 0514",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_0515": {
+    "name": "Plot CG 0515",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_0516": {
+    "name": "Plot CG 0516",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_0517": {
+    "name": "Plot CG 0517",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_0518": {
+    "name": "Plot CG 0518",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_0601": {
+    "name": "Plot CG 0601",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_0602": {
+    "name": "Plot CG 0602",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_0603": {
+    "name": "Plot CG 0603",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_0604": {
+    "name": "Plot CG 0604",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_0605": {
+    "name": "Plot CG 0605",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_0606": {
+    "name": "Plot CG 0606",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_0607": {
+    "name": "Plot CG 0607",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_0608": {
+    "name": "Plot CG 0608",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_0609": {
+    "name": "Plot CG 0609",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_0610": {
+    "name": "Plot CG 0610",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_0611": {
+    "name": "Plot CG 0611",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_0612": {
+    "name": "Plot CG 0612",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_0613": {
+    "name": "Plot CG 0613",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_0614": {
+    "name": "Plot CG 0614",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_0701": {
+    "name": "Plot CG 0701",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_0702": {
+    "name": "Plot CG 0702",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_0703": {
+    "name": "Plot CG 0703",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_0704": {
+    "name": "Plot CG 0704",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_0705": {
+    "name": "Plot CG 0705",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_0706": {
+    "name": "Plot CG 0706",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_0707": {
+    "name": "Plot CG 0707",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_0708": {
+    "name": "Plot CG 0708",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_0709": {
+    "name": "Plot CG 0709",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_0710": {
+    "name": "Plot CG 0710",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_0711": {
+    "name": "Plot CG 0711",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_0712": {
+    "name": "Plot CG 0712",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_0713": {
+    "name": "Plot CG 0713",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_0714": {
+    "name": "Plot CG 0714",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_1003": {
+    "name": "Plot CG 1003",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_1004": {
+    "name": "Plot CG 1004",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_1005": {
+    "name": "Plot CG 1005",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_1006": {
+    "name": "Plot CG 1006",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1344,
+    "h": 704
+  },
+  "crosscore-cg/plot_cg_1007": {
+    "name": "Plot CG 1007",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_1008": {
+    "name": "Plot CG 1008",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_1101": {
+    "name": "Plot CG 1101",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_1102": {
+    "name": "Plot CG 1102",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_1103": {
+    "name": "Plot CG 1103",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_1104": {
+    "name": "Plot CG 1104",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_1105": {
+    "name": "Plot CG 1105",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_1106": {
+    "name": "Plot CG 1106",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_1107": {
+    "name": "Plot CG 1107",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_1108": {
+    "name": "Plot CG 1108",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_1201": {
+    "name": "Plot CG 1201",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_1202": {
+    "name": "Plot CG 1202",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_1203": {
+    "name": "Plot CG 1203",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_1301": {
+    "name": "Plot CG 1301",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_1302": {
+    "name": "Plot CG 1302",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_1303": {
+    "name": "Plot CG 1303",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_1401": {
+    "name": "Plot CG 1401",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_1402": {
+    "name": "Plot CG 1402",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_1403": {
+    "name": "Plot CG 1403",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_1404": {
+    "name": "Plot CG 1404",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_1501": {
+    "name": "Plot CG 1501",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_1502": {
+    "name": "Plot CG 1502",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_1503": {
+    "name": "Plot CG 1503",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_1504": {
+    "name": "Plot CG 1504",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_1505": {
+    "name": "Plot CG 1505",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_1506": {
+    "name": "Plot CG 1506",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_1507": {
+    "name": "Plot CG 1507",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_1508": {
+    "name": "Plot CG 1508",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_1509": {
+    "name": "Plot CG 1509",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_1601": {
+    "name": "Plot CG 1601",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_1602": {
+    "name": "Plot CG 1602",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_1603": {
+    "name": "Plot CG 1603",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_1604": {
+    "name": "Plot CG 1604",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_1605": {
+    "name": "Plot CG 1605",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_1606": {
+    "name": "Plot CG 1606",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_1701": {
+    "name": "Plot CG 1701",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_1702": {
+    "name": "Plot CG 1702",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_1703": {
+    "name": "Plot CG 1703",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_1704": {
+    "name": "Plot CG 1704",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_1705": {
+    "name": "Plot CG 1705",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_1706": {
+    "name": "Plot CG 1706",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_1707": {
+    "name": "Plot CG 1707",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_1708": {
+    "name": "Plot CG 1708",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_1801": {
+    "name": "Plot CG 1801",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_1802": {
+    "name": "Plot CG 1802",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_1803": {
+    "name": "Plot CG 1803",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_1804": {
+    "name": "Plot CG 1804",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_1805": {
+    "name": "Plot CG 1805",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_1901": {
+    "name": "Plot CG 1901",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_1902": {
+    "name": "Plot CG 1902",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_1903": {
+    "name": "Plot CG 1903",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_1904": {
+    "name": "Plot CG 1904",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_2001": {
+    "name": "Plot CG 2001",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_2002": {
+    "name": "Plot CG 2002",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_2101": {
+    "name": "Plot CG 2101",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_2102": {
+    "name": "Plot CG 2102",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_2103": {
+    "name": "Plot CG 2103",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_2104": {
+    "name": "Plot CG 2104",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_2105": {
+    "name": "Plot CG 2105",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_2106": {
+    "name": "Plot CG 2106",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_2107": {
+    "name": "Plot CG 2107",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_2108": {
+    "name": "Plot CG 2108",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_2109": {
+    "name": "Plot CG 2109",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_2110": {
+    "name": "Plot CG 2110",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_2111": {
+    "name": "Plot CG 2111",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_2112": {
+    "name": "Plot CG 2112",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_2113": {
+    "name": "Plot CG 2113",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_2114": {
+    "name": "Plot CG 2114",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_2115": {
+    "name": "Plot CG 2115",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_2116": {
+    "name": "Plot CG 2116",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_2117": {
+    "name": "Plot CG 2117",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_2118": {
+    "name": "Plot CG 2118",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_2119": {
+    "name": "Plot CG 2119",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_2120": {
+    "name": "Plot CG 2120",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_2121": {
+    "name": "Plot CG 2121",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_2122": {
+    "name": "Plot CG 2122",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_2123": {
+    "name": "Plot CG 2123",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_2124": {
+    "name": "Plot CG 2124",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_2201": {
+    "name": "Plot CG 2201",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_2301": {
+    "name": "Plot CG 2301",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_2302": {
+    "name": "Plot CG 2302",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_2303": {
+    "name": "Plot CG 2303",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_2304": {
+    "name": "Plot CG 2304",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_2401": {
+    "name": "Plot CG 2401",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_2402": {
+    "name": "Plot CG 2402",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_2403": {
+    "name": "Plot CG 2403",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_2404": {
+    "name": "Plot CG 2404",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_2405": {
+    "name": "Plot CG 2405",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_2406": {
+    "name": "Plot CG 2406",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_2407": {
+    "name": "Plot CG 2407",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_2408": {
+    "name": "Plot CG 2408",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_2409": {
+    "name": "Plot CG 2409",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_2501": {
+    "name": "Plot CG 2501",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_2502": {
+    "name": "Plot CG 2502",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_2503": {
+    "name": "Plot CG 2503",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_2504": {
+    "name": "Plot CG 2504",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_2505": {
+    "name": "Plot CG 2505",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_2506": {
+    "name": "Plot CG 2506",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_2507": {
+    "name": "Plot CG 2507",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_2508": {
+    "name": "Plot CG 2508",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_2509": {
+    "name": "Plot CG 2509",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_2510": {
+    "name": "Plot CG 2510",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_2511": {
+    "name": "Plot CG 2511",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_2512": {
+    "name": "Plot CG 2512",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 757
+  },
+  "crosscore-cg/plot_cg_2513": {
+    "name": "Plot CG 2513",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 757
+  },
+  "crosscore-cg/plot_cg_2514": {
+    "name": "Plot CG 2514",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_2515": {
+    "name": "Plot CG 2515",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_2516": {
+    "name": "Plot CG 2516",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_2517": {
+    "name": "Plot CG 2517",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_2518": {
+    "name": "Plot CG 2518",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_2519": {
+    "name": "Plot CG 2519",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_2520": {
+    "name": "Plot CG 2520",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_2521": {
+    "name": "Plot CG 2521",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_2531": {
+    "name": "Plot CG 2531",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_2601": {
+    "name": "Plot CG 2601",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_2602": {
+    "name": "Plot CG 2602",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_2603": {
+    "name": "Plot CG 2603",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_2604": {
+    "name": "Plot CG 2604",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_2605": {
+    "name": "Plot CG 2605",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_2606": {
+    "name": "Plot CG 2606",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_2607": {
+    "name": "Plot CG 2607",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_2608": {
+    "name": "Plot CG 2608",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_2609": {
+    "name": "Plot CG 2609",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_2610": {
+    "name": "Plot CG 2610",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_2611": {
+    "name": "Plot CG 2611",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_2612": {
+    "name": "Plot CG 2612",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_2613": {
+    "name": "Plot CG 2613",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_2614": {
+    "name": "Plot CG 2614",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_2615": {
+    "name": "Plot CG 2615",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_2616": {
+    "name": "Plot CG 2616",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_2617": {
+    "name": "Plot CG 2617",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_2618": {
+    "name": "Plot CG 2618",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_2619": {
+    "name": "Plot CG 2619",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_2620": {
+    "name": "Plot CG 2620",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_2621": {
+    "name": "Plot CG 2621",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_2622": {
+    "name": "Plot CG 2622",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_2623": {
+    "name": "Plot CG 2623",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_2701": {
+    "name": "Plot CG 2701",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_2702": {
+    "name": "Plot CG 2702",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_2801": {
+    "name": "Plot CG 2801",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_2802": {
+    "name": "Plot CG 2802",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_2803": {
+    "name": "Plot CG 2803",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_2804": {
+    "name": "Plot CG 2804",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_2805_1": {
+    "name": "Plot CG 2805 #1",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_2806": {
+    "name": "Plot CG 2806",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_2807": {
+    "name": "Plot CG 2807",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_2808": {
+    "name": "Plot CG 2808",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_2809": {
+    "name": "Plot CG 2809",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_2810": {
+    "name": "Plot CG 2810",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_2811": {
+    "name": "Plot CG 2811",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_2812": {
+    "name": "Plot CG 2812",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_2901": {
+    "name": "Plot CG 2901",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_2902": {
+    "name": "Plot CG 2902",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_3001": {
+    "name": "Plot CG 3001",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_3002": {
+    "name": "Plot CG 3002",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_3003": {
+    "name": "Plot CG 3003",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_3004": {
+    "name": "Plot CG 3004",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_3005": {
+    "name": "Plot CG 3005",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_3101": {
+    "name": "Plot CG 3101",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_3102": {
+    "name": "Plot CG 3102",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_3103": {
+    "name": "Plot CG 3103",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_3104": {
+    "name": "Plot CG 3104",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_3105": {
+    "name": "Plot CG 3105",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_3106": {
+    "name": "Plot CG 3106",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_3107": {
+    "name": "Plot CG 3107",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_3108": {
+    "name": "Plot CG 3108",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_3109": {
+    "name": "Plot CG 3109",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_3110": {
+    "name": "Plot CG 3110",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_3111": {
+    "name": "Plot CG 3111",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_3112": {
+    "name": "Plot CG 3112",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_3113": {
+    "name": "Plot CG 3113",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr",
+    "antiCensor": false,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_3114": {
+    "name": "Plot CG 3114",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_3115": {
+    "name": "Plot CG 3115",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  },
+  "crosscore-cg/plot_cg_3116": {
+    "name": "Plot CG 3116",
+    "type": "plot-cg",
+    "source": "crosscore-cdn-curr1",
+    "antiCensor": true,
+    "w": 1344,
+    "h": 756
+  }
+}

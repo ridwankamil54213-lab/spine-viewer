@@ -415,6 +415,7 @@ const el = {
 	mtBar: $("#mt-bar"),
 	skBar: $("#sk-bar"),
 	lsBar: $("#ls-bar"),
+	ccBar: $("#cc-bar"),
 	khBar: $("#kh-bar"),
 	khPos: $("#kh-pos"),
 	khAct: $("#kh-act"),
@@ -769,9 +770,8 @@ function poseAt(inst, animName, t) {
 }
 
 function destroyCurrent({ removeFromStage = true } = {}) {
-	mtDispose();
-	skDispose();
 	lsDispose();
+	ccDispose();
 	const s = spine;
 	const d = live2dDispose;
 	// Clear both referents FIRST so a re-entrant teardown is a no-op.
@@ -2922,6 +2922,7 @@ app.ticker.add(() => {
 	if (MT.active) mtTick(dt);
 	if (SK.active) skTick(dt);
 	if (LS.active) lsTick(dt);
+	if (CCI.active) ccTick(dt);
 	if (CT.playing && CT.eventSfx) ctTick(dt, track);
 	// Sorotan slot ikut mesh yang bergerak, jadi harus digambar ulang tiap
 	// frame — posisinya bukan nilai tetap.
@@ -3869,6 +3870,7 @@ async function loadLive2DModel(model) {
 	khDetach();
 	skRender(model);
 	lsRender(model);
+	ccRender(model);
 
 	tl.anim = null;
 	if (!el.timeline.hidden) renderTimeline();
@@ -3925,6 +3927,7 @@ async function loadVideoModel(model) {
 	khDetach();
 	skRender(model);
 	lsRender(model);
+	ccRender(model);
 
 	vid.addEventListener("error", () => {
 		showError(new Error("Gagal memutar video (kode " + (vid.error?.code ?? "?") + ")."));
@@ -4422,6 +4425,7 @@ async function load3DModel(model) {
 	khDetach();
 	skRender(model);
 	lsRender(model);
+	ccRender(model);
 	el.empty.hidden = true;
 	setActive(model.id);
 	renderHud();
@@ -4573,6 +4577,7 @@ async function loadModelBody(model) {
 		mtRender(model);
 		skRender(model);
 	lsRender(model);
+	ccRender(model);
 
 		// Rebuild the timeline for the new skeleton. It may already be visible
 		// from a previous model (or opened before anything was loaded), in
@@ -4607,10 +4612,6 @@ async function loadModelBody(model) {
 		parts.bounds = null;
 		parts.hover = null;
 
-		// Nyalakan mesin interaksi kalau model ini punya data aksi.
-		// Sengaja tidak di-await: katalog 0,36 MB dan kegagalannya tidak
-		// boleh menggagalkan pemuatan model.
-		cciAttach(model).catch(() => {});
 		if (model?.khMode) khAttach(model);
 		else khDetach();
 	} catch (err) {
@@ -8296,6 +8297,7 @@ function skPaintBar() {
 function skRender(model) {
 	skDispose();
 	lsDispose();
+	ccDispose();
 	const cfg = model?.skMode;
 	if (!cfg) return;
 	SK.active = true;
@@ -13443,155 +13445,759 @@ function fromStagePoint(x, y) {
 	};
 }
 
-// ── Interaksi CrossCore ────────────────────────────────────────────────
-// Model CrossCore interaktif punya daftar aksi dengan kotak sentuh
-// (areas) dalam koordinat model. Klik pada area menjalankan animasi
-// yang sesuai. Mesin state-nya ada di src/interaction-core.js (port
-// dari ArtHub), di sini hanya bagian renderer + input.
-//
-// Nonaktif secara default supaya tidak mengganggu alur klik yang sudah
-// ada (pan, vertex, bounds, IK). Menyala hanya kalau model yang dimuat
-// punya data interaksi.
+// ── Interaksi CrossCore (v2-stage + ASMR + CV Voices + Drag/Zones) ─────
 const CCI = {
-	on: false,
-	catalog: null,        // {models: [...]} dari /api/interaction/crosscore
-	byPrefab: new Map(),  // prefab -> {idle, actions}
+	on: false,            // true when InteractionController is active
+	active: false,        // true for any CrossCore model with #cc-bar shown
+	seq: 0,
+	model: null,
+	entry: null,
+	catalog: null,        // {models, cues, asmrs, asmrByPrefab}
+	catalogPromise: null,
+	byPrefab: new Map(),
+	voicesData: null,     // {voiceSets, bySlug}
+	voicesPromise: null,
 	controller: null,
 	lastEvent: null,
-	// Bounding box model dalam koordinat stage, dipakai untuk memetakan
-	// titik sentuh (koordinat area memakai ruang model, bukan piksel).
-	bounds: null,
-	audio: null,          // model.audio dari crosscore.art (subtitle + tracks)
+	track1Meta: null,     // {index, name, dur}
+	segments: new Map(),  // track -> {name, target, dir, final, dur, speed}
+	drag: null,           // {index, track, name, gesture, content, startX, startY, x, y, dur, lastFrac}
+	zonesOn: false,
+	zonesCanvas: null,
+	muted: false,
+	asmrOpen: false,
+	asmrId: null,
+	asmrTrackIdx: 0,
+	asmrEl: null,
+	audioEl: null,
+	cvList: [],
+	cvIdx: 0,
+	pendingRole: null,    // {prefab, next}
 };
 
-/** Putar satu klip suara CrossCore. Dipicu klik pengguna, jadi autoplay aman. */
-let cciAudioEl = null;
-function cciPlayClip(name) {
-	if (typeof name !== "string" || !/\.(webm|mp3|ogg|wav)$/i.test(name)) return;
-	const url = name.startsWith("/")
-		? name
-		: `/audio/crosscore/clips/${encodeURIComponent(name)}`;
+function ccEnsureZonesCanvas() {
+	if (CCI.zonesCanvas && CCI.zonesCanvas.parentNode === el.canvasWrap) return CCI.zonesCanvas;
+	const c = document.createElement("canvas");
+	c.className = "cc-zones-canvas";
+	c.hidden = true;
+	el.canvasWrap.appendChild(c);
+	CCI.zonesCanvas = c;
+	return c;
+}
+
+function ccPlayUrl(url, textEn = null) {
+	if (CCI.muted || typeof url !== "string" || !url) return;
 	try {
-		if (!cciAudioEl) cciAudioEl = new Audio();
-		cciAudioEl.src = url;
-		cciAudioEl.play().catch(() => { /* autoplay ditolak: abaikan */ });
-	} catch { /* browser tanpa Audio: abaikan */ }
+		if (!CCI.audioEl) {
+			CCI.audioEl = new Audio();
+			CCI.audioEl.volume = 0.85;
+		}
+		CCI.audioEl.src = url;
+		CCI.audioEl.play().catch(() => {});
+		if (textEn) toast(textEn);
+	} catch { /* ignore */ }
 }
 
-/** Muat katalog interaksi sekali saja (0,36 MB, di-cache browser). */
-async function cciLoadCatalog() {
-	if (CCI.catalog) return CCI.catalog;
-	const res = await fetch("/api/interaction/crosscore");
-	if (!res.ok) throw new Error(`katalog interaksi ${res.status}`);
-	const data = await res.json();
-	CCI.catalog = data;
-	CCI.byPrefab = new Map();
-	for (const m of data.models || []) {
-		// idle default: aksi bernama "in", kalau tidak ada pakai aksi pertama
-		const idleAction = (m.actions || []).find((a) => a.sName === "in");
-		CCI.byPrefab.set(String(m.prefab || "").toLowerCase(), {
-			id: m.id,
-			name: m.name,
-			title: m.title,
-			idle: idleAction?.sName || null,
-			actions: m.actions || [],
+function ccPlayCueIds(ids) {
+	if (CCI.muted || !Array.isArray(ids) || !ids.length) return;
+	const cues = CCI.catalog?.cues || {};
+	const valid = ids.map((id) => cues[String(id)]).filter((c) => c?.url);
+	if (!valid.length) return;
+	const cue = valid[Math.floor(Math.random() * valid.length)];
+	ccPlayUrl(cue.url, cue.textEn || null);
+}
+
+function ccPlayCv(idx = -1) {
+	if (!CCI.cvList.length) return;
+	const i = idx >= 0 ? idx % CCI.cvList.length : (CCI.cvIdx++ % CCI.cvList.length);
+	const clip = CCI.cvList[i];
+	if (clip?.url) ccPlayUrl(clip.url, clip.textEn || null);
+}
+
+function ccLoadCatalog() {
+	if (CCI.catalog) return Promise.resolve(CCI.catalog);
+	if (CCI.catalogPromise) return CCI.catalogPromise;
+	CCI.catalogPromise = fetch("/api/interaction/crosscore")
+		.then((r) => {
+			if (!r.ok) throw new Error(`cc catalog ${r.status}`);
+			return r.json();
+		})
+		.then((data) => {
+			CCI.catalog = data;
+			CCI.byPrefab = new Map();
+			for (const m of data.models || []) {
+				const key = String(m.prefab || "").toLowerCase();
+				if (key) CCI.byPrefab.set(key, m);
+			}
+			return data;
+		})
+		.catch((err) => {
+			CCI.catalogPromise = null;
+			throw err;
 		});
-	}
-	return data;
+	return CCI.catalogPromise;
 }
 
-/** Nama model saat ini -> data interaksi, atau null. */
-function cciEntryFor(model) {
-	if (!model || !CCI.byPrefab.size) return null;
-	// id model di viewer: <game>/<folder>. Folder interaktif dibuat dari
-	// nama prefab, jadi cocokkan lewat basis nama folder.
-	const folder = String(model.id || "").split("/").pop().toLowerCase();
-	if (CCI.byPrefab.has(folder)) return CCI.byPrefab.get(folder);
-	// prefab bisa punya akhiran lain; coba pencocokan longgar sekali
-	for (const [k, v] of CCI.byPrefab) {
-		if (folder.startsWith(k) || k.startsWith(folder)) return v;
-	}
-	return null;
+function ccLoadVoices() {
+	if (CCI.voicesData) return Promise.resolve(CCI.voicesData);
+	if (CCI.voicesPromise) return CCI.voicesPromise;
+	CCI.voicesPromise = fetch("/api/crosscore/voices")
+		.then((r) => (r.ok ? r.json() : { voiceSets: {}, bySlug: {} }))
+		.then((data) => {
+			CCI.voicesData = data || { voiceSets: {}, bySlug: {} };
+			return CCI.voicesData;
+		})
+		.catch(() => {
+			CCI.voicesPromise = null;
+			return { voiceSets: {}, bySlug: {} };
+		});
+	return CCI.voicesPromise;
 }
 
-/** Hit-test titik stage terhadap area aksi. */
-function cciHitAt(clientX, clientY) {
+function ccSlugOf(model) {
+	return String(model?.id || "").split("/").pop().split("#")[0];
+}
+
+function ccFindAnimDur(name) {
+	if (!name || !spine) return 0;
+	try {
+		return (spine.spineData || spine.skeleton?.data)?.findAnimation?.(name)?.duration || 0;
+	} catch {
+		return 0;
+	}
+}
+
+function ccHasAnim(name) {
+	if (!name || !spine) return false;
+	try {
+		return !!(spine.spineData || spine.skeleton?.data)?.findAnimation?.(name);
+	} catch {
+		return false;
+	}
+}
+
+function ccTrackStatus(track) {
+	if (track === 1) {
+		if (!CCI.track1Meta) return { exists: false, percent: 0, name: null };
+		const tr = spine?.state?.tracks?.[1];
+		const dur = CCI.track1Meta.dur || 1;
+		const pct = tr ? Math.max(0, Math.min(1, (tr.trackTime || 0) / dur)) : 1;
+		return { exists: true, percent: pct, name: CCI.track1Meta.name, moving: true };
+	}
+	const seg = CCI.segments.get(track);
+	if (seg) {
+		const tr = spine?.state?.tracks?.[track];
+		const dur = seg.dur || 1;
+		const pct = tr ? Math.max(0, Math.min(1, (tr.trackTime || 0) / dur)) : seg.target;
+		return { exists: true, percent: pct, name: seg.name, moving: seg.dir !== 0 };
+	}
+	return { exists: false, percent: 0, name: null };
+}
+
+function ccSetIdle(name) {
+	if (!name || !spine?.state || !ccHasAnim(name)) return;
+	animName = name;
+	if (el.animSelect?.querySelector(`option[value="${CSS.escape(name)}"]`)) el.animSelect.value = name;
+	try {
+		const e = spine.state.setAnimation(0, name, true);
+		if (e) e.timeScale = 1;
+	} catch { /* ignore */ }
+}
+
+function ccDispose() {
+	CCI.seq++;
+	CCI.on = false;
+	CCI.active = false;
+	CCI.model = null;
+	CCI.entry = null;
+	CCI.controller = null;
+	CCI.lastEvent = null;
+	CCI.track1Meta = null;
+	CCI.segments.clear();
+	CCI.drag = null;
+	CCI.cvList = [];
+	CCI.cvIdx = 0;
+	CCI.asmrOpen = false;
+	CCI.asmrId = null;
+	CCI.asmrTrackIdx = 0;
+	try { CCI.audioEl?.pause(); } catch { /* ignore */ }
+	try { CCI.asmrEl?.pause(); } catch { /* ignore */ }
+	CCI.asmrEl = null;
+	if (CCI.zonesCanvas) {
+		CCI.zonesCanvas.hidden = true;
+		const ctx = CCI.zonesCanvas.getContext("2d");
+		ctx?.clearRect(0, 0, CCI.zonesCanvas.width, CCI.zonesCanvas.height);
+	}
+	if (el.ccBar) {
+		el.ccBar.hidden = true;
+		el.ccBar.innerHTML = "";
+	}
+}
+
+function ccOpenAsmr(asmrId) {
+	const info = CCI.catalog?.asmrs?.[String(asmrId)];
+	if (!info || !info.tracks?.length) return;
+	CCI.asmrId = String(asmrId);
+	CCI.asmrOpen = true;
+	CCI.asmrTrackIdx = Math.min(CCI.asmrTrackIdx, info.tracks.length - 1);
+	ccPaintBar();
+}
+
+function ccSwitchPrefab(prefab, next = null) {
+	const key = String(prefab || "").toLowerCase();
+	const target = models.find((m) => m.game === "crosscore" && ccSlugOf(m).toLowerCase() === key);
+	if (!target || target.id === current?.id) return;
+	CCI.pendingRole = next ? { prefab: key, next } : null;
+	loadModel(target);
+}
+
+function ccApplyEvent(ev) {
+	if (!ev || ev.kind === "ignored") return;
+	const now = performance.now() / 1000;
+	if (ev.audioIds?.length && !ev.hideTxt) {
+		ccPlayCueIds(ev.audioIds);
+	} else if (ev.audioIds?.length) {
+		ccPlayCueIds(ev.audioIds);
+	}
+
+	if (ev.kind === "asmr") {
+		ccOpenAsmr(ev.id);
+		return;
+	}
+	if (ev.kind === "idle") {
+		ccSetIdle(ev.name);
+		ccPaintBar();
+		return;
+	}
+	if (ev.kind === "clear") {
+		for (const tr of ev.tracks || []) {
+			try { spine?.state?.clearTrack?.(tr); } catch { /* ignore */ }
+			if (tr === 1) CCI.track1Meta = null;
+			CCI.segments.delete(tr);
+		}
+		ccPaintBar();
+		return;
+	}
+	if (ev.kind === "role") {
+		ccSwitchPrefab(ev.prefab, ev.next);
+		return;
+	}
+	if (!spine?.state) return;
+
+	if (ev.kind === "action") {
+		if (!ev.name || !ccHasAnim(ev.name)) {
+			if (ev.name) toast(`Animasi ${ev.name} tidak tersedia`);
+			return;
+		}
+		const track = ev.track ?? 1;
+		const dur = ccFindAnimDur(ev.name);
+		try {
+			if (!state.playing) setPlaying(true);
+			const entry = spine.state.setAnimation(track, ev.name, false);
+			if (entry) {
+				entry.mixDuration = ev.fadeIn ? 0.2 : 0;
+				entry.timeScale = 1;
+			}
+			if (track === 1) {
+				CCI.track1Meta = { index: ev.index, name: ev.name, dur: dur || 1.5 };
+				animName = ev.name;
+				if (el.animSelect?.querySelector(`option[value="${CSS.escape(ev.name)}"]`)) el.animSelect.value = ev.name;
+			} else {
+				CCI.segments.set(track, { name: ev.name, target: 1, dir: 1, final: true, dur: dur || 1.0, speed: 1, index: ev.index });
+			}
+		} catch { /* ignore */ }
+		ccPaintBar();
+		return;
+	}
+
+	if (ev.kind === "segment") {
+		if (!ev.name || !ccHasAnim(ev.name)) return;
+		const dur = ccFindAnimDur(ev.name) || 1.0;
+		const track = ev.track;
+		try {
+			if (!state.playing) setPlaying(true);
+			let entry = spine.state.tracks?.[track];
+			if (!entry || entry.animation?.name !== ev.name) {
+				entry = spine.state.setAnimation(track, ev.name, false);
+				if (entry) entry.trackTime = ev.direction < 0 ? dur : 0;
+			}
+			if (entry) {
+				if (ev.restore) {
+					entry.trackTime = ev.progress * dur;
+					entry.timeScale = 0;
+				} else {
+					entry.timeScale = ev.direction >= 0 ? 1 : -1;
+				}
+			}
+			if (!ev.restore) {
+				CCI.segments.set(track, {
+					name: ev.name,
+					target: ev.progress,
+					dir: ev.direction >= 0 ? 1 : -1,
+					final: !!ev.final,
+					dur,
+					speed: 1,
+					index: ev.index,
+				});
+			}
+		} catch { /* ignore */ }
+		ccPaintBar();
+		return;
+	}
+
+	if (ev.kind === "drag-start") {
+		if (!ev.name || !ccHasAnim(ev.name)) return;
+		const dur = ccFindAnimDur(ev.name) || 1.0;
+		try {
+			if (!state.playing) setPlaying(true);
+			let entry = spine.state.tracks?.[ev.track];
+			if (!entry || entry.animation?.name !== ev.name) {
+				entry = spine.state.setAnimation(ev.track, ev.name, false);
+			}
+			if (entry) {
+				entry.timeScale = 0;
+			}
+			CCI.drag = {
+				index: ev.index,
+				track: ev.track,
+				name: ev.name,
+				gesture: ev.gesture || 0,
+				content: ev.content || {},
+				dur,
+				frac: entry ? Math.max(0, Math.min(1, (entry.trackTime || 0) / dur)) : 0,
+			};
+		} catch { /* ignore */ }
+		return;
+	}
+
+	if (ev.kind === "drag-move" && CCI.drag) {
+		const d = CCI.drag;
+		const g = d.gesture;
+		const spd = d.content?.gestureDatas?.speed || 1.0;
+		const lim = d.content?.gestureDatas?.limitPerc ?? 0.98;
+		let delta = 0;
+		// screen-space deltas mapped to gesture direction (1=L, 2=R, 3=U, 4=D, 5/6=any)
+		if (g === 1) delta = -ev.dx / 260;
+		else if (g === 2) delta = ev.dx / 260;
+		else if (g === 3) delta = -ev.dy / 260;
+		else if (g === 4) delta = ev.dy / 260;
+		else delta = (Math.hypot(ev.dx, ev.dy) * ((Math.abs(ev.dx) >= Math.abs(ev.dy) ? ev.dx : ev.dy) >= 0 ? 1 : -1)) / 300;
+		d.frac = Math.max(0, Math.min(lim, d.frac + delta * spd));
+		const entry = spine.state.tracks?.[d.track];
+		if (entry) entry.trackTime = d.frac * d.dur;
+		return;
+	}
+
+	if (ev.kind === "drag-end" && CCI.drag) {
+		const d = CCI.drag;
+		const lim = d.content?.gestureDatas?.limitPerc ?? 0.85;
+		const entry = spine.state.tracks?.[d.track];
+		if (entry) {
+			if (d.frac >= lim * 0.7) {
+				entry.trackTime = d.frac * d.dur;
+				entry.timeScale = 0;
+				CCI.controller?.segmentReached?.(d.track, now);
+			} else {
+				CCI.segments.set(d.track, { name: d.name, target: 0, dir: -1, final: true, dur: d.dur, speed: 1.5, index: d.index });
+				entry.timeScale = -1.5;
+			}
+		}
+		CCI.drag = null;
+	}
+}
+
+function ccHitAt(clientX, clientY) {
 	if (!CCI.on || !CCI.controller) return null;
 	const p = toStagePoint(clientX, clientY);
-	// Area dinyatakan dalam ruang model dengan y menghadap ke atas,
-	// sedangkan toStagePoint memberi koordinat y ke bawah -> balik.
 	return CCI.controller.hit(p.x, -p.y);
 }
 
-/** Jalankan aksi pada indeks tertentu. */
-function cciTrigger(index) {
+function ccTrigger(index, force = false) {
 	if (!CCI.on || !CCI.controller) return null;
-	return CCI.controller.trigger(index, performance.now() / 1000);
+	return CCI.controller.trigger(index, performance.now() / 1000, force);
 }
 
-/** Pasang/lepas interaksi ketika model berganti. */
-async function cciAttach(model) {
-	CCI.on = false;
-	CCI.controller = null;
-	CCI.lastEvent = null;
-	CCI.audio = model?.audio || null;
-	try {
-		await cciLoadCatalog();
-	} catch {
+function ccDrawZones() {
+	if (!CCI.zonesOn || !CCI.on || !CCI.controller || !spine) {
+		if (CCI.zonesCanvas) CCI.zonesCanvas.hidden = true;
 		return;
 	}
-	const entry = cciEntryFor(model);
-	if (!entry || !entry.actions.length) return;
-	CCI.controller = new InteractionController({ actions: entry.actions, idle: entry.idle }, (ev) => {
-		CCI.lastEvent = ev;
-		cciApplyEvent(ev);
-	});
-	CCI.on = true;
+	const c = ccEnsureZonesCanvas();
+	const r = el.canvasWrap.getBoundingClientRect();
+	const dpr = Math.min(window.devicePixelRatio || 1, 2);
+	const W = Math.max(1, Math.round(r.width * dpr));
+	const H = Math.max(1, Math.round(r.height * dpr));
+	if (c.width !== W || c.height !== H) {
+		c.width = W;
+		c.height = H;
+	}
+	c.hidden = false;
+	const ctx = c.getContext("2d");
+	ctx.clearRect(0, 0, W, H);
+	ctx.save();
+	ctx.scale(dpr, dpr);
+
+	for (const a of CCI.entry?.actions || []) {
+		if (!CCI.controller.active.get(a.index)) continue;
+		const isDrag = (a.gesture || 0) >= 1;
+		const isAsmr = !!a.content?.asmr;
+		const stroke = isAsmr ? "#fbbf24" : isDrag ? "#a78bfa" : "#22d3ee";
+		const fill = isAsmr ? "rgba(251,191,36,0.14)" : isDrag ? "rgba(167,139,250,0.14)" : "rgba(34,211,238,0.12)";
+		for (const area of a.areas || []) {
+			if (!area || area.length < 5 || area[2] <= 0 || area[3] <= 0) continue;
+			const [cx, cy, w, h, deg] = area;
+			const rad = ((deg || 0) * Math.PI) / 180;
+			const cos = Math.cos(rad);
+			const sin = Math.sin(rad);
+			const corners = [
+				[-w / 2, -h / 2],
+				[w / 2, -h / 2],
+				[w / 2, h / 2],
+				[-w / 2, h / 2],
+			].map(([lx, ly]) => {
+				const mx = cx + lx * cos - ly * sin;
+				const my = cy + lx * sin + ly * cos;
+				const vp = fromStagePoint(mx, -my);
+				return [vp.x - r.left, vp.y - r.top];
+			});
+			ctx.beginPath();
+			ctx.moveTo(corners[0][0], corners[0][1]);
+			for (let i = 1; i < 4; i++) ctx.lineTo(corners[i][0], corners[i][1]);
+			ctx.closePath();
+			ctx.fillStyle = fill;
+			ctx.fill();
+			ctx.lineWidth = 1.5;
+			ctx.strokeStyle = stroke;
+			ctx.stroke();
+
+			const center = fromStagePoint(cx, -cy);
+			const lbl = isAsmr ? "ASMR" : (a.sName || `#${a.index}`);
+			ctx.font = "600 10px ui-monospace, monospace";
+			ctx.fillStyle = stroke;
+			ctx.textAlign = "center";
+			ctx.textBaseline = "middle";
+			ctx.fillText(lbl, center.x - r.left, center.y - r.top);
+		}
+	}
+	ctx.restore();
 }
 
-/** Terapkan hasil aksi ke viewer (mainkan animasi). */
-function cciApplyEvent(ev) {
-	if (!ev) return;
-	// Aksi sentuh membawa nama klip (bukan id numerik seperti katalog lama).
-	// Pilih satu secara acak kalau ada beberapa variasi voice.
-	if (ev.kind === "action" || ev.kind === "guide") {
-		const ids = ev.audioIds || [];
-		const clips = ids.filter((x) => typeof x === "string" && /\.webm$/i.test(x));
-		if (clips.length) {
-			const clip = clips[Math.floor(Math.random() * clips.length)];
-			cciPlayClip(clip);
-			// 3.638 subtitle crosscore.art: tampilkan teks voice-line saat tap.
-			const line = CCI.audio?.subtitles?.[clip];
-			if (line) toast(line);
+function ccTick() {
+	if (!CCI.active) return;
+	const now = performance.now() / 1000;
+	if (CCI.on && CCI.controller) {
+		CCI.controller.tick(now);
+		// Track 1 one-shot completion
+		if (CCI.track1Meta && spine?.state) {
+			const tr = spine.state.tracks?.[1];
+			if (!tr || (tr.trackTime || 0) >= Math.max(0.05, CCI.track1Meta.dur - 0.02)) {
+				const doneIdx = CCI.track1Meta.index;
+				CCI.track1Meta = null;
+				try { spine.state.clearTrack?.(1); } catch { /* ignore */ }
+				CCI.controller.complete(doneIdx, now);
+				ccPaintBar();
+			}
 		}
-	}
-	if (!spine) return;
-	if (ev.kind === "action" || ev.kind === "guide" || ev.kind === "idle") {
-		const name = ev.name || ev.kind === "idle" ? ev.name : null;
-		if (!name) return;
-		const names = current?.animations || [];
-		if (!names.includes(name)) return;
-		animName = name;
-		if (el.animSelect) el.animSelect.value = name;
-		try {
-			spine.state.setAnimation(0, name, true);
-			spine.state.timeScale = 1;
-		} catch {
-			/* animasi tidak cocok dengan runtime ini; abaikan */
+		// Segment scrubbing tracks (>1)
+		for (const [track, seg] of [...CCI.segments.entries()]) {
+			const tr = spine?.state?.tracks?.[track];
+			if (!tr) {
+				CCI.segments.delete(track);
+				continue;
+			}
+			const targetTime = seg.target * seg.dur;
+			const reached = seg.dir >= 0 ? tr.trackTime >= targetTime - 0.01 : tr.trackTime <= targetTime + 0.01;
+			if (reached) {
+				tr.trackTime = Math.max(0, Math.min(seg.dur, targetTime));
+				tr.timeScale = 0;
+				CCI.segments.delete(track);
+				if (seg.final) {
+					try { spine.state.clearTrack?.(track); } catch { /* ignore */ }
+				}
+				CCI.controller.segmentReached(track, now);
+				ccPaintBar();
+			}
 		}
+		if (CCI.zonesOn) ccDrawZones();
 	}
 }
+
+function ccActionLabel(a) {
+	if (a.content?.asmr) return "ASMR";
+	if (a.content?.changerole) return a.sName || "Switch";
+	const base = a.sName || `Act ${a.index}`;
+	if ((a.gesture || 0) >= 1) return `${base} ⇄`;
+	if (a.content?.clicks?.length) return `${base} ②`;
+	return base;
+}
+
+function ccPaintBar() {
+	const bar = el.ccBar;
+	if (!bar) return;
+	if (!CCI.active) {
+		bar.hidden = true;
+		bar.innerHTML = "";
+		return;
+	}
+	const items = [];
+
+	// 1. Interactive actions
+	if (CCI.on && CCI.controller && CCI.entry) {
+		const btns = [];
+		if (ccHasAnim("in")) {
+			btns.push(mtBtn("In", {
+				cls: "mt-act",
+				click: () => {
+					const dur = ccFindAnimDur("in") || 1.5;
+					try {
+						if (!state.playing) setPlaying(true);
+						spine.state.setAnimation(1, "in", false);
+						CCI.track1Meta = { index: -1, name: "in", dur };
+					} catch { /* ignore */ }
+					const inAct = (CCI.entry.actions || []).find((a) => a.sName === "in");
+					if (inAct?.audioId?.length) ccPlayCueIds(inAct.audioId);
+				},
+			}));
+		}
+		for (const a of CCI.entry.actions || []) {
+			if (a.sName === "in" || a.content?.asmr) continue;
+			if (!a.sName && !a.content?.changerole && !a.content?.randomActions && !a.content?.orderActions) continue;
+			const isActive = !!CCI.controller.active.get(a.index);
+			const btn = mtBtn(ccActionLabel(a), {
+				cls: "mt-act",
+				disabled: !isActive,
+				click: () => ccTrigger(a.index),
+			});
+			btns.push(btn);
+		}
+		if (btns.length) items.push(mtGroup("Action", btns));
+
+		const utilBtns = [
+			mtBtn("Zones", {
+				on: CCI.zonesOn,
+				title: "Tampilkan kotak sentuh aktif",
+				click: () => {
+					CCI.zonesOn = !CCI.zonesOn;
+					if (!CCI.zonesOn && CCI.zonesCanvas) CCI.zonesCanvas.hidden = true;
+					else ccDrawZones();
+					ccPaintBar();
+				},
+			}),
+			mtBtn("Reset", {
+				click: () => {
+					CCI.track1Meta = null;
+					CCI.segments.clear();
+					CCI.drag = null;
+					try { spine?.state?.clearTracks?.(); } catch { /* ignore */ }
+					CCI.controller.reset();
+					ccSetIdle(CCI.entry.idle || "idle");
+					ccPaintBar();
+				},
+			}),
+		];
+		items.push(mtGroup("Inter", utilBtns));
+
+		// Variants / changerole targets
+		const vars = Object.keys(CCI.entry.variants || {});
+		if (vars.length > 1) {
+			const curLow = ccSlugOf(CCI.model).toLowerCase();
+			items.push(mtGroup("Form", vars.map((v, i) =>
+				mtBtn(`F${i + 1}`, {
+					on: v.toLowerCase() === curLow,
+					title: v,
+					click: () => ccSwitchPrefab(v),
+				})
+			)));
+		}
+	} else {
+		// Non-interactive CrossCore rig: quick animation pills
+		const anims = (CCI.model?.animations || []).filter((n) => /^(in|idle|click|000|stand)/i.test(n)).slice(0, 10);
+		if (anims.length) {
+			items.push(mtGroup("Anim", anims.map((an) =>
+				mtBtn(an, {
+					on: animName === an,
+					click: () => {
+						setAnimation(an, true);
+						const tr = spine?.state?.tracks?.[0];
+						if (tr) tr.loop = /idle|stand|000/i.test(an);
+						if (el.animSelect?.querySelector(`option[value="${CSS.escape(an)}"]`)) el.animSelect.value = an;
+						ccPaintBar();
+					},
+				})
+			)));
+		}
+	}
+
+	// 2. Audio / CV Voice controls
+	const aBtns = [];
+	if (CCI.cvList.length) {
+		aBtns.push(mtBtn(`CV (${CCI.cvList.length})`, { cls: "mt-act", click: () => ccPlayCv(-1) }));
+	}
+	aBtns.push(mtBtn(CCI.muted ? "Muted" : "Mute", {
+		on: CCI.muted,
+		click: () => {
+			CCI.muted = !CCI.muted;
+			if (CCI.muted) {
+				CCI.audioEl?.pause();
+				CCI.asmrEl?.pause();
+			}
+			ccPaintBar();
+		},
+	}));
+	const audioGrp = mtGroup("Audio", aBtns);
+	if (CCI.cvList.length > 1) {
+		const sel = document.createElement("select");
+		sel.className = "cc-cv-select";
+		const defOpt = new Option("Pick CV…", "");
+		sel.appendChild(defOpt);
+		CCI.cvList.slice(0, 80).forEach((clip, idx) => {
+			sel.appendChild(new Option(clip.label || `Clip ${idx + 1}`, String(idx)));
+		});
+		sel.addEventListener("change", () => {
+			if (sel.value !== "") ccPlayCv(Number(sel.value));
+		});
+		audioGrp.appendChild(sel);
+	}
+	items.push(audioGrp);
+
+	// 3. ASMR button & inline player
+	if (CCI.asmrId && CCI.catalog?.asmrs?.[CCI.asmrId]) {
+		const info = CCI.catalog.asmrs[CCI.asmrId];
+		items.push(mtGroup("ASMR", [
+			mtBtn(CCI.asmrOpen ? "Hide ASMR" : `ASMR`, {
+				on: CCI.asmrOpen,
+				cls: "mt-act",
+				click: () => {
+					CCI.asmrOpen = !CCI.asmrOpen;
+					if (!CCI.asmrOpen) CCI.asmrEl?.pause();
+					ccPaintBar();
+				},
+			}),
+		]));
+		if (CCI.asmrOpen && info.tracks?.length) {
+			const box = document.createElement("div");
+			box.className = "cc-asmr-box";
+			const sel = document.createElement("select");
+			info.tracks.forEach((tr, i) => {
+				const mins = tr.duration ? ` (${Math.round(tr.duration / 60)}m)` : "";
+				sel.appendChild(new Option(`${tr.name}${mins}`, String(i)));
+			});
+			sel.value = String(CCI.asmrTrackIdx);
+			if (!CCI.asmrEl) {
+				CCI.asmrEl = new Audio();
+				CCI.asmrEl.controls = true;
+				CCI.asmrEl.preload = "none";
+				CCI.asmrEl.volume = 0.85;
+			}
+			const curTr = info.tracks[CCI.asmrTrackIdx] || info.tracks[0];
+			if (CCI.asmrEl.dataset.ccSrc !== curTr.url) {
+				CCI.asmrEl.src = curTr.url;
+				CCI.asmrEl.dataset.ccSrc = curTr.url;
+			}
+			sel.addEventListener("change", () => {
+				CCI.asmrTrackIdx = Number(sel.value) || 0;
+				const t = info.tracks[CCI.asmrTrackIdx];
+				if (t && CCI.asmrEl) {
+					CCI.asmrEl.src = t.url;
+					CCI.asmrEl.dataset.ccSrc = t.url;
+					if (!CCI.muted) CCI.asmrEl.play().catch(() => {});
+				}
+			});
+			box.appendChild(sel);
+			box.appendChild(CCI.asmrEl);
+			items.push(box);
+		}
+	}
+
+	bar.innerHTML = "";
+	items.forEach((node, idx) => {
+		if (idx > 0 && !node.classList?.contains("cc-asmr-box")) bar.appendChild(mtSep());
+		bar.appendChild(node);
+	});
+	bar.hidden = !items.length;
+}
+
+async function ccRender(model) {
+	ccDispose();
+	if (!model || model.game !== "crosscore") return;
+	const token = CCI.seq;
+	CCI.active = true;
+	CCI.model = model;
+	const slug = ccSlugOf(model);
+	const slugLow = slug.toLowerCase();
+
+	try {
+		const [cat, vdata] = await Promise.all([ccLoadCatalog(), ccLoadVoices()]);
+		if (token !== CCI.seq || current?.id !== model.id) return;
+
+		// CV voice list
+		const vsKey = vdata?.bySlug?.[slug] || vdata?.bySlug?.[Object.keys(vdata?.bySlug || {}).find((k) => k.toLowerCase() === slugLow)];
+		CCI.cvList = (vsKey && vdata?.voiceSets?.[vsKey]) ? vdata.voiceSets[vsKey] : [];
+
+		// Direct ASMR model
+		const directAsmr = cat?.asmrByPrefab?.[slug] || cat?.asmrByPrefab?.[Object.keys(cat?.asmrByPrefab || {}).find((k) => k.toLowerCase() === slugLow)];
+		const entry = CCI.byPrefab.get(slugLow) || null;
+		CCI.entry = entry;
+
+		if (entry && entry.actions?.length) {
+			CCI.controller = new InteractionController(
+				{ actions: entry.actions, idle: entry.idle || "idle" },
+				(ev) => {
+					CCI.lastEvent = ev;
+					ccApplyEvent(ev);
+				},
+				(track) => ccTrackStatus(track),
+			);
+			CCI.on = true;
+			const actAsmr = entry.actions.find((a) => a.content?.asmr?.id);
+			CCI.asmrId = directAsmr ? String(directAsmr) : (actAsmr ? String(actAsmr.content.asmr.id) : null);
+			if (entry.idle && ccHasAnim(entry.idle)) ccSetIdle(entry.idle);
+			if (CCI.pendingRole?.prefab === slugLow) {
+				const nxt = CCI.pendingRole.next;
+				CCI.pendingRole = null;
+				CCI.controller.roleLoaded(performance.now() / 1000, entry.idle || "idle", nxt);
+			}
+		} else if (directAsmr) {
+			CCI.asmrId = String(directAsmr);
+			CCI.asmrOpen = true;
+		}
+		ccPaintBar();
+	} catch (err) {
+		console.warn("CrossCore polish init failed:", err);
+		ccPaintBar();
+	}
+}
+
+// Active drag state for capture-phase pointer listeners
+let ccPtr = null;
 
 // Vertex mesh: klik mesh untuk memilih, klik titik untuk memilih vertex,
 // lalu tarik untuk memindahkannya.
 el.canvasWrap.addEventListener(
 	"pointerdown",
 	(e) => {
-		if (CCI.on && e.button === 0) {
-			const hit = cciHitAt(e.clientX, e.clientY);
+		if (CCI.on && e.button === 0 && !BONES.on && !VTX.on && !BOUNDS.on && !AB.on && !parts.on) {
+			const hit = ccHitAt(e.clientX, e.clientY);
 			if (hit) {
-				cciTrigger(hit.index);
-				return; // jangan lanjut ke pan/vertex
+				const isDrag = (hit.gesture || 0) >= 1;
+				ccPtr = {
+					id: e.pointerId,
+					index: hit.index,
+					isDrag,
+					started: false,
+					sx: e.clientX,
+					sy: e.clientY,
+					lx: e.clientX,
+					ly: e.clientY,
+				};
+				if (isDrag) {
+					el.canvasWrap.setPointerCapture?.(e.pointerId);
+					e.stopPropagation();
+					e.preventDefault();
+				} else {
+					ccTrigger(hit.index);
+				}
+				return;
 			}
 		}
 		if (!VTX.on || !spine || e.button !== 0) return;
@@ -13644,6 +14250,20 @@ el.canvasWrap.addEventListener(
 );
 
 window.addEventListener("pointermove", (e) => {
+	if (ccPtr && ccPtr.isDrag && e.pointerId === ccPtr.id) {
+		if (!ccPtr.started) {
+			if (Math.hypot(e.clientX - ccPtr.sx, e.clientY - ccPtr.sy) > 4) {
+				ccPtr.started = true;
+				CCI.controller?.beginDrag?.(ccPtr.index, performance.now() / 1000);
+			}
+		}
+		if (ccPtr.started) {
+			CCI.controller?.moveDrag?.(e.clientX - ccPtr.lx, e.clientY - ccPtr.ly);
+		}
+		ccPtr.lx = e.clientX;
+		ccPtr.ly = e.clientY;
+		return;
+	}
 	if (!VTX.dragging || !VTX.att || VTX.sel < 0) return;
 	const p = toStagePoint(e.clientX, e.clientY);
 	// Selisih world -> lokal slot.
@@ -13677,6 +14297,17 @@ function vtxEndDrag() {
 	VTX.dragging = false;
 	drawVtxOverlay();
 }
+function ccEndPtr(e) {
+	if (!ccPtr || (e && e.pointerId !== ccPtr.id)) return;
+	const p = ccPtr;
+	ccPtr = null;
+	if (p.isDrag) {
+		if (p.started) CCI.controller?.endDrag?.(false);
+		else ccTrigger(p.index);
+	}
+}
+window.addEventListener("pointerup", ccEndPtr);
+window.addEventListener("pointercancel", ccEndPtr);
 window.addEventListener("pointerup", vtxEndDrag);
 window.addEventListener("pointercancel", vtxEndDrag);
 

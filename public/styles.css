@@ -4641,3 +4641,61 @@ input:focus-visible {
 	border-color: #f59e0b;
 	background: color-mix(in srgb, #f59e0b 28%, var(--ink-800));
 }
+.cc-bar {
+	border-color: color-mix(in srgb, #06b6d4 44%, var(--line));
+	background: color-mix(in srgb, var(--ink-850) 92%, #08242e);
+	flex-wrap: wrap;
+}
+.cc-bar .mt-label {
+	color: #67e8f9;
+}
+.cc-bar .mt-pill:hover {
+	border-color: color-mix(in srgb, #06b6d4 65%, var(--line));
+}
+.cc-bar .mt-pill[data-on="true"] {
+	border-color: #06b6d4;
+	background: color-mix(in srgb, #06b6d4 28%, var(--ink-800));
+	color: #ecfeff;
+}
+.cc-bar .mt-pill:disabled {
+	opacity: 0.42;
+	cursor: default;
+}
+.cc-asmr-box {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	padding: 2px 8px;
+	border-radius: 999px;
+	border: 1px solid color-mix(in srgb, #06b6d4 45%, var(--line));
+	background: color-mix(in srgb, #083344 55%, var(--ink-900));
+}
+.cc-asmr-box select {
+	background: var(--ink-900);
+	color: var(--ink-100);
+	border: 1px solid var(--line);
+	border-radius: 6px;
+	font-size: 11px;
+	padding: 2px 6px;
+}
+.cc-asmr-box audio {
+	height: 24px;
+	max-width: 220px;
+}
+.cc-cv-select {
+	background: var(--ink-900);
+	color: var(--ink-100);
+	border: 1px solid var(--line);
+	border-radius: 6px;
+	font-size: 11px;
+	padding: 2px 6px;
+	max-width: 150px;
+}
+.cc-zones-canvas {
+	position: absolute;
+	inset: 0;
+	width: 100%;
+	height: 100%;
+	pointer-events: none;
+	z-index: 4;
+}
