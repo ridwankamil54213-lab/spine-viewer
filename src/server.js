@@ -1535,6 +1535,21 @@ const GAME_ROOTS = [
 		spineRuntime: "4.1",
 		pmaDefault: true,
 	},
+	// Daily Life with My Succubus Boss (Final, RPG Maker MV, Steam 2059310).
+	// Urutan penting: suffix -cg harus sebelum nama dasar.
+	{
+		match: "succubusboss-cg",
+		key: "succubusboss-cg",
+		label: "Daily Life with My Succubus Boss (CG)",
+	},
+	// 13 Spine rigs campuran 3.8.99 (12) + 4.1.19 (1, 220905) — omit spineRuntime
+	// agar versi dideteksi otomatis per model; seluruh atlas straight alpha.
+	{
+		match: "succubusboss",
+		key: "succubusboss",
+		label: "Daily Life with My Succubus Boss",
+		pmaDefault: false,
+	},
 	// Take Me to the Dungeon!! (v1.7.6, Unity 2022.3.62f3 IL2CPP, Steam 1793250).
 	// Urutan penting: suffix -video / -cg harus sebelum nama dasar.
 	{
@@ -2470,6 +2485,9 @@ function scanModels() {
 	applyTakeMeDungeonScenes(models);
 	applyTakeMeDungeonInteractive(models);
 	applyTakeMeDungeonDefaults(models);
+	applySuccubusBossScenes(models);
+	applySuccubusBossInteractive(models);
+	applySuccubusBossDefaults(models);
 	applyArkrecodeLovetalk(models);
 	// Lost Sword: fold each character's unit + lobby + pet + cutscene videos
 	// into one family so the "Varian" dropdown carries them all. Videos stay in
@@ -4102,6 +4120,94 @@ function applyTakeMeDungeonDefaults(models) {
 }
 
 /**
+ * Daily Life with My Succubus Boss (Final) — timeline HCG ber-voice game dan
+ * subtitle EN-only dari tools/succubusboss/build_interactive.py.
+ */
+function applySuccubusBossScenes(models) {
+	let map;
+	try {
+		map = JSON.parse(fs.readFileSync(path.join(DATA, "succubusboss-scenes.json"), "utf8"));
+	} catch {
+		return;
+	}
+	let hits = 0;
+	for (const m of models) {
+		if (m.game !== "succubusboss") continue;
+		const scene = map[m.id];
+		if (!scene?.phases?.length) continue;
+		m.ctScene = {
+			phases: scene.phases,
+			bgm: scene.bgm || null,
+			touch: Array.isArray(scene.touch) ? scene.touch : [],
+			altLang: null,
+			censor: scene.censor === true,
+			freeH: null,
+		};
+		if (scene.audio?.tracks?.length) m.audio = scene.audio;
+		hits++;
+	}
+	if (hits) console.log(`  succ CG   : ${hits} model punya timeline dialog/suara`);
+}
+
+/**
+ * Daily Life with My Succubus Boss — portrait interaktif dnmm (mtMode front).
+ */
+function applySuccubusBossInteractive(models) {
+	let map;
+	try {
+		map = JSON.parse(fs.readFileSync(path.join(DATA, "succubusboss-interactive.json"), "utf8"));
+	} catch {
+		return;
+	}
+	let hits = 0;
+	for (const m of models) {
+		if (m.game !== "succubusboss") continue;
+		const cfg = map[m.id];
+		if (!cfg) continue;
+		m.mtMode = cfg;
+		hits++;
+	}
+	if (hits) console.log(`  succ int  : ${hits} portrait interaktif`);
+}
+
+/**
+ * Daily Life with My Succubus Boss — defaultSkin/defaultAnim/defaultHideSlots
+ * serta judul EN penuh untuk succubusboss-cg (keyed by full m.id).
+ */
+function applySuccubusBossDefaults(models) {
+	let nameMap = {};
+	let cgMap = {};
+	try {
+		nameMap = JSON.parse(fs.readFileSync(path.join(DATA, "succubusboss-names.json"), "utf8"));
+	} catch { /* belum dibuat */ }
+	try {
+		cgMap = JSON.parse(fs.readFileSync(path.join(DATA, "succubusboss-cg-names.json"), "utf8"));
+	} catch { /* belum dibuat */ }
+	let hits = 0;
+	let cgHits = 0;
+	for (const m of models) {
+		if (m.game === "succubusboss") {
+			const leaf = String(m.id).split("/").pop().split("#")[0];
+			const rec = nameMap[leaf];
+			if (!rec) continue;
+			if (rec.defaultSkin) m.defaultSkin = rec.defaultSkin;
+			if (rec.defaultAnim) m.defaultAnim = rec.defaultAnim;
+			if (Array.isArray(rec.defaultHideSlots) && rec.defaultHideSlots.length) {
+				m.defaultHideSlots = rec.defaultHideSlots;
+			}
+			if (rec.defaultSkin || rec.defaultAnim || rec.defaultHideSlots?.length) hits++;
+		} else if (m.game === "succubusboss-cg") {
+			const rec = cgMap[m.id];
+			if (rec?.name) {
+				m.name = rec.name;
+				cgHits++;
+			}
+		}
+	}
+	if (hits || cgHits) console.log(`  succ def  : ${hits} rig default, ${cgHits} CG bernama EN`);
+}
+
+/**
  * Ark Re:Code CG "LoveTalk": state kamera dari AnimatorController asli
  * (data/arkrecode-lovetalk.json, ditulis tools/extract-arkrecode-lovetalk.py).
  * Tiap state = posisi + skala node Align_Object; viewer menerapkannya ke
@@ -4705,6 +4811,9 @@ function getModels({ force = false } = {}) {
 			applyTakeMeDungeonScenes(cache.models);
 			applyTakeMeDungeonInteractive(cache.models);
 			applyTakeMeDungeonDefaults(cache.models);
+			applySuccubusBossScenes(cache.models);
+			applySuccubusBossInteractive(cache.models);
+			applySuccubusBossDefaults(cache.models);
 			applyArkrecodeLovetalk(cache.models);
 			console.log(`[cache] memakai cache ${persisted.models.length} model`);
 			return cache.models;
@@ -5568,6 +5677,7 @@ function attachCharacters(models) {
 		{ game: "kaijuprincess1", names: "kaijuprincess1-names.json", family: "kaijuprincess1-family.json" },
 		{ game: "kaijuprincess1-cg", names: "kaijuprincess1-cg-names.json", family: null },
 		{ game: "takemedungeon", names: "takemedungeon-names.json", family: "takemedungeon-family.json" },
+		{ game: "succubusboss", names: "succubusboss-names.json", family: "succubusboss-family.json" },
 		{ game: "kaijuprincess", names: "kaijuprincess-names.json", family: "kaijuprincess-family.json" },
 		{ game: "kingofkinks", names: "kingofkinks-names.json", family: "kingofkinks-family.json" },
 		{ game: "kingofkinks-r18", names: "kingofkinks-r18-names.json", family: "kingofkinks-r18-family.json" },
@@ -7615,6 +7725,15 @@ app.use(
 app.use(
 	"/takemedungeon-video",
 	express.static(path.join(ASSETS, "takemedungeon-video"), {
+		fallthrough: false,
+		maxAge: "7d",
+		immutable: true,
+	})
+);
+// Daily Life with My Succubus Boss (Final) HCG voices, SFX, dan BGM (.mp3).
+app.use(
+	"/succubusboss-audio",
+	express.static(path.join(ASSETS, "succubusboss-audio"), {
 		fallthrough: false,
 		maxAge: "7d",
 		immutable: true,

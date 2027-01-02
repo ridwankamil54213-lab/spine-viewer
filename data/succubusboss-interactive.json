@@ -1,0 +1,104 @@
+{
+  "succubusboss/dnmm": {
+    "kind": "front",
+    "autoOverlay": false,
+    "speaker": "Sakyuuba",
+    "idleAnim": "idle",
+    "poses": [
+      {
+        "id": "idle",
+        "label": "Idle",
+        "anim": "idle"
+      },
+      {
+        "id": "idle_01_1",
+        "label": "Talk A",
+        "anim": "idle_01_1"
+      },
+      {
+        "id": "idle_01_2",
+        "label": "Talk B",
+        "anim": "idle_01_2"
+      },
+      {
+        "id": "idle_02",
+        "label": "Smile",
+        "anim": "idle_02"
+      },
+      {
+        "id": "idle_03",
+        "label": "Happy",
+        "anim": "idle_03"
+      },
+      {
+        "id": "idle_04",
+        "label": "Tease",
+        "anim": "idle_04"
+      },
+      {
+        "id": "idle_05_1",
+        "label": "Shy A",
+        "anim": "idle_05_1"
+      },
+      {
+        "id": "idle_05_2",
+        "label": "Shy B",
+        "anim": "idle_05_2"
+      },
+      {
+        "id": "idle_06",
+        "label": "Angry",
+        "anim": "idle_06"
+      },
+      {
+        "id": "idle_07",
+        "label": "Shock",
+        "anim": "idle_07"
+      },
+      {
+        "id": "idle_08",
+        "label": "Smug",
+        "anim": "idle_08"
+      },
+      {
+        "id": "idle_09",
+        "label": "Erotic",
+        "anim": "idle_09"
+      },
+      {
+        "id": "idle_10",
+        "label": "Blush",
+        "anim": "idle_10"
+      }
+    ],
+    "expressions": [],
+    "skins": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06",
+      "07"
+    ],
+    "voices": [
+      "/succubusboss-audio/chat01_1.mp3",
+      "/succubusboss-audio/chat01_10.mp3",
+      "/succubusboss-audio/chat01_2.mp3",
+      "/succubusboss-audio/chat01_3.mp3",
+      "/succubusboss-audio/chat01_4.mp3",
+      "/succubusboss-audio/chat01_5.mp3",
+      "/succubusboss-audio/chat01_6.mp3",
+      "/succubusboss-audio/chat01_7.mp3",
+      "/succubusboss-audio/chat01_8.mp3",
+      "/succubusboss-audio/chat01_9.mp3",
+      "/succubusboss-audio/girl-.mp3",
+      "/succubusboss-audio/girl-88.mp3",
+      "/succubusboss-audio/girl-ah.mp3",
+      "/succubusboss-audio/girl-ah2.mp3",
+      "/succubusboss-audio/girl-ah3.mp3",
+      "/succubusboss-audio/girl-ah4.mp3"
+    ],
+    "bgm": "/succubusboss-audio/bgm01.mp3"
+  }
+}
