@@ -1,0 +1,2053 @@
+{
+  "models": {
+    "sugarmommyfox/GameCG01_Massage": {
+      "name": "Himari — Late Night Game 01: Massage (Live2D)",
+      "rig": "live2d",
+      "audio": {
+        "lang": "JP",
+        "tracks": [
+          "/sugarmommyfox-audio/voice/Voice4.opus",
+          "/sugarmommyfox-audio/voice/Voice23.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk86.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk87.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk88.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk77.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk78.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk79.opus",
+          "/sugarmommyfox-audio/voice/Voice16.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk41.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk42.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk43.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk44.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk45.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk46.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk35.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk36.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk37.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk38.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk39.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk40.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk29.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk30.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk31.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk32.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk33.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk34.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk56.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk57.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk58.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk59.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk60.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk61.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk62.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk63.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk64.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk65.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk66.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk12.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk13.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk14.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk16.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk23.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk24.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk25.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk26.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk27.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk28.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk47.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk48.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk49.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk50.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk51.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk52.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk17.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk18.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk19.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk20.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk21.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk22.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk80.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk81.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk82.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk83.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk84.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk85.opus"
+        ]
+      }
+    },
+    "sugarmommyfox/GameCG02_Bathing": {
+      "name": "Himari — Late Night Game 02: Bathing (Live2D)",
+      "rig": "live2d",
+      "audio": {
+        "lang": "JP",
+        "tracks": [
+          "/sugarmommyfox-audio/voice/Voice5.opus",
+          "/sugarmommyfox-audio/voice/Voice24.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk167.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk168.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk169.opus",
+          "/sugarmommyfox-audio/voice/Voice17.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk161.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk162.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk163.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk164.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk165.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk166.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk138.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk139.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk140.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk146.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk142.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk143.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk144.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk134.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk135.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk136.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk137.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk126.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk127.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk128.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk129.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk106.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk107.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk108.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk109.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk98.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk99.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk100.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk101.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk118.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk119.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk120.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk121.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk130.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk131.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk132.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk133.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk111.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk113.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk103.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk104.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk89.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk90.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk91.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk92.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk122.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk123.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk124.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk125.opus"
+        ]
+      }
+    },
+    "sugarmommyfox/GameCG03_Intercrural": {
+      "name": "Himari — Late Night Game 03: Intercrural (Live2D)",
+      "rig": "live2d",
+      "audio": {
+        "lang": "JP",
+        "tracks": [
+          "/sugarmommyfox-audio/voice/Voice6.opus",
+          "/sugarmommyfox-audio/voice/Voice23.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk168.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk328.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk88.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk205.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk207.opus",
+          "/sugarmommyfox-audio/voice/Voice37.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk206.opus",
+          "/sugarmommyfox-audio/voice/Voice39.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk209.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk210.opus",
+          "/sugarmommyfox-audio/voice/Voice41.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk208.opus",
+          "/sugarmommyfox-audio/voice/Voice44.opus",
+          "/sugarmommyfox-audio/voice/Voice18.opus",
+          "/sugarmommyfox-audio/voice/Voice52.opus",
+          "/sugarmommyfox-audio/voice/Voice54.opus",
+          "/sugarmommyfox-audio/voice/Voice57.opus",
+          "/sugarmommyfox-audio/voice/Voice58.opus",
+          "/sugarmommyfox-audio/voice/Voice59.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk197.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk198.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk199.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk193.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk194.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk195.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk196.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk183.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk184.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk185.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk186.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk145.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk146.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk138.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk150.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk144.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk141.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk140.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk389.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk338.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk333.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk384.opus",
+          "/sugarmommyfox-audio/voice/Voice25.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk170.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk171.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk172.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk173.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk174.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk178.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk179.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk180.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk181.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk182.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk175.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk176.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk177.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk190.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk191.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk192.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk187.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk188.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk189.opus"
+        ]
+      }
+    },
+    "sugarmommyfox/GameCG04_Oral": {
+      "name": "Himari — Late Night Game 04: Oral (Live2D)",
+      "rig": "live2d",
+      "audio": {
+        "lang": "JP",
+        "tracks": [
+          "/sugarmommyfox-audio/voice/Voice4.opus",
+          "/sugarmommyfox-audio/voice/Voice24.opus",
+          "/sugarmommyfox-audio/voice/Voice52.opus",
+          "/sugarmommyfox-audio/voice/Voice54.opus",
+          "/sugarmommyfox-audio/voice/Voice57.opus",
+          "/sugarmommyfox-audio/voice/Voice58.opus",
+          "/sugarmommyfox-audio/voice/Voice59.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk238.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk239.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk240.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk241.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk243.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk242.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk244.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk246.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk247.opus",
+          "/sugarmommyfox-audio/voice/Voice37.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk248.opus",
+          "/sugarmommyfox-audio/voice/Voice44.opus",
+          "/sugarmommyfox-audio/voice/Voice41.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk251.opus",
+          "/sugarmommyfox-audio/voice/Voice38.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk245.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk249.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk250.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk252.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk253.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk254.opus"
+        ]
+      }
+    },
+    "sugarmommyfox/GameCG05_Titjob": {
+      "name": "Himari — Late Night Game 05: Titjob (Live2D)",
+      "rig": "live2d",
+      "audio": {
+        "lang": "JP",
+        "tracks": [
+          "/sugarmommyfox-audio/voice/Voice2.opus",
+          "/sugarmommyfox-audio/voice/Voice24.opus",
+          "/sugarmommyfox-audio/voice/Voice12.opus",
+          "/sugarmommyfox-audio/voice/Voice30.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk86.opus",
+          "/sugarmommyfox-audio/voice/Voice34.opus",
+          "/sugarmommyfox-audio/voice/Voice57.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk255.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk256.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk257.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk258.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk264.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk265.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk266.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk267.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk268.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk238.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk239.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk240.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk241.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk259.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk260.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk261.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk262.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk263.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk269.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk270.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk271.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk272.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk273.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk274.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk246.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk247.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk248.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk254.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk209.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk210.opus"
+        ]
+      }
+    },
+    "sugarmommyfox/GameCG06_Anal": {
+      "name": "Himari — Late Night Game 06: Anal (Live2D)",
+      "rig": "live2d",
+      "audio": {
+        "lang": "JP",
+        "tracks": [
+          "/sugarmommyfox-audio/voice/Voice5.opus",
+          "/sugarmommyfox-audio/voice/Voice10.opus",
+          "/sugarmommyfox-audio/voice/Voice18.opus",
+          "/sugarmommyfox-audio/voice/Voice17.opus",
+          "/sugarmommyfox-audio/voice/Voice22.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk326.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk327.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk328.opus",
+          "/sugarmommyfox-audio/voice/Voice30.opus",
+          "/sugarmommyfox-audio/voice/Voice31.opus",
+          "/sugarmommyfox-audio/voice/Voice32.opus",
+          "/sugarmommyfox-audio/voice/Voice33.opus",
+          "/sugarmommyfox-audio/voice/Voice40.opus",
+          "/sugarmommyfox-audio/voice/Voice41.opus",
+          "/sugarmommyfox-audio/voice/Voice43.opus",
+          "/sugarmommyfox-audio/voice/Voice35.opus",
+          "/sugarmommyfox-audio/voice/Voice36.opus",
+          "/sugarmommyfox-audio/voice/Voice37.opus",
+          "/sugarmommyfox-audio/voice/Voice38.opus",
+          "/sugarmommyfox-audio/voice/Voice39.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk306.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk308.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk309.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk310.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk301.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk302.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk303.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk304.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk305.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk278.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk276.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk280.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk281.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk282.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk283.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk284.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk10.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk11.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk14.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk285.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk286.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk287.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk288.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk289.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk290.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk291.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk292.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk293.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk294.opus",
+          "/sugarmommyfox-audio/voice/Voice26.opus",
+          "/sugarmommyfox-audio/voice/Voice28.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk295.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk296.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk297.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk298.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk299.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk319.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk539.opus",
+          "/sugarmommyfox-audio/voice/Voice34.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk321.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk323.opus"
+        ]
+      }
+    },
+    "sugarmommyfox/GameCG07_Footjob": {
+      "name": "Himari — Late Night Game 07: Footjob (Live2D)",
+      "rig": "live2d",
+      "audio": {
+        "lang": "JP",
+        "tracks": [
+          "/sugarmommyfox-audio/voice/Voice4.opus",
+          "/sugarmommyfox-audio/voice/Voice22.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk377.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk378.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk426.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk428.opus",
+          "/sugarmommyfox-audio/voice/Voice16.opus",
+          "/sugarmommyfox-audio/voice/Voice17.opus",
+          "/sugarmommyfox-audio/voice/Voice18.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk356.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk357.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk406.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk407.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk380.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk381.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk382.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk383.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk367.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk368.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk370.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk417.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk419.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk334.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk335.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk336.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk384.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk386.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk338.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk340.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk341.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk388.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk390.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk371.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk372.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk373.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk420.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk421.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk422.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk374.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk423.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk425.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk375.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk376.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk424.opus"
+        ]
+      }
+    },
+    "sugarmommyfox/GameCG08_Wedding": {
+      "name": "Himari — Late Night Game 08: Wedding Dress (Live2D)",
+      "rig": "live2d",
+      "audio": {
+        "lang": "JP",
+        "tracks": [
+          "/sugarmommyfox-audio/voice/Voice4.opus",
+          "/sugarmommyfox-audio/voice/Voice24.opus",
+          "/sugarmommyfox-audio/voice/Voice18.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk486.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk487.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk488.opus",
+          "/sugarmommyfox-audio/voice/Voice57.opus",
+          "/sugarmommyfox-audio/voice/Voice59.opus",
+          "/sugarmommyfox-audio/voice/Voice35.opus",
+          "/sugarmommyfox-audio/voice/Voice36.opus",
+          "/sugarmommyfox-audio/voice/Voice37.opus",
+          "/sugarmommyfox-audio/voice/Voice38.opus",
+          "/sugarmommyfox-audio/voice/Voice39.opus",
+          "/sugarmommyfox-audio/voice/Voice40.opus",
+          "/sugarmommyfox-audio/voice/Voice41.opus",
+          "/sugarmommyfox-audio/voice/Voice43.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk449.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk450.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk451.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk452.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk453.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk439.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk441.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk442.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk443.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk444.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk445.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk446.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk447.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk448.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk41.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk42.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk43.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk44.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk45.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk474.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk475.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk476.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk477.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk478.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk479.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk429.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk430.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk431.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk432.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk462.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk463.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk464.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk465.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk466.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk467.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk468.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk469.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk470.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk471.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk472.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk473.opus",
+          "/sugarmommyfox-audio/voice/Voice56.opus",
+          "/sugarmommyfox-audio/voice/Voice53.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk433.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk434.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk435.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk436.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk437.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk438.opus"
+        ]
+      }
+    },
+    "sugarmommyfox/CG00_Title": {
+      "name": "Himari — Title Screen (Spine)",
+      "rig": "spine",
+      "defaultSkin": "mouth1",
+      "defaultAnim": "CG00/idle",
+      "audio": {
+        "lang": "JP",
+        "tracks": [
+          "/sugarmommyfox-audio/voice/Title1.opus",
+          "/sugarmommyfox-audio/voice/Title10.opus",
+          "/sugarmommyfox-audio/voice/Title11.opus",
+          "/sugarmommyfox-audio/voice/Title12.opus",
+          "/sugarmommyfox-audio/voice/Title2.opus",
+          "/sugarmommyfox-audio/voice/Title3.opus",
+          "/sugarmommyfox-audio/voice/Title4.opus",
+          "/sugarmommyfox-audio/voice/Title5.opus",
+          "/sugarmommyfox-audio/voice/Title6.opus",
+          "/sugarmommyfox-audio/voice/Title7.opus",
+          "/sugarmommyfox-audio/voice/Title8.opus",
+          "/sugarmommyfox-audio/voice/Title9.opus"
+        ]
+      },
+      "ctScene": {
+        "bgm": "/sugarmommyfox-audio/bgm/BGM01_B.opus",
+        "phases": [
+          {
+            "label": "Title Idle",
+            "anim": "CG00/idle",
+            "speed": 1.0,
+            "seconds": 5.0,
+            "skins": [
+              "mouth1"
+            ],
+            "mix": [],
+            "sfx": [],
+            "lines": [
+              {
+                "speaker": "Himari",
+                "text": "",
+                "voice": "/sugarmommyfox-audio/voice/Title1.opus",
+                "seconds": 2.81,
+                "sfx": []
+              }
+            ]
+          },
+          {
+            "label": "Title Smile",
+            "anim": "CG00/idle2",
+            "speed": 1.0,
+            "seconds": 5.0,
+            "skins": [
+              "mouth2"
+            ],
+            "mix": [],
+            "sfx": [],
+            "lines": [
+              {
+                "speaker": "Himari",
+                "text": "",
+                "voice": "/sugarmommyfox-audio/voice/Title10.opus",
+                "seconds": 3.0,
+                "sfx": []
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "sugarmommyfox/Dynamic_CG01": {
+      "name": "Himari — Dynamic Story CG 01 (Spine)",
+      "rig": "spine",
+      "defaultSkin": "Original",
+      "defaultAnim": "Dynamic_CG01/Dynamic_CG01"
+    },
+    "sugarmommyfox/Dynamic_CG03": {
+      "name": "Himari — Dynamic Story CG 03 (Spine)",
+      "rig": "spine",
+      "defaultAnim": "Dynamic_CG03/Dynamic_CG03_01"
+    },
+    "sugarmommyfox/Events_CG04-6": {
+      "name": "Himari — Event CG 04-6 (Spine)",
+      "rig": "spine",
+      "defaultSkin": "head1",
+      "defaultAnim": "Events_CG04-6/Events_CG04-6"
+    },
+    "sugarmommyfox/Events_CG08-6": {
+      "name": "Himari — Event CG 08-6 (Spine)",
+      "rig": "spine",
+      "defaultAnim": "Events_CG08-6/_01"
+    },
+    "sugarmommyfox/GameCG09_HotSpring": {
+      "name": "Himari — Late Night Game 09: Hot Spring (Spine)",
+      "rig": "spine",
+      "defaultSkin": "Normal (Pool)",
+      "defaultAnim": "GAME_CG09/GAME_CG09_1_idle & after idle",
+      "audio": {
+        "lang": "JP",
+        "tracks": [
+          "/sugarmommyfox-audio/voice/Voice4.opus",
+          "/sugarmommyfox-audio/voice/Voice17.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk493.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk494.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk495.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk496.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk497.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk498.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk489.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk490.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk491.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk492.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk499.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk500.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk501.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk502.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk503.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk504.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk505.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk506.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk507.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk508.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk509.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk510.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk511.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk512.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk513.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk514.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk521.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk523.opus",
+          "/sugarmommyfox-audio/voice/Voice23.opus"
+        ]
+      },
+      "ctScene": {
+        "bgm": "/sugarmommyfox-audio/bgm/BGM03_B.opus",
+        "phases": [
+          {
+            "label": "Idle (Hot Spring)",
+            "anim": "GAME_CG09/GAME_CG09_1_idle & after idle",
+            "speed": 1.0,
+            "seconds": 5.0,
+            "skins": [
+              "Normal (Pool)"
+            ],
+            "mix": [
+              "GAME_CG09/GAME_CG09_10_fog"
+            ],
+            "sfx": [],
+            "lines": [
+              {
+                "speaker": "Himari",
+                "text": "\"Soaking in the hot spring makes my huge breasts even softer...♥\"",
+                "voice": "/sugarmommyfox-audio/voice/Dirtytalk493.opus",
+                "seconds": 6.04,
+                "sfx": []
+              },
+              {
+                "speaker": "Himari",
+                "text": "\"Nnnng~ You're so rough...♥♥♥\"",
+                "voice": "/sugarmommyfox-audio/voice/Dirtytalk494.opus",
+                "seconds": 4.99,
+                "sfx": []
+              }
+            ]
+          },
+          {
+            "label": "Breast Play",
+            "anim": "GAME_CG09/GAME_CG09_1_idle & after idle",
+            "speed": 1.0,
+            "seconds": 5.0,
+            "skins": [
+              "Breast Play"
+            ],
+            "mix": [
+              "GAME_CG09/GAME_CG09_10_fog"
+            ],
+            "sfx": [
+              "/sugarmommyfox-audio/sfx/SFX_HScene_Water.opus"
+            ],
+            "lines": [
+              {
+                "speaker": "Himari",
+                "text": "\"Soaking in the hot spring makes my huge breasts even softer...♥\"",
+                "voice": "/sugarmommyfox-audio/voice/Dirtytalk493.opus",
+                "seconds": 6.04,
+                "sfx": []
+              },
+              {
+                "speaker": "Himari",
+                "text": "\"Nnnng~ You're so rough...♥♥♥\"",
+                "voice": "/sugarmommyfox-audio/voice/Dirtytalk494.opus",
+                "seconds": 4.99,
+                "sfx": []
+              }
+            ]
+          },
+          {
+            "label": "Butt Play",
+            "anim": "GAME_CG09/GAME_CG09_9_0_butt turn red",
+            "speed": 1.0,
+            "seconds": 4.5,
+            "skins": [
+              "Back & Butt Play"
+            ],
+            "mix": [
+              "GAME_CG09/GAME_CG09_10_fog"
+            ],
+            "sfx": [
+              "/sugarmommyfox-audio/sfx/SFX_HScene_BathBody1.opus"
+            ],
+            "lines": [
+              {
+                "speaker": "Himari",
+                "text": "\"Aah!\"",
+                "voice": "/sugarmommyfox-audio/voice/Dirtytalk499.opus",
+                "seconds": 4.23,
+                "sfx": []
+              },
+              {
+                "speaker": "Himari",
+                "text": "\"Ah! Hurry up and punish your slutty little fox!\"",
+                "voice": "/sugarmommyfox-audio/voice/Dirtytalk500.opus",
+                "seconds": 5.43,
+                "sfx": []
+              }
+            ]
+          },
+          {
+            "label": "Insert",
+            "anim": "GAME_CG09/GAME_CG09_2_insert",
+            "speed": 1.0,
+            "seconds": 4.5,
+            "skins": [
+              "Fuck Play"
+            ],
+            "mix": [
+              "GAME_CG09/GAME_CG09_10_fog"
+            ],
+            "sfx": [],
+            "lines": [
+              {
+                "speaker": "Himari",
+                "text": "\"Nnnng... That huge cock is inside me...♥\"",
+                "voice": "/sugarmommyfox-audio/voice/Dirtytalk503.opus",
+                "seconds": 5.3,
+                "sfx": []
+              },
+              {
+                "speaker": "Himari",
+                "text": "\"Mmm~ The feeling of my pussy being stretched open... I'm addicted...♥\"",
+                "voice": "/sugarmommyfox-audio/voice/Dirtytalk504.opus",
+                "seconds": 7.8,
+                "sfx": []
+              }
+            ]
+          },
+          {
+            "label": "Sex (Hot Spring)",
+            "anim": "GAME_CG09/GAME_CG09_3_fucking",
+            "speed": 1.0,
+            "seconds": 6.0,
+            "skins": [
+              "Fuck Play"
+            ],
+            "mix": [
+              "GAME_CG09/GAME_CG09_10_fog"
+            ],
+            "sfx": [
+              "/sugarmommyfox-audio/sfx/SFX_fuckCollide3.opus"
+            ],
+            "lines": [
+              {
+                "speaker": "Himari",
+                "text": "\"Mmmnn... Hhhnnng! My body is so hot from the hot spring... It makes the pleasure even stronger...♥\"",
+                "voice": "/sugarmommyfox-audio/voice/Dirtytalk507.opus",
+                "seconds": 8.01,
+                "sfx": []
+              },
+              {
+                "speaker": "Himari",
+                "text": "\"Ooooh! Nnnnng! Mmmhh~♥ I-I'm dizzy... Everything from my head to my body is starting to feel strange... \"",
+                "voice": "/sugarmommyfox-audio/voice/Dirtytalk508.opus",
+                "seconds": 8.53,
+                "sfx": []
+              }
+            ]
+          },
+          {
+            "label": "Climax",
+            "anim": "GAME_CG09/GAME_CG09_4_finished",
+            "speed": 1.0,
+            "seconds": 5.5,
+            "skins": [
+              "Fuck Play (Climax)"
+            ],
+            "mix": [
+              "GAME_CG09/GAME_CG09_10_fog"
+            ],
+            "sfx": [
+              "/sugarmommyfox-audio/sfx/SFX_fuckCollide1.opus"
+            ],
+            "lines": [
+              {
+                "speaker": "Himari",
+                "text": "\"Hhnnng~♥ Haaa... Aaah... Even the inside of my body is getting soaked... *Pant*...♥\"",
+                "voice": "/sugarmommyfox-audio/voice/Dirtytalk512.opus",
+                "seconds": 9.18,
+                "sfx": []
+              },
+              {
+                "speaker": "Himari",
+                "text": "\"Gggnnnhhh... You're going to shoot straight through my womb! Being filled up feels too good... Mmmnnn... \"",
+                "voice": "/sugarmommyfox-audio/voice/Dirtytalk513.opus",
+                "seconds": 9.14,
+                "sfx": []
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "sugarmommyfox/GameCG09_HotSpring_Insert": {
+      "name": "Himari — Late Night Game 09: Hot Spring (Close-Up)",
+      "rig": "spine",
+      "defaultSkin": "idle & insert",
+      "defaultAnim": "shot_CG01/GAME_CG09_1_idle & after idle"
+    },
+    "sugarmommyfox/GameCG10_Beach": {
+      "name": "Himari — Late Night Game 10: Beach (Spine)",
+      "rig": "spine",
+      "defaultSkin": "Normal Eyes",
+      "defaultAnim": "Game_CG10/1_Idle",
+      "audio": {
+        "lang": "JP",
+        "tracks": [
+          "/sugarmommyfox-audio/voice/Voice5.opus",
+          "/sugarmommyfox-audio/voice/Voice18.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk524.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk525.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk530.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk526.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk532.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk533.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk534.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk535.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk536.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk537.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk538.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk539.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk548.opus",
+          "/sugarmommyfox-audio/voice/Dirtytalk546.opus",
+          "/sugarmommyfox-audio/voice/Voice23.opus"
+        ]
+      },
+      "ctScene": {
+        "bgm": "/sugarmommyfox-audio/bgm/BGM17_B.opus",
+        "phases": [
+          {
+            "label": "Idle (Beach)",
+            "anim": "Game_CG10/1_Idle",
+            "speed": 1.0,
+            "seconds": 5.0,
+            "skins": [
+              "Normal Eyes"
+            ],
+            "mix": [],
+            "sfx": [],
+            "lines": [
+              {
+                "speaker": "Himari",
+                "text": "\"Ahh... Mmm~ Ride me like a sports car...\"",
+                "voice": "/sugarmommyfox-audio/voice/Dirtytalk524.opus",
+                "seconds": 5.38,
+                "sfx": []
+              },
+              {
+                "speaker": "Himari",
+                "text": "\"Aaaah... This is so obscene...\"",
+                "voice": "/sugarmommyfox-audio/voice/Dirtytalk525.opus",
+                "seconds": 6.26,
+                "sfx": []
+              }
+            ]
+          },
+          {
+            "label": "Sex (Heart Eyes)",
+            "anim": "Game_CG10/2_fucking",
+            "speed": 1.0,
+            "seconds": 6.0,
+            "skins": [
+              "Heart Eyes"
+            ],
+            "mix": [],
+            "sfx": [
+              "/sugarmommyfox-audio/sfx/SFX_fuckWater2.opus"
+            ],
+            "lines": [
+              {
+                "speaker": "Himari",
+                "text": "\"*gasp*... The thrill of having sex in secret is so exciting. I can't take it...\"",
+                "voice": "/sugarmommyfox-audio/voice/Dirtytalk532.opus",
+                "seconds": 7.85,
+                "sfx": []
+              },
+              {
+                "speaker": "Himari",
+                "text": "\"Mmmmh... Haaa... *MOAN*... I want to keep my voice down, but it feels too good... Unnh...unhh...unhh!!!\"",
+                "voice": "/sugarmommyfox-audio/voice/Dirtytalk533.opus",
+                "seconds": 9.93,
+                "sfx": []
+              }
+            ]
+          },
+          {
+            "label": "Sex (Tongue Out)",
+            "anim": "Game_CG10/2_fucking",
+            "speed": 1.25,
+            "seconds": 5.5,
+            "skins": [
+              "Heart Eyes (Tongue)"
+            ],
+            "mix": [],
+            "sfx": [
+              "/sugarmommyfox-audio/sfx/SFX_fuckCollide4.opus"
+            ],
+            "lines": [
+              {
+                "speaker": "Himari",
+                "text": "\"Mmm... Ooh! It feels so good~♥ Haaa... Aaah! I'm completely filled up...♥♥\"",
+                "voice": "/sugarmommyfox-audio/voice/Dirtytalk534.opus",
+                "seconds": 7.58,
+                "sfx": []
+              },
+              {
+                "speaker": "Himari",
+                "text": "\"Aahh... Mmmnnh... Yaaaa...♥\"",
+                "voice": "/sugarmommyfox-audio/voice/Dirtytalk535.opus",
+                "seconds": 4.97,
+                "sfx": []
+              }
+            ]
+          },
+          {
+            "label": "Climax",
+            "anim": "Game_CG10/3_finished",
+            "speed": 1.0,
+            "seconds": 5.5,
+            "skins": [
+              "Eyes Closed (Tongue)"
+            ],
+            "mix": [],
+            "sfx": [
+              "/sugarmommyfox-audio/sfx/SFX_fuckCollide8.opus"
+            ],
+            "lines": [
+              {
+                "speaker": "Himari",
+                "text": "\"Hhnnng... Mmmmnn... *Moan*...\"",
+                "voice": "/sugarmommyfox-audio/voice/Dirtytalk537.opus",
+                "seconds": 4.3,
+                "sfx": []
+              },
+              {
+                "speaker": "Himari",
+                "text": "\"Haa... Aaah! All your semen is pouring inside me... Mmmnnnn! My womb is drinking every last drop... I'm so happy...♥\"",
+                "voice": "/sugarmommyfox-audio/voice/Dirtytalk538.opus",
+                "seconds": 9.15,
+                "sfx": []
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "sugarmommyfox/GameCG10_Beach_Insert": {
+      "name": "Himari — Late Night Game 10: Beach (Close-Up)",
+      "rig": "spine",
+      "defaultSkin": "zamen",
+      "defaultAnim": "Shot_CG02/1_Idle"
+    }
+  },
+  "cgs": {
+    "sugarmommyfox-cg/qcg/QCG_01_ThreeTail": {
+      "name": "Chibi Q-CG 01 (3-Tail) — Workaholic",
+      "group": "qcg"
+    },
+    "sugarmommyfox-cg/qcg/QCG_02_ThreeTail": {
+      "name": "Chibi Q-CG 02 (3-Tail) — Daydreamer",
+      "group": "qcg"
+    },
+    "sugarmommyfox-cg/qcg/QCG_03_ThreeTail": {
+      "name": "Chibi Q-CG 03 (3-Tail) — Hungover",
+      "group": "qcg"
+    },
+    "sugarmommyfox-cg/qcg/QCG_04_ThreeTail": {
+      "name": "Chibi Q-CG 04 (3-Tail) — New Outfit",
+      "group": "qcg"
+    },
+    "sugarmommyfox-cg/qcg/QCG_05_ThreeTail": {
+      "name": "Chibi Q-CG 05 (3-Tail) — Making Breakfast",
+      "group": "qcg"
+    },
+    "sugarmommyfox-cg/qcg/QCG_06_ThreeTail": {
+      "name": "Chibi Q-CG 06 (3-Tail) — Mischief",
+      "group": "qcg"
+    },
+    "sugarmommyfox-cg/qcg/QCG_07_ThreeTail": {
+      "name": "Chibi Q-CG 07 (3-Tail) — Singing",
+      "group": "qcg"
+    },
+    "sugarmommyfox-cg/qcg/QCG_08_ThreeTail": {
+      "name": "Chibi Q-CG 08 (3-Tail) — Shopping",
+      "group": "qcg"
+    },
+    "sugarmommyfox-cg/qcg/QCG_09_ThreeTail": {
+      "name": "Chibi Q-CG 09 (3-Tail) — Punching Machine",
+      "group": "qcg"
+    },
+    "sugarmommyfox-cg/qcg/QCG_10_ThreeTail": {
+      "name": "Chibi Q-CG 10 (3-Tail) — Dance Machine",
+      "group": "qcg"
+    },
+    "sugarmommyfox-cg/qcg/QCG_11_ThreeTail": {
+      "name": "Chibi Q-CG 11 (3-Tail) — Darts",
+      "group": "qcg"
+    },
+    "sugarmommyfox-cg/qcg/QCG_12_ThreeTail": {
+      "name": "Chibi Q-CG 12 (3-Tail) — Carousel",
+      "group": "qcg"
+    },
+    "sugarmommyfox-cg/qcg/QCG_13_ThreeTail": {
+      "name": "Chibi Q-CG 13 (3-Tail) — Haunted House",
+      "group": "qcg"
+    },
+    "sugarmommyfox-cg/qcg/QCG_14_ThreeTail": {
+      "name": "Chibi Q-CG 14 (3-Tail) — Ferris Wheel",
+      "group": "qcg"
+    },
+    "sugarmommyfox-cg/qcg/QCG_15_ThreeTail": {
+      "name": "Chibi Q-CG 15 (3-Tail) — Watermelon Smashing",
+      "group": "qcg"
+    },
+    "sugarmommyfox-cg/qcg/QCG_16_ThreeTail": {
+      "name": "Chibi Q-CG 16 (3-Tail) — Sunbathing",
+      "group": "qcg"
+    },
+    "sugarmommyfox-cg/qcg/QCG_17_ThreeTail": {
+      "name": "Chibi Q-CG 17 (3-Tail) — Swim Ring",
+      "group": "qcg"
+    },
+    "sugarmommyfox-cg/qcg/QCG_18_ThreeTail": {
+      "name": "Chibi Q-CG 18 (3-Tail) — Juice Jam",
+      "group": "qcg"
+    },
+    "sugarmommyfox-cg/qcg/QCG_19_ThreeTail": {
+      "name": "Chibi Q-CG 19 (3-Tail) — Coffee Kick",
+      "group": "qcg"
+    },
+    "sugarmommyfox-cg/qcg/QCG_20_ThreeTail": {
+      "name": "Chibi Q-CG 20 (3-Tail) — Blissful Black Tea",
+      "group": "qcg"
+    },
+    "sugarmommyfox-cg/bg/BG04_Izakaya": {
+      "name": "Background — Izakaya",
+      "group": "bg"
+    },
+    "sugarmommyfox-cg/bg/BG06_Lounge_StreamRoom_Day": {
+      "name": "Background — Lounge & Stream Room (Day)",
+      "group": "bg"
+    },
+    "sugarmommyfox-cg/bg/BG07_OpenAir_HotSpring_Night": {
+      "name": "Background — Open-Air Hot Spring (Night)",
+      "group": "bg"
+    },
+    "sugarmommyfox-cg/bg/BG08_BlackCompany_Entrance_Day": {
+      "name": "Background — Black Company Entrance (Day)",
+      "group": "bg"
+    },
+    "sugarmommyfox-cg/bg/BG10_ShoppingStreet_Evening": {
+      "name": "Background — Shopping Street (Evening)",
+      "group": "bg"
+    },
+    "sugarmommyfox-cg/bg/BG10_ShoppingStreet_Night": {
+      "name": "Background — Shopping Street (Night)",
+      "group": "bg"
+    },
+    "sugarmommyfox-cg/bg/BG10_ShoppingStreet_Day": {
+      "name": "Background — Shopping Street (Day)",
+      "group": "bg"
+    },
+    "sugarmommyfox-cg/bg/BG13_PhotoStudio": {
+      "name": "Background — Photo Studio",
+      "group": "bg"
+    },
+    "sugarmommyfox-cg/bg/Beach_Daytime": {
+      "name": "Background — Beach (Day)",
+      "group": "bg"
+    },
+    "sugarmommyfox-cg/bg/Beach_Night": {
+      "name": "Background — Beach (Night)",
+      "group": "bg"
+    },
+    "sugarmommyfox-cg/bg/Beach_Sunset": {
+      "name": "Background — Beach (Sunset)",
+      "group": "bg"
+    },
+    "sugarmommyfox-cg/date/Date_CG01_Morning_OL_1": {
+      "name": "Date — Date CG01 Morning OL 1",
+      "group": "date"
+    },
+    "sugarmommyfox-cg/date/Date_CG01_Morning_OL_2": {
+      "name": "Date — Date CG01 Morning OL 2",
+      "group": "date"
+    },
+    "sugarmommyfox-cg/date/Date_CG01_Morning_OL_3": {
+      "name": "Date — Date CG01 Morning OL 3",
+      "group": "date"
+    },
+    "sugarmommyfox-cg/date/Date_CG01_Morning_OL_4": {
+      "name": "Date — Date CG01 Morning OL 4",
+      "group": "date"
+    },
+    "sugarmommyfox-cg/date/Date_CG01_Morning_OL_5": {
+      "name": "Date — Date CG01 Morning OL 5",
+      "group": "date"
+    },
+    "sugarmommyfox-cg/date/Date_CG01_Morning_OL_6": {
+      "name": "Date — Date CG01 Morning OL 6",
+      "group": "date"
+    },
+    "sugarmommyfox-cg/date/Date_CG01_Morning_OL_7": {
+      "name": "Date — Date CG01 Morning OL 7",
+      "group": "date"
+    },
+    "sugarmommyfox-cg/date/Date_CG01_Morning_OL_8": {
+      "name": "Date — Date CG01 Morning OL 8",
+      "group": "date"
+    },
+    "sugarmommyfox-cg/date/Date_CG01_Morning_OL_9": {
+      "name": "Date — Date CG01 Morning OL 9",
+      "group": "date"
+    },
+    "sugarmommyfox-cg/date/Date_CG01_Morning_dating_1": {
+      "name": "Date — Date CG01 Morning dating 1",
+      "group": "date"
+    },
+    "sugarmommyfox-cg/date/Date_CG01_Morning_dating_2": {
+      "name": "Date — Date CG01 Morning dating 2",
+      "group": "date"
+    },
+    "sugarmommyfox-cg/date/Date_CG01_Morning_dating_3": {
+      "name": "Date — Date CG01 Morning dating 3",
+      "group": "date"
+    },
+    "sugarmommyfox-cg/date/Date_CG01_Morning_dating_4": {
+      "name": "Date — Date CG01 Morning dating 4",
+      "group": "date"
+    },
+    "sugarmommyfox-cg/date/Date_CG01_Morning_dating_5": {
+      "name": "Date — Date CG01 Morning dating 5",
+      "group": "date"
+    },
+    "sugarmommyfox-cg/date/Date_CG01_Morning_dating_6": {
+      "name": "Date — Date CG01 Morning dating 6",
+      "group": "date"
+    },
+    "sugarmommyfox-cg/date/Date_CG01_Morning_dating_7": {
+      "name": "Date — Date CG01 Morning dating 7",
+      "group": "date"
+    },
+    "sugarmommyfox-cg/date/Date_CG01_Morning_dating_8": {
+      "name": "Date — Date CG01 Morning dating 8",
+      "group": "date"
+    },
+    "sugarmommyfox-cg/date/Date_CG01_Morning_dating_9": {
+      "name": "Date — Date CG01 Morning dating 9",
+      "group": "date"
+    },
+    "sugarmommyfox-cg/date/Date_CG01_Morning_under_1": {
+      "name": "Date — Date CG01 Morning under 1",
+      "group": "date"
+    },
+    "sugarmommyfox-cg/date/Date_CG01_Morning_under_2": {
+      "name": "Date — Date CG01 Morning under 2",
+      "group": "date"
+    },
+    "sugarmommyfox-cg/date/Date_CG01_Morning_under_3": {
+      "name": "Date — Date CG01 Morning under 3",
+      "group": "date"
+    },
+    "sugarmommyfox-cg/date/Date_CG01_Morning_under_4": {
+      "name": "Date — Date CG01 Morning under 4",
+      "group": "date"
+    },
+    "sugarmommyfox-cg/date/Date_CG01_Morning_under_5": {
+      "name": "Date — Date CG01 Morning under 5",
+      "group": "date"
+    },
+    "sugarmommyfox-cg/date/Date_CG01_Morning_under_6": {
+      "name": "Date — Date CG01 Morning under 6",
+      "group": "date"
+    },
+    "sugarmommyfox-cg/date/Date_CG01_Morning_under_7": {
+      "name": "Date — Date CG01 Morning under 7",
+      "group": "date"
+    },
+    "sugarmommyfox-cg/date/Date_CG01_Morning_under_8": {
+      "name": "Date — Date CG01 Morning under 8",
+      "group": "date"
+    },
+    "sugarmommyfox-cg/date/Date_CG01_Morning_under_9": {
+      "name": "Date — Date CG01 Morning under 9",
+      "group": "date"
+    },
+    "sugarmommyfox-cg/date/Date_CG01_Sunset_OL_1": {
+      "name": "Date — Date CG01 Sunset OL 1",
+      "group": "date"
+    },
+    "sugarmommyfox-cg/date/Date_CG01_Sunset_OL_2": {
+      "name": "Date — Date CG01 Sunset OL 2",
+      "group": "date"
+    },
+    "sugarmommyfox-cg/date/Date_CG01_Sunset_OL_3": {
+      "name": "Date — Date CG01 Sunset OL 3",
+      "group": "date"
+    },
+    "sugarmommyfox-cg/date/Date_CG01_Sunset_OL_4": {
+      "name": "Date — Date CG01 Sunset OL 4",
+      "group": "date"
+    },
+    "sugarmommyfox-cg/date/Date_CG01_Sunset_OL_5": {
+      "name": "Date — Date CG01 Sunset OL 5",
+      "group": "date"
+    },
+    "sugarmommyfox-cg/date/Date_CG01_Sunset_OL_6": {
+      "name": "Date — Date CG01 Sunset OL 6",
+      "group": "date"
+    },
+    "sugarmommyfox-cg/date/Date_CG01_Sunset_OL_7": {
+      "name": "Date — Date CG01 Sunset OL 7",
+      "group": "date"
+    },
+    "sugarmommyfox-cg/date/Date_CG01_Sunset_OL_8": {
+      "name": "Date — Date CG01 Sunset OL 8",
+      "group": "date"
+    },
+    "sugarmommyfox-cg/date/Date_CG01_Sunset_OL_9": {
+      "name": "Date — Date CG01 Sunset OL 9",
+      "group": "date"
+    },
+    "sugarmommyfox-cg/date/Date_CG01_Sunset_dating_1": {
+      "name": "Date — Date CG01 Sunset dating 1",
+      "group": "date"
+    },
+    "sugarmommyfox-cg/date/Date_CG01_Sunset_dating_2": {
+      "name": "Date — Date CG01 Sunset dating 2",
+      "group": "date"
+    },
+    "sugarmommyfox-cg/date/Date_CG01_Sunset_dating_3": {
+      "name": "Date — Date CG01 Sunset dating 3",
+      "group": "date"
+    },
+    "sugarmommyfox-cg/date/Date_CG01_Sunset_dating_4": {
+      "name": "Date — Date CG01 Sunset dating 4",
+      "group": "date"
+    },
+    "sugarmommyfox-cg/date/Date_CG01_Sunset_dating_5": {
+      "name": "Date — Date CG01 Sunset dating 5",
+      "group": "date"
+    },
+    "sugarmommyfox-cg/date/Date_CG01_Sunset_dating_6": {
+      "name": "Date — Date CG01 Sunset dating 6",
+      "group": "date"
+    },
+    "sugarmommyfox-cg/date/Date_CG01_Sunset_dating_7": {
+      "name": "Date — Date CG01 Sunset dating 7",
+      "group": "date"
+    },
+    "sugarmommyfox-cg/date/Date_CG01_Sunset_dating_8": {
+      "name": "Date — Date CG01 Sunset dating 8",
+      "group": "date"
+    },
+    "sugarmommyfox-cg/date/Date_CG01_Sunset_dating_9": {
+      "name": "Date — Date CG01 Sunset dating 9",
+      "group": "date"
+    },
+    "sugarmommyfox-cg/date/Date_CG01_Sunset_under_1": {
+      "name": "Date — Date CG01 Sunset under 1",
+      "group": "date"
+    },
+    "sugarmommyfox-cg/date/Date_CG01_Sunset_under_2": {
+      "name": "Date — Date CG01 Sunset under 2",
+      "group": "date"
+    },
+    "sugarmommyfox-cg/date/Date_CG01_Sunset_under_3": {
+      "name": "Date — Date CG01 Sunset under 3",
+      "group": "date"
+    },
+    "sugarmommyfox-cg/date/Date_CG01_Sunset_under_4": {
+      "name": "Date — Date CG01 Sunset under 4",
+      "group": "date"
+    },
+    "sugarmommyfox-cg/date/Date_CG01_Sunset_under_5": {
+      "name": "Date — Date CG01 Sunset under 5",
+      "group": "date"
+    },
+    "sugarmommyfox-cg/date/Date_CG01_Sunset_under_6": {
+      "name": "Date — Date CG01 Sunset under 6",
+      "group": "date"
+    },
+    "sugarmommyfox-cg/date/Date_CG01_Sunset_under_7": {
+      "name": "Date — Date CG01 Sunset under 7",
+      "group": "date"
+    },
+    "sugarmommyfox-cg/date/Date_CG01_Sunset_under_8": {
+      "name": "Date — Date CG01 Sunset under 8",
+      "group": "date"
+    },
+    "sugarmommyfox-cg/date/Date_CG01_Sunset_under_9": {
+      "name": "Date — Date CG01 Sunset under 9",
+      "group": "date"
+    },
+    "sugarmommyfox-cg/dynamic/Dynamic_CG01_A_1": {
+      "name": "July - 04 — Dynamic CG01 A 1",
+      "group": "dynamic"
+    },
+    "sugarmommyfox-cg/dynamic/Dynamic_CG01_A_2": {
+      "name": "July - 04 — Dynamic CG01 A 2",
+      "group": "dynamic"
+    },
+    "sugarmommyfox-cg/dynamic/Dynamic_CG01_A_3": {
+      "name": "July - 04 — Dynamic CG01 A 3",
+      "group": "dynamic"
+    },
+    "sugarmommyfox-cg/dynamic/Dynamic_CG01_B_1": {
+      "name": "Prologue — Dynamic CG01 B 1",
+      "group": "dynamic"
+    },
+    "sugarmommyfox-cg/dynamic/Dynamic_CG01_B_2": {
+      "name": "Prologue — Dynamic CG01 B 2",
+      "group": "dynamic"
+    },
+    "sugarmommyfox-cg/dynamic/Dynamic_CG01_B_3": {
+      "name": "Prologue — Dynamic CG01 B 3",
+      "group": "dynamic"
+    },
+    "sugarmommyfox-cg/dynamic/Dynamic_CG01_C_1": {
+      "name": "January - 03 — Dynamic CG01 C 1",
+      "group": "dynamic"
+    },
+    "sugarmommyfox-cg/dynamic/Dynamic_CG01_C_2": {
+      "name": "January - 03 — Dynamic CG01 C 2",
+      "group": "dynamic"
+    },
+    "sugarmommyfox-cg/dynamic/Dynamic_CG01_C_3": {
+      "name": "January - 03 — Dynamic CG01 C 3",
+      "group": "dynamic"
+    },
+    "sugarmommyfox-cg/dynamic/Dynamic_CG01_D_1": {
+      "name": "March - 02 — Dynamic CG01 D 1",
+      "group": "dynamic"
+    },
+    "sugarmommyfox-cg/dynamic/Dynamic_CG01_D_2": {
+      "name": "March - 02 — Dynamic CG01 D 2",
+      "group": "dynamic"
+    },
+    "sugarmommyfox-cg/dynamic/Dynamic_CG01_D_3": {
+      "name": "March - 02 — Dynamic CG01 D 3",
+      "group": "dynamic"
+    },
+    "sugarmommyfox-cg/dynamic/Dynamic_CG02_1": {
+      "name": "Prologue — Dynamic CG02 1",
+      "group": "dynamic"
+    },
+    "sugarmommyfox-cg/dynamic/Dynamic_CG02_2": {
+      "name": "Prologue — Dynamic CG02 2",
+      "group": "dynamic"
+    },
+    "sugarmommyfox-cg/dynamic/Dynamic_CG02_3": {
+      "name": "Prologue — Dynamic CG02 3",
+      "group": "dynamic"
+    },
+    "sugarmommyfox-cg/dynamic/Dynamic_CG03_1": {
+      "name": "Prologue — Dynamic CG03 1",
+      "group": "dynamic"
+    },
+    "sugarmommyfox-cg/dynamic/Dynamic_CG03_2": {
+      "name": "Prologue — Dynamic CG03 2",
+      "group": "dynamic"
+    },
+    "sugarmommyfox-cg/dynamic/Dynamic_CG03_3": {
+      "name": "Prologue — Dynamic CG03 3",
+      "group": "dynamic"
+    },
+    "sugarmommyfox-cg/dynamic/Dynamic_CG03_4": {
+      "name": "Prologue — Dynamic CG03 4",
+      "group": "dynamic"
+    },
+    "sugarmommyfox-cg/dynamic/Dynamic_CG03_5": {
+      "name": "Prologue — Dynamic CG03 5",
+      "group": "dynamic"
+    },
+    "sugarmommyfox-cg/dynamic/Dynamic_CG03_6": {
+      "name": "Prologue — Dynamic CG03 6",
+      "group": "dynamic"
+    },
+    "sugarmommyfox-cg/events/Events_CG00_1": {
+      "name": "Prologue — Events CG00 1",
+      "group": "events"
+    },
+    "sugarmommyfox-cg/events/Events_CG00_2": {
+      "name": "Prologue — Events CG00 2",
+      "group": "events"
+    },
+    "sugarmommyfox-cg/events/Events_CG01-1_1": {
+      "name": "Event — Events CG01-1 1",
+      "group": "events"
+    },
+    "sugarmommyfox-cg/events/Events_CG01-1_2": {
+      "name": "Event — Events CG01-1 2",
+      "group": "events"
+    },
+    "sugarmommyfox-cg/events/Events_CG01-1_3": {
+      "name": "Event — Events CG01-1 3",
+      "group": "events"
+    },
+    "sugarmommyfox-cg/events/Events_CG01-1_4": {
+      "name": "Event — Events CG01-1 4",
+      "group": "events"
+    },
+    "sugarmommyfox-cg/events/Events_CG01-1_5": {
+      "name": "Event — Events CG01-1 5",
+      "group": "events"
+    },
+    "sugarmommyfox-cg/events/Events_CG01-2_1": {
+      "name": "Event — Events CG01-2 1",
+      "group": "events"
+    },
+    "sugarmommyfox-cg/events/Events_CG01-2_2": {
+      "name": "Event — Events CG01-2 2",
+      "group": "events"
+    },
+    "sugarmommyfox-cg/events/Events_CG01-2_3": {
+      "name": "Event — Events CG01-2 3",
+      "group": "events"
+    },
+    "sugarmommyfox-cg/events/Events_CG02-1_1": {
+      "name": "February — Events CG02-1 1",
+      "group": "events"
+    },
+    "sugarmommyfox-cg/events/Events_CG02-1_2": {
+      "name": "February — Events CG02-1 2",
+      "group": "events"
+    },
+    "sugarmommyfox-cg/events/Events_CG02-1_3": {
+      "name": "February — Events CG02-1 3",
+      "group": "events"
+    },
+    "sugarmommyfox-cg/events/Events_CG02-2_1": {
+      "name": "February — Events CG02-2 1",
+      "group": "events"
+    },
+    "sugarmommyfox-cg/events/Events_CG02-2_2": {
+      "name": "February — Events CG02-2 2",
+      "group": "events"
+    },
+    "sugarmommyfox-cg/events/Events_CG02-2_3": {
+      "name": "February — Events CG02-2 3",
+      "group": "events"
+    },
+    "sugarmommyfox-cg/events/Events_CG02-2_4": {
+      "name": "February — Events CG02-2 4",
+      "group": "events"
+    },
+    "sugarmommyfox-cg/events/Events_CG02-2_5": {
+      "name": "February — Events CG02-2 5",
+      "group": "events"
+    },
+    "sugarmommyfox-cg/events/Events_CG02-3_1": {
+      "name": "Event — Events CG02-3 1",
+      "group": "events"
+    },
+    "sugarmommyfox-cg/events/Events_CG02-3_2": {
+      "name": "Event — Events CG02-3 2",
+      "group": "events"
+    },
+    "sugarmommyfox-cg/events/Events_CG02-3_3": {
+      "name": "Event — Events CG02-3 3",
+      "group": "events"
+    },
+    "sugarmommyfox-cg/events/Events_CG02-3_4": {
+      "name": "Event — Events CG02-3 4",
+      "group": "events"
+    },
+    "sugarmommyfox-cg/events/Events_CG02-4_1": {
+      "name": "Intercrural Intro — Events CG02-4 1",
+      "group": "events"
+    },
+    "sugarmommyfox-cg/events/Events_CG02-4_2": {
+      "name": "Intercrural Intro — Events CG02-4 2",
+      "group": "events"
+    },
+    "sugarmommyfox-cg/events/Events_CG02-4_3": {
+      "name": "Intercrural Intro — Events CG02-4 3",
+      "group": "events"
+    },
+    "sugarmommyfox-cg/events/Events_CG03-1": {
+      "name": "March - 03 — Events CG03-1",
+      "group": "events"
+    },
+    "sugarmommyfox-cg/events/Events_CG04-1_1": {
+      "name": "Event — Events CG04-1 1",
+      "group": "events"
+    },
+    "sugarmommyfox-cg/events/Events_CG04-1_2": {
+      "name": "Event — Events CG04-1 2",
+      "group": "events"
+    },
+    "sugarmommyfox-cg/events/Events_CG04-1_3": {
+      "name": "Event — Events CG04-1 3",
+      "group": "events"
+    },
+    "sugarmommyfox-cg/events/Events_CG04-1_4": {
+      "name": "Event — Events CG04-1 4",
+      "group": "events"
+    },
+    "sugarmommyfox-cg/events/Events_CG04-1_5": {
+      "name": "Event — Events CG04-1 5",
+      "group": "events"
+    },
+    "sugarmommyfox-cg/events/Events_CG04-1_6": {
+      "name": "Event — Events CG04-1 6",
+      "group": "events"
+    },
+    "sugarmommyfox-cg/events/Events_CG04-1_7": {
+      "name": "Event — Events CG04-1 7",
+      "group": "events"
+    },
+    "sugarmommyfox-cg/events/Events_CG04-2_1": {
+      "name": "April - 02 — Events CG04-2 1",
+      "group": "events"
+    },
+    "sugarmommyfox-cg/events/Events_CG04-2_2": {
+      "name": "April - 02 — Events CG04-2 2",
+      "group": "events"
+    },
+    "sugarmommyfox-cg/events/Events_CG04-2_3": {
+      "name": "April - 02 — Events CG04-2 3",
+      "group": "events"
+    },
+    "sugarmommyfox-cg/events/Events_CG04-2_4": {
+      "name": "April - 02 — Events CG04-2 4",
+      "group": "events"
+    },
+    "sugarmommyfox-cg/events/Events_CG04-2_5": {
+      "name": "April - 02 — Events CG04-2 5",
+      "group": "events"
+    },
+    "sugarmommyfox-cg/events/Events_CG04-3_1": {
+      "name": "Event — Events CG04-3 1",
+      "group": "events"
+    },
+    "sugarmommyfox-cg/events/Events_CG04-3_2": {
+      "name": "Event — Events CG04-3 2",
+      "group": "events"
+    },
+    "sugarmommyfox-cg/events/Events_CG04-3_3": {
+      "name": "Event — Events CG04-3 3",
+      "group": "events"
+    },
+    "sugarmommyfox-cg/events/Events_CG04-4_1": {
+      "name": "April - 03 — Events CG04-4 1",
+      "group": "events"
+    },
+    "sugarmommyfox-cg/events/Events_CG04-4_2": {
+      "name": "April - 03 — Events CG04-4 2",
+      "group": "events"
+    },
+    "sugarmommyfox-cg/events/Events_CG04-4_3": {
+      "name": "April - 03 — Events CG04-4 3",
+      "group": "events"
+    },
+    "sugarmommyfox-cg/events/Events_CG04-4_4": {
+      "name": "April - 03 — Events CG04-4 4",
+      "group": "events"
+    },
+    "sugarmommyfox-cg/events/Events_CG04-5_1": {
+      "name": "April - 03 — Events CG04-5 1",
+      "group": "events"
+    },
+    "sugarmommyfox-cg/events/Events_CG04-5_2": {
+      "name": "April - 03 — Events CG04-5 2",
+      "group": "events"
+    },
+    "sugarmommyfox-cg/events/Events_CG04-6_1": {
+      "name": "Anal Intro — Events CG04-6 1",
+      "group": "events"
+    },
+    "sugarmommyfox-cg/events/Events_CG04-6_2": {
+      "name": "Anal Intro — Events CG04-6 2",
+      "group": "events"
+    },
+    "sugarmommyfox-cg/events/Events_CG04-7_1": {
+      "name": "Oral Intro — Events CG04-7 1",
+      "group": "events"
+    },
+    "sugarmommyfox-cg/events/Events_CG04-7_2": {
+      "name": "Oral Intro — Events CG04-7 2",
+      "group": "events"
+    },
+    "sugarmommyfox-cg/events/Events_CG05-0_1": {
+      "name": "May - 01 — Events CG05-0 1",
+      "group": "events"
+    },
+    "sugarmommyfox-cg/events/Events_CG05-0_2": {
+      "name": "May - 01 — Events CG05-0 2",
+      "group": "events"
+    },
+    "sugarmommyfox-cg/events/Events_CG05-0_3": {
+      "name": "May - 01 — Events CG05-0 3",
+      "group": "events"
+    },
+    "sugarmommyfox-cg/events/Events_CG05-0_4": {
+      "name": "May - 01 — Events CG05-0 4",
+      "group": "events"
+    },
+    "sugarmommyfox-cg/events/Events_CG05-0_5": {
+      "name": "May - 01 — Events CG05-0 5",
+      "group": "events"
+    },
+    "sugarmommyfox-cg/events/Events_CG05-0_6": {
+      "name": "May - 01 — Events CG05-0 6",
+      "group": "events"
+    },
+    "sugarmommyfox-cg/events/Events_CG05-1_1": {
+      "name": "May - 02 — Events CG05-1 1",
+      "group": "events"
+    },
+    "sugarmommyfox-cg/events/Events_CG05-1_2": {
+      "name": "May - 02 — Events CG05-1 2",
+      "group": "events"
+    },
+    "sugarmommyfox-cg/events/Events_CG05-1_3": {
+      "name": "May - 02 — Events CG05-1 3",
+      "group": "events"
+    },
+    "sugarmommyfox-cg/events/Events_CG05-1_4": {
+      "name": "May - 02 — Events CG05-1 4",
+      "group": "events"
+    },
+    "sugarmommyfox-cg/events/Events_CG05-2_1": {
+      "name": "May - 02 — Events CG05-2 1",
+      "group": "events"
+    },
+    "sugarmommyfox-cg/events/Events_CG05-2_2": {
+      "name": "May - 02 — Events CG05-2 2",
+      "group": "events"
+    },
+    "sugarmommyfox-cg/events/Events_CG06-1_1": {
+      "name": "June - 01 — Events CG06-1 1",
+      "group": "events"
+    },
+    "sugarmommyfox-cg/events/Events_CG06-1_2": {
+      "name": "June - 01 — Events CG06-1 2",
+      "group": "events"
+    },
+    "sugarmommyfox-cg/events/Events_CG06-1_3": {
+      "name": "June - 01 — Events CG06-1 3",
+      "group": "events"
+    },
+    "sugarmommyfox-cg/events/Events_CG06-2_1": {
+      "name": "June - 02 — Events CG06-2 1",
+      "group": "events"
+    },
+    "sugarmommyfox-cg/events/Events_CG06-2_2": {
+      "name": "June - 02 — Events CG06-2 2",
+      "group": "events"
+    },
+    "sugarmommyfox-cg/events/Events_CG06-2_2_WithoutFish": {
+      "name": "Event — Events CG06-2 2 WithoutFish",
+      "group": "events"
+    },
+    "sugarmommyfox-cg/events/Events_CG06-2_3": {
+      "name": "June - 02 — Events CG06-2 3",
+      "group": "events"
+    },
+    "sugarmommyfox-cg/events/Events_CG06-2_4": {
+      "name": "June - 02 — Events CG06-2 4",
+      "group": "events"
+    },
+    "sugarmommyfox-cg/events/Events_CG06-2_5": {
+      "name": "June - 02 — Events CG06-2 5",
+      "group": "events"
+    },
+    "sugarmommyfox-cg/events/Events_CG06-2_6": {
+      "name": "June - 02 — Events CG06-2 6",
+      "group": "events"
+    },
+    "sugarmommyfox-cg/events/Events_CG06-2_7": {
+      "name": "June - 02 — Events CG06-2 7",
+      "group": "events"
+    },
+    "sugarmommyfox-cg/events/Events_CG07-1_1": {
+      "name": "July - 01 — Events CG07-1 1",
+      "group": "events"
+    },
+    "sugarmommyfox-cg/events/Events_CG07-1_2": {
+      "name": "July - 01 — Events CG07-1 2",
+      "group": "events"
+    },
+    "sugarmommyfox-cg/events/Events_CG07-1_3": {
+      "name": "July - 01 — Events CG07-1 3",
+      "group": "events"
+    },
+    "sugarmommyfox-cg/events/Events_CG07-1_4": {
+      "name": "July - 01 — Events CG07-1 4",
+      "group": "events"
+    },
+    "sugarmommyfox-cg/events/Events_CG07-1_5": {
+      "name": "July - 01 — Events CG07-1 5",
+      "group": "events"
+    },
+    "sugarmommyfox-cg/events/Events_CG07-1_6": {
+      "name": "July - 01 — Events CG07-1 6",
+      "group": "events"
+    },
+    "sugarmommyfox-cg/events/Events_CG07-3_1": {
+      "name": "July - 02 — Events CG07-3 1",
+      "group": "events"
+    },
+    "sugarmommyfox-cg/events/Events_CG07-3_2": {
+      "name": "July - 02 — Events CG07-3 2",
+      "group": "events"
+    },
+    "sugarmommyfox-cg/events/Events_CG07-3_3": {
+      "name": "July - 02 — Events CG07-3 3",
+      "group": "events"
+    },
+    "sugarmommyfox-cg/events/Events_CG07-3_4": {
+      "name": "July - 02 — Events CG07-3 4",
+      "group": "events"
+    },
+    "sugarmommyfox-cg/events/Events_CG07-3_5": {
+      "name": "July - 02 — Events CG07-3 5",
+      "group": "events"
+    },
+    "sugarmommyfox-cg/events/Events_CG07-4": {
+      "name": "July - 03 — Events CG07-4",
+      "group": "events"
+    },
+    "sugarmommyfox-cg/events/Events_CG07-5_1": {
+      "name": "July - 03 — Events CG07-5 1",
+      "group": "events"
+    },
+    "sugarmommyfox-cg/events/Events_CG07-5_2": {
+      "name": "July - 03 — Events CG07-5 2",
+      "group": "events"
+    },
+    "sugarmommyfox-cg/events/Events_CG07-7_1": {
+      "name": "July - 05 — Events CG07-7 1",
+      "group": "events"
+    },
+    "sugarmommyfox-cg/events/Events_CG07-7_2": {
+      "name": "July - 05 — Events CG07-7 2",
+      "group": "events"
+    },
+    "sugarmommyfox-cg/events/Events_CG07-7_3": {
+      "name": "July - 05 — Events CG07-7 3",
+      "group": "events"
+    },
+    "sugarmommyfox-cg/events/Events_CG07-7_4": {
+      "name": "July - 05 — Events CG07-7 4",
+      "group": "events"
+    },
+    "sugarmommyfox-cg/events/Events_CG08-1_1": {
+      "name": "August - 01 — Events CG08-1 1",
+      "group": "events"
+    },
+    "sugarmommyfox-cg/events/Events_CG08-1_2": {
+      "name": "August - 01 — Events CG08-1 2",
+      "group": "events"
+    },
+    "sugarmommyfox-cg/events/Events_CG08-1_3": {
+      "name": "August - 01 — Events CG08-1 3",
+      "group": "events"
+    },
+    "sugarmommyfox-cg/events/Events_CG08-2_1": {
+      "name": "August - 02 — Events CG08-2 1",
+      "group": "events"
+    },
+    "sugarmommyfox-cg/events/Events_CG08-2_2": {
+      "name": "August - 02 — Events CG08-2 2",
+      "group": "events"
+    },
+    "sugarmommyfox-cg/events/Events_CG08-2_3": {
+      "name": "August - 02 — Events CG08-2 3",
+      "group": "events"
+    },
+    "sugarmommyfox-cg/events/Events_CG08-2_4": {
+      "name": "August - 02 — Events CG08-2 4",
+      "group": "events"
+    },
+    "sugarmommyfox-cg/events/Events_CG08-2_5": {
+      "name": "August - 02 — Events CG08-2 5",
+      "group": "events"
+    },
+    "sugarmommyfox-cg/events/Events_CG08-3_1": {
+      "name": "August - 03 — Events CG08-3 1",
+      "group": "events"
+    },
+    "sugarmommyfox-cg/events/Events_CG08-3_2": {
+      "name": "August - 03 — Events CG08-3 2",
+      "group": "events"
+    },
+    "sugarmommyfox-cg/events/Events_CG08-3_3": {
+      "name": "August - 03 — Events CG08-3 3",
+      "group": "events"
+    },
+    "sugarmommyfox-cg/events/Events_CG08-3_4": {
+      "name": "Event — Events CG08-3 4",
+      "group": "events"
+    },
+    "sugarmommyfox-cg/events/Events_CG08-4_1": {
+      "name": "August - 04 — Events CG08-4 1",
+      "group": "events"
+    },
+    "sugarmommyfox-cg/events/Events_CG08-4_2": {
+      "name": "August - 04 — Events CG08-4 2",
+      "group": "events"
+    },
+    "sugarmommyfox-cg/events/Events_CG08-4_3": {
+      "name": "August - 04 — Events CG08-4 3",
+      "group": "events"
+    },
+    "sugarmommyfox-cg/events/Events_CG08-4_4": {
+      "name": "August - 04 — Events CG08-4 4",
+      "group": "events"
+    },
+    "sugarmommyfox-cg/events/Events_CG08-4_5": {
+      "name": "August - 04 — Events CG08-4 5",
+      "group": "events"
+    },
+    "sugarmommyfox-cg/events/Events_CG08-5_1": {
+      "name": "August - 05 — Events CG08-5 1",
+      "group": "events"
+    },
+    "sugarmommyfox-cg/events/Events_CG08-5_2": {
+      "name": "August - 05 — Events CG08-5 2",
+      "group": "events"
+    },
+    "sugarmommyfox-cg/events/Events_CG08-5_3": {
+      "name": "August - 05 — Events CG08-5 3",
+      "group": "events"
+    },
+    "sugarmommyfox-cg/events/Events_CG08-6_1": {
+      "name": "Hot Spring — Events CG08-6 1",
+      "group": "events"
+    },
+    "sugarmommyfox-cg/events/Events_CG08-6_2": {
+      "name": "Hot Spring — Events CG08-6 2",
+      "group": "events"
+    },
+    "sugarmommyfox-cg/events/Events_CG08-6_3": {
+      "name": "Hot Spring — Events CG08-6 3",
+      "group": "events"
+    },
+    "sugarmommyfox-cg/events/Events_CG08-6_4": {
+      "name": "Hot Spring — Events CG08-6 4",
+      "group": "events"
+    },
+    "sugarmommyfox-cg/events/Events_CG08-7_1": {
+      "name": "August - 02 — Events CG08-7 1",
+      "group": "events"
+    },
+    "sugarmommyfox-cg/events/Events_CG08-7_2": {
+      "name": "August - 02 — Events CG08-7 2",
+      "group": "events"
+    },
+    "sugarmommyfox-cg/bg/Shrine_Rebuilt_Daytime": {
+      "name": "Background — Rebuilt Shrine (Day)",
+      "group": "bg"
+    },
+    "sugarmommyfox-cg/bg/Alley_Night": {
+      "name": "Background — Dark Alley (Night)",
+      "group": "bg"
+    },
+    "sugarmommyfox-cg/qcg/QCG_01_Chibi": {
+      "name": "Chibi Q-CG 01 — Workaholic",
+      "group": "qcg"
+    },
+    "sugarmommyfox-cg/qcg/QCG_10_Chibi": {
+      "name": "Chibi Q-CG 10 — Dance Machine",
+      "group": "qcg"
+    },
+    "sugarmommyfox-cg/qcg/QCG_11_Chibi": {
+      "name": "Chibi Q-CG 11 — Darts",
+      "group": "qcg"
+    },
+    "sugarmommyfox-cg/qcg/QCG_12_Chibi": {
+      "name": "Chibi Q-CG 12 — Carousel",
+      "group": "qcg"
+    },
+    "sugarmommyfox-cg/qcg/QCG_13_Chibi": {
+      "name": "Chibi Q-CG 13 — Haunted House",
+      "group": "qcg"
+    },
+    "sugarmommyfox-cg/qcg/QCG_14_Chibi": {
+      "name": "Chibi Q-CG 14 — Ferris Wheel",
+      "group": "qcg"
+    },
+    "sugarmommyfox-cg/qcg/QCG_15_Chibi": {
+      "name": "Chibi Q-CG 15 — Watermelon Smashing",
+      "group": "qcg"
+    },
+    "sugarmommyfox-cg/qcg/QCG_16_Chibi": {
+      "name": "Chibi Q-CG 16 — Sunbathing",
+      "group": "qcg"
+    },
+    "sugarmommyfox-cg/qcg/QCG_17_Chibi": {
+      "name": "Chibi Q-CG 17 — Swim Ring",
+      "group": "qcg"
+    },
+    "sugarmommyfox-cg/qcg/QCG_18_Chibi": {
+      "name": "Chibi Q-CG 18 — Juice Jam",
+      "group": "qcg"
+    },
+    "sugarmommyfox-cg/qcg/QCG_19_Chibi": {
+      "name": "Chibi Q-CG 19 — Coffee Kick",
+      "group": "qcg"
+    },
+    "sugarmommyfox-cg/qcg/QCG_02_Chibi": {
+      "name": "Chibi Q-CG 02 — Daydreamer",
+      "group": "qcg"
+    },
+    "sugarmommyfox-cg/qcg/QCG_20_Chibi": {
+      "name": "Chibi Q-CG 20 — Blissful Black Tea",
+      "group": "qcg"
+    },
+    "sugarmommyfox-cg/qcg/QCG_03_Chibi": {
+      "name": "Chibi Q-CG 03 — Hungover",
+      "group": "qcg"
+    },
+    "sugarmommyfox-cg/qcg/QCG_04_Chibi": {
+      "name": "Chibi Q-CG 04 — New Outfit",
+      "group": "qcg"
+    },
+    "sugarmommyfox-cg/qcg/QCG_05_Chibi": {
+      "name": "Chibi Q-CG 05 — Making Breakfast",
+      "group": "qcg"
+    },
+    "sugarmommyfox-cg/qcg/QCG_06_Chibi": {
+      "name": "Chibi Q-CG 06 — Mischief",
+      "group": "qcg"
+    },
+    "sugarmommyfox-cg/qcg/QCG_07_Chibi": {
+      "name": "Chibi Q-CG 07 — Singing",
+      "group": "qcg"
+    },
+    "sugarmommyfox-cg/qcg/QCG_08_Chibi": {
+      "name": "Chibi Q-CG 08 — Shopping",
+      "group": "qcg"
+    },
+    "sugarmommyfox-cg/qcg/QCG_09_Chibi": {
+      "name": "Chibi Q-CG 09 — Punching Machine",
+      "group": "qcg"
+    },
+    "sugarmommyfox-cg/bg/Park_Daytime": {
+      "name": "Background — Park (Day)",
+      "group": "bg"
+    },
+    "sugarmommyfox-cg/bg/Park_Night": {
+      "name": "Background — Park (Night)",
+      "group": "bg"
+    },
+    "sugarmommyfox-cg/bg/BG05_AgencyLobby_Day": {
+      "name": "Background — Agency HQ Lobby (Day)",
+      "group": "bg"
+    },
+    "sugarmommyfox-cg/bg/BG05_AgencyLobby_Sunset": {
+      "name": "Background — Agency HQ Lobby (Sunset)",
+      "group": "bg"
+    },
+    "sugarmommyfox-cg/bg/BG01_HimariHome_Night": {
+      "name": "Background — Himari's Home (Night)",
+      "group": "bg"
+    },
+    "sugarmommyfox-cg/bg/BG02_Bedroom_Night_Moonlight": {
+      "name": "Background — Bedroom (Night, Moonlight)",
+      "group": "bg"
+    },
+    "sugarmommyfox-cg/bg/BG02_Bedroom_Night_LightsOn": {
+      "name": "Background — Bedroom (Night, Lights On)",
+      "group": "bg"
+    },
+    "sugarmommyfox-cg/bg/BG01_HimariHome_Night_TV": {
+      "name": "Background — Himari's Home (Night, TV On)",
+      "group": "bg"
+    },
+    "sugarmommyfox-cg/bg/BG01_HimariHome_Noon": {
+      "name": "Background — Himari's Home (Noon)",
+      "group": "bg"
+    },
+    "sugarmommyfox-cg/bg/BG11_Aquarium": {
+      "name": "Background — Aquarium",
+      "group": "bg"
+    },
+    "sugarmommyfox-cg/bg/BG03_Bathroom_Night_Steam": {
+      "name": "Background — Bathroom (Night, Steam)",
+      "group": "bg"
+    },
+    "sugarmommyfox-cg/bg/BG03_Bathroom_Morning_Clear": {
+      "name": "Background — Bathroom (Morning, Clear)",
+      "group": "bg"
+    },
+    "sugarmommyfox-cg/bg/BG01_HimariHome_Morning": {
+      "name": "Background — Himari's Home (Morning)",
+      "group": "bg"
+    },
+    "sugarmommyfox-cg/bg/BG02_Bedroom_Morning_Curtains": {
+      "name": "Background — Bedroom (Morning, Curtains Open)",
+      "group": "bg"
+    },
+    "sugarmommyfox-cg/bg/BG12_HairSalon_Evening": {
+      "name": "Background — Hair Salon (Evening)",
+      "group": "bg"
+    },
+    "sugarmommyfox-cg/bg/BG12_HairSalon_Night": {
+      "name": "Background — Hair Salon (Night)",
+      "group": "bg"
+    },
+    "sugarmommyfox-cg/bg/BG12_HairSalon_Day": {
+      "name": "Background — Hair Salon (Day)",
+      "group": "bg"
+    }
+  },
+  "videos": {
+    "sugarmommyfox-video/comic/P4046_En": {
+      "name": "Prequel Comic 05 — Pages 40–46 (EN)",
+      "bytes": 68031255
+    },
+    "sugarmommyfox-video/comic/P0713_En": {
+      "name": "Prequel Comic 02 — Pages 07–13 (EN)",
+      "bytes": 57495676
+    },
+    "sugarmommyfox-video/comic/P0106_En": {
+      "name": "Prequel Comic 01 — Pages 01–06 (EN)",
+      "bytes": 20919712
+    },
+    "sugarmommyfox-video/comic/P2239_En": {
+      "name": "Prequel Comic 04 — Pages 22–39 (EN)",
+      "bytes": 166855217
+    },
+    "sugarmommyfox-video/comic/P1421_En": {
+      "name": "Prequel Comic 03 — Pages 14–21 (EN)",
+      "bytes": 54380015
+    },
+    "sugarmommyfox-video/ending/1110_youko": {
+      "name": "Ending Theme — Youko",
+      "bytes": 83472258
+    }
+  }
+}

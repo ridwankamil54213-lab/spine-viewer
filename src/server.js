@@ -1535,6 +1535,25 @@ const GAME_ROOTS = [
 		spineRuntime: "4.1",
 		pmaDefault: true,
 	},
+	// Sugar-Mommied by a Fox Babe (2026-12-14, Fox House / Mango Party, Unity Mono, Steam 4424120).
+	// 8 Live2D Cubism 5.0 H-Scenes + 9 Spine 4.3.26 rigs + WebP CG gallery + 6 WebM videos + Opus audio.
+	// Urutan penting: suffix -video / -cg harus sebelum nama dasar.
+	{
+		match: "sugarmommyfox-video",
+		key: "sugarmommyfox-video",
+		label: "Sugar-Mommied by a Fox Babe — Video",
+	},
+	{
+		match: "sugarmommyfox-cg",
+		key: "sugarmommyfox-cg",
+		label: "Sugar-Mommied by a Fox Babe — CG",
+	},
+	{
+		match: "sugarmommyfox",
+		key: "sugarmommyfox",
+		label: "Sugar-Mommied by a Fox Babe",
+		pmaDefault: false,
+	},
 	// Daily Life with My Succubus Boss (Final, RPG Maker MV, Steam 2059310).
 	// Urutan penting: suffix -cg harus sebelum nama dasar.
 	{
@@ -2488,6 +2507,7 @@ function scanModels() {
 	applySuccubusBossScenes(models);
 	applySuccubusBossInteractive(models);
 	applySuccubusBossDefaults(models);
+	applySugarMommyFoxMeta(models);
 	applyArkrecodeLovetalk(models);
 	// Lost Sword: fold each character's unit + lobby + pet + cutscene videos
 	// into one family so the "Varian" dropdown carries them all. Videos stay in
@@ -2709,6 +2729,8 @@ function scanVideos(models) {
 	scanVideoFolder(models, "mirai-stream-video", "Mirai's Midnight Stream — Video");
 	// Take Me to the Dungeon!! Ending & Hot Spring WebM videos.
 	scanVideoFolder(models, "takemedungeon-video", "Take Me to the Dungeon!! — Video");
+	// Sugar-Mommied by a Fox Babe EN prequel comic & ending WebM videos.
+	scanVideoFolder(models, "sugarmommyfox-video", "Sugar-Mommied by a Fox Babe — Video");
 }
 
 /**
@@ -3529,6 +3551,72 @@ function applyMiraiStreamMeta(models) {
 		}
 	}
 	if (hits) console.log(`  mirai-str : ${hits} model/CG/video diberi nama, suara JP & timeline EN`);
+}
+
+/**
+ * Sugar-Mommied by a Fox Babe (Fox House / Mango Party, Steam 4424120):
+ * 8 Live2D Cubism 5.0 H-Scenes, 9 Spine 4.3.26 rigs, CG gallery & 6 videos
+ * dengan nama EN, defaultSkin/defaultAnim, suara JP & timeline ctScene.
+ */
+function applySugarMommyFoxMeta(models) {
+	let data;
+	try {
+		data = JSON.parse(fs.readFileSync(path.join(DATA, "sugarmommyfox-meta.json"), "utf8"));
+	} catch {
+		return;
+	}
+	const modMap = data.models || {};
+	const cgMap = data.cgs || {};
+	const vidMap = data.videos || {};
+	let hits = 0;
+	for (const m of models) {
+		if (m.game === "sugarmommyfox") {
+			const rec = modMap[m.id];
+			if (!rec) continue;
+			if (rec.name) m.name = rec.name;
+			if (rec.defaultSkin) m.defaultSkin = rec.defaultSkin;
+			if (rec.defaultAnim) m.defaultAnim = rec.defaultAnim;
+			m.character = {
+				name: "Himari",
+				plain: "Himari",
+				source: "sugarmommyfox",
+				rarity: null,
+				class: rec.rig === "live2d" ? "Live2D" : "Spine",
+				element: null,
+				skin: rec.name || null,
+				code: String(m.id).split("/").pop(),
+				rig: rec.rig || "spine",
+			};
+			if (rec.audio?.tracks?.length) m.audio = rec.audio;
+			if (rec.ctScene?.phases?.length) m.ctScene = rec.ctScene;
+			hits++;
+		} else if (m.game === "sugarmommyfox-cg") {
+			const rec = cgMap[m.id];
+			if (!rec) continue;
+			if (rec.name) m.name = rec.name;
+			m.character = {
+				name: rec.name || m.name,
+				skin: null,
+				source: "sugarmommyfox-cg",
+				rarity: null,
+				type: rec.group || "cg",
+			};
+			hits++;
+		} else if (m.game === "sugarmommyfox-video") {
+			const rec = vidMap[m.id];
+			if (!rec) continue;
+			if (rec.name) m.name = rec.name;
+			m.character = {
+				name: rec.name || m.name,
+				skin: null,
+				source: "sugarmommyfox-video",
+				rarity: null,
+				type: "video",
+			};
+			hits++;
+		}
+	}
+	if (hits) console.log(`  fox babe  : ${hits} model/CG/video diberi nama EN, suara JP & timeline`);
 }
 
 function applyPeepingdmScenes(models) {
@@ -4814,6 +4902,7 @@ function getModels({ force = false } = {}) {
 			applySuccubusBossScenes(cache.models);
 			applySuccubusBossInteractive(cache.models);
 			applySuccubusBossDefaults(cache.models);
+			applySugarMommyFoxMeta(cache.models);
 			applyArkrecodeLovetalk(cache.models);
 			console.log(`[cache] memakai cache ${persisted.models.length} model`);
 			return cache.models;
@@ -7734,6 +7823,15 @@ app.use(
 app.use(
 	"/succubusboss-audio",
 	express.static(path.join(ASSETS, "succubusboss-audio"), {
+		fallthrough: false,
+		maxAge: "7d",
+		immutable: true,
+	})
+);
+// Sugar-Mommied by a Fox Babe JP voices, H-SFX, dan BGM (.opus).
+app.use(
+	"/sugarmommyfox-audio",
+	express.static(path.join(ASSETS, "sugarmommyfox-audio"), {
 		fallthrough: false,
 		maxAge: "7d",
 		immutable: true,
