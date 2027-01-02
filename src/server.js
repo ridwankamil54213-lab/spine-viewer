@@ -3453,9 +3453,14 @@ function applyMiraiMeta(models) {
 	} catch {
 		return;
 	}
+	let l2dIntMap = {};
+	try {
+		l2dIntMap = JSON.parse(fs.readFileSync(path.join(DATA, "mirai-live2d-interactive.json"), "utf8"));
+	} catch { /* belum dibuat */ }
 	const modMap = data.models || {};
 	const cgMap = data.cgs || {};
 	let hits = 0;
+	let l2iHits = 0;
 	for (const m of models) {
 		if (m.game === "mirai") {
 			const rec = modMap[m.id];
@@ -3474,6 +3479,10 @@ function applyMiraiMeta(models) {
 			};
 			if (rec.audio?.tracks?.length) m.audio = rec.audio;
 			if (rec.ctScene?.phases?.length) m.ctScene = rec.ctScene;
+			if (l2dIntMap[m.id]) {
+				m.l2dInt = l2dIntMap[m.id];
+				l2iHits++;
+			}
 			hits++;
 		} else if (m.game === "mirai-cg") {
 			const rec = cgMap[m.id];
@@ -3490,7 +3499,7 @@ function applyMiraiMeta(models) {
 			hits++;
 		}
 	}
-	if (hits) console.log(`  mirai     : ${hits} model/CG diberi nama, suara JP & timeline H-scene`);
+	if (hits) console.log(`  mirai     : ${hits} model/CG diberi nama, suara JP & timeline H-scene (${l2iHits} Live2D interaktif)`);
 }
 
 function applyMiraiStreamMeta(models) {
@@ -5118,6 +5127,102 @@ app.get("/api/crosscore/voices", (req, res) => {
 		res.type("application/json").send(raw);
 	} catch (err) {
 		res.status(404).json({ error: err.message });
+	}
+});
+
+// Global command-palette search lintas semua game (100k+ model, <20ms dari cache).
+app.get("/api/search", (req, res) => {
+	try {
+		const qRaw = typeof req.query.q === "string" ? req.query.q.trim().toLowerCase() : "";
+		const type = typeof req.query.type === "string" ? req.query.type.trim().toLowerCase() : "all";
+		const limit = Math.min(150, Math.max(1, Number(req.query.limit) || 60));
+		const tokens = qRaw ? qRaw.split(/\s+/).filter(Boolean) : [];
+		const models = getModels({ force: false });
+
+		const isInteractive = (m) =>
+			Boolean(m.l2dInt || m.mtMode || m.skMode || m.lsMode || m.ccMode || m.khMode || m.ctScene?.phases?.length);
+		const isVoiced = (m) =>
+			Boolean(m.audio?.tracks?.length || m.ctScene?.phases?.some((p) => p.lines?.some((l) => l.voice)));
+		const fmtOf = (m) => m.format || (m.spine ? "spine" : "spine");
+
+		const scored = [];
+		let total = 0;
+
+		for (let i = 0; i < models.length; i++) {
+			const m = models[i];
+			const fmt = fmtOf(m);
+			const inter = isInteractive(m);
+			const voiced = isVoiced(m);
+			if (type === "live2d" && fmt !== "live2d") continue;
+			else if (type === "spine" && (fmt === "live2d" || fmt === "image" || fmt === "video" || fmt === "3d")) continue;
+			else if (type === "interactive" && !inter) continue;
+			else if (type === "voiced" && !voiced) continue;
+			else if (type === "cg" && fmt !== "image") continue;
+			else if (type === "video" && fmt !== "video") continue;
+			else if (type === "3d" && fmt !== "3d") continue;
+
+			const nameL = String(m.name || "").toLowerCase();
+			const charL = String(m.character?.name || m.character?.plain || "").toLowerCase();
+			const skinL = String(m.character?.skin || "").toLowerCase();
+			const gameL = String(m.gameLabel || m.game || "").toLowerCase();
+			const idL = String(m.id || "").toLowerCase();
+
+			let score = 0;
+			if (tokens.length) {
+				let okAll = true;
+				for (let t = 0; t < tokens.length; t++) {
+					const tok = tokens[t];
+					if (nameL.includes(tok)) {
+						score += nameL.startsWith(tok) ? 14 : 9;
+					} else if (charL.includes(tok)) {
+						score += charL.startsWith(tok) ? 12 : 8;
+					} else if (skinL.includes(tok)) {
+						score += 6;
+					} else if (gameL.includes(tok)) {
+						score += 4;
+					} else if (idL.includes(tok)) {
+						score += 3;
+					} else {
+						okAll = false;
+						break;
+					}
+				}
+				if (!okAll) continue;
+			} else {
+				// Empty query: surface interactive / Live2D / voiced rigs first
+				if (inter) score += 20;
+				if (fmt === "live2d") score += 10;
+				if (voiced) score += 6;
+				if (fmt === "image") score -= 4;
+			}
+			if (inter) score += 2;
+			if (fmt === "live2d") score += 1;
+
+			total++;
+			if (scored.length < limit * 4) {
+				scored.push({ score, m, fmt, inter, voiced });
+			} else if (score > scored[scored.length - 1].score) {
+				scored[scored.length - 1] = { score, m, fmt, inter, voiced };
+			}
+		}
+
+		scored.sort((a, b) => b.score - a.score || String(a.m.name || "").localeCompare(String(b.m.name || "")));
+		const results = scored.slice(0, limit).map(({ m, fmt, inter, voiced }) => ({
+			id: m.id,
+			game: m.game || "",
+			gameLabel: m.gameLabel || m.game || "",
+			name: m.name || m.id,
+			charName: m.character?.name || "",
+			format: fmt,
+			spine: m.spine || null,
+			interactive: inter,
+			voiced,
+			animCount: Array.isArray(m.animations) ? m.animations.length : 0,
+		}));
+
+		res.json({ total, results });
+	} catch (err) {
+		res.status(500).json({ error: String(err?.message || err) });
 	}
 });
 

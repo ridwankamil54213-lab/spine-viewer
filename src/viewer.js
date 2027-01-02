@@ -417,6 +417,26 @@ const el = {
 	lsBar: $("#ls-bar"),
 	ccBar: $("#cc-bar"),
 	l2dIntBar: $("#l2d-int-bar"),
+	inspMix: $("#insp-mix"),
+	mixSkinSearch: $("#mix-skin-search"),
+	mixSkinReset: $("#mix-skin-reset"),
+	mixSkinList: $("#mix-skin-list"),
+	mixTrackClearAll: $("#mix-track-clear-all"),
+	mixTrackList: $("#mix-track-list"),
+	inspLive2d: $("#insp-live2d"),
+	l2dInspSearch: $("#l2d-insp-search"),
+	l2dInspModeParams: $("#l2d-insp-mode-params"),
+	l2dInspModeParts: $("#l2d-insp-mode-parts"),
+	l2dInspReset: $("#l2d-insp-reset"),
+	l2dInspList: $("#l2d-insp-list"),
+	l2dInspCount: $("#l2d-insp-count"),
+	cmdkBtn: $("#cmdk-btn"),
+	cmdkModal: $("#cmdk-modal"),
+	cmdkInput: $("#cmdk-input"),
+	cmdkClose: $("#cmdk-close"),
+	cmdkChips: $("#cmdk-chips"),
+	cmdkList: $("#cmdk-list"),
+	cmdkStatus: $("#cmdk-status"),
 	khBar: $("#kh-bar"),
 	khPos: $("#kh-pos"),
 	khAct: $("#kh-act"),
@@ -774,6 +794,8 @@ function destroyCurrent({ removeFromStage = true } = {}) {
 	lsDispose();
 	ccDispose();
 	l2dIntDispose();
+	l2dInspDispose();
+	spMixResetState();
 	const s = spine;
 	const d = live2dDispose;
 	// Clear both referents FIRST so a re-entrant teardown is a no-op.
@@ -3947,6 +3969,11 @@ async function loadLive2DModel(model) {
 	lsRender(model);
 	ccRender(model);
 	l2dIntRender(model);
+	l2dInspAttach(live2d);
+	if (insp.open) {
+		if (insp.tab === "slots" || insp.tab === "mix") setInspectorTab("live2d");
+		else if (insp.tab === "live2d") renderLive2DInspector();
+	}
 
 	tl.anim = null;
 	if (!el.timeline.hidden) renderTimeline();
@@ -4684,6 +4711,8 @@ async function loadModelBody(model) {
 		if (insp.open) {
 			renderSkinOptions();
 			renderSlots();
+			if (insp.tab === "live2d") setInspectorTab("slots");
+			else if (insp.tab === "mix") renderSpineMixInspector();
 		}
 
 		setAnimation(el.animSelect.value, true);
@@ -10088,12 +10117,16 @@ function setInspectorTab(tab) {
 		b.classList.toggle("is-on", b.dataset.tab === tab);
 	}
 	el.slotList.closest(".insp-body").hidden = tab !== "slots";
+	if (el.inspMix) el.inspMix.hidden = tab !== "mix";
+	if (el.inspLive2d) el.inspLive2d.hidden = tab !== "live2d";
 	el.cmpResult.closest(".insp-body").hidden = tab !== "compare";
 	// Panel A/B ikut tersinkron saat tabnya dibuka (mis. setelah reload
 	// permalink yang menyimpan mode A/B).
 	abSyncUI();
 	if (tab === "compare") renderCompareOptions();
 	if (tab === "slots") renderSlots();
+	if (tab === "mix") renderSpineMixInspector();
+	if (tab === "live2d") renderLive2DInspector();
 }
 
 function setInspectorVisible(on) {
@@ -10108,7 +10141,11 @@ function setInspectorVisible(on) {
 	}
 	if (on) {
 		renderSkinOptions();
-		setInspectorTab(insp.tab);
+		const targetTab =
+			isLive2D(current) && (insp.tab === "slots" || insp.tab === "mix")
+				? "live2d"
+				: (!isLive2D(current) && insp.tab === "live2d" ? "slots" : insp.tab);
+		setInspectorTab(targetTab);
 	} else if (spine?.skeleton) {
 		// leaving the panel: drop any per-slot overrides so the model snaps back
 		spine.skeleton.setSlotsToSetupPose();
@@ -10138,6 +10175,9 @@ function initInspector() {
 		insp.query = el.slotSearch.value;
 		renderSlots();
 	});
+	initLive2DInspector();
+	initSpineMixInspector();
+	initCommandPalette();
 	el.slotSkin?.addEventListener("change", () => {
 		insp.skin = el.slotSkin.value;
 		// "(tanpa skin)" resets to the setup pose
@@ -15249,6 +15289,656 @@ function l2dIntRender(model) {
 	if (L2I.zonesOn) l2dIntDrawZones();
 }
 window.l2dInt = L2I;
+
+/* ============================================================================
+ * Feature 1: Universal Live2D Inspector (Params + Part Opacity for ALL Live2D)
+ * ============================================================================ */
+const L2D_INSP = {
+	im: null,
+	afterMotionFn: null,
+	beforeUpdateFn: null,
+	mode: "params", // "params" | "parts"
+	query: "",
+	params: [],     // [{ idx, id, min, max, def }]
+	parts: [],      // [{ idx, id, def }]
+	paramOvr: new Map(), // idx -> value
+	partOvr: new Map(),  // idx -> opacity (0..1)
+};
+
+function l2dInspDispose() {
+	if (L2D_INSP.im) {
+		try { L2D_INSP.im.off?.("afterMotionUpdate", L2D_INSP.afterMotionFn); } catch { /* ignore */ }
+		try { L2D_INSP.im.off?.("beforeModelUpdate", L2D_INSP.beforeUpdateFn); } catch { /* ignore */ }
+	}
+	L2D_INSP.im = null;
+	L2D_INSP.afterMotionFn = null;
+	L2D_INSP.beforeUpdateFn = null;
+	L2D_INSP.params = [];
+	L2D_INSP.parts = [];
+	L2D_INSP.paramOvr.clear();
+	L2D_INSP.partOvr.clear();
+}
+
+function l2dInspAttach(live2d) {
+	l2dInspDispose();
+	const im = live2d?.internalModel;
+	const core = im?.coreModel;
+	if (!im || !core) return;
+	const rawP = core._model?.parameters;
+	const pIds = rawP?.ids || core._parameterIds || [];
+	const pMins = rawP?.minimumValues || core._parameterMinimumValues || [];
+	const pMaxs = rawP?.maximumValues || core._parameterMaximumValues || [];
+	const pDefs = rawP?.defaultValues || core._parameterDefaultValues || [];
+	const params = [];
+	for (let i = 0; i < pIds.length; i++) {
+		const min = Number(pMins[i] ?? 0);
+		const max = Number(pMaxs[i] ?? 1);
+		if (Math.abs(max - min) < 1e-6) continue;
+		params.push({ idx: i, id: String(pIds[i]), min, max, def: Number(pDefs[i] ?? 0) });
+	}
+	const rawParts = core._model?.parts;
+	const partIds = rawParts?.ids || core._partIds || [];
+	const partOps = rawParts?.opacities || [];
+	const parts = [];
+	for (let i = 0; i < partIds.length; i++) {
+		parts.push({ idx: i, id: String(partIds[i]), def: Number(partOps[i] ?? 1) });
+	}
+
+	L2D_INSP.im = im;
+	L2D_INSP.params = params;
+	L2D_INSP.parts = parts;
+	L2D_INSP.afterMotionFn = () => {
+		if (!L2D_INSP.paramOvr.size || !core) return;
+		for (const [idx, val] of L2D_INSP.paramOvr.entries()) {
+			try { core.setParameterValueByIndex(idx, val); } catch { /* ignore */ }
+		}
+	};
+	L2D_INSP.beforeUpdateFn = () => {
+		if (!L2D_INSP.partOvr.size || !core) return;
+		for (const [idx, op] of L2D_INSP.partOvr.entries()) {
+			try { core.setPartOpacityByIndex(idx, op); } catch { /* ignore */ }
+		}
+	};
+	im.on?.("afterMotionUpdate", L2D_INSP.afterMotionFn);
+	im.on?.("beforeModelUpdate", L2D_INSP.beforeUpdateFn);
+}
+
+function renderLive2DInspector() {
+	const box = el.l2dInspList;
+	if (!box) return;
+	box.innerHTML = "";
+	if (!isLive2D(current) || !L2D_INSP.im) {
+		box.innerHTML = `<div class="cmp-empty">Buka model Live2D untuk menginspeksi parameter &amp; part opacity secara langsung.</div>`;
+		if (el.l2dInspCount) el.l2dInspCount.textContent = "—";
+		return;
+	}
+	const q = L2D_INSP.query.trim().toLowerCase();
+	if (L2D_INSP.mode === "params") {
+		const list = q
+			? L2D_INSP.params.filter((p) => p.id.toLowerCase().includes(q))
+			: L2D_INSP.params;
+		const limit = 180;
+		const shown = list.slice(0, limit);
+		const core = L2D_INSP.im.coreModel;
+		for (const p of shown) {
+			const isMod = L2D_INSP.paramOvr.has(p.idx);
+			let cur = p.def;
+			if (isMod) cur = L2D_INSP.paramOvr.get(p.idx);
+			else {
+				try { cur = Number(core.getParameterValueByIndex?.(p.idx) ?? p.def); } catch { cur = p.def; }
+			}
+			const row = document.createElement("div");
+			row.className = "l2d-insp-row" + (isMod ? " is-mod" : "");
+			const head = document.createElement("div");
+			head.className = "l2d-insp-row-head";
+			const nm = document.createElement("span");
+			nm.className = "l2d-insp-row-name";
+			nm.textContent = p.id;
+			nm.title = `${p.id} [${p.min}..${p.max}] (klik 2× slider untuk reset)`;
+			const val = document.createElement("span");
+			val.className = "l2d-insp-row-val";
+			val.textContent = cur.toFixed(2);
+			head.append(nm, val);
+			const inp = document.createElement("input");
+			inp.type = "range";
+			inp.min = String(p.min);
+			inp.max = String(p.max);
+			inp.step = String((p.max - p.min) > 4 ? 0.1 : 0.01);
+			inp.value = String(cur);
+			inp.addEventListener("input", () => {
+				const v = Number(inp.value);
+				L2D_INSP.paramOvr.set(p.idx, v);
+				val.textContent = v.toFixed(2);
+				row.classList.add("is-mod");
+			});
+			inp.addEventListener("dblclick", () => {
+				L2D_INSP.paramOvr.delete(p.idx);
+				inp.value = String(p.def);
+				val.textContent = p.def.toFixed(2);
+				row.classList.remove("is-mod");
+				try { core.setParameterValueByIndex(p.idx, p.def); } catch { /* ignore */ }
+			});
+			row.append(head, inp);
+			box.appendChild(row);
+		}
+		if (el.l2dInspCount) {
+			el.l2dInspCount.textContent =
+				`${shown.length}${list.length > shown.length ? "/" + list.length : ""} parameter · ${L2D_INSP.paramOvr.size} diubah`;
+		}
+	} else {
+		const list = q
+			? L2D_INSP.parts.filter((p) => p.id.toLowerCase().includes(q))
+			: L2D_INSP.parts;
+		const core = L2D_INSP.im.coreModel;
+		for (const p of list) {
+			const op = L2D_INSP.partOvr.has(p.idx) ? L2D_INSP.partOvr.get(p.idx) : p.def;
+			const row = document.createElement("div");
+			row.className = "l2d-part-row" + (op < 0.05 ? " is-hidden" : "");
+			const eye = document.createElement("button");
+			eye.type = "button";
+			eye.className = "l2d-part-eye";
+			eye.textContent = op < 0.05 ? "✕" : "◉";
+			eye.title = "Sembunyikan / tampilkan part";
+			const nm = document.createElement("span");
+			nm.className = "l2d-part-name";
+			nm.textContent = p.id;
+			nm.title = p.id;
+			const rng = document.createElement("input");
+			rng.type = "range";
+			rng.min = "0";
+			rng.max = "1";
+			rng.step = "0.05";
+			rng.value = String(op);
+			const applyOp = (v) => {
+				if (Math.abs(v - p.def) < 1e-3) L2D_INSP.partOvr.delete(p.idx);
+				else L2D_INSP.partOvr.set(p.idx, v);
+				try { core.setPartOpacityByIndex(p.idx, v); } catch { /* ignore */ }
+				rng.value = String(v);
+				eye.textContent = v < 0.05 ? "✕" : "◉";
+				row.classList.toggle("is-hidden", v < 0.05);
+			};
+			eye.addEventListener("click", () => applyOp(Number(rng.value) < 0.05 ? 1 : 0));
+			rng.addEventListener("input", () => applyOp(Number(rng.value)));
+			row.append(eye, nm, rng);
+			box.appendChild(row);
+		}
+		if (el.l2dInspCount) {
+			el.l2dInspCount.textContent = `${list.length} parts · ${L2D_INSP.partOvr.size} diubah`;
+		}
+	}
+}
+
+function initLive2DInspector() {
+	el.l2dInspSearch?.addEventListener("input", () => {
+		L2D_INSP.query = el.l2dInspSearch.value;
+		renderLive2DInspector();
+	});
+	for (const btn of [el.l2dInspModeParams, el.l2dInspModeParts]) {
+		btn?.addEventListener("click", () => {
+			L2D_INSP.mode = btn.dataset.mode;
+			el.l2dInspModeParams?.classList.toggle("is-on", L2D_INSP.mode === "params");
+			el.l2dInspModeParts?.classList.toggle("is-on", L2D_INSP.mode === "parts");
+			renderLive2DInspector();
+		});
+	}
+	el.l2dInspReset?.addEventListener("click", () => {
+		const core = L2D_INSP.im?.coreModel;
+		if (core) {
+			for (const p of L2D_INSP.params) {
+				if (L2D_INSP.paramOvr.has(p.idx)) {
+					try { core.setParameterValueByIndex(p.idx, p.def); } catch { /* ignore */ }
+				}
+			}
+			for (const p of L2D_INSP.parts) {
+				if (L2D_INSP.partOvr.has(p.idx)) {
+					try { core.setPartOpacityByIndex(p.idx, p.def); } catch { /* ignore */ }
+				}
+			}
+		}
+		L2D_INSP.paramOvr.clear();
+		L2D_INSP.partOvr.clear();
+		renderLive2DInspector();
+	});
+}
+
+/* ============================================================================
+ * Feature 4: Spine Multi-Skin Combiner & Multi-Track Animation Mixer (Track 1-3)
+ * ============================================================================ */
+const SP_MIX = {
+	skins: new Set(),
+	skinQuery: "",
+	tracks: {
+		1: { anim: "", loop: true, alpha: 1.0, speed: 1.0 },
+		2: { anim: "", loop: true, alpha: 1.0, speed: 1.0 },
+		3: { anim: "", loop: true, alpha: 1.0, speed: 1.0 },
+	},
+};
+
+function spMixResetState() {
+	SP_MIX.skins.clear();
+	for (const t of [1, 2, 3]) {
+		SP_MIX.tracks[t] = { anim: "", loop: true, alpha: 1.0, speed: 1.0 };
+	}
+}
+
+function spMixApplySkins() {
+	const sk = spine?.skeleton;
+	const data = spine?.spineData || sk?.data;
+	if (!sk || !data) return;
+	const names = [...SP_MIX.skins];
+	const found = names.map((n) => data.findSkin?.(n)).filter(Boolean);
+	try {
+		if (!found.length) {
+			const def = data.findSkin?.("default") || data.skins?.[0] || null;
+			sk.setSkin(def);
+		} else if (found.length === 1) {
+			sk.setSkin(found[0]);
+		} else {
+			const Ctor = found[0].constructor;
+			const combo = new Ctor("insp-mix");
+			for (const s of found) combo.addSkin(s);
+			sk.setSkin(combo);
+		}
+		if (sk.setSlotsToSetupPose) sk.setSlotsToSetupPose();
+		else sk.setupPoseSlots?.();
+		spine.update?.(0);
+	} catch (err) {
+		console.warn("spMixApplySkins:", err);
+	}
+	if (insp.open && insp.tab === "slots") renderSlots();
+}
+
+function spMixApplyTrack(tIdx) {
+	const st = spine?.state;
+	const cfg = SP_MIX.tracks[tIdx];
+	if (!st || !cfg) return;
+	try {
+		if (!cfg.anim) {
+			st.clearTrack?.(tIdx);
+			return;
+		}
+		const entry = st.setAnimation(tIdx, cfg.anim, !!cfg.loop);
+		if (entry) {
+			entry.alpha = cfg.alpha;
+			entry.timeScale = cfg.speed;
+		}
+	} catch (err) {
+		console.warn(`spMixApplyTrack(${tIdx}):`, err);
+	}
+}
+
+function renderSpineMixInspector() {
+	const skinBox = el.mixSkinList;
+	const trackBox = el.mixTrackList;
+	if (!skinBox || !trackBox) return;
+	skinBox.innerHTML = "";
+	trackBox.innerHTML = "";
+
+	const sk = spine?.skeleton;
+	const data = spine?.spineData || sk?.data;
+	if (!sk || !data || isLive2D(current)) {
+		skinBox.innerHTML = `<div class="cmp-empty">Buka model Spine untuk menggabungkan multi-skin &amp; multi-track animasi.</div>`;
+		return;
+	}
+
+	// Sync initial checked skin if set is empty
+	if (!SP_MIX.skins.size) {
+		const curSkin = el.skinSelect?.value;
+		if (curSkin && data.findSkin?.(curSkin)) SP_MIX.skins.add(curSkin);
+	}
+
+	const q = SP_MIX.skinQuery.trim().toLowerCase();
+	const allSkins = (data.skins || []).map((s) => s.name).filter(Boolean);
+	const filtered = q ? allSkins.filter((n) => n.toLowerCase().includes(q)) : allSkins;
+	if (!filtered.length) {
+		skinBox.innerHTML = `<div class="cmp-empty">Tidak ada skin cocok.</div>`;
+	} else {
+		for (const name of filtered) {
+			const btn = document.createElement("button");
+			btn.type = "button";
+			btn.className = "mix-skin-pill" + (SP_MIX.skins.has(name) ? " is-on" : "");
+			btn.textContent = name;
+			btn.title = `Toggle skin "${name}" ke kombinasi aktif`;
+			btn.addEventListener("click", () => {
+				if (SP_MIX.skins.has(name)) SP_MIX.skins.delete(name);
+				else SP_MIX.skins.add(name);
+				spMixApplySkins();
+				renderSpineMixInspector();
+			});
+			skinBox.appendChild(btn);
+		}
+	}
+
+	// Multi-Track Mixer rows (Track 1, 2, 3)
+	const anims = (data.animations || []).map((a) => a.name).filter(Boolean);
+	for (const tIdx of [1, 2, 3]) {
+		const cfg = SP_MIX.tracks[tIdx];
+		const row = document.createElement("div");
+		row.className = "mix-track-row" + (cfg.anim ? " is-active" : "");
+
+		const top = document.createElement("div");
+		top.className = "mix-track-top";
+		const badge = document.createElement("span");
+		badge.className = "mix-track-badge";
+		badge.textContent = `T${tIdx}`;
+
+		const sel = document.createElement("select");
+		sel.className = "select select-sm";
+		const optNone = document.createElement("option");
+		optNone.value = "";
+		optNone.textContent = "(kosong)";
+		sel.appendChild(optNone);
+		for (const a of anims) {
+			const o = document.createElement("option");
+			o.value = a;
+			o.textContent = a;
+			sel.appendChild(o);
+		}
+		sel.value = cfg.anim || "";
+		sel.addEventListener("change", () => {
+			cfg.anim = sel.value;
+			spMixApplyTrack(tIdx);
+			row.classList.toggle("is-active", !!cfg.anim);
+		});
+
+		const clr = document.createElement("button");
+		clr.type = "button";
+		clr.className = "btn btn-xs btn-ghost";
+		clr.textContent = "×";
+		clr.title = `Hapus Track ${tIdx}`;
+		clr.addEventListener("click", () => {
+			cfg.anim = "";
+			sel.value = "";
+			spMixApplyTrack(tIdx);
+			row.classList.remove("is-active");
+		});
+		top.append(badge, sel, clr);
+
+		const ctrls = document.createElement("div");
+		ctrls.className = "mix-track-controls";
+
+		const loopLbl = document.createElement("label");
+		const loopCb = document.createElement("input");
+		loopCb.type = "checkbox";
+		loopCb.checked = !!cfg.loop;
+		loopCb.addEventListener("change", () => {
+			cfg.loop = loopCb.checked;
+			if (cfg.anim) spMixApplyTrack(tIdx);
+		});
+		loopLbl.append(loopCb, document.createTextNode("Loop"));
+
+		const alphaLbl = document.createElement("label");
+		const alphaTxt = document.createElement("span");
+		alphaTxt.textContent = `α ${cfg.alpha.toFixed(2)}`;
+		const alphaRng = document.createElement("input");
+		alphaRng.type = "range";
+		alphaRng.min = "0";
+		alphaRng.max = "1";
+		alphaRng.step = "0.05";
+		alphaRng.value = String(cfg.alpha);
+		alphaRng.addEventListener("input", () => {
+			cfg.alpha = Number(alphaRng.value);
+			alphaTxt.textContent = `α ${cfg.alpha.toFixed(2)}`;
+			const tr = spine?.state?.tracks?.[tIdx];
+			if (tr) tr.alpha = cfg.alpha;
+		});
+		alphaLbl.append(alphaTxt, alphaRng);
+
+		const spdLbl = document.createElement("label");
+		const spdTxt = document.createElement("span");
+		spdTxt.textContent = `${cfg.speed.toFixed(1)}×`;
+		const spdRng = document.createElement("input");
+		spdRng.type = "range";
+		spdRng.min = "0.1";
+		spdRng.max = "2.5";
+		spdRng.step = "0.1";
+		spdRng.value = String(cfg.speed);
+		spdRng.addEventListener("input", () => {
+			cfg.speed = Number(spdRng.value);
+			spdTxt.textContent = `${cfg.speed.toFixed(1)}×`;
+			const tr = spine?.state?.tracks?.[tIdx];
+			if (tr) tr.timeScale = cfg.speed;
+		});
+		spdLbl.append(spdTxt, spdRng);
+
+		ctrls.append(loopLbl, alphaLbl, spdLbl);
+		row.append(top, ctrls);
+		trackBox.appendChild(row);
+	}
+}
+
+function initSpineMixInspector() {
+	el.mixSkinSearch?.addEventListener("input", () => {
+		SP_MIX.skinQuery = el.mixSkinSearch.value;
+		renderSpineMixInspector();
+	});
+	el.mixSkinReset?.addEventListener("click", () => {
+		SP_MIX.skins.clear();
+		const def = current?.defaultSkin || "default";
+		SP_MIX.skins.add(def);
+		spMixApplySkins();
+		renderSpineMixInspector();
+	});
+	el.mixTrackClearAll?.addEventListener("click", () => {
+		for (const tIdx of [1, 2, 3]) {
+			SP_MIX.tracks[tIdx].anim = "";
+			try { spine?.state?.clearTrack?.(tIdx); } catch { /* ignore */ }
+		}
+		renderSpineMixInspector();
+	});
+}
+
+/* ============================================================================
+ * Feature 2: Global Command Palette (Ctrl+K) lintas semua 102k+ model
+ * ============================================================================ */
+const CMDK = {
+	open: false,
+	type: "all",
+	results: [],
+	sel: 0,
+	timer: 0,
+	abort: null,
+};
+
+function cmdkOpen() {
+	if (!el.cmdkModal) return;
+	CMDK.open = true;
+	el.cmdkModal.hidden = false;
+	el.cmdkInput?.focus();
+	el.cmdkInput?.select();
+	cmdkQuery();
+}
+
+function cmdkClose() {
+	if (!el.cmdkModal) return;
+	CMDK.open = false;
+	el.cmdkModal.hidden = true;
+	CMDK.abort?.abort();
+}
+
+async function cmdkSelectItem(item) {
+	if (!item) return;
+	cmdkClose();
+	let m = models.find((x) => x.id === item.id);
+	if (!m) {
+		try {
+			const r = await fetch("/api/models/" + encodeURIComponent(item.id));
+			if (r.ok) {
+				const d = await r.json();
+				if (d.model) {
+					m = d.model;
+					models.push(m);
+				}
+			}
+		} catch { /* ignore */ }
+	}
+	if (m) {
+		revealModelInLibrary(m.id);
+		loadModel(m).finally(() => revealModelInLibrary(m.id));
+	}
+}
+
+function cmdkRenderList(total) {
+	const ul = el.cmdkList;
+	if (!ul) return;
+	ul.innerHTML = "";
+	if (!CMDK.results.length) {
+		ul.innerHTML = `<li class="cmp-empty" style="padding:18px;text-align:center;">Tidak ada model yang cocok.</li>`;
+	} else {
+		CMDK.results.forEach((item, idx) => {
+			const li = document.createElement("li");
+			li.className = "cmdk-item" + (idx === CMDK.sel ? " is-sel" : "");
+			const main = document.createElement("div");
+			main.className = "cmdk-item-main";
+			const nm = document.createElement("div");
+			nm.className = "cmdk-item-name";
+			nm.textContent = item.name || item.id;
+			const sub = document.createElement("div");
+			sub.className = "cmdk-item-sub";
+			sub.textContent = `${item.gameLabel || item.game} · ${item.id}`;
+			main.append(nm, sub);
+
+			const badges = document.createElement("div");
+			badges.className = "cmdk-badges";
+			const fmtTag = document.createElement("span");
+			const isL2d = item.format === "live2d";
+			fmtTag.className = "cmdk-badge" + (isL2d ? " is-l2d" : "");
+			fmtTag.textContent = isL2d
+				? "Live2D"
+				: item.format === "image"
+					? "CG"
+					: item.format === "video"
+						? "Video"
+						: item.format === "3d"
+							? "3D"
+							: (item.spine ? `Spine ${item.spine}` : "Spine");
+			badges.appendChild(fmtTag);
+			if (item.interactive) {
+				const b = document.createElement("span");
+				b.className = "cmdk-badge is-int";
+				b.textContent = "Interaktif";
+				badges.appendChild(b);
+			}
+			if (item.voiced) {
+				const b = document.createElement("span");
+				b.className = "cmdk-badge is-vo";
+				b.textContent = "Voiced";
+				badges.appendChild(b);
+			}
+			li.append(main, badges);
+			li.addEventListener("mouseenter", () => {
+				CMDK.sel = idx;
+				for (const r of ul.querySelectorAll(".cmdk-item.is-sel")) r.classList.remove("is-sel");
+				li.classList.add("is-sel");
+			});
+			li.addEventListener("click", () => cmdkSelectItem(item));
+			ul.appendChild(li);
+		});
+	}
+	if (el.cmdkStatus) {
+		el.cmdkStatus.textContent = total > CMDK.results.length
+			? `Menampilkan ${CMDK.results.length} dari ${total.toLocaleString("id-ID")} hasil`
+			: `${CMDK.results.length} hasil`;
+	}
+}
+
+async function cmdkQuery() {
+	const q = (el.cmdkInput?.value || "").trim();
+	if (CMDK.type === "fav") {
+		const toks = q.toLowerCase().split(/\s+/).filter(Boolean);
+		const hits = models
+			.filter((m) => favorites.has(m.id))
+			.filter((m) => {
+				if (!toks.length) return true;
+				const hay = `${m.name || ""} ${m.gameLabel || ""} ${m.id || ""}`.toLowerCase();
+				return toks.every((t) => hay.includes(t));
+			})
+			.slice(0, 80)
+			.map((m) => ({
+				id: m.id,
+				game: m.game || "",
+				gameLabel: m.gameLabel || m.game || "",
+				name: m.name || m.id,
+				format: m.format || "spine",
+				spine: m.spine || null,
+				interactive: !!(m.l2dInt || m.mtMode || m.skMode || m.lsMode || m.ccMode || m.khMode || m.ctScene),
+				voiced: !!(m.audio?.tracks?.length),
+			}));
+		CMDK.results = hits;
+		CMDK.sel = 0;
+		cmdkRenderList(hits.length);
+		return;
+	}
+	CMDK.abort?.abort();
+	CMDK.abort = new AbortController();
+	if (el.cmdkStatus) el.cmdkStatus.textContent = "Mencari…";
+	try {
+		const url = `/api/search?q=${encodeURIComponent(q)}&type=${encodeURIComponent(CMDK.type)}&limit=60`;
+		const r = await fetch(url, { signal: CMDK.abort.signal });
+		if (!r.ok) throw new Error(`HTTP ${r.status}`);
+		const d = await r.json();
+		CMDK.results = d.results || [];
+		CMDK.sel = 0;
+		cmdkRenderList(d.total || CMDK.results.length);
+	} catch (err) {
+		if (err?.name === "AbortError") return;
+		if (el.cmdkStatus) el.cmdkStatus.textContent = `Gagal mencari: ${err?.message || err}`;
+	}
+}
+
+function initCommandPalette() {
+	el.cmdkBtn?.addEventListener("click", cmdkOpen);
+	el.cmdkClose?.addEventListener("click", cmdkClose);
+	el.cmdkModal?.addEventListener("click", (e) => {
+		if (e.target === el.cmdkModal) cmdkClose();
+	});
+	el.cmdkChips?.addEventListener("click", (e) => {
+		const btn = e.target.closest(".cmdk-chip");
+		if (!btn) return;
+		CMDK.type = btn.dataset.type || "all";
+		for (const c of el.cmdkChips.querySelectorAll(".cmdk-chip")) {
+			c.classList.toggle("is-on", c === btn);
+		}
+		cmdkQuery();
+	});
+	el.cmdkInput?.addEventListener("input", () => {
+		clearTimeout(CMDK.timer);
+		CMDK.timer = setTimeout(cmdkQuery, 120);
+	});
+	window.addEventListener("keydown", (e) => {
+		if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "k") {
+			e.preventDefault();
+			if (CMDK.open) cmdkClose();
+			else cmdkOpen();
+			return;
+		}
+		if (!CMDK.open) return;
+		if (e.key === "Escape") {
+			e.preventDefault();
+			cmdkClose();
+		} else if (e.key === "ArrowDown") {
+			e.preventDefault();
+			if (CMDK.results.length) {
+				CMDK.sel = (CMDK.sel + 1) % CMDK.results.length;
+				cmdkRenderList(CMDK.results.length);
+				el.cmdkList?.children[CMDK.sel]?.scrollIntoView({ block: "nearest" });
+			}
+		} else if (e.key === "ArrowUp") {
+			e.preventDefault();
+			if (CMDK.results.length) {
+				CMDK.sel = (CMDK.sel - 1 + CMDK.results.length) % CMDK.results.length;
+				cmdkRenderList(CMDK.results.length);
+				el.cmdkList?.children[CMDK.sel]?.scrollIntoView({ block: "nearest" });
+			}
+		} else if (e.key === "Enter") {
+			e.preventDefault();
+			cmdkSelectItem(CMDK.results[CMDK.sel]);
+		}
+	});
+}
+window.cmdk = CMDK;
+window.l2dInsp = L2D_INSP;
+window.spMix = SP_MIX;
 
 // Active drag state for capture-phase pointer listeners
 let ccPtr = null;

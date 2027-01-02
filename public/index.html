@@ -89,6 +89,13 @@
 			</div>
 		</div>
 
+		<button id="cmdk-btn" class="btn btn-sm btn-ghost cmdk-trigger" type="button"
+			aria-label="Cari lintas semua game (Ctrl+K)" title="Cari lintas semua game (Ctrl+K)">
+			<svg viewBox="0 0 24 24" class="icon"><path d="M15.5 14h-.79l-.28-.27A6.47 6.47 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg>
+			<span>Cari Global</span>
+			<kbd>Ctrl+K</kbd>
+		</button>
+
 		<button id="change-log-btn" class="btn btn-icon btn-ghost"
 			aria-label="Riwayat pembaruan game" title="Riwayat pembaruan (change log)">
 			<svg viewBox="0 0 24 24" class="icon"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm0 18a8 8 0 1 1 0-16 8 8 0 0 1 0 16zm.5-13H11v6l5 3 1.5-2.5-4-2.5V7z"/></svg>
@@ -579,6 +586,8 @@
 					<span class="insp-title">Inspektor</span>
 					<div class="insp-tabs" role="tablist">
 						<button class="insp-tab is-on" data-tab="slots" role="tab">Slot</button>
+						<button class="insp-tab" data-tab="mix" role="tab" title="Gabung multi-skin & multi-track Spine">Mix</button>
+						<button class="insp-tab" data-tab="live2d" role="tab" title="Inspektor parameter & part Live2D universal">Live2D</button>
 						<button class="insp-tab" data-tab="compare" role="tab">Bandingkan</button>
 					</div>
 					<button id="inspector-close" class="btn btn-icon btn-sm" aria-label="Tutup inspektor" title="Tutup (I)">
@@ -598,6 +607,39 @@
 					</div>
 					<ul id="slot-list" class="slot-list"></ul>
 					<div class="insp-foot mono" id="slot-count">—</div>
+				</div>
+
+				<!-- Feature 4: Spine Multi-Skin Combiner & Multi-Track Animation Mixer -->
+				<div class="insp-body" id="insp-mix" hidden>
+					<div class="insp-mix-section">
+						<div class="insp-mix-head">
+							<span class="insp-mix-title">Multi-Skin Combiner</span>
+							<input id="mix-skin-search" class="field field-xs" type="search" placeholder="Filter skin…" autocomplete="off" />
+							<button id="mix-skin-reset" class="btn btn-xs btn-ghost" type="button" title="Kembalikan skin default">Reset</button>
+						</div>
+						<div id="mix-skin-list" class="mix-skin-list"></div>
+					</div>
+					<div class="insp-mix-section">
+						<div class="insp-mix-head">
+							<span class="insp-mix-title">Multi-Track Mixer (Track 1–3)</span>
+							<button id="mix-track-clear-all" class="btn btn-xs btn-ghost" type="button" title="Hapus semua layer track">Clear All</button>
+						</div>
+						<div id="mix-track-list" class="mix-track-list"></div>
+					</div>
+				</div>
+
+				<!-- Feature 1: Universal Live2D Parameter & Part Opacity Inspector -->
+				<div class="insp-body" id="insp-live2d" hidden>
+					<div class="insp-tools">
+						<input id="l2d-insp-search" class="field" type="search" placeholder="Cari parameter / part…" autocomplete="off" />
+						<div class="l2d-insp-seg" role="group">
+							<button id="l2d-insp-mode-params" class="btn btn-xs is-on" type="button" data-mode="params">Params</button>
+							<button id="l2d-insp-mode-parts" class="btn btn-xs" type="button" data-mode="parts">Parts</button>
+						</div>
+						<button id="l2d-insp-reset" class="btn btn-xs btn-ghost" type="button" title="Reset semua perubahan Live2D">Reset</button>
+					</div>
+					<div id="l2d-insp-list" class="l2d-insp-list"></div>
+					<div class="insp-foot mono" id="l2d-insp-count">—</div>
 				</div>
 
 				<div class="insp-body" id="insp-compare" hidden>
@@ -1074,6 +1116,34 @@
 				<button id="pw-submit" class="btn btn-primary" type="submit">Simpan Password</button>
 			</div>
 		</form>
+	</div>
+</div>
+
+<!-- Global Command Palette (Ctrl+K) lintas semua game -->
+<div id="cmdk-modal" class="modal cmdk-modal" hidden>
+	<div class="modal-card cmdk-card" role="dialog" aria-modal="true" aria-label="Pencarian global">
+		<div class="cmdk-input-row">
+			<svg viewBox="0 0 24 24" class="icon"><path d="M15.5 14h-.79l-.28-.27A6.47 6.47 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg>
+			<input id="cmdk-input" type="search" placeholder="Cari karakter, scene, atau game lintas 102k+ model…" autocomplete="off" spellcheck="false" />
+			<button id="cmdk-close" class="btn btn-icon btn-sm" type="button" aria-label="Tutup">
+				<svg viewBox="0 0 24 24" class="icon"><path d="M19 6.4 17.6 5 12 10.6 6.4 5 5 6.4 10.6 12 5 17.6 6.4 19 12 13.4 17.6 19 19 17.6 13.4 12z"/></svg>
+			</button>
+		</div>
+		<div class="cmdk-chips" id="cmdk-chips" role="tablist">
+			<button class="cmdk-chip is-on" data-type="all" type="button">Semua</button>
+			<button class="cmdk-chip" data-type="live2d" type="button">Live2D</button>
+			<button class="cmdk-chip" data-type="spine" type="button">Spine</button>
+			<button class="cmdk-chip" data-type="interactive" type="button">Interaktif</button>
+			<button class="cmdk-chip" data-type="voiced" type="button">Voiced</button>
+			<button class="cmdk-chip" data-type="cg" type="button">CG</button>
+			<button class="cmdk-chip" data-type="video" type="button">Video</button>
+			<button class="cmdk-chip" data-type="fav" type="button">★ Favorit</button>
+		</div>
+		<ul id="cmdk-list" class="cmdk-list"></ul>
+		<div class="cmdk-foot mono">
+			<span id="cmdk-status">Ketik untuk mencari di seluruh pustaka…</span>
+			<span>↑↓ navigasi · Enter buka · Esc tutup</span>
+		</div>
 	</div>
 </div>
 
