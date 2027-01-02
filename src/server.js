@@ -1535,6 +1535,21 @@ const GAME_ROOTS = [
 		spineRuntime: "4.1",
 		pmaDefault: true,
 	},
+	// Isekai Sex Boutique (v1.2.5, Unity IL2CPP, Steam 2962480, PEROCO WORKS / Mango Party).
+	// 49 Spine 4.1.23 straight-alpha rigs (18 voiced HCGs, 7 portraits, 16 shop, 7 combat, 1 title) + 42 CGs + Opus audio.
+	// Urutan penting: suffix -cg harus sebelum nama dasar.
+	{
+		match: "isekaisexboutique-cg",
+		key: "isekaisexboutique-cg",
+		label: "Isekai Sex Boutique — CG",
+	},
+	{
+		match: "isekaisexboutique",
+		key: "isekaisexboutique",
+		label: "Isekai Sex Boutique",
+		spineRuntime: "4.1",
+		pmaDefault: false,
+	},
 	// Sugar-Mommied by a Fox Babe (2026-12-14, Fox House / Mango Party, Unity Mono, Steam 4424120).
 	// 8 Live2D Cubism 5.0 H-Scenes + 9 Spine 4.3.26 rigs + WebP CG gallery + 6 WebM videos + Opus audio.
 	// Urutan penting: suffix -video / -cg harus sebelum nama dasar.
@@ -2508,6 +2523,7 @@ function scanModels() {
 	applySuccubusBossInteractive(models);
 	applySuccubusBossDefaults(models);
 	applySugarMommyFoxMeta(models);
+	applyIsekaiSexBoutiqueMeta(models);
 	applyArkrecodeLovetalk(models);
 	// Lost Sword: fold each character's unit + lobby + pet + cutscene videos
 	// into one family so the "Varian" dropdown carries them all. Videos stay in
@@ -3635,6 +3651,59 @@ function applySugarMommyFoxMeta(models) {
 		}
 	}
 	if (hits) console.log(`  fox babe  : ${hits} model/CG/video diberi nama EN, suara JP & timeline (${l2iHits} Live2D interaktif)`);
+}
+
+/**
+ * Isekai Sex Boutique (v1.2.5, PEROCO WORKS / Mango Party, Steam 2962480):
+ * 49 Spine 4.1.23 rigs (18 HCG ber-voice JP + subtitle EN, 7 portrait, 16 shop,
+ * 7 combat, 1 title) & 42 CG/BG dari tools/isekaisexboutique/extract.py.
+ */
+function applyIsekaiSexBoutiqueMeta(models) {
+	let data;
+	try {
+		data = JSON.parse(fs.readFileSync(path.join(DATA, "isekaisexboutique-meta.json"), "utf8"));
+	} catch {
+		return;
+	}
+	const modMap = data.models || {};
+	const cgMap = data.cgs || {};
+	let hits = 0;
+	for (const m of models) {
+		if (m.game === "isekaisexboutique") {
+			const rec = modMap[m.id];
+			if (!rec) continue;
+			if (rec.name) m.name = rec.name;
+			if (rec.defaultSkin) m.defaultSkin = rec.defaultSkin;
+			if (rec.defaultAnim) m.defaultAnim = rec.defaultAnim;
+			m.character = {
+				name: rec.character || "Heroine",
+				plain: rec.character || "Heroine",
+				source: "isekaisexboutique",
+				rarity: null,
+				class: rec.category || "Spine",
+				element: null,
+				skin: rec.name || null,
+				code: String(m.id).split("/").pop(),
+				rig: "spine",
+			};
+			if (rec.audio?.tracks?.length) m.audio = rec.audio;
+			if (rec.ctScene?.phases?.length) m.ctScene = rec.ctScene;
+			hits++;
+		} else if (m.game === "isekaisexboutique-cg") {
+			const rec = cgMap[m.id];
+			if (!rec) continue;
+			if (rec.name) m.name = rec.name;
+			m.character = {
+				name: rec.name || m.name,
+				skin: null,
+				source: "isekaisexboutique-cg",
+				rarity: null,
+				type: rec.group || "cg",
+			};
+			hits++;
+		}
+	}
+	if (hits) console.log(`  isb       : ${hits} model/CG diberi nama EN, suara JP & timeline HCG`);
 }
 
 function applyPeepingdmScenes(models) {
@@ -4921,6 +4990,7 @@ function getModels({ force = false } = {}) {
 			applySuccubusBossInteractive(cache.models);
 			applySuccubusBossDefaults(cache.models);
 			applySugarMommyFoxMeta(cache.models);
+			applyIsekaiSexBoutiqueMeta(cache.models);
 			applyArkrecodeLovetalk(cache.models);
 			console.log(`[cache] memakai cache ${persisted.models.length} model`);
 			return cache.models;
@@ -7946,6 +8016,15 @@ app.use(
 app.use(
 	"/sugarmommyfox-audio",
 	express.static(path.join(ASSETS, "sugarmommyfox-audio"), {
+		fallthrough: false,
+		maxAge: "7d",
+		immutable: true,
+	})
+);
+// Isekai Sex Boutique JP voices, H-SFX, dan BGM (.opus).
+app.use(
+	"/isekaisexboutique-audio",
+	express.static(path.join(ASSETS, "isekaisexboutique-audio"), {
 		fallthrough: false,
 		maxAge: "7d",
 		immutable: true,
