@@ -1,0 +1,6669 @@
+{
+  "sugarmommyfox/GameCG01_Massage": {
+    "canvas": {
+      "w": 1840,
+      "h": 2560,
+      "ox": 920,
+      "oy": 1280,
+      "ppu": 5040
+    },
+    "bgm": "/sugarmommyfox-audio/bgm/BGM03_B.opus",
+    "breath": "/sugarmommyfox-audio/voice/Voice4.opus",
+    "actions": [
+      {
+        "id": "FuckVagina",
+        "label": "Vaginal Sex",
+        "kind": "auto",
+        "drag": {
+          "dir": 2,
+          "px": "",
+          "py": "ParamGGDFuck",
+          "revX": false,
+          "revY": false,
+          "sens": 0.5,
+          "cx": 1.0,
+          "cy": 10.0
+        },
+        "auto": {
+          "pat": 3,
+          "spd": 8.0,
+          "ax": 1.0,
+          "ay": 10.0
+        },
+        "loop": null,
+        "prep": [
+          [
+            "ParamGGDInsert",
+            10
+          ]
+        ],
+        "requires": [
+          [
+            "ParamLegHandSwiftOff",
+            1
+          ],
+          [
+            "ParamLegHandSwiftIn2",
+            1
+          ],
+          [
+            "ParamTowelAlloff",
+            1
+          ],
+          [
+            "ParamTowelHalfoff",
+            1.2
+          ]
+        ],
+        "sfx": [
+          "/sugarmommyfox-audio/sfx/SFX_fuckWater1.opus",
+          "/sugarmommyfox-audio/sfx/SFX_fuckCollide3.opus"
+        ],
+        "voices": [
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk62.opus",
+            "en": "\"Mmmh! Haaah... Aahh... I love big cocks!\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk63.opus",
+            "en": "\"Ah! Aahh! Aaah! Mmmh, mmmnnnn! My pussy is melting...♥\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk64.opus",
+            "en": "\"Mmm... Aaahh...! Mmmh... *Gasp... * Haa... Aaahh... \""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk65.opus",
+            "en": "\"Oooh! Aahhh... Hnnngg... Nnngh... Eee! Mmmh... Haahhh... \""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk66.opus",
+            "en": "\"Haaah... Don't stop... Mmmhghh... It feels too good... Uhnn... \""
+          }
+        ],
+        "breath": "/sugarmommyfox-audio/voice/Voice16.opus",
+        "box": [
+          542,
+          2112,
+          756,
+          202
+        ],
+        "motion": "act_FuckVagina"
+      },
+      {
+        "id": "TouchVagina1",
+        "label": "Finger (Closed)",
+        "kind": "auto",
+        "drag": {
+          "dir": 0,
+          "px": "ParamTouchVeginaHandRX",
+          "py": "ParamTouchVeginaHandRY",
+          "revX": false,
+          "revY": false,
+          "sens": 0.5,
+          "cx": 10.0,
+          "cy": 10.0
+        },
+        "auto": {
+          "pat": 1,
+          "spd": 4.0,
+          "ax": 10.0,
+          "ay": 10.0
+        },
+        "loop": null,
+        "prep": [
+          [
+            "ParamTouchVeginaHandROn",
+            1
+          ]
+        ],
+        "requires": [
+          [
+            "ParamTowelAlloff",
+            1
+          ],
+          [
+            "ParamTowelHalfoff",
+            1.2
+          ]
+        ],
+        "sfx": [],
+        "voices": [
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk56.opus",
+            "en": "\"Aaahh... Ohh... Unnhh... Right there... That feels so goooood...♥\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk57.opus",
+            "en": "\"Haaahh~ ♥ Uhuhh~ ♥ Haa... Aaahh... I can't take it anymore! ♥\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk58.opus",
+            "en": "\"Ahh... *Pant... * Aahh... Playing with that spot is cheating... \""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk59.opus",
+            "en": "\"Hyaaah ♥ I'm already so wet. My pussy is begging to be penetrated... \""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk60.opus",
+            "en": "\"Mmmh... Gyaaah! Haaa... \""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk61.opus",
+            "en": "\"Aaah... Mmm... Mmmgh... \""
+          }
+        ],
+        "breath": "/sugarmommyfox-audio/voice/Voice4.opus",
+        "box": [
+          769,
+          1847,
+          302,
+          176
+        ],
+        "motion": "act_TouchVagina1"
+      },
+      {
+        "id": "TouchVagina2",
+        "label": "Finger (Spread)",
+        "kind": "auto",
+        "drag": {
+          "dir": 0,
+          "px": "ParamTouchVeginaHandRX",
+          "py": "ParamTouchVeginaHandRY",
+          "revX": false,
+          "revY": false,
+          "sens": 0.5,
+          "cx": 10.0,
+          "cy": 10.0
+        },
+        "auto": {
+          "pat": 1,
+          "spd": 4.0,
+          "ax": 10.0,
+          "ay": 10.0
+        },
+        "loop": null,
+        "prep": [
+          [
+            "ParamTouchVeginaHandROn",
+            1
+          ]
+        ],
+        "requires": [
+          [
+            "ParamLegHandSwiftIn2",
+            1
+          ],
+          [
+            "ParamTowelAlloff",
+            1
+          ],
+          [
+            "ParamTowelHalfoff",
+            1.2
+          ]
+        ],
+        "sfx": [],
+        "voices": [
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk56.opus",
+            "en": "\"Aaahh... Ohh... Unnhh... Right there... That feels so goooood...♥\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk57.opus",
+            "en": "\"Haaahh~ ♥ Uhuhh~ ♥ Haa... Aaahh... I can't take it anymore! ♥\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk58.opus",
+            "en": "\"Ahh... *Pant... * Aahh... Playing with that spot is cheating... \""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk59.opus",
+            "en": "\"Hyaaah ♥ I'm already so wet. My pussy is begging to be penetrated... \""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk60.opus",
+            "en": "\"Mmmh... Gyaaah! Haaa... \""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk61.opus",
+            "en": "\"Aaah... Mmm... Mmmgh... \""
+          }
+        ],
+        "breath": "/sugarmommyfox-audio/voice/Voice4.opus",
+        "box": [
+          769,
+          1683,
+          302,
+          252
+        ],
+        "motion": "act_TouchVagina2"
+      },
+      {
+        "id": "LeftBreast",
+        "label": "Left Breast",
+        "kind": "auto",
+        "drag": {
+          "dir": 0,
+          "px": "ParamUpHandBreastLX",
+          "py": "ParamUpHandBreastLY",
+          "revX": false,
+          "revY": false,
+          "sens": 0.5,
+          "cx": 30.0,
+          "cy": 30.0
+        },
+        "auto": {
+          "pat": 5,
+          "spd": 4.0,
+          "ax": 30.0,
+          "ay": 30.0
+        },
+        "loop": null,
+        "prep": [
+          [
+            "ParamUpHandBreastLOn",
+            1.2
+          ]
+        ],
+        "requires": [
+          [
+            "ParamTowelHalfoff",
+            1.2
+          ]
+        ],
+        "sfx": [],
+        "voices": [
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk35.opus",
+            "en": "\"Aahh... Haaahh... Mmmm...♥\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk36.opus",
+            "en": "\"Please be gentle... Mmmh... Aahhh...\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk37.opus",
+            "en": "\"Mmm~ Nnnng...\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk38.opus",
+            "en": "\"Mmmh... Ah!...\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk39.opus",
+            "en": "\"Phew~ Mmmh... Not so hard...\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk40.opus",
+            "en": "\"Oooh... You can play with me however you want... Haahh...♥\""
+          }
+        ],
+        "breath": "/sugarmommyfox-audio/voice/Voice4.opus",
+        "box": [
+          630,
+          1003,
+          227,
+          202
+        ],
+        "motion": "act_LeftBreast"
+      },
+      {
+        "id": "LeftNipple",
+        "label": "Left Nipple",
+        "kind": "auto",
+        "drag": {
+          "dir": 0,
+          "px": "ParamNippleLX",
+          "py": "ParamNippleLX2",
+          "revX": false,
+          "revY": false,
+          "sens": 0.5,
+          "cx": 30.0,
+          "cy": 30.0
+        },
+        "auto": {
+          "pat": 5,
+          "spd": 4.0,
+          "ax": 30.0,
+          "ay": 30.0
+        },
+        "loop": null,
+        "prep": [
+          [
+            "ParamNippleHandLOn",
+            1
+          ]
+        ],
+        "requires": [
+          [
+            "ParamTowelHalfoff",
+            1.2
+          ]
+        ],
+        "sfx": [],
+        "voices": [
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk41.opus",
+            "en": "\"Eeee! It's all tingly and ticklish...\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk42.opus",
+            "en": "\"Haaahh... Mmmn... Nnngh... I'm starting to feel it...♥\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk43.opus",
+            "en": "\"Ah! N-not that spot...♥♥♥\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk44.opus",
+            "en": "\"Aaah... I'm going to cum from my nipples... Mmmnnnn...♥♥\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk45.opus",
+            "en": "\"Ahh~ Mmmh~ That feels so good... Your fingers are incredible...♥\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk46.opus",
+            "en": "\"Aah! You're so mean. Stop teasing me like that~\""
+          }
+        ],
+        "breath": "/sugarmommyfox-audio/voice/Voice4.opus",
+        "box": [
+          580,
+          1230,
+          126,
+          101
+        ],
+        "motion": "act_LeftNipple"
+      },
+      {
+        "id": "RightBreast",
+        "label": "Right Breast",
+        "kind": "auto",
+        "drag": {
+          "dir": 0,
+          "px": "ParamUpHandBreastRX",
+          "py": "ParamUpHandBreastRY",
+          "revX": false,
+          "revY": false,
+          "sens": 0.5,
+          "cx": 30.0,
+          "cy": 30.0
+        },
+        "auto": {
+          "pat": 1,
+          "spd": 4.0,
+          "ax": 30.0,
+          "ay": 30.0
+        },
+        "loop": null,
+        "prep": [
+          [
+            "ParamUpHandBreastROn",
+            1.2
+          ]
+        ],
+        "requires": [
+          [
+            "ParamTowelHalfoff",
+            1.2
+          ]
+        ],
+        "sfx": [],
+        "voices": [
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk35.opus",
+            "en": "\"Aahh... Haaahh... Mmmm...♥\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk36.opus",
+            "en": "\"Please be gentle... Mmmh... Aahhh...\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk37.opus",
+            "en": "\"Mmm~ Nnnng...\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk38.opus",
+            "en": "\"Mmmh... Ah!...\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk39.opus",
+            "en": "\"Phew~ Mmmh... Not so hard...\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk40.opus",
+            "en": "\"Oooh... You can play with me however you want... Haahh...♥\""
+          }
+        ],
+        "breath": "/sugarmommyfox-audio/voice/Voice4.opus",
+        "box": [
+          983,
+          1003,
+          227,
+          202
+        ],
+        "motion": "act_RightBreast"
+      },
+      {
+        "id": "RightNipple",
+        "label": "Right Nipple",
+        "kind": "auto",
+        "drag": {
+          "dir": 0,
+          "px": "ParamNippleXY",
+          "py": "ParamNippleRY2",
+          "revX": false,
+          "revY": false,
+          "sens": 0.5,
+          "cx": 30.0,
+          "cy": 30.0
+        },
+        "auto": {
+          "pat": 1,
+          "spd": 4.0,
+          "ax": 30.0,
+          "ay": 30.0
+        },
+        "loop": null,
+        "prep": [
+          [
+            "ParamNippleHandROn",
+            1
+          ]
+        ],
+        "requires": [
+          [
+            "ParamTowelHalfoff",
+            1.2
+          ]
+        ],
+        "sfx": [],
+        "voices": [
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk41.opus",
+            "en": "\"Eeee! It's all tingly and ticklish...\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk42.opus",
+            "en": "\"Haaahh... Mmmn... Nnngh... I'm starting to feel it...♥\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk43.opus",
+            "en": "\"Ah! N-not that spot...♥♥♥\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk44.opus",
+            "en": "\"Aaah... I'm going to cum from my nipples... Mmmnnnn...♥♥\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk45.opus",
+            "en": "\"Ahh~ Mmmh~ That feels so good... Your fingers are incredible...♥\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk46.opus",
+            "en": "\"Aah! You're so mean. Stop teasing me like that~\""
+          }
+        ],
+        "breath": "/sugarmommyfox-audio/voice/Voice4.opus",
+        "box": [
+          1159,
+          1230,
+          126,
+          101
+        ],
+        "motion": "act_RightNipple"
+      },
+      {
+        "id": "Oil",
+        "label": "Pour Oil",
+        "kind": "loop",
+        "drag": {
+          "dir": 0,
+          "px": "ParamOilX",
+          "py": "ParamOilY",
+          "revX": false,
+          "revY": false,
+          "sens": 0.5,
+          "cx": 0.01,
+          "cy": 0.01
+        },
+        "auto": null,
+        "loop": {
+          "param": "ParamOilloop",
+          "spd": 1.0,
+          "min": 0,
+          "max": 1
+        },
+        "prep": [
+          [
+            "ParamOilpour",
+            1
+          ],
+          [
+            "ParamOilOpen",
+            1
+          ],
+          [
+            "Param2OilON",
+            0.35
+          ]
+        ],
+        "requires": [
+          [
+            "ParamTowelHalfoff",
+            1.2
+          ]
+        ],
+        "sfx": [],
+        "voices": [
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk12.opus",
+            "en": "\"It smells so good~ That's my favorite scent~\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk13.opus",
+            "en": "\"Oooh~ What a delightful fragrance~\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk14.opus",
+            "en": "\"Ahh... The relaxing scent of lavender... I'm melting...\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk16.opus",
+            "en": "\"Ooh~ I feel like a pancake covered in honey~\""
+          }
+        ],
+        "breath": "/sugarmommyfox-audio/voice/Voice4.opus",
+        "box": [
+          970,
+          1053,
+          302,
+          252
+        ],
+        "motion": "act_Oil"
+      },
+      {
+        "id": "TouchHead",
+        "label": "Headpat",
+        "kind": "auto",
+        "drag": {
+          "dir": 0,
+          "px": "ParamAngleX",
+          "py": "ParamAngleY",
+          "revX": false,
+          "revY": false,
+          "sens": 0.5,
+          "cx": 30.0,
+          "cy": 30.0
+        },
+        "auto": {
+          "pat": 2,
+          "spd": 3.0,
+          "ax": 20.0,
+          "ay": 30.0
+        },
+        "loop": null,
+        "prep": [
+          [
+            "ParamHeadHandLIn",
+            1
+          ]
+        ],
+        "requires": [],
+        "sfx": [],
+        "voices": [
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk17.opus",
+            "en": "\"Mmmh...\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk18.opus",
+            "en": "\"Ohh~ Nng... Oooh~\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk19.opus",
+            "en": "\"*Purrr*... Oooh\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk20.opus",
+            "en": "\"That feels so good... I like it...♥\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk21.opus",
+            "en": "\"Mmm~ Touch me some more~\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk22.opus",
+            "en": "\"Ooh... You're the only one allowed to touch me like this...♥\""
+          }
+        ],
+        "breath": "/sugarmommyfox-audio/voice/Voice4.opus",
+        "box": [
+          819,
+          398,
+          202,
+          151
+        ],
+        "motion": "act_TouchHead"
+      },
+      {
+        "id": "TouchLeftEar",
+        "label": "Left Fox Ear",
+        "kind": "auto",
+        "drag": {
+          "dir": 2,
+          "px": "",
+          "py": "ParamEarLY",
+          "revX": false,
+          "revY": false,
+          "sens": 0.5,
+          "cx": 1.0,
+          "cy": 10.0
+        },
+        "auto": {
+          "pat": 3,
+          "spd": 4.0,
+          "ax": 1.0,
+          "ay": 10.0
+        },
+        "loop": null,
+        "prep": [
+          [
+            "ParamEarHandLOn",
+            1
+          ]
+        ],
+        "requires": [],
+        "sfx": [],
+        "voices": [
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk29.opus",
+            "en": "\"That spot is really sensitive...♥\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk30.opus",
+            "en": "\"*Purr*...\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk31.opus",
+            "en": "\"Oh no... Having my ears touched feels so good...\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk32.opus",
+            "en": "\"Haaah... I feel like I'm becoming your pet...\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk33.opus",
+            "en": "\"Eee! The ASMR from your fingers rubbing my ears... Mmm... My whole body is tingling...\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk34.opus",
+            "en": "\"Aaah... That's amazing... Rub the tips of my ears...♥\""
+          }
+        ],
+        "breath": "/sugarmommyfox-audio/voice/Voice4.opus",
+        "box": [
+          630,
+          196,
+          176,
+          252
+        ],
+        "motion": "act_TouchLeftEar"
+      },
+      {
+        "id": "TouchLeg1",
+        "label": "Massage Legs",
+        "kind": "auto",
+        "drag": {
+          "dir": 2,
+          "px": "",
+          "py": "ParamLegTouchX",
+          "revX": false,
+          "revY": false,
+          "sens": 0.5,
+          "cx": 10.0,
+          "cy": 10.0
+        },
+        "auto": {
+          "pat": 3,
+          "spd": 4.0,
+          "ax": 10.0,
+          "ay": 10.0
+        },
+        "loop": null,
+        "prep": [
+          [
+            "ParamLegHandROn",
+            1
+          ],
+          [
+            "ParamLegHandLOn",
+            1
+          ]
+        ],
+        "requires": [],
+        "sfx": [
+          "/sugarmommyfox-audio/sfx/SFX_HScene_Massage1.opus",
+          "/sugarmommyfox-audio/sfx/SFX_HScene_Massage2.opus"
+        ],
+        "voices": [
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk23.opus",
+            "en": "\"Eek~ It tickles, but it feels good... Ahh~\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk24.opus",
+            "en": "\"A little harder... Mmmm... Nnngh... Mmngh...\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk25.opus",
+            "en": "\"Haaah... That sore, aching feeling is so good~ Mmm~ Mmmnn...\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk26.opus",
+            "en": "\"Mmmnn... You can move your hands a little higher...if you want...♥\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk27.opus",
+            "en": "\"Ahh~ My deepest muscles are loosening up~ Aaahhh~\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk28.opus",
+            "en": "\"Mmmh... You're so good at this~♥\""
+          }
+        ],
+        "breath": "/sugarmommyfox-audio/voice/Voice4.opus",
+        "box": [
+          552,
+          2011,
+          756,
+          151
+        ],
+        "motion": "act_TouchLeg1"
+      },
+      {
+        "id": "TouchRightEar",
+        "label": "Right Fox Ear",
+        "kind": "auto",
+        "drag": {
+          "dir": 2,
+          "px": "",
+          "py": "ParamEarRY",
+          "revX": false,
+          "revY": false,
+          "sens": 0.5,
+          "cx": 1.0,
+          "cy": 10.0
+        },
+        "auto": {
+          "pat": 3,
+          "spd": 4.0,
+          "ax": 1.0,
+          "ay": 10.0
+        },
+        "loop": null,
+        "prep": [
+          [
+            "ParamEarHandROn",
+            1
+          ]
+        ],
+        "requires": [],
+        "sfx": [],
+        "voices": [
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk29.opus",
+            "en": "\"That spot is really sensitive...♥\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk30.opus",
+            "en": "\"*Purr*...\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk31.opus",
+            "en": "\"Oh no... Having my ears touched feels so good...\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk32.opus",
+            "en": "\"Haaah... I feel like I'm becoming your pet...\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk33.opus",
+            "en": "\"Eee! The ASMR from your fingers rubbing my ears... Mmm... My whole body is tingling...\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk34.opus",
+            "en": "\"Aaah... That's amazing... Rub the tips of my ears...♥\""
+          }
+        ],
+        "breath": "/sugarmommyfox-audio/voice/Voice4.opus",
+        "box": [
+          933,
+          146,
+          176,
+          252
+        ],
+        "motion": "act_TouchRightEar"
+      },
+      {
+        "id": "TouchLeg2",
+        "label": "Spread Legs Rub",
+        "kind": "auto",
+        "drag": {
+          "dir": 1,
+          "px": "ParamLegTouchX",
+          "py": "ParamLegTouchY",
+          "revX": false,
+          "revY": false,
+          "sens": 0.5,
+          "cx": 10.0,
+          "cy": 10.0
+        },
+        "auto": {
+          "pat": 2,
+          "spd": 4.0,
+          "ax": 10.0,
+          "ay": 10.0
+        },
+        "loop": null,
+        "prep": [
+          [
+            "ParamLegHandROn",
+            1
+          ],
+          [
+            "ParamLegHandLOn",
+            1
+          ]
+        ],
+        "requires": [
+          [
+            "ParamLegHandSwiftIn2",
+            1
+          ],
+          [
+            "ParamTowelAlloff",
+            1
+          ],
+          [
+            "ParamTowelHalfoff",
+            1.2
+          ]
+        ],
+        "sfx": [
+          "/sugarmommyfox-audio/sfx/SFX_HScene_Massage1.opus",
+          "/sugarmommyfox-audio/sfx/SFX_HScene_Massage2.opus"
+        ],
+        "voices": [
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk47.opus",
+            "en": "\"Mmmh... That feels so good... Nnghh... \""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk48.opus",
+            "en": "\"Ooh... Nnghh! Unnhh!... A little higher... \""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk49.opus",
+            "en": "\"Aah... Ssss... *Gasp*... Oooh... \""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk50.opus",
+            "en": "\"Mmmhhh... Ooh... Aaahh... \""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk51.opus",
+            "en": "\"Mmmh ♥ You're so bold~\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk52.opus",
+            "en": "\"Do something even naughtier to me...♥\""
+          }
+        ],
+        "breath": "/sugarmommyfox-audio/voice/Voice4.opus",
+        "box": [
+          1147,
+          1633,
+          252,
+          302
+        ],
+        "motion": "act_TouchLeg2"
+      }
+    ],
+    "toggles": [
+      {
+        "id": "TowelAll",
+        "label": "Towel All Off",
+        "group": "clothes",
+        "params": [
+          [
+            "ParamTowelHalfoff",
+            1.2,
+            null
+          ],
+          [
+            "ParamTowelAlloff",
+            1,
+            0
+          ]
+        ],
+        "sfx": "/sugarmommyfox-audio/sfx/SFX_HScene_ClothesOff.opus",
+        "voices": [],
+        "box": [
+          618,
+          1381,
+          605,
+          605
+        ]
+      },
+      {
+        "id": "OpenLeg",
+        "label": "Spread Legs",
+        "group": "clothes",
+        "params": [
+          [
+            "ParamTowelHalfoff",
+            1.2,
+            null
+          ],
+          [
+            "ParamTowelAlloff",
+            1,
+            null
+          ],
+          [
+            "ParamLegHandSwiftIn2",
+            1,
+            0
+          ]
+        ],
+        "sfx": "/sugarmommyfox-audio/sfx/SFX_HScene_ClothesOff.opus",
+        "voices": [],
+        "box": [
+          552,
+          2162,
+          756,
+          151
+        ]
+      },
+      {
+        "id": "TowelHalf",
+        "label": "Towel Half Off",
+        "group": "clothes",
+        "params": [
+          [
+            "ParamTowelHalfoff",
+            1.2,
+            0
+          ]
+        ],
+        "sfx": "/sugarmommyfox-audio/sfx/SFX_HScene_ClothesOff.opus",
+        "voices": [],
+        "box": [
+          575,
+          1041,
+          706,
+          227
+        ]
+      },
+      {
+        "id": "Mask",
+        "label": "Mask / Blindfold",
+        "group": "view",
+        "params": [
+          [
+            "ParamMaskOn",
+            1,
+            0
+          ]
+        ],
+        "sfx": "",
+        "voices": [],
+        "box": null
+      },
+      {
+        "id": "VaginaSemen",
+        "label": "Vagina Cum",
+        "group": "semen",
+        "params": [
+          [
+            "ParamZamenCum",
+            1,
+            0
+          ]
+        ],
+        "sfx": "",
+        "voices": [],
+        "box": null
+      },
+      {
+        "id": "LegSemen",
+        "label": "Leg Cum",
+        "group": "semen",
+        "params": [
+          [
+            "ParamZamenBelly2",
+            1,
+            0
+          ]
+        ],
+        "sfx": "",
+        "voices": [],
+        "box": null
+      },
+      {
+        "id": "ChestSemen",
+        "label": "Chest Cum",
+        "group": "semen",
+        "params": [
+          [
+            "ParamZamenBreast2",
+            1,
+            0
+          ]
+        ],
+        "sfx": "",
+        "voices": [],
+        "box": null
+      },
+      {
+        "id": "FaceSemen",
+        "label": "Face Cum",
+        "group": "semen",
+        "params": [
+          [
+            "ParamZamenHead3",
+            1,
+            0
+          ]
+        ],
+        "sfx": "",
+        "voices": [],
+        "box": null
+      }
+    ],
+    "sliders": [
+      {
+        "id": "ParamTowelAlloff",
+        "label": "Towel Alloff",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamLegHandSwiftIn2",
+        "label": "Leg Hand Swift In2",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamTowelHalfoff",
+        "label": "Towel Halfoff",
+        "min": 0,
+        "max": 1.2,
+        "def": 0
+      },
+      {
+        "id": "ParamMaskOn",
+        "label": "Mask On",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamZamenCum",
+        "label": "Zamen Cum",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamZamenBelly2",
+        "label": "Zamen Belly2",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamZamenBreast2",
+        "label": "Zamen Breast2",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamZamenHead3",
+        "label": "Zamen Head3",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamGGDInsert",
+        "label": "GGDInsert",
+        "min": 0,
+        "max": 10,
+        "def": 0
+      },
+      {
+        "id": "ParamGGDFuck",
+        "label": "GGDFuck",
+        "min": -10,
+        "max": 10,
+        "def": 0
+      },
+      {
+        "id": "ParamUpHandBreastLOn",
+        "label": "Up Hand Breast LOn",
+        "min": 0,
+        "max": 1.2,
+        "def": 0
+      },
+      {
+        "id": "ParamUpHandBreastLX",
+        "label": "Up Hand Breast LX",
+        "min": -30,
+        "max": 30,
+        "def": 0
+      },
+      {
+        "id": "ParamUpHandBreastLY",
+        "label": "Up Hand Breast LY",
+        "min": -30,
+        "max": 30,
+        "def": 0
+      },
+      {
+        "id": "ParamNippleHandLOn",
+        "label": "Nipple Hand LOn",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamNippleLX",
+        "label": "Nipple LX",
+        "min": -30,
+        "max": 30,
+        "def": 0
+      },
+      {
+        "id": "ParamNippleLX2",
+        "label": "Nipple LX2",
+        "min": -30,
+        "max": 30,
+        "def": 0
+      },
+      {
+        "id": "ParamOilpour",
+        "label": "Oilpour",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamOilOpen",
+        "label": "Oil Open",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "Param2OilON",
+        "label": "2Oil ON",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamOilX",
+        "label": "Oil X",
+        "min": -10,
+        "max": 10,
+        "def": 0
+      },
+      {
+        "id": "ParamOilY",
+        "label": "Oil Y",
+        "min": -10,
+        "max": 10,
+        "def": 0
+      },
+      {
+        "id": "ParamOilloop",
+        "label": "Oilloop",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamUpHandBreastROn",
+        "label": "Up Hand Breast ROn",
+        "min": 0,
+        "max": 1.2,
+        "def": 0
+      },
+      {
+        "id": "ParamUpHandBreastRX",
+        "label": "Up Hand Breast RX",
+        "min": -30,
+        "max": 30,
+        "def": 0
+      },
+      {
+        "id": "ParamUpHandBreastRY",
+        "label": "Up Hand Breast RY",
+        "min": -30,
+        "max": 30,
+        "def": 0
+      },
+      {
+        "id": "ParamNippleHandROn",
+        "label": "Nipple Hand ROn",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamNippleXY",
+        "label": "Nipple XY",
+        "min": -30,
+        "max": 30,
+        "def": 0
+      },
+      {
+        "id": "ParamNippleRY2",
+        "label": "Nipple RY2",
+        "min": -30,
+        "max": 30,
+        "def": 0
+      },
+      {
+        "id": "ParamHeadHandLIn",
+        "label": "Head Hand LIn",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamAngleX",
+        "label": "Angle X",
+        "min": -30,
+        "max": 30,
+        "def": 0
+      },
+      {
+        "id": "ParamAngleY",
+        "label": "Angle Y",
+        "min": -30,
+        "max": 30,
+        "def": 0
+      },
+      {
+        "id": "ParamEarHandLOn",
+        "label": "Ear Hand LOn",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamEarLY",
+        "label": "Ear LY",
+        "min": -10,
+        "max": 10,
+        "def": 0
+      },
+      {
+        "id": "ParamLegHandROn",
+        "label": "Leg Hand ROn",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamLegHandLOn",
+        "label": "Leg Hand LOn",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamLegTouchX",
+        "label": "Leg Touch X",
+        "min": -10,
+        "max": 10,
+        "def": 0
+      },
+      {
+        "id": "ParamLegTouchY",
+        "label": "Leg Touch Y",
+        "min": -10,
+        "max": 10,
+        "def": 0
+      },
+      {
+        "id": "ParamEarHandROn",
+        "label": "Ear Hand ROn",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamEarRY",
+        "label": "Ear RY",
+        "min": -10,
+        "max": 10,
+        "def": 0
+      },
+      {
+        "id": "ParamTouchVeginaHandROn",
+        "label": "Touch Vegina Hand ROn",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamTouchVeginaHandRX",
+        "label": "Touch Vegina Hand RX",
+        "min": -10,
+        "max": 10,
+        "def": 0
+      },
+      {
+        "id": "ParamTouchVeginaHandRY",
+        "label": "Touch Vegina Hand RY",
+        "min": -10,
+        "max": 10,
+        "def": 0
+      }
+    ],
+    "expressions": [
+      {
+        "id": "face1_idle",
+        "label": "Idle"
+      },
+      {
+        "id": "face2_excited",
+        "label": "Excited 1"
+      },
+      {
+        "id": "face2_excited2",
+        "label": "Excited 2"
+      },
+      {
+        "id": "face2_excited3",
+        "label": "Excited 3"
+      },
+      {
+        "id": "face2_excited4",
+        "label": "Excited 4"
+      }
+    ]
+  },
+  "sugarmommyfox/GameCG02_Bathing": {
+    "canvas": {
+      "w": 1940,
+      "h": 2560,
+      "ox": 970,
+      "oy": 1280,
+      "ppu": 5040
+    },
+    "bgm": "/sugarmommyfox-audio/bgm/BGM03_B.opus",
+    "breath": "/sugarmommyfox-audio/voice/Voice5.opus",
+    "actions": [
+      {
+        "id": "ButtFuck",
+        "label": "Doggy Sex",
+        "kind": "auto",
+        "drag": {
+          "dir": 2,
+          "px": "",
+          "py": "ParamGGFuck",
+          "revX": false,
+          "revY": false,
+          "sens": 0.5,
+          "cx": 30.0,
+          "cy": 30.0
+        },
+        "auto": {
+          "pat": 3,
+          "spd": 6.0,
+          "ax": 30.0,
+          "ay": 30.0
+        },
+        "loop": null,
+        "prep": [
+          [
+            "ParamGGOn",
+            10
+          ]
+        ],
+        "requires": [],
+        "sfx": [
+          "/sugarmommyfox-audio/sfx/SFX_fuckWater1.opus",
+          "/sugarmommyfox-audio/sfx/SFX_fuckCollide3.opus"
+        ],
+        "voices": [
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk138.opus",
+            "en": "\"Aaah... Your cock is so hot... Ssss... Ah! Aahh...♥\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk139.opus",
+            "en": "\"Oooh... Mmmn... Ohhh... If this keeps up...I'm gonna start thinking weird things... \""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk140.opus",
+            "en": "\"Haah... Mmmngh... Does it feel good? Mmm... Ooohh... \""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk146.opus",
+            "en": "\"Mmmh... Haaah... My pussy is so tingly... I want that big golden rod inside me... \""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk142.opus",
+            "en": "\"Haaah... Mmmnn... Nnnghh...♥\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk143.opus",
+            "en": "\"Aaah... Oooh... Rubbing it like this feels amazing... My pussy is already soaking wet... \""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk144.opus",
+            "en": "\"Haaaahhh! Ooooh... I like it... That hard, hot cock... Mmnghh... \""
+          }
+        ],
+        "breath": "/sugarmommyfox-audio/voice/Voice17.opus",
+        "box": [
+          768,
+          1973,
+          504,
+          328
+        ],
+        "motion": "act_ButtFuck"
+      },
+      {
+        "id": "LickNeck",
+        "label": "Lick Neck",
+        "kind": "auto",
+        "drag": {
+          "dir": 2,
+          "px": "",
+          "py": "ParamToungueY",
+          "revX": false,
+          "revY": false,
+          "sens": 1.0,
+          "cx": 1.0,
+          "cy": 10.0
+        },
+        "auto": {
+          "pat": 3,
+          "spd": 4.0,
+          "ax": 1.0,
+          "ay": 10.0
+        },
+        "loop": {
+          "param": "ParamToungueLip",
+          "spd": 10.0,
+          "min": 0,
+          "max": 10
+        },
+        "prep": [
+          [
+            "ParamToungueOn",
+            1
+          ]
+        ],
+        "requires": [],
+        "sfx": [],
+        "voices": [
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk89.opus",
+            "en": "\"Aah! What a strange feeling... \""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk90.opus",
+            "en": "\"Mmmnnnn... I'm so hot and wet... Haaa... \""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk91.opus",
+            "en": "\"Stop! My neck is sensitive... Hhnnng...♥\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk92.opus",
+            "en": "\"Eeee... Hahahaha... \""
+          }
+        ],
+        "breath": "/sugarmommyfox-audio/voice/Voice5.opus",
+        "box": [
+          835,
+          694,
+          137,
+          164
+        ],
+        "motion": "act_LickNeck"
+      },
+      {
+        "id": "WashBody",
+        "label": "Shower",
+        "kind": "loop",
+        "drag": {
+          "dir": 0,
+          "px": "ParamOilX",
+          "py": "ParamOilY",
+          "revX": false,
+          "revY": false,
+          "sens": 0.5,
+          "cx": 30.0,
+          "cy": 30.0
+        },
+        "auto": null,
+        "loop": {
+          "param": "ParamWateroop",
+          "spd": 6.0,
+          "min": 0,
+          "max": 10
+        },
+        "prep": [
+          [
+            "ParamWaterOn",
+            1
+          ]
+        ],
+        "requires": [],
+        "sfx": [],
+        "voices": [
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk122.opus",
+            "en": "\"Phew~ All the grime is gone~\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk123.opus",
+            "en": "\"Ooooo~ I feel so refreshed!\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk124.opus",
+            "en": "\"Mmm... The water is just the right temperature~\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk125.opus",
+            "en": "\"Ooh... Oohh... Soo relaxed... I'm turning into a cloud!\""
+          }
+        ],
+        "breath": "/sugarmommyfox-audio/voice/Voice5.opus",
+        "box": [
+          44,
+          246,
+          1853,
+          2060
+        ],
+        "motion": "act_WashBody"
+      },
+      {
+        "id": "WashBack",
+        "label": "Wash Back",
+        "kind": "drag",
+        "drag": {
+          "dir": 0,
+          "px": "ParamMainWashX",
+          "py": "ParamMainWashY",
+          "revX": false,
+          "revY": false,
+          "sens": 0.5,
+          "cx": 30.0,
+          "cy": 10.0
+        },
+        "auto": null,
+        "loop": null,
+        "prep": [
+          [
+            "ParamMainWashOn",
+            1
+          ],
+          [
+            "ParamWashHandShoulderReset",
+            0.5
+          ]
+        ],
+        "requires": [],
+        "sfx": [
+          "/sugarmommyfox-audio/sfx/SFX_HScene_BathBody1.opus",
+          "/sugarmommyfox-audio/sfx/SFX_HScene_BathBody2.opus"
+        ],
+        "voices": [
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk111.opus",
+            "en": "\"Haha... That tickles...! Mmmnn...♥ Haaa...♥\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk113.opus",
+            "en": "\"Mmmh~ Oooh~ Hnnghh~~\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk103.opus",
+            "en": "\"Aah~ This feels wonderful~ Don't stop... \""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk104.opus",
+            "en": "\"Gaaaah... *gasp*...\""
+          }
+        ],
+        "breath": "/sugarmommyfox-audio/voice/Voice5.opus",
+        "box": [
+          676,
+          833,
+          464,
+          586
+        ],
+        "motion": "act_WashBack"
+      },
+      {
+        "id": "WashButt",
+        "label": "Wash Butt",
+        "kind": "drag",
+        "drag": {
+          "dir": 0,
+          "px": "ParamMainWashX",
+          "py": "ParamMainWashY",
+          "revX": false,
+          "revY": false,
+          "sens": 0.5,
+          "cx": 30.0,
+          "cy": 3.0
+        },
+        "auto": null,
+        "loop": null,
+        "prep": [
+          [
+            "ParamWashHandWasitButtReset",
+            1
+          ],
+          [
+            "ParamMainWashOn",
+            1
+          ]
+        ],
+        "requires": [],
+        "sfx": [
+          "/sugarmommyfox-audio/sfx/SFX_HScene_BathBody1.opus",
+          "/sugarmommyfox-audio/sfx/SFX_HScene_BathBody2.opus"
+        ],
+        "voices": [
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk130.opus",
+            "en": "\"Mmm... It's embarrassing when you touch me there... \""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk131.opus",
+            "en": "\"Oooh... Haaah... My body is so hot... Aahhh... \""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk132.opus",
+            "en": "\"Oooh... Unnhh... \""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk133.opus",
+            "en": "\"Don't just focus on bathing me~ You can do something naughtier too...♥\""
+          }
+        ],
+        "breath": "/sugarmommyfox-audio/voice/Voice5.opus",
+        "box": [
+          774,
+          1610,
+          553,
+          313
+        ],
+        "motion": "act_WashButt"
+      },
+      {
+        "id": "WashTailA",
+        "label": "Wash Tail A",
+        "kind": "drag",
+        "drag": {
+          "dir": 0,
+          "px": "ParamTailWashCX",
+          "py": "ParamTailWashCY",
+          "revX": false,
+          "revY": false,
+          "sens": 0.3,
+          "cx": 10.0,
+          "cy": 15.0
+        },
+        "auto": null,
+        "loop": null,
+        "prep": [
+          [
+            "ParamMainWashCOn",
+            1
+          ],
+          [
+            "ParamTailWashAReset",
+            1
+          ]
+        ],
+        "requires": [],
+        "sfx": [
+          "/sugarmommyfox-audio/sfx/SFX_HScene_BathTail1.opus",
+          "/sugarmommyfox-audio/sfx/SFX_HScene_BathTail2.opus"
+        ],
+        "voices": [
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk118.opus",
+            "en": "\"Oooh... Oh... Oohh... It feels too good... \""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk119.opus",
+            "en": "\"Mmmnn... Oooh... This is pure bliss... I'm about to have a brain orgasm... \""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk120.opus",
+            "en": "\"It feels amazing... *Gasp*... Mmmmh... You really have a talent for this...♥\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk121.opus",
+            "en": "\"Nnnng~ Haaah~ Aahhnng! This feels incredible... I'm about to cum...♥\""
+          }
+        ],
+        "breath": "/sugarmommyfox-audio/voice/Voice5.opus",
+        "box": [
+          173,
+          1575,
+          862,
+          742
+        ],
+        "motion": "act_WashTailA"
+      },
+      {
+        "id": "WashTailB",
+        "label": "Wash Tail B",
+        "kind": "drag",
+        "drag": {
+          "dir": 0,
+          "px": "ParamTailWashCX",
+          "py": "ParamTailWashCY",
+          "revX": false,
+          "revY": false,
+          "sens": 0.3,
+          "cx": 15.0,
+          "cy": 8.0
+        },
+        "auto": null,
+        "loop": null,
+        "prep": [
+          [
+            "ParamMainWashCOn",
+            1
+          ],
+          [
+            "ParamTailWashCReset",
+            1
+          ]
+        ],
+        "requires": [],
+        "sfx": [
+          "/sugarmommyfox-audio/sfx/SFX_HScene_BathTail1.opus",
+          "/sugarmommyfox-audio/sfx/SFX_HScene_BathTail2.opus"
+        ],
+        "voices": [
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk118.opus",
+            "en": "\"Oooh... Oh... Oohh... It feels too good... \""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk119.opus",
+            "en": "\"Mmmnn... Oooh... This is pure bliss... I'm about to have a brain orgasm... \""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk120.opus",
+            "en": "\"It feels amazing... *Gasp*... Mmmmh... You really have a talent for this...♥\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk121.opus",
+            "en": "\"Nnnng~ Haaah~ Aahhnng! This feels incredible... I'm about to cum...♥\""
+          }
+        ],
+        "breath": "/sugarmommyfox-audio/voice/Voice5.opus",
+        "box": [
+          188,
+          673,
+          874,
+          966
+        ],
+        "motion": "act_WashTailB"
+      },
+      {
+        "id": "WashTailC",
+        "label": "Wash Tail C",
+        "kind": "drag",
+        "drag": {
+          "dir": 0,
+          "px": "ParamTailWashCX",
+          "py": "ParamTailWashCY",
+          "revX": false,
+          "revY": false,
+          "sens": 0.3,
+          "cx": 6.0,
+          "cy": 15.0
+        },
+        "auto": null,
+        "loop": null,
+        "prep": [
+          [
+            "ParamMainWashCOn",
+            1
+          ],
+          [
+            "ParamTailWashBReset",
+            1
+          ]
+        ],
+        "requires": [],
+        "sfx": [
+          "/sugarmommyfox-audio/sfx/SFX_HScene_BathTail1.opus",
+          "/sugarmommyfox-audio/sfx/SFX_HScene_BathTail2.opus"
+        ],
+        "voices": [
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk118.opus",
+            "en": "\"Oooh... Oh... Oohh... It feels too good... \""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk119.opus",
+            "en": "\"Mmmnn... Oooh... This is pure bliss... I'm about to have a brain orgasm... \""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk120.opus",
+            "en": "\"It feels amazing... *Gasp*... Mmmmh... You really have a talent for this...♥\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk121.opus",
+            "en": "\"Nnnng~ Haaah~ Aahhnng! This feels incredible... I'm about to cum...♥\""
+          }
+        ],
+        "breath": "/sugarmommyfox-audio/voice/Voice5.opus",
+        "box": [
+          1039,
+          1306,
+          701,
+          980
+        ],
+        "motion": "act_WashTailC"
+      },
+      {
+        "id": "MessageTail",
+        "label": "Brush Tail",
+        "kind": "auto",
+        "drag": {
+          "dir": 0,
+          "px": "ParamTailHandX",
+          "py": "ParamTailHandY",
+          "revX": false,
+          "revY": false,
+          "sens": 0.4,
+          "cx": 10.0,
+          "cy": 10.0
+        },
+        "auto": {
+          "pat": 4,
+          "spd": 2.0,
+          "ax": 10.0,
+          "ay": 10.0
+        },
+        "loop": null,
+        "prep": [
+          [
+            "ParamMainTailHandOn",
+            1
+          ]
+        ],
+        "requires": [],
+        "sfx": [
+          "/sugarmommyfox-audio/sfx/SFX_HScene_MassageTail1.opus",
+          "/sugarmommyfox-audio/sfx/SFX_HScene_MassageTail2.opus"
+        ],
+        "voices": [
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk126.opus",
+            "en": "\"No...! The base of my tails are really sensitive. Don't touch there... Unhh... *MOAN*... \""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk127.opus",
+            "en": "\"Aaaah! Mmm... Mmmh!! My tails are off-limits...♥\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk128.opus",
+            "en": "\"Unhh ♥ Have mercy... Unnghh... Oooh ♥ It feels so good I can barely maintain my human form...♥\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk129.opus",
+            "en": "\"I'm dying... Ooh... Aaaahh... Something's coming out... Mmmnnnnn...♥\""
+          }
+        ],
+        "breath": "/sugarmommyfox-audio/voice/Voice5.opus",
+        "box": [
+          49,
+          653,
+          1840,
+          1669
+        ],
+        "motion": "act_MessageTail"
+      },
+      {
+        "id": "MessageBack",
+        "label": "Massage Back",
+        "kind": "auto",
+        "drag": {
+          "dir": 0,
+          "px": "ParamBackHandX",
+          "py": "ParamBackHandY",
+          "revX": false,
+          "revY": false,
+          "sens": 0.3,
+          "cx": 30.0,
+          "cy": 30.0
+        },
+        "auto": {
+          "pat": 1,
+          "spd": 3.0,
+          "ax": 30.0,
+          "ay": 30.0
+        },
+        "loop": null,
+        "prep": [
+          [
+            "ParamBackHandOn",
+            1
+          ]
+        ],
+        "requires": [],
+        "sfx": [
+          "/sugarmommyfox-audio/sfx/SFX_HScene_Massage1.opus",
+          "/sugarmommyfox-audio/sfx/SFX_HScene_Massage2.opus"
+        ],
+        "voices": [
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk106.opus",
+            "en": "\"Ooooh! My exhaustion is disappearing!\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk107.opus",
+            "en": "\"Mmmh~♥ Amazing...♥ A man's strength really is different...♥\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk108.opus",
+            "en": "\"Phew~ This is pure heaven~~\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk109.opus",
+            "en": "\"Mmmnn~ It feels so good~ I'm so happy~~\""
+          }
+        ],
+        "breath": "/sugarmommyfox-audio/voice/Voice5.opus",
+        "box": [
+          695,
+          960,
+          445,
+          459
+        ],
+        "motion": "act_MessageBack"
+      },
+      {
+        "id": "MesageButt",
+        "label": "Massage Butt",
+        "kind": "auto",
+        "drag": {
+          "dir": 0,
+          "px": "ParamButtHandX",
+          "py": "ParamButtHandY",
+          "revX": false,
+          "revY": false,
+          "sens": 0.5,
+          "cx": 30.0,
+          "cy": 30.0
+        },
+        "auto": {
+          "pat": 1,
+          "spd": 3.0,
+          "ax": 30.0,
+          "ay": 30.0
+        },
+        "loop": null,
+        "prep": [
+          [
+            "ParamButtHandOn",
+            1
+          ]
+        ],
+        "requires": [],
+        "sfx": [
+          "/sugarmommyfox-audio/sfx/SFX_HScene_Massage1.opus",
+          "/sugarmommyfox-audio/sfx/SFX_HScene_Massage2.opus"
+        ],
+        "voices": [
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk134.opus",
+            "en": "\"Mmmh...♥ That spot is too sensitive to touch~♥ Hhyaah...♥\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk135.opus",
+            "en": "\"Aah ♥ Mmmnn ♥ Haa... \""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk136.opus",
+            "en": "\"Mmm~ Now that you're touching me there... Don't you want to take things further?\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk137.opus",
+            "en": "\"Do you like touching my big, naughty peach? Hmm?\""
+          }
+        ],
+        "breath": "/sugarmommyfox-audio/voice/Voice5.opus",
+        "box": [
+          774,
+          1610,
+          553,
+          313
+        ],
+        "motion": "act_MesageButt"
+      },
+      {
+        "id": "MessageShoulder",
+        "label": "Massage Shoulder",
+        "kind": "auto",
+        "drag": {
+          "dir": 0,
+          "px": "ParamShoulderHandX",
+          "py": "ParamShoulderHandY",
+          "revX": false,
+          "revY": false,
+          "sens": 0.3,
+          "cx": 30.0,
+          "cy": 30.0
+        },
+        "auto": {
+          "pat": 1,
+          "spd": 3.0,
+          "ax": 30.0,
+          "ay": 30.0
+        },
+        "loop": null,
+        "prep": [
+          [
+            "ParamShoulderHandOn",
+            1
+          ]
+        ],
+        "requires": [],
+        "sfx": [],
+        "voices": [
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk98.opus",
+            "en": "\"Ahh ♥ That feels so good... A little harder...♥\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk99.opus",
+            "en": "\"Ah ♥ Aaah ♥ You're working out all the soreness... Feels soo good...♥\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk100.opus",
+            "en": "\"Oooh! Amazing! You're so thoughtful~\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk101.opus",
+            "en": "\"Mmmh~ Mmmh~ Haaah~\""
+          }
+        ],
+        "breath": "/sugarmommyfox-audio/voice/Voice5.opus",
+        "box": [
+          648,
+          836,
+          532,
+          162
+        ],
+        "motion": "act_MessageShoulder"
+      }
+    ],
+    "toggles": [
+      {
+        "id": "NeckSemen",
+        "label": "Neck Cum",
+        "group": "semen",
+        "params": [
+          [
+            "ParamZamenNeck",
+            1,
+            0
+          ]
+        ],
+        "sfx": "",
+        "voices": [],
+        "box": null
+      },
+      {
+        "id": "BackSemen",
+        "label": "Back Cum",
+        "group": "semen",
+        "params": [
+          [
+            "ParamZamenBack",
+            1,
+            0
+          ],
+          [
+            "ParamZamenTailC",
+            1,
+            0
+          ]
+        ],
+        "sfx": "",
+        "voices": [],
+        "box": null
+      },
+      {
+        "id": "ButtSemen",
+        "label": "Butt Cum",
+        "group": "semen",
+        "params": [
+          [
+            "ParamZamenButt",
+            1,
+            0
+          ],
+          [
+            "ParamZamenTailA",
+            1,
+            0
+          ],
+          [
+            "ParamZamenTailB",
+            1,
+            0
+          ]
+        ],
+        "sfx": "",
+        "voices": [],
+        "box": null
+      },
+      {
+        "id": "Tail",
+        "label": "Hide Tail",
+        "group": "view",
+        "params": [
+          [
+            "ParamTailOff",
+            1,
+            0
+          ]
+        ],
+        "sfx": "",
+        "voices": [],
+        "box": null
+      }
+    ],
+    "sliders": [
+      {
+        "id": "ParamZamenNeck",
+        "label": "Zamen Neck",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamZamenBack",
+        "label": "Zamen Back",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamZamenTailC",
+        "label": "Zamen Tail C",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamZamenButt",
+        "label": "Zamen Butt",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamZamenTailA",
+        "label": "Zamen Tail A",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamZamenTailB",
+        "label": "Zamen Tail B",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamTailOff",
+        "label": "Tail Off",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamGGOn",
+        "label": "GGOn",
+        "min": 0,
+        "max": 10,
+        "def": 0
+      },
+      {
+        "id": "ParamGGFuck",
+        "label": "GGFuck",
+        "min": -30,
+        "max": 30,
+        "def": 0
+      },
+      {
+        "id": "ParamToungueOn",
+        "label": "Toungue On",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamToungueY",
+        "label": "Toungue Y",
+        "min": -10,
+        "max": 10,
+        "def": 0
+      },
+      {
+        "id": "ParamToungueLip",
+        "label": "Toungue Lip",
+        "min": 0,
+        "max": 10,
+        "def": 0
+      },
+      {
+        "id": "ParamButtHandOn",
+        "label": "Butt Hand On",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamButtHandX",
+        "label": "Butt Hand X",
+        "min": -30,
+        "max": 30,
+        "def": 0
+      },
+      {
+        "id": "ParamButtHandY",
+        "label": "Butt Hand Y",
+        "min": -30,
+        "max": 30,
+        "def": 0
+      },
+      {
+        "id": "ParamBackHandOn",
+        "label": "Back Hand On",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamBackHandX",
+        "label": "Back Hand X",
+        "min": -30,
+        "max": 30,
+        "def": 0
+      },
+      {
+        "id": "ParamBackHandY",
+        "label": "Back Hand Y",
+        "min": 0,
+        "max": 30,
+        "def": 0
+      },
+      {
+        "id": "ParamShoulderHandOn",
+        "label": "Shoulder Hand On",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamShoulderHandX",
+        "label": "Shoulder Hand X",
+        "min": -30,
+        "max": 30,
+        "def": 0
+      },
+      {
+        "id": "ParamShoulderHandY",
+        "label": "Shoulder Hand Y",
+        "min": 0,
+        "max": 30,
+        "def": 0
+      },
+      {
+        "id": "ParamMainTailHandOn",
+        "label": "Main Tail Hand On",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamTailHandX",
+        "label": "Tail Hand X",
+        "min": -10,
+        "max": 10,
+        "def": 0
+      },
+      {
+        "id": "ParamTailHandY",
+        "label": "Tail Hand Y",
+        "min": -10,
+        "max": 10,
+        "def": 0
+      },
+      {
+        "id": "ParamMainWashOn",
+        "label": "Main Wash On",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamWashHandShoulderReset",
+        "label": "Wash Hand Shoulder Reset",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamMainWashX",
+        "label": "Main Wash X",
+        "min": -30,
+        "max": 30,
+        "def": 0
+      },
+      {
+        "id": "ParamMainWashY",
+        "label": "Main Wash Y",
+        "min": -30,
+        "max": 30,
+        "def": 0
+      },
+      {
+        "id": "ParamWaterOn",
+        "label": "Water On",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamOilX",
+        "label": "Oil X",
+        "min": -30,
+        "max": 30,
+        "def": 0
+      },
+      {
+        "id": "ParamOilY",
+        "label": "Oil Y",
+        "min": -30,
+        "max": 30,
+        "def": 0
+      },
+      {
+        "id": "ParamWateroop",
+        "label": "Wateroop",
+        "min": 0,
+        "max": 10,
+        "def": 0
+      },
+      {
+        "id": "ParamWashHandWasitButtReset",
+        "label": "Wash Hand Wasit Butt Reset",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamMainWashCOn",
+        "label": "Main Wash COn",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamTailWashAReset",
+        "label": "Tail Wash AReset",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamTailWashCX",
+        "label": "Tail Wash CX",
+        "min": -30,
+        "max": 30,
+        "def": 0
+      },
+      {
+        "id": "ParamTailWashCY",
+        "label": "Tail Wash CY",
+        "min": -30,
+        "max": 30,
+        "def": 0
+      },
+      {
+        "id": "ParamTailWashCReset",
+        "label": "Tail Wash CReset",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamTailWashBReset",
+        "label": "Tail Wash BReset",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      }
+    ],
+    "expressions": [
+      {
+        "id": "face1_idle",
+        "label": "Idle"
+      },
+      {
+        "id": "face2_excited",
+        "label": "Excited 1"
+      },
+      {
+        "id": "face3_exhausted",
+        "label": "Exhausted"
+      },
+      {
+        "id": "face4_orgasm",
+        "label": "Orgasm"
+      }
+    ]
+  },
+  "sugarmommyfox/GameCG03_Intercrural": {
+    "canvas": {
+      "w": 2200,
+      "h": 2560,
+      "ox": 1100,
+      "oy": 1280,
+      "ppu": 5040
+    },
+    "bgm": "/sugarmommyfox-audio/bgm/BGM03_B.opus",
+    "breath": "/sugarmommyfox-audio/voice/Voice6.opus",
+    "actions": [
+      {
+        "id": "Fap",
+        "label": "Handjob",
+        "kind": "auto",
+        "drag": {
+          "dir": 2,
+          "px": "",
+          "py": "ParamHandGGCoverY",
+          "revX": false,
+          "revY": false,
+          "sens": 0.5,
+          "cx": 1.0,
+          "cy": 10.0
+        },
+        "auto": {
+          "pat": 3,
+          "spd": 5.0,
+          "ax": 1.0,
+          "ay": 10.0
+        },
+        "loop": null,
+        "prep": [
+          [
+            "ParamHandGGIn",
+            10
+          ],
+          [
+            "ParamHandGGOn2",
+            10
+          ]
+        ],
+        "requires": [],
+        "sfx": [],
+        "voices": [
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk144.opus",
+            "en": "\"Haaaahhh! Ooooh... I like it... That hard, hot cock... Mmnghh... \""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk141.opus",
+            "en": "\"*gasp*... Aaaaah... Feels good, right? You can do something even crazier if you want...♥\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk140.opus",
+            "en": "\"Haah... Mmmngh... Does it feel good? Mmm... Ooohh... \""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk389.opus",
+            "en": "\"That engorged cock is so hot. Let me stroke it and make it even bigger~\""
+          }
+        ],
+        "breath": "/sugarmommyfox-audio/voice/Voice6.opus",
+        "box": [
+          546,
+          1960,
+          403,
+          353
+        ],
+        "motion": "act_Fap"
+      },
+      {
+        "id": "IntercruralSex",
+        "label": "Intercrural",
+        "kind": "auto",
+        "drag": {
+          "dir": 2,
+          "px": "",
+          "py": "ParamGGFuck",
+          "revX": false,
+          "revY": true,
+          "sens": 0.5,
+          "cx": 1.0,
+          "cy": 30.0
+        },
+        "auto": {
+          "pat": 3,
+          "spd": 5.0,
+          "ax": 1.0,
+          "ay": 30.0
+        },
+        "loop": null,
+        "prep": [
+          [
+            "ParamGGIn",
+            1
+          ],
+          [
+            "ParamGGOn",
+            10
+          ]
+        ],
+        "requires": [
+          [
+            "ParamPantsOff",
+            1
+          ]
+        ],
+        "sfx": [
+          "/sugarmommyfox-audio/sfx/SFX_fuckWater1.opus",
+          "/sugarmommyfox-audio/sfx/SFX_fuckCollide3.opus"
+        ],
+        "voices": [
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk145.opus",
+            "en": "\"Mmm... Your slippery cock keeps rubbing back and forth... It's so cute...♥\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk146.opus",
+            "en": "\"Mmmh... Haaah... My pussy is so tingly... I want that big golden rod inside me... \""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk138.opus",
+            "en": "\"Aaah... Your cock is so hot... Ssss... Ah! Aahh...♥\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk150.opus",
+            "en": "\"Like this... That's amazing... It feels so good... Don't stop... Mmmnnnn... Uhn! Uhhn! Uhnn... \""
+          }
+        ],
+        "breath": "/sugarmommyfox-audio/voice/Voice18.opus",
+        "box": [
+          707,
+          1885,
+          202,
+          202
+        ],
+        "motion": "act_IntercruralSex"
+      },
+      {
+        "id": "LegSex",
+        "label": "Thighjob",
+        "kind": "auto",
+        "drag": {
+          "dir": 2,
+          "px": "",
+          "py": "ParamGGFuck",
+          "revX": false,
+          "revY": true,
+          "sens": 0.5,
+          "cx": 1.0,
+          "cy": 30.0
+        },
+        "auto": {
+          "pat": 3,
+          "spd": 5.0,
+          "ax": 1.0,
+          "ay": 30.0
+        },
+        "loop": null,
+        "prep": [
+          [
+            "ParamLegGGON",
+            1
+          ],
+          [
+            "ParamLegGGOn",
+            10
+          ]
+        ],
+        "requires": [],
+        "sfx": [
+          "/sugarmommyfox-audio/sfx/SFX_fuckWater1.opus",
+          "/sugarmommyfox-audio/sfx/SFX_fuckCollide3.opus"
+        ],
+        "voices": [
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk338.opus",
+            "en": "\"Wow... Looks like you're really enjoying it... \""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk333.opus",
+            "en": "\"How romantic~\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk384.opus",
+            "en": "\"Mmm~ You like this, don't you?\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Voice25.opus",
+            "en": "Hngh~"
+          }
+        ],
+        "breath": "/sugarmommyfox-audio/voice/Voice6.opus",
+        "box": [
+          571,
+          2049,
+          252,
+          176
+        ],
+        "motion": "act_LegSex"
+      },
+      {
+        "id": "TouchBreast",
+        "label": "Fondle Breasts",
+        "kind": "auto",
+        "drag": {
+          "dir": 0,
+          "px": "ParamUpHandBreastX",
+          "py": "ParamUpHandBreastY",
+          "revX": false,
+          "revY": false,
+          "sens": 0.3,
+          "cx": 30.0,
+          "cy": 30.0
+        },
+        "auto": {
+          "pat": 1,
+          "spd": 4.0,
+          "ax": 30.0,
+          "ay": 30.0
+        },
+        "loop": null,
+        "prep": [
+          [
+            "ParamUpHandBreastLOn",
+            1.2
+          ],
+          [
+            "ParamUpHandBreastROn",
+            1.2
+          ]
+        ],
+        "requires": [
+          [
+            "ParamBraOff",
+            1
+          ]
+        ],
+        "sfx": [],
+        "voices": [
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk193.opus",
+            "en": "\"Mmmh...♥ Mmmh... Oohh ♥ Aaah...♥\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk194.opus",
+            "en": "\"Big meanie~ Do you really love boobs that much?\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk195.opus",
+            "en": "\"Hehe... Watching you lose control is so amusing...♥\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk196.opus",
+            "en": "\"Mmnn... Ooh... Haaah... Nngg... Nng... \""
+          }
+        ],
+        "breath": "/sugarmommyfox-audio/voice/Voice6.opus",
+        "box": [
+          1365,
+          1532,
+          227,
+          302
+        ],
+        "motion": "act_TouchBreast"
+      },
+      {
+        "id": "Kiss",
+        "label": "Kiss",
+        "kind": "auto",
+        "drag": {
+          "dir": 0,
+          "px": "ParamToungueX",
+          "py": "ParamToungueY",
+          "revX": false,
+          "revY": false,
+          "sens": 0.3,
+          "cx": 10.0,
+          "cy": 10.0
+        },
+        "auto": {
+          "pat": 1,
+          "spd": 3.0,
+          "ax": 10.0,
+          "ay": 10.0
+        },
+        "loop": null,
+        "prep": [
+          [
+            "ParamMouthOpenY",
+            1
+          ],
+          [
+            "ParamTongueOn",
+            1
+          ],
+          [
+            "ParamToungueOn",
+            1
+          ]
+        ],
+        "requires": [],
+        "sfx": [],
+        "voices": [
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk175.opus",
+            "en": "\"*Squelch*... *SLURPPP*...\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk176.opus",
+            "en": "\"Hnngg... Nnng... \""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk177.opus",
+            "en": "\"Nnnghhh... *Slurppp*...\""
+          }
+        ],
+        "breath": "/sugarmommyfox-audio/voice/Voice52.opus",
+        "box": [
+          1423,
+          1078,
+          151,
+          202
+        ],
+        "motion": "act_Kiss"
+      },
+      {
+        "id": "LickNipple",
+        "label": "Lick Nipple",
+        "kind": "auto",
+        "drag": {
+          "dir": 0,
+          "px": "ParamNippleTongueX",
+          "py": "ParamNippleTongueX2",
+          "revX": false,
+          "revY": false,
+          "sens": 0.5,
+          "cx": 10.0,
+          "cy": 10.0
+        },
+        "auto": {
+          "pat": 1,
+          "spd": 4.0,
+          "ax": 10.0,
+          "ay": 10.0
+        },
+        "loop": null,
+        "prep": [
+          [
+            "ParamNippleTongueOn",
+            1
+          ]
+        ],
+        "requires": [
+          [
+            "ParamBraOff",
+            1
+          ]
+        ],
+        "sfx": [],
+        "voices": [
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk197.opus",
+            "en": "\"*Gasp*... Haaah... All tingly...♥\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk198.opus",
+            "en": "\"Aaah~♥ That feels so good... Yaaaaaa...♥\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk199.opus",
+            "en": "\"S-stop... I can't...♥\""
+          }
+        ],
+        "breath": "/sugarmommyfox-audio/voice/Voice6.opus",
+        "box": [
+          888,
+          1734,
+          202,
+          202
+        ],
+        "motion": "act_LickNipple"
+      },
+      {
+        "id": "TouchLeftNipple",
+        "label": "Pinch Nipples",
+        "kind": "auto",
+        "drag": {
+          "dir": 0,
+          "px": "ParamNippleLX",
+          "py": "ParamNippleLY",
+          "revX": false,
+          "revY": false,
+          "sens": 0.5,
+          "cx": 30.0,
+          "cy": 30.0
+        },
+        "auto": {
+          "pat": 1,
+          "spd": 4.0,
+          "ax": 30.0,
+          "ay": 30.0
+        },
+        "loop": null,
+        "prep": [
+          [
+            "ParamNippleHandLOn",
+            1
+          ],
+          [
+            "ParamNippleHandROn",
+            1
+          ]
+        ],
+        "requires": [
+          [
+            "ParamBraOff",
+            1
+          ]
+        ],
+        "sfx": [],
+        "voices": [],
+        "breath": "",
+        "box": [
+          898,
+          1734,
+          202,
+          202
+        ],
+        "motion": "act_TouchLeftNipple"
+      },
+      {
+        "id": "TouchHead",
+        "label": "Headpat",
+        "kind": "auto",
+        "drag": {
+          "dir": 0,
+          "px": "ParamAngleX3",
+          "py": "ParamAngleY3",
+          "revX": false,
+          "revY": false,
+          "sens": 0.5,
+          "cx": 30.0,
+          "cy": 30.0
+        },
+        "auto": {
+          "pat": 2,
+          "spd": 4.0,
+          "ax": 15.0,
+          "ay": 15.0
+        },
+        "loop": null,
+        "prep": [
+          [
+            "ParamHeadHandIn",
+            1
+          ]
+        ],
+        "requires": [],
+        "sfx": [],
+        "voices": [
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk170.opus",
+            "en": "\"Mmm... Pet me some more~~\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk171.opus",
+            "en": "\"Ahhh... I'm so happy...♥\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk172.opus",
+            "en": "\"Feels like being taken care of~\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk173.opus",
+            "en": "\"This cute little fox's hair is nice and fluffy, isn't it? ♥\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk174.opus",
+            "en": "\"*Purr*...\""
+          }
+        ],
+        "breath": "/sugarmommyfox-audio/voice/Voice6.opus",
+        "box": [
+          1428,
+          474,
+          353,
+          302
+        ],
+        "motion": "act_TouchHead"
+      },
+      {
+        "id": "TouchShouder",
+        "label": "Rub Shoulder",
+        "kind": "auto",
+        "drag": {
+          "dir": 1,
+          "px": "ParamShoulderHandY",
+          "py": "",
+          "revX": false,
+          "revY": false,
+          "sens": 0.3,
+          "cx": 1.0,
+          "cy": 1.0
+        },
+        "auto": {
+          "pat": 2,
+          "spd": 3.0,
+          "ax": 1.0,
+          "ay": 1.0
+        },
+        "loop": null,
+        "prep": [
+          [
+            "ParamShoulderHandOn",
+            1
+          ]
+        ],
+        "requires": [],
+        "sfx": [],
+        "voices": [
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk178.opus",
+            "en": "\"Your hand is so big and warm...♥\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk179.opus",
+            "en": "\"Mmnn... Ooohhh... \""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk180.opus",
+            "en": "\"Mmm~ I feel so safe, touched like this~\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk181.opus",
+            "en": "\"Haa... Ahh... You're so gentle~\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk182.opus",
+            "en": "\"They say the soft flesh on the upper arm feels just like a boob~\""
+          }
+        ],
+        "breath": "/sugarmommyfox-audio/voice/Voice6.opus",
+        "box": [
+          999,
+          1033,
+          202,
+          202
+        ],
+        "motion": "act_TouchShouder"
+      },
+      {
+        "id": "TouchLeg",
+        "label": "Stroke Legs",
+        "kind": "auto",
+        "drag": {
+          "dir": 0,
+          "px": "ParamFootHandX",
+          "py": "ParamFootHandY",
+          "revX": false,
+          "revY": false,
+          "sens": 0.5,
+          "cx": 30.0,
+          "cy": 30.0
+        },
+        "auto": {
+          "pat": 1,
+          "spd": 3.0,
+          "ax": 30.0,
+          "ay": 30.0
+        },
+        "loop": null,
+        "prep": [
+          [
+            "ParamMainFootHandLOn",
+            1
+          ]
+        ],
+        "requires": [],
+        "sfx": [],
+        "voices": [
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk183.opus",
+            "en": "\"Aahhn~♥ Mmmnnn...♥\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk184.opus",
+            "en": "\"Mmmh... You can squeeze harder if you want...♥\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk185.opus",
+            "en": "\"I can feel the desire in your touch...♥\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk186.opus",
+            "en": "\"Oooohhh~ I want you so badly...♥\""
+          }
+        ],
+        "breath": "/sugarmommyfox-audio/voice/Voice6.opus",
+        "box": [
+          319,
+          1734,
+          252,
+          302
+        ],
+        "motion": "act_TouchLeg"
+      }
+    ],
+    "toggles": [
+      {
+        "id": "BarOff",
+        "label": "Bra Off",
+        "group": "clothes",
+        "params": [
+          [
+            "ParamBraOff",
+            1,
+            0
+          ]
+        ],
+        "sfx": "/sugarmommyfox-audio/sfx/SFX_HScene_ClothesOff.opus",
+        "voices": [
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk190.opus",
+            "en": "\"Aah... Please be gentle...♥\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk191.opus",
+            "en": "\"Oh! My boobs popped out! You'd better deal with that...♥\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk192.opus",
+            "en": "\"Are you taking off my battle gear because you want to go further? I can't wait...♥\""
+          }
+        ],
+        "box": [
+          924,
+          1492,
+          655,
+          403
+        ]
+      },
+      {
+        "id": "PantyOff",
+        "label": "Panties Off",
+        "group": "clothes",
+        "params": [
+          [
+            "ParamPantsOff",
+            1,
+            0
+          ]
+        ],
+        "sfx": "/sugarmommyfox-audio/sfx/SFX_HScene_ClothesOff.opus",
+        "voices": [
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk187.opus",
+            "en": "\"Ooh... I'm so exposed... I feel so shy... \""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk188.opus",
+            "en": "\"Oh? That impatient, you little pervert? ♥\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk189.opus",
+            "en": "\"I've already taken a bath... You know what that means, right? ♥\""
+          }
+        ],
+        "box": [
+          548,
+          1825,
+          466,
+          247
+        ]
+      },
+      {
+        "id": "ChestSemen",
+        "label": "Chest Cum",
+        "group": "semen",
+        "params": [
+          [
+            "ParamZamenBreast",
+            1,
+            0
+          ]
+        ],
+        "sfx": "",
+        "voices": [],
+        "box": null
+      },
+      {
+        "id": "LegSemen",
+        "label": "Leg Cum",
+        "group": "semen",
+        "params": [
+          [
+            "ParamZamenLegR",
+            1,
+            0
+          ],
+          [
+            "ParamZamenLegL",
+            1,
+            0
+          ]
+        ],
+        "sfx": "",
+        "voices": [],
+        "box": null
+      },
+      {
+        "id": "AllSemen",
+        "label": "Cum (All)",
+        "group": "semen",
+        "params": [
+          [
+            "ParamZamenBreast",
+            1,
+            0
+          ],
+          [
+            "ParamZamenLegR",
+            1,
+            0
+          ],
+          [
+            "ParamZamenLegL",
+            1,
+            0
+          ]
+        ],
+        "sfx": "",
+        "voices": [],
+        "box": null
+      }
+    ],
+    "sliders": [
+      {
+        "id": "ParamBraOff",
+        "label": "Bra Off",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamPantsOff",
+        "label": "Pants Off",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamZamenBreast",
+        "label": "Zamen Breast",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamZamenLegR",
+        "label": "Zamen Leg R",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamZamenLegL",
+        "label": "Zamen Leg L",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamHandGGIn",
+        "label": "Hand GGIn",
+        "min": 0,
+        "max": 10,
+        "def": 0
+      },
+      {
+        "id": "ParamHandGGOn2",
+        "label": "Hand GGOn2",
+        "min": 0,
+        "max": 10,
+        "def": 0
+      },
+      {
+        "id": "ParamHandGGCoverY",
+        "label": "Hand GGCover Y",
+        "min": -10,
+        "max": 10,
+        "def": 0
+      },
+      {
+        "id": "ParamGGIn",
+        "label": "GGIn",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamGGOn",
+        "label": "GGOn",
+        "min": 0,
+        "max": 10,
+        "def": 0
+      },
+      {
+        "id": "ParamGGFuck",
+        "label": "GGFuck",
+        "min": -30,
+        "max": 30,
+        "def": 0
+      },
+      {
+        "id": "ParamMouthOpenY",
+        "label": "Mouth Open Y",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamTongueOn",
+        "label": "Tongue On",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamToungueOn",
+        "label": "Toungue On",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamToungueX",
+        "label": "Toungue X",
+        "min": -10,
+        "max": 10,
+        "def": 0
+      },
+      {
+        "id": "ParamToungueY",
+        "label": "Toungue Y",
+        "min": -10,
+        "max": 10,
+        "def": 0
+      },
+      {
+        "id": "ParamLegGGON",
+        "label": "Leg GGON",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamLegGGOn",
+        "label": "Leg GGOn",
+        "min": 0,
+        "max": 10,
+        "def": 0
+      },
+      {
+        "id": "ParamNippleTongueOn",
+        "label": "Nipple Tongue On",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamNippleTongueX",
+        "label": "Nipple Tongue X",
+        "min": -10,
+        "max": 10,
+        "def": 0
+      },
+      {
+        "id": "ParamNippleTongueX2",
+        "label": "Nipple Tongue X2",
+        "min": -10,
+        "max": 10,
+        "def": 0
+      },
+      {
+        "id": "ParamUpHandBreastLOn",
+        "label": "Up Hand Breast LOn",
+        "min": 0,
+        "max": 1.2,
+        "def": 0
+      },
+      {
+        "id": "ParamUpHandBreastROn",
+        "label": "Up Hand Breast ROn",
+        "min": 0,
+        "max": 1.2,
+        "def": 0
+      },
+      {
+        "id": "ParamUpHandBreastX",
+        "label": "Up Hand Breast X",
+        "min": -30,
+        "max": 30,
+        "def": 0
+      },
+      {
+        "id": "ParamUpHandBreastY",
+        "label": "Up Hand Breast Y",
+        "min": -30,
+        "max": 30,
+        "def": 0
+      },
+      {
+        "id": "ParamHeadHandIn",
+        "label": "Head Hand In",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamAngleX3",
+        "label": "Angle X3",
+        "min": -30,
+        "max": 30,
+        "def": 0
+      },
+      {
+        "id": "ParamAngleY3",
+        "label": "Angle Y3",
+        "min": -30,
+        "max": 30,
+        "def": 0
+      },
+      {
+        "id": "ParamNippleHandLOn",
+        "label": "Nipple Hand LOn",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamNippleHandROn",
+        "label": "Nipple Hand ROn",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamNippleLX",
+        "label": "Nipple LX",
+        "min": -30,
+        "max": 30,
+        "def": 0
+      },
+      {
+        "id": "ParamNippleLY",
+        "label": "Nipple LY",
+        "min": -30,
+        "max": 30,
+        "def": 0
+      },
+      {
+        "id": "ParamMainFootHandLOn",
+        "label": "Main Foot Hand LOn",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamFootHandX",
+        "label": "Foot Hand X",
+        "min": -30,
+        "max": 30,
+        "def": 0
+      },
+      {
+        "id": "ParamFootHandY",
+        "label": "Foot Hand Y",
+        "min": -30,
+        "max": 30,
+        "def": 0
+      },
+      {
+        "id": "ParamShoulderHandOn",
+        "label": "Shoulder Hand On",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamShoulderHandY",
+        "label": "Shoulder Hand Y",
+        "min": -1,
+        "max": 1,
+        "def": 0
+      }
+    ],
+    "expressions": [
+      {
+        "id": "face1_idle",
+        "label": "Idle"
+      }
+    ]
+  },
+  "sugarmommyfox/GameCG04_Oral": {
+    "canvas": {
+      "w": 2440,
+      "h": 2560,
+      "ox": 1220,
+      "oy": 1280,
+      "ppu": 5040
+    },
+    "bgm": "/sugarmommyfox-audio/bgm/BGM17_B.opus",
+    "breath": "/sugarmommyfox-audio/voice/Voice4.opus",
+    "actions": [
+      {
+        "id": "SuckDick",
+        "label": "Blowjob",
+        "kind": "auto",
+        "drag": {
+          "dir": 0,
+          "px": "",
+          "py": "ParamGGFuck",
+          "revX": false,
+          "revY": true,
+          "sens": 0.5,
+          "cx": 1.0,
+          "cy": 10.0
+        },
+        "auto": {
+          "pat": 3,
+          "spd": 5.0,
+          "ax": 1.0,
+          "ay": 10.0
+        },
+        "loop": null,
+        "prep": [
+          [
+            "ParamBlowjobSwift",
+            1
+          ],
+          [
+            "ParamBlowjobOn",
+            1
+          ],
+          [
+            "ParamHeadHandIN",
+            1
+          ],
+          [
+            "ParamHeadHandIn",
+            1
+          ]
+        ],
+        "requires": [],
+        "sfx": [
+          "/sugarmommyfox-audio/sfx/SFX_fuckWater1.opus",
+          "/sugarmommyfox-audio/sfx/SFX_fuckCollide3.opus"
+        ],
+        "voices": [
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk243.opus",
+            "en": "\"Mmghhh... *gluck*... Ggghh... \""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk242.opus",
+            "en": "\"Mmmgggh... Ggnnhh... Gynhhh... \""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk244.opus",
+            "en": "\"Mmmnn... Mmmghh... *slurppp*...\""
+          }
+        ],
+        "breath": "",
+        "box": [
+          1144,
+          1545,
+          202,
+          277
+        ],
+        "motion": "act_SuckDick"
+      },
+      {
+        "id": "DeepThroat",
+        "label": "Deep Throat",
+        "kind": "auto",
+        "drag": {
+          "dir": 0,
+          "px": "",
+          "py": "ParamGGFuck",
+          "revX": false,
+          "revY": true,
+          "sens": 0.5,
+          "cx": 1.0,
+          "cy": 10.0
+        },
+        "auto": {
+          "pat": 3,
+          "spd": 5.0,
+          "ax": 1.0,
+          "ay": 10.0
+        },
+        "loop": null,
+        "prep": [
+          [
+            "ParamBlowjobSwift",
+            1
+          ],
+          [
+            "ParamBlowjobDeepOn",
+            1
+          ],
+          [
+            "ParamHeadHandIN",
+            1
+          ],
+          [
+            "ParamHeadHandIn",
+            1
+          ]
+        ],
+        "requires": [],
+        "sfx": [
+          "/sugarmommyfox-audio/sfx/SFX_fuckWater1.opus",
+          "/sugarmommyfox-audio/sfx/SFX_fuckCollide3.opus"
+        ],
+        "voices": [
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk243.opus",
+            "en": "\"Mmghhh... *gluck*... Ggghh... \""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk242.opus",
+            "en": "\"Mmmgggh... Ggnnhh... Gynhhh... \""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk244.opus",
+            "en": "\"Mmmnn... Mmmghh... *slurppp*...\""
+          }
+        ],
+        "breath": "",
+        "box": [
+          1144,
+          1822,
+          202,
+          277
+        ],
+        "motion": "act_DeepThroat"
+      },
+      {
+        "id": "LickDick",
+        "label": "Lick Shaft",
+        "kind": "auto",
+        "drag": {
+          "dir": 0,
+          "px": "ParamToungueX",
+          "py": "ParamToungueY",
+          "revX": false,
+          "revY": false,
+          "sens": 0.5,
+          "cx": 10.0,
+          "cy": 10.0
+        },
+        "auto": {
+          "pat": 1,
+          "spd": 3.0,
+          "ax": 10.0,
+          "ay": 10.0
+        },
+        "loop": null,
+        "prep": [
+          [
+            "ParamMouthOpenY",
+            1
+          ],
+          [
+            "ParamTongueOn",
+            1
+          ],
+          [
+            "ParamToungueBottomOn",
+            1
+          ]
+        ],
+        "requires": [],
+        "sfx": [],
+        "voices": [
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk238.opus",
+            "en": "\"*Slurp*... It keeps leaking... *Slurppp*...\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk239.opus",
+            "en": "\"*Suckkk*...*SLURP*...\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk240.opus",
+            "en": "\"*Slurppp*... The smell is so strong... *Gulp*...*\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk241.opus",
+            "en": "\"*squish*...*LICKKK*...\""
+          }
+        ],
+        "breath": "",
+        "box": [
+          1144,
+          1658,
+          202,
+          403
+        ],
+        "motion": "act_LickDick"
+      },
+      {
+        "id": "LickGlans",
+        "label": "Lick Tip",
+        "kind": "auto",
+        "drag": {
+          "dir": 0,
+          "px": "ParamToungueX",
+          "py": "ParamToungueY",
+          "revX": false,
+          "revY": false,
+          "sens": 0.5,
+          "cx": 10.0,
+          "cy": 10.0
+        },
+        "auto": {
+          "pat": 4,
+          "spd": 3.0,
+          "ax": 10.0,
+          "ay": 10.0
+        },
+        "loop": null,
+        "prep": [
+          [
+            "ParamMouthOpenY",
+            1
+          ],
+          [
+            "ParamTongueOn",
+            1
+          ],
+          [
+            "ParamToungueTopOn",
+            1
+          ]
+        ],
+        "requires": [],
+        "sfx": [],
+        "voices": [
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk238.opus",
+            "en": "\"*Slurp*... It keeps leaking... *Slurppp*...\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk239.opus",
+            "en": "\"*Suckkk*...*SLURP*...\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk240.opus",
+            "en": "\"*Slurppp*... The smell is so strong... *Gulp*...*\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk241.opus",
+            "en": "\"*squish*...*LICKKK*...\""
+          }
+        ],
+        "breath": "",
+        "box": [
+          1157,
+          1474,
+          176,
+          176
+        ],
+        "motion": "act_LickGlans"
+      }
+    ],
+    "toggles": [
+      {
+        "id": "Bra",
+        "label": "Bra Off",
+        "group": "clothes",
+        "params": [
+          [
+            "ParamBraOff",
+            1,
+            0
+          ]
+        ],
+        "sfx": "/sugarmommyfox-audio/sfx/SFX_HScene_ClothesOff.opus",
+        "voices": [],
+        "box": null
+      },
+      {
+        "id": "HeadSemen",
+        "label": "Face Cum",
+        "group": "semen",
+        "params": [
+          [
+            "ParamZamenFace",
+            1,
+            0
+          ]
+        ],
+        "sfx": "",
+        "voices": [],
+        "box": null
+      },
+      {
+        "id": "DickSemen",
+        "label": "Penis Cum",
+        "group": "semen",
+        "params": [
+          [
+            "ParamZamenPenis",
+            1,
+            0
+          ]
+        ],
+        "sfx": "",
+        "voices": [],
+        "box": null
+      },
+      {
+        "id": "ToungeSemen",
+        "label": "Tongue Cum",
+        "group": "semen",
+        "params": [
+          [
+            "ParamZamenToungue3",
+            1,
+            0
+          ]
+        ],
+        "sfx": "",
+        "voices": [],
+        "box": null
+      }
+    ],
+    "sliders": [
+      {
+        "id": "ParamBraOff",
+        "label": "Bra Off",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamZamenFace",
+        "label": "Zamen Face",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamZamenPenis",
+        "label": "Zamen Penis",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamZamenToungue3",
+        "label": "Zamen Toungue3",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamBlowjobSwift",
+        "label": "Blowjob Swift",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamBlowjobDeepOn",
+        "label": "Blowjob Deep On",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamHeadHandIN",
+        "label": "Head Hand IN",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamHeadHandIn",
+        "label": "Head Hand In",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamGGFuck",
+        "label": "GGFuck",
+        "min": -10,
+        "max": 10,
+        "def": 0
+      },
+      {
+        "id": "ParamMouthOpenY",
+        "label": "Mouth Open Y",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamTongueOn",
+        "label": "Tongue On",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamToungueBottomOn",
+        "label": "Toungue Bottom On",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamToungueX",
+        "label": "Toungue X",
+        "min": -10,
+        "max": 10,
+        "def": 0
+      },
+      {
+        "id": "ParamToungueY",
+        "label": "Toungue Y",
+        "min": -10,
+        "max": 10,
+        "def": 0
+      },
+      {
+        "id": "ParamToungueTopOn",
+        "label": "Toungue Top On",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamBlowjobOn",
+        "label": "Blowjob On",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      }
+    ],
+    "expressions": [
+      {
+        "id": "face1_idle",
+        "label": "Idle"
+      },
+      {
+        "id": "face2_toungue",
+        "label": "Tongue Out"
+      },
+      {
+        "id": "face3_close_eye",
+        "label": "Eyes Closed"
+      }
+    ]
+  },
+  "sugarmommyfox/GameCG05_Titjob": {
+    "canvas": {
+      "w": 2036,
+      "h": 2396,
+      "ox": 1018,
+      "oy": 1198,
+      "ppu": 5040
+    },
+    "bgm": "/sugarmommyfox-audio/bgm/BGM17_B.opus",
+    "breath": "/sugarmommyfox-audio/voice/Voice2.opus",
+    "actions": [
+      {
+        "id": "NippleTitsJob",
+        "label": "Nipple Titjob",
+        "kind": "auto",
+        "drag": {
+          "dir": 2,
+          "px": "",
+          "py": "ParamGGY",
+          "revX": false,
+          "revY": false,
+          "sens": 0.5,
+          "cx": 1.0,
+          "cy": 10.0
+        },
+        "auto": {
+          "pat": 3,
+          "spd": 6.0,
+          "ax": 1.0,
+          "ay": 10.0
+        },
+        "loop": null,
+        "prep": [
+          [
+            "ParamNippleHandIN",
+            1
+          ],
+          [
+            "ParamNippleHandIn",
+            1
+          ]
+        ],
+        "requires": [],
+        "sfx": [
+          "/sugarmommyfox-audio/sfx/SFX_HScene_Titjob1.opus",
+          "/sugarmommyfox-audio/sfx/SFX_HScene_Titjob2.opus"
+        ],
+        "voices": [
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk264.opus",
+            "en": "\"Eee! So impatient...? Mmnn... Hhngg... \""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk265.opus",
+            "en": "\"Haaah... Unnh! I'm starting to feel it... My body is so hot... \""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk266.opus",
+            "en": "\"*Pant*... Smelling your cock is making my head go crazy... Uhhn... Uhn... Uhnn...♥\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk267.opus",
+            "en": "\"Haaah... Nnngh... *moan*... My pussy is already soaking wet...♥\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk268.opus",
+            "en": "\"Hnng... Oohh... Haaah... Don't stop... It feels too good. Ooohh... \""
+          }
+        ],
+        "breath": "/sugarmommyfox-audio/voice/Voice12.opus",
+        "box": [
+          564,
+          1727,
+          202,
+          202
+        ],
+        "motion": "act_NippleTitsJob"
+      },
+      {
+        "id": "TitsJob",
+        "label": "Titjob",
+        "kind": "auto",
+        "drag": {
+          "dir": 2,
+          "px": "",
+          "py": "ParamGGFuck",
+          "revX": false,
+          "revY": false,
+          "sens": 0.5,
+          "cx": 1.0,
+          "cy": 10.0
+        },
+        "auto": {
+          "pat": 3,
+          "spd": 6.0,
+          "ax": 1.0,
+          "ay": 10.0
+        },
+        "loop": null,
+        "prep": [
+          [
+            "ParamTitPlayOn",
+            1
+          ]
+        ],
+        "requires": [],
+        "sfx": [
+          "/sugarmommyfox-audio/sfx/SFX_HScene_Titjob1.opus",
+          "/sugarmommyfox-audio/sfx/SFX_HScene_Titjob2.opus"
+        ],
+        "voices": [
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk259.opus",
+            "en": "\"Mmmnn... Hnnng... Does this feel good? It feels good for me... \""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk260.opus",
+            "en": "\"Your cock is drooling... The scent is so strong. I love it...♥\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk261.opus",
+            "en": "\"This is how they do it in porn? Does it feel good?\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk262.opus",
+            "en": "\"It's really a mess with your cock dripping like that~~ Hmm? Don't just sit there panting.\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk263.opus",
+            "en": "\"Hhmm? Don't hold it in~ If it feels good, moan for me~ I wanna hear you...♥\""
+          }
+        ],
+        "breath": "/sugarmommyfox-audio/voice/Voice12.opus",
+        "box": [
+          854,
+          1450,
+          328,
+          403
+        ],
+        "motion": "act_TitsJob"
+      },
+      {
+        "id": "LickDick",
+        "label": "Lick Shaft",
+        "kind": "auto",
+        "drag": {
+          "dir": 0,
+          "px": "ParamTongueLipX",
+          "py": "ParamTongueLipY",
+          "revX": false,
+          "revY": false,
+          "sens": 0.5,
+          "cx": 1.0,
+          "cy": 1.0
+        },
+        "auto": {
+          "pat": 1,
+          "spd": 6.0,
+          "ax": 1.0,
+          "ay": 1.0
+        },
+        "loop": null,
+        "prep": [
+          [
+            "ParamMouthOpenY",
+            1
+          ],
+          [
+            "ParamTongueOn",
+            1
+          ]
+        ],
+        "requires": [],
+        "sfx": [],
+        "voices": [
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk238.opus",
+            "en": "\"*Slurp*... It keeps leaking... *Slurppp*...\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk239.opus",
+            "en": "\"*Suckkk*...*SLURP*...\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk240.opus",
+            "en": "\"*Slurppp*... The smell is so strong... *Gulp*...*\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk241.opus",
+            "en": "\"*squish*...*LICKKK*...\""
+          }
+        ],
+        "breath": "",
+        "box": [
+          917,
+          1248,
+          202,
+          202
+        ],
+        "motion": "act_LickDick"
+      },
+      {
+        "id": "Oil",
+        "label": "Pour Oil",
+        "kind": "loop",
+        "drag": {
+          "dir": 0,
+          "px": "ParamOilX",
+          "py": "ParamOilY",
+          "revX": false,
+          "revY": false,
+          "sens": 0.5,
+          "cx": 7.0,
+          "cy": 7.0
+        },
+        "auto": null,
+        "loop": {
+          "param": "ParamOilloop",
+          "spd": 1.0,
+          "min": 0,
+          "max": 1
+        },
+        "prep": [
+          [
+            "ParamOilpourOn",
+            1
+          ],
+          [
+            "ParamOilpour",
+            1
+          ],
+          [
+            "ParamOilOpen",
+            1
+          ]
+        ],
+        "requires": [],
+        "sfx": [],
+        "voices": [
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk255.opus",
+            "en": "\"Mmm~ Those wet, slippery squelching sounds are so sexy...♥\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk256.opus",
+            "en": "\"Mmmh... Just smelling it is putting my body in heat...♥\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk257.opus",
+            "en": "\"Oohh... I'm starting to get turned on...♥\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk258.opus",
+            "en": "\"Hehehe... Let's battle...♥\""
+          }
+        ],
+        "breath": "/sugarmommyfox-audio/voice/Voice2.opus",
+        "box": [
+          1194,
+          1475,
+          252,
+          252
+        ],
+        "motion": "act_Oil"
+      }
+    ],
+    "toggles": [
+      {
+        "id": "RightTitsOil",
+        "label": "Right Breast Oil",
+        "group": "oil",
+        "params": [
+          [
+            "ParamBreastOilRON",
+            1,
+            0
+          ],
+          [
+            "ParamBreastOilRREON",
+            1,
+            0
+          ]
+        ],
+        "sfx": "",
+        "voices": [],
+        "box": null
+      },
+      {
+        "id": "LeftTitsOil",
+        "label": "Left Breast Oil",
+        "group": "oil",
+        "params": [
+          [
+            "ParamBreastOilLON",
+            1,
+            0
+          ],
+          [
+            "ParamBreastOilLREON",
+            1,
+            0
+          ]
+        ],
+        "sfx": "",
+        "voices": [],
+        "box": null
+      },
+      {
+        "id": "Semen",
+        "label": "Cum (All)",
+        "group": "semen",
+        "params": [
+          [
+            "ParamZamenToungue",
+            1,
+            0
+          ],
+          [
+            "ParamZamenToungue2",
+            1,
+            0
+          ],
+          [
+            "ParamZamenToungue3",
+            1,
+            0
+          ],
+          [
+            "ParamZamenPenis",
+            1,
+            0
+          ],
+          [
+            "ParamZamenBreast",
+            1,
+            0
+          ]
+        ],
+        "sfx": "",
+        "voices": [],
+        "box": null
+      }
+    ],
+    "sliders": [
+      {
+        "id": "ParamBreastOilRON",
+        "label": "Breast Oil RON",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamBreastOilRREON",
+        "label": "Breast Oil RREON",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamBreastOilLON",
+        "label": "Breast Oil LON",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamBreastOilLREON",
+        "label": "Breast Oil LREON",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamZamenToungue",
+        "label": "Zamen Toungue",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamZamenToungue2",
+        "label": "Zamen Toungue2",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamZamenToungue3",
+        "label": "Zamen Toungue3",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamZamenPenis",
+        "label": "Zamen Penis",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamZamenBreast",
+        "label": "Zamen Breast",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamMouthOpenY",
+        "label": "Mouth Open Y",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamTongueOn",
+        "label": "Tongue On",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamTongueLipX",
+        "label": "Tongue Lip X",
+        "min": -1,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamTongueLipY",
+        "label": "Tongue Lip Y",
+        "min": -1,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamNippleHandIN",
+        "label": "Nipple Hand IN",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamNippleHandIn",
+        "label": "Nipple Hand In",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamGGY",
+        "label": "GGY",
+        "min": -10,
+        "max": 10,
+        "def": 0
+      },
+      {
+        "id": "ParamOilpourOn",
+        "label": "Oilpour On",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamOilpour",
+        "label": "Oilpour",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamOilOpen",
+        "label": "Oil Open",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamOilX",
+        "label": "Oil X",
+        "min": -10,
+        "max": 10,
+        "def": 0
+      },
+      {
+        "id": "ParamOilY",
+        "label": "Oil Y",
+        "min": -10,
+        "max": 10,
+        "def": 0
+      },
+      {
+        "id": "ParamOilloop",
+        "label": "Oilloop",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamTitPlayOn",
+        "label": "Tit Play On",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamGGFuck",
+        "label": "GGFuck",
+        "min": -10,
+        "max": 10,
+        "def": 0
+      }
+    ],
+    "expressions": []
+  },
+  "sugarmommyfox/GameCG06_Anal": {
+    "canvas": {
+      "w": 1840,
+      "h": 2660,
+      "ox": 920,
+      "oy": 1330,
+      "ppu": 5040
+    },
+    "bgm": "/sugarmommyfox-audio/bgm/BGM03_B.opus",
+    "breath": "/sugarmommyfox-audio/voice/Voice5.opus",
+    "actions": [
+      {
+        "id": "FuckAnal",
+        "label": "Anal Sex",
+        "kind": "auto",
+        "drag": {
+          "dir": 2,
+          "px": "",
+          "py": "ParamGGFuck",
+          "revX": false,
+          "revY": false,
+          "sens": 0.5,
+          "cx": 1.0,
+          "cy": 10.0
+        },
+        "auto": {
+          "pat": 3,
+          "spd": 5.0,
+          "ax": 1.0,
+          "ay": 10.0
+        },
+        "loop": null,
+        "prep": [
+          [
+            "ParamAnalGGON",
+            1
+          ],
+          [
+            "ParamGGOn",
+            10
+          ],
+          [
+            "ParamAnalOnOff",
+            10
+          ],
+          [
+            "ParamOverflowSwitch2",
+            1
+          ]
+        ],
+        "requires": [
+          [
+            "ParamApronHalfOff",
+            1.0
+          ],
+          [
+            "ParamApronOff",
+            1.0
+          ]
+        ],
+        "sfx": [
+          "/sugarmommyfox-audio/sfx/SFX_fuckWater1.opus",
+          "/sugarmommyfox-audio/sfx/SFX_fuckCollide3.opus"
+        ],
+        "voices": [
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk301.opus",
+            "en": "\"*Pant*... From the back feels so good...just like my pussy... \""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk302.opus",
+            "en": "\"I can feel the shape of your huge cock... My ass is going to break... Hhnng! Haaahh! Mmmnnn... \""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk303.opus",
+            "en": "\"Unnghh... Hahh... Oooh... Your technique...is incredible. Gaaaah... \""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk304.opus",
+            "en": "\"Uhuhh... Haaahh... Assholes aren't meant for sex...but it feels so good I can't stop moving my hips...♥\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk305.opus",
+            "en": "\"Mmmnnn! That mighty cock is so hard and hot! It's going to split my asshole open... Nnng!\""
+          }
+        ],
+        "breath": "/sugarmommyfox-audio/voice/Voice18.opus",
+        "box": [
+          718,
+          2313,
+          403,
+          353
+        ],
+        "motion": "act_FuckAnal"
+      },
+      {
+        "id": "FuckVagina",
+        "label": "Vaginal Sex",
+        "kind": "auto",
+        "drag": {
+          "dir": 2,
+          "px": "",
+          "py": "ParamGGFuck",
+          "revX": false,
+          "revY": false,
+          "sens": 0.5,
+          "cx": 1.0,
+          "cy": 10.0
+        },
+        "auto": {
+          "pat": 3,
+          "spd": 5.0,
+          "ax": 1.0,
+          "ay": 10.0
+        },
+        "loop": null,
+        "prep": [
+          [
+            "ParamGGOn",
+            10
+          ],
+          [
+            "ParamVeginaOnOff",
+            10
+          ],
+          [
+            "ParamOverflowSwitch2",
+            1
+          ]
+        ],
+        "requires": [
+          [
+            "ParamApronHalfOff",
+            1.0
+          ],
+          [
+            "ParamApronOff",
+            1.0
+          ]
+        ],
+        "sfx": [
+          "/sugarmommyfox-audio/sfx/SFX_fuckWater1.opus",
+          "/sugarmommyfox-audio/sfx/SFX_fuckCollide3.opus"
+        ],
+        "voices": [
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk306.opus",
+            "en": "\"Gnnghh... *Pant*... It feels too good... I'm already addicted to sex...♥\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk308.opus",
+            "en": "\"Aaaah~♥ It feels too good... There's nothing better than being ravaged by that magnificent cock... My insides are melting... Mmmnnnn...♥\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk309.opus",
+            "en": "\"Hah... Haaah... I can't stop, having my pussy pounded feels too good... Aaah... Hhnngg... \""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk310.opus",
+            "en": "\"Aah~♥ Mmmh~♥ My pussy is stuffed full of your huge cock... Mmmhhhh...♥\""
+          }
+        ],
+        "breath": "/sugarmommyfox-audio/voice/Voice17.opus",
+        "box": [
+          718,
+          1960,
+          403,
+          353
+        ],
+        "motion": "act_FuckVagina"
+      },
+      {
+        "id": "Breast",
+        "label": "Fondle Breasts",
+        "kind": "auto",
+        "drag": {
+          "dir": 0,
+          "px": "ParamUpHandBreastX",
+          "py": "ParamUpHandBreastY",
+          "revX": false,
+          "revY": false,
+          "sens": 0.5,
+          "cx": 30.0,
+          "cy": 30.0
+        },
+        "auto": {
+          "pat": 1,
+          "spd": 4.0,
+          "ax": 30.0,
+          "ay": 30.0
+        },
+        "loop": null,
+        "prep": [
+          [
+            "ParamUpHandBreastLOn",
+            1.2
+          ],
+          [
+            "ParamUpHandBreastROn",
+            1.2
+          ]
+        ],
+        "requires": [],
+        "sfx": [],
+        "voices": [
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk285.opus",
+            "en": "\"Haa... Aah... Hahhh... Harder. Ravage me as much as you want... \""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk286.opus",
+            "en": "\"Unhh... *Pant*... I'm your plaything... \""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk287.opus",
+            "en": "\"Aahhh... It feels so good... You really are the only one who can make me feel this good.\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk288.opus",
+            "en": "\"Unhuhh... Unleash all your lust on me... \""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk289.opus",
+            "en": "\"Aaah... Oohhh... Amazinggg... \""
+          }
+        ],
+        "breath": "/sugarmommyfox-audio/voice/Voice5.opus",
+        "box": [
+          416,
+          1128,
+          403,
+          403
+        ],
+        "motion": "act_Breast"
+      },
+      {
+        "id": "Nipple",
+        "label": "Pinch Nipples",
+        "kind": "auto",
+        "drag": {
+          "dir": 0,
+          "px": "ParamNippleLX",
+          "py": "ParamNippleLY",
+          "revX": false,
+          "revY": false,
+          "sens": 0.5,
+          "cx": 30.0,
+          "cy": 30.0
+        },
+        "auto": {
+          "pat": 1,
+          "spd": 6.0,
+          "ax": 30.0,
+          "ay": 30.0
+        },
+        "loop": null,
+        "prep": [
+          [
+            "ParamNippleHandLOn",
+            1
+          ],
+          [
+            "ParamNippleHandROn",
+            1
+          ]
+        ],
+        "requires": [
+          [
+            "ParamApronHalfOff",
+            1
+          ]
+        ],
+        "sfx": [],
+        "voices": [
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk290.opus",
+            "en": "\"*Gasp*... Mmmh... That's a forbidden area... \""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk291.opus",
+            "en": "\"Uhhhn! *Pant*... I've never experienced...pleasure like this before... Hhnng... \""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk292.opus",
+            "en": "\"Ooh... My moans are so shameless, but I can't deny this pleasure... \""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk293.opus",
+            "en": "\"Mmmnn... It feels too good...\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk294.opus",
+            "en": "\"Unghh... Ahh!... Hnng... Hhngg... \""
+          }
+        ],
+        "breath": "/sugarmommyfox-audio/voice/Voice5.opus",
+        "box": [
+          1122,
+          1169,
+          202,
+          202
+        ],
+        "motion": "act_Nipple"
+      },
+      {
+        "id": "SlapLeftAss",
+        "label": "Spank Left",
+        "kind": "spank",
+        "drag": null,
+        "auto": null,
+        "loop": null,
+        "prep": [
+          [
+            "ParamSpankR",
+            30
+          ]
+        ],
+        "requires": [],
+        "sfx": [],
+        "voices": [
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk295.opus",
+            "en": "\"Oooh!\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk296.opus",
+            "en": "\"It hurts! But I like it...\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk297.opus",
+            "en": "\"Mmmggh! Oh no! It's turning me on!\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk298.opus",
+            "en": "\"Nnngg... Aaah!\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk299.opus",
+            "en": "\"Mmmnn! The pain feels so good...\""
+          }
+        ],
+        "breath": "/sugarmommyfox-audio/voice/Voice5.opus",
+        "box": [
+          1122,
+          2212,
+          353,
+          252
+        ],
+        "motion": "act_SlapLeftAss"
+      },
+      {
+        "id": "SlapRightAss",
+        "label": "Spank Right",
+        "kind": "spank",
+        "drag": null,
+        "auto": null,
+        "loop": null,
+        "prep": [
+          [
+            "ParamSpankL",
+            30
+          ]
+        ],
+        "requires": [],
+        "sfx": [],
+        "voices": [
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk295.opus",
+            "en": "\"Oooh!\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk296.opus",
+            "en": "\"It hurts! But I like it...\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk297.opus",
+            "en": "\"Mmmggh! Oh no! It's turning me on!\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk298.opus",
+            "en": "\"Nnngg... Aaah!\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk299.opus",
+            "en": "\"Mmmnn! The pain feels so good...\""
+          }
+        ],
+        "breath": "/sugarmommyfox-audio/voice/Voice5.opus",
+        "box": [
+          366,
+          2212,
+          353,
+          252
+        ],
+        "motion": "act_SlapRightAss"
+      }
+    ],
+    "toggles": [
+      {
+        "id": "Half_Apron",
+        "label": "Apron Half Off",
+        "group": "clothes",
+        "params": [
+          [
+            "ParamApronHalfOff",
+            1,
+            0
+          ]
+        ],
+        "sfx": "/sugarmommyfox-audio/sfx/SFX_HScene_ClothesOff.opus",
+        "voices": [
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk278.opus",
+            "en": "\"You can do whatever you want with my slutty body... \""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk276.opus",
+            "en": "\"Haaah... \""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk280.opus",
+            "en": "\"These snow-white breasts... belong entirely to you.\""
+          }
+        ],
+        "box": [
+          794,
+          1154,
+          252,
+          454
+        ]
+      },
+      {
+        "id": "All_Apron",
+        "label": "Apron Off",
+        "group": "clothes",
+        "params": [
+          [
+            "ParamApronHalfOff",
+            1,
+            null
+          ],
+          [
+            "ParamApronOff",
+            1,
+            0
+          ]
+        ],
+        "sfx": "/sugarmommyfox-audio/sfx/SFX_HScene_ClothesOff.opus",
+        "voices": [
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk281.opus",
+            "en": "\"Hhnngg... \""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk282.opus",
+            "en": "\"I can't suppress my desire any longer... \""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk283.opus",
+            "en": "\"Uhhn... Hurry and conquer me... \""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk284.opus",
+            "en": "\"Huge titties are your favorite, aren't they... You naughty boy.\""
+          }
+        ],
+        "box": [
+          542,
+          1632,
+          756,
+          202
+        ]
+      },
+      {
+        "id": "VaginaSemen",
+        "label": "Vagina Cum",
+        "group": "semen",
+        "params": [
+          [
+            "ParamZamenVegina3",
+            1,
+            0
+          ],
+          [
+            "ParamZamenVegina4",
+            1,
+            0
+          ]
+        ],
+        "sfx": "",
+        "voices": [],
+        "box": null
+      },
+      {
+        "id": "AnalSemen",
+        "label": "Anal Cum",
+        "group": "semen",
+        "params": [
+          [
+            "ParamZamenAnal",
+            1,
+            0
+          ],
+          [
+            "ParamZamenAnal2",
+            1,
+            0
+          ]
+        ],
+        "sfx": "",
+        "voices": [],
+        "box": null
+      },
+      {
+        "id": "CSView",
+        "label": "X-Ray View",
+        "group": "view",
+        "params": [
+          [
+            "ParamShot01OP",
+            1,
+            0
+          ]
+        ],
+        "sfx": "",
+        "voices": [],
+        "box": null
+      }
+    ],
+    "sliders": [
+      {
+        "id": "ParamApronHalfOff",
+        "label": "Apron Half Off",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamApronOff",
+        "label": "Apron Off",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamZamenVegina3",
+        "label": "Zamen Vegina3",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamZamenVegina4",
+        "label": "Zamen Vegina4",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamZamenAnal",
+        "label": "Zamen Anal",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamZamenAnal2",
+        "label": "Zamen Anal2",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamShot01OP",
+        "label": "Shot01OP",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamUpHandBreastLOn",
+        "label": "Up Hand Breast LOn",
+        "min": 0,
+        "max": 1.2,
+        "def": 0
+      },
+      {
+        "id": "ParamUpHandBreastROn",
+        "label": "Up Hand Breast ROn",
+        "min": 0,
+        "max": 1.2,
+        "def": 0
+      },
+      {
+        "id": "ParamUpHandBreastX",
+        "label": "Up Hand Breast X",
+        "min": -30,
+        "max": 30,
+        "def": 0
+      },
+      {
+        "id": "ParamUpHandBreastY",
+        "label": "Up Hand Breast Y",
+        "min": -30,
+        "max": 30,
+        "def": 0
+      },
+      {
+        "id": "ParamAnalGGON",
+        "label": "Anal GGON",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamGGOn",
+        "label": "GGOn",
+        "min": 0,
+        "max": 10,
+        "def": 0
+      },
+      {
+        "id": "ParamAnalOnOff",
+        "label": "Anal On Off",
+        "min": 0,
+        "max": 10,
+        "def": 0
+      },
+      {
+        "id": "ParamOverflowSwitch2",
+        "label": "Overflow Switch2",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamGGFuck",
+        "label": "GGFuck",
+        "min": -10,
+        "max": 10,
+        "def": 0
+      },
+      {
+        "id": "ParamVeginaOnOff",
+        "label": "Vegina On Off",
+        "min": 0,
+        "max": 10,
+        "def": 0
+      },
+      {
+        "id": "ParamNippleHandLOn",
+        "label": "Nipple Hand LOn",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamNippleHandROn",
+        "label": "Nipple Hand ROn",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamNippleLX",
+        "label": "Nipple LX",
+        "min": -30,
+        "max": 30,
+        "def": 0
+      },
+      {
+        "id": "ParamNippleLY",
+        "label": "Nipple LY",
+        "min": -30,
+        "max": 30,
+        "def": 0
+      },
+      {
+        "id": "ParamSpankR",
+        "label": "Spank R",
+        "min": 0,
+        "max": 30,
+        "def": 0
+      },
+      {
+        "id": "ParamSpankL",
+        "label": "Spank L",
+        "min": 0,
+        "max": 30,
+        "def": 0
+      }
+    ],
+    "expressions": [
+      {
+        "id": "face1_idle",
+        "label": "Idle"
+      },
+      {
+        "id": "face2_toungue",
+        "label": "Tongue Out"
+      },
+      {
+        "id": "face3_close_eye",
+        "label": "Eyes Closed"
+      }
+    ]
+  },
+  "sugarmommyfox/GameCG07_Footjob": {
+    "canvas": {
+      "w": 2287,
+      "h": 2298,
+      "ox": 1143.5,
+      "oy": 1149,
+      "ppu": 5040
+    },
+    "bgm": "/sugarmommyfox-audio/bgm/BGM03_B.opus",
+    "breath": "/sugarmommyfox-audio/voice/Voice4.opus",
+    "actions": [
+      {
+        "id": "HeavyFootJob",
+        "label": "Heavy Footjob",
+        "kind": "auto",
+        "drag": {
+          "dir": 2,
+          "px": "",
+          "py": "ParamDickCoverY",
+          "revX": false,
+          "revY": false,
+          "sens": 0.2,
+          "cx": 1.0,
+          "cy": 10.0
+        },
+        "auto": {
+          "pat": 3,
+          "spd": 4.0,
+          "ax": 1.0,
+          "ay": 10.0
+        },
+        "loop": null,
+        "prep": [
+          [
+            "ParamDickCoveOn",
+            1
+          ]
+        ],
+        "requires": [],
+        "sfx": [
+          "/sugarmommyfox-audio/sfx/SFX_HScene_BlackStockings1.opus",
+          "/sugarmommyfox-audio/sfx/SFX_HScene_BlackStockings2.opus"
+        ],
+        "voices": [
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk338.opus",
+            "en": "\"Wow... Looks like you're really enjoying it... \""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk340.opus",
+            "en": "\"Take this! How does that feel?\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk341.opus",
+            "en": "\"Seeing that blissful look on your face is so satisfying~\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk388.opus",
+            "en": "\"Your cock keeps jumping. It's so eager and restless~\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk390.opus",
+            "en": "\"Your precum won't stop leaking. The soles of my feet are all sticky... \""
+          }
+        ],
+        "breath": "/sugarmommyfox-audio/voice/Voice4.opus",
+        "box": [
+          1217,
+          1698,
+          326,
+          551
+        ],
+        "motion": "act_HeavyFootJob"
+      },
+      {
+        "id": "LightFootPlay",
+        "label": "Light Footjob",
+        "kind": "auto",
+        "drag": {
+          "dir": 1,
+          "px": "ParamDickStepX",
+          "py": "",
+          "revX": false,
+          "revY": false,
+          "sens": 0.5,
+          "cx": 30.0,
+          "cy": 1.0
+        },
+        "auto": {
+          "pat": 2,
+          "spd": 4.0,
+          "ax": 30.0,
+          "ay": 1.0
+        },
+        "loop": null,
+        "prep": [
+          [
+            "ParamDickStepLOn",
+            1
+          ],
+          [
+            "ParamDickStepROn",
+            1
+          ]
+        ],
+        "requires": [],
+        "sfx": [
+          "/sugarmommyfox-audio/sfx/SFX_HScene_BlackStockings1.opus",
+          "/sugarmommyfox-audio/sfx/SFX_HScene_BlackStockings2.opus"
+        ],
+        "voices": [
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk334.opus",
+            "en": "\"Oooh~ That big cock sure is restless~\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk335.opus",
+            "en": "\"Enjoy being trampled by Her Majesty...♥\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk336.opus",
+            "en": "\"You like my feet that much? Then I'll reward you with them~\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk384.opus",
+            "en": "\"Mmm~ You like this, don't you?\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk386.opus",
+            "en": "\"Ready? Excited?\""
+          }
+        ],
+        "breath": "/sugarmommyfox-audio/voice/Voice4.opus",
+        "box": [
+          1205,
+          1508,
+          223,
+          184
+        ],
+        "motion": "act_LightFootPlay"
+      },
+      {
+        "id": "LickVagina",
+        "label": "Cunnilingus",
+        "kind": "auto",
+        "drag": {
+          "dir": 0,
+          "px": "ParamToungueX",
+          "py": "ParamToungueY",
+          "revX": false,
+          "revY": false,
+          "sens": 0.2,
+          "cx": 10.0,
+          "cy": 10.0
+        },
+        "auto": {
+          "pat": 3,
+          "spd": 3.0,
+          "ax": 10.0,
+          "ay": 10.0
+        },
+        "loop": null,
+        "prep": [
+          [
+            "ParamVeginaHandOn",
+            1
+          ],
+          [
+            "ParamVeginaHandOn2",
+            1
+          ],
+          [
+            "ParamToungueOn",
+            1
+          ]
+        ],
+        "requires": [],
+        "sfx": [],
+        "voices": [
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk367.opus",
+            "en": "\"Hhhnngg! Don't stop! Hngggg~~♥\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk368.opus",
+            "en": "\"Ooh... Oooh... Again... Lick me more. Your tongue feels so good...♥\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk370.opus",
+            "en": "\"My clit is soooo sensitive... Ooohh... It's too intense...♥\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk417.opus",
+            "en": "\"*Pant*... If this keeps up...my head is going to go haywire... \""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk419.opus",
+            "en": "\"Nnng... Oooh... My pussy juice...keeps leaking nonstop...♥\""
+          }
+        ],
+        "breath": "/sugarmommyfox-audio/voice/Voice4.opus",
+        "box": [
+          1118,
+          1313,
+          230,
+          244
+        ],
+        "motion": "act_LickVagina"
+      },
+      {
+        "id": "Oil",
+        "label": "Pour Oil",
+        "kind": "loop",
+        "drag": {
+          "dir": 0,
+          "px": "ParamOilX",
+          "py": "ParamOilY",
+          "revX": false,
+          "revY": false,
+          "sens": 0.5,
+          "cx": 10.0,
+          "cy": 10.0
+        },
+        "auto": null,
+        "loop": {
+          "param": "ParamOilloop",
+          "spd": 1.0,
+          "min": 0,
+          "max": 1
+        },
+        "prep": [
+          [
+            "ParamOilpour",
+            1
+          ],
+          [
+            "ParamOilOpen",
+            1
+          ]
+        ],
+        "requires": [],
+        "sfx": [],
+        "voices": [
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk380.opus",
+            "en": "\"Ah! My nipples are hard...♥\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk381.opus",
+            "en": "\"Ooh... You can do anything you want to me...♥\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk382.opus",
+            "en": "\"Wow~ You remembered my favorite scent. Good boy...♥\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk383.opus",
+            "en": "\"I love that hungry look in your eyes. Hurry up and devour me...♥\""
+          }
+        ],
+        "breath": "/sugarmommyfox-audio/voice/Voice4.opus",
+        "box": [
+          607,
+          672,
+          804,
+          457
+        ],
+        "motion": "act_Oil"
+      },
+      {
+        "id": "TouchLeg",
+        "label": "Stroke Legs",
+        "kind": "auto",
+        "drag": {
+          "dir": 0,
+          "px": "ParamFootHandX",
+          "py": "ParamFootHandY",
+          "revX": false,
+          "revY": false,
+          "sens": 0.5,
+          "cx": 30.0,
+          "cy": 30.0
+        },
+        "auto": {
+          "pat": 4,
+          "spd": 3.0,
+          "ax": 30.0,
+          "ay": 30.0
+        },
+        "loop": null,
+        "prep": [
+          [
+            "ParamFootHandTReset",
+            1
+          ],
+          [
+            "ParamMainFootHandLOn",
+            1
+          ],
+          [
+            "ParamMainFootHandROn",
+            1
+          ],
+          [
+            "ParamFootHandReset",
+            1
+          ]
+        ],
+        "requires": [],
+        "sfx": [],
+        "voices": [
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk356.opus",
+            "en": "\"Nnng... Hhnnng... Keep doing that... Uhnnh... \""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk357.opus",
+            "en": "\"Being touched like this...feels really good... Don't stop... \""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk406.opus",
+            "en": "\"Mmmnnn... I'm starting to feel it...♥\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk407.opus",
+            "en": "\"Put a little more feeling into it. Stroke me gently... \""
+          }
+        ],
+        "breath": "/sugarmommyfox-audio/voice/Voice4.opus",
+        "box": [
+          171,
+          586,
+          1890,
+          963
+        ],
+        "motion": "act_TouchLeg"
+      }
+    ],
+    "toggles": [
+      {
+        "id": "ChestOil",
+        "label": "Chest Oil",
+        "group": "oil",
+        "params": [
+          [
+            "ParamBreastOilON",
+            1,
+            0
+          ],
+          [
+            "ParamBreastOilON2",
+            1,
+            0
+          ]
+        ],
+        "sfx": "",
+        "voices": [],
+        "box": null
+      },
+      {
+        "id": "BellyOil",
+        "label": "Belly Oil",
+        "group": "oil",
+        "params": [
+          [
+            "ParamBellyOilON",
+            1,
+            0
+          ]
+        ],
+        "sfx": "",
+        "voices": [],
+        "box": null
+      },
+      {
+        "id": "LegOil",
+        "label": "Leg Oil",
+        "group": "oil",
+        "params": [
+          [
+            "ParamLegOilON2",
+            1,
+            0
+          ]
+        ],
+        "sfx": "",
+        "voices": [],
+        "box": null
+      },
+      {
+        "id": "WhiteSock",
+        "label": "White Stockings",
+        "group": "clothes",
+        "params": [
+          [
+            "ParamWhiteSox",
+            1,
+            0
+          ]
+        ],
+        "sfx": "/sugarmommyfox-audio/sfx/SFX_HScene_ClothesOff.opus",
+        "voices": [],
+        "box": null
+      },
+      {
+        "id": "BareFoot",
+        "label": "Barefoot",
+        "group": "clothes",
+        "params": [
+          [
+            "ParamBareFoot",
+            1,
+            0
+          ]
+        ],
+        "sfx": "/sugarmommyfox-audio/sfx/SFX_HScene_ClothesOff.opus",
+        "voices": [],
+        "box": null
+      },
+      {
+        "id": "FeetSemen",
+        "label": "Feet Cum",
+        "group": "semen",
+        "params": [
+          [
+            "ParamZamenLegR2",
+            1,
+            0
+          ],
+          [
+            "ParamZamenLegR3",
+            1,
+            0
+          ],
+          [
+            "ParamZamenLegL2",
+            1,
+            0
+          ],
+          [
+            "ParamZamenLegL3",
+            1,
+            0
+          ]
+        ],
+        "sfx": "",
+        "voices": [],
+        "box": null
+      },
+      {
+        "id": "LegAndVaginaSemen",
+        "label": "Leg & Vagina Cum",
+        "group": "semen",
+        "params": [
+          [
+            "ParamZamenLegR",
+            1,
+            0
+          ],
+          [
+            "ParamZamenLegL",
+            1,
+            0
+          ],
+          [
+            "ParamZamenVegina",
+            1,
+            0
+          ],
+          [
+            "ParamZamenVegina2",
+            1,
+            0
+          ]
+        ],
+        "sfx": "",
+        "voices": [],
+        "box": null
+      }
+    ],
+    "sliders": [
+      {
+        "id": "ParamBreastOilON",
+        "label": "Breast Oil ON",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamBreastOilON2",
+        "label": "Breast Oil ON2",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamBellyOilON",
+        "label": "Belly Oil ON",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamLegOilON2",
+        "label": "Leg Oil ON2",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamWhiteSox",
+        "label": "White Sox",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamBareFoot",
+        "label": "Bare Foot",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamZamenLegR2",
+        "label": "Zamen Leg R2",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamZamenLegR3",
+        "label": "Zamen Leg R3",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamZamenLegL2",
+        "label": "Zamen Leg L2",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamZamenLegL3",
+        "label": "Zamen Leg L3",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamZamenLegR",
+        "label": "Zamen Leg R",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamZamenLegL",
+        "label": "Zamen Leg L",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamZamenVegina",
+        "label": "Zamen Vegina",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamZamenVegina2",
+        "label": "Zamen Vegina2",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamDickCoveOn",
+        "label": "Dick Cove On",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamDickCoverY",
+        "label": "Dick Cover Y",
+        "min": -10,
+        "max": 10,
+        "def": 0
+      },
+      {
+        "id": "ParamVeginaHandOn",
+        "label": "Vegina Hand On",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamVeginaHandOn2",
+        "label": "Vegina Hand On2",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamToungueOn",
+        "label": "Toungue On",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamToungueX",
+        "label": "Toungue X",
+        "min": -10,
+        "max": 10,
+        "def": 0
+      },
+      {
+        "id": "ParamToungueY",
+        "label": "Toungue Y",
+        "min": -10,
+        "max": 10,
+        "def": 0
+      },
+      {
+        "id": "ParamDickStepLOn",
+        "label": "Dick Step LOn",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamDickStepROn",
+        "label": "Dick Step ROn",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamDickStepX",
+        "label": "Dick Step X",
+        "min": -30,
+        "max": 30,
+        "def": 0
+      },
+      {
+        "id": "ParamOilpour",
+        "label": "Oilpour",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamOilOpen",
+        "label": "Oil Open",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamOilX",
+        "label": "Oil X",
+        "min": -10,
+        "max": 10,
+        "def": 0
+      },
+      {
+        "id": "ParamOilY",
+        "label": "Oil Y",
+        "min": -10,
+        "max": 10,
+        "def": 0
+      },
+      {
+        "id": "ParamOilloop",
+        "label": "Oilloop",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamFootHandTReset",
+        "label": "Foot Hand TReset",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamMainFootHandLOn",
+        "label": "Main Foot Hand LOn",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamMainFootHandROn",
+        "label": "Main Foot Hand ROn",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamFootHandReset",
+        "label": "Foot Hand Reset",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamFootHandX",
+        "label": "Foot Hand X",
+        "min": -30,
+        "max": 30,
+        "def": 0
+      },
+      {
+        "id": "ParamFootHandY",
+        "label": "Foot Hand Y",
+        "min": -30,
+        "max": 30,
+        "def": 0
+      }
+    ],
+    "expressions": [
+      {
+        "id": "face1_idle",
+        "label": "Idle"
+      }
+    ]
+  },
+  "sugarmommyfox/GameCG08_Wedding": {
+    "canvas": {
+      "w": 2600,
+      "h": 2860,
+      "ox": 1300,
+      "oy": 1430,
+      "ppu": 5040
+    },
+    "bgm": "/sugarmommyfox-audio/bgm/BGM17_B.opus",
+    "breath": "/sugarmommyfox-audio/voice/Voice4.opus",
+    "actions": [
+      {
+        "id": "FuckAnal",
+        "label": "Anal Sex",
+        "kind": "auto",
+        "drag": {
+          "dir": 2,
+          "px": "",
+          "py": "ParamGGFuck",
+          "revX": false,
+          "revY": false,
+          "sens": 0.5,
+          "cx": 1.0,
+          "cy": 10.0
+        },
+        "auto": {
+          "pat": 3,
+          "spd": 6.0,
+          "ax": 1.0,
+          "ay": 10.0
+        },
+        "loop": null,
+        "prep": [
+          [
+            "ParamAnalGGON",
+            1
+          ],
+          [
+            "ParamGGOn",
+            10
+          ],
+          [
+            "ParamAnalOnOff",
+            1
+          ]
+        ],
+        "requires": [],
+        "sfx": [
+          "/sugarmommyfox-audio/sfx/SFX_fuckWater1.opus",
+          "/sugarmommyfox-audio/sfx/SFX_fuckCollide3.opus"
+        ],
+        "voices": [
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk468.opus",
+            "en": "\"Ah... Hhnng... Darling, use every hole in my body as much as you want... Mmnn... Yaaa...\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk469.opus",
+            "en": "\"Hhmmhh... Ahh... No, that's too deep~♥ You can't put it there... Unnh!\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk470.opus",
+            "en": "\"Aaaah... It feels so good, my mind is completely blank... \""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk471.opus",
+            "en": "\"Mmmh~♥ Your huge cock keeps rubbing against the best spots... My asshole is already shaped to your cock... Oooooooh!\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk472.opus",
+            "en": "\"Too deep... Mmmnnn~♥ Mmmhhhh! Hitting that spot is cheating! Nnnngh...♥\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk473.opus",
+            "en": "\"*gasp*... Aaahh... Please use my ass however you want. Gimme that cockkk... Mmmgh... I can't take much more!\""
+          }
+        ],
+        "breath": "/sugarmommyfox-audio/voice/Voice18.opus",
+        "box": [
+          1124,
+          1974,
+          353,
+          302
+        ],
+        "motion": "act_FuckAnal"
+      },
+      {
+        "id": "FuckVagina",
+        "label": "Vaginal Sex",
+        "kind": "auto",
+        "drag": {
+          "dir": 2,
+          "px": "",
+          "py": "ParamGGFuck",
+          "revX": false,
+          "revY": false,
+          "sens": 0.5,
+          "cx": 1.0,
+          "cy": 10.0
+        },
+        "auto": {
+          "pat": 3,
+          "spd": 6.0,
+          "ax": 1.0,
+          "ay": 10.0
+        },
+        "loop": null,
+        "prep": [
+          [
+            "ParamGGOn",
+            10
+          ],
+          [
+            "ParamVeginaOnOff",
+            1
+          ]
+        ],
+        "requires": [],
+        "sfx": [
+          "/sugarmommyfox-audio/sfx/SFX_fuckWater1.opus",
+          "/sugarmommyfox-audio/sfx/SFX_fuckCollide3.opus"
+        ],
+        "voices": [
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk462.opus",
+            "en": "\"Hhng... Mmmm... Pussy sex feels so good... I'm melting... \""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk463.opus",
+            "en": "\"Haaahh... You're my first... Please be gentle... Oooh... Uuhhn... \""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk464.opus",
+            "en": "\"Mmmh~♥ You keep pounding deep inside me...♥ My juices are squirting out again... *Pant*...♥\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk465.opus",
+            "en": "\"Nnnnnng! Y-you're hitting my cervix! Ooh, it hurts, but it feels good... Hhhyah! Mmmnn... \""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk466.opus",
+            "en": "\"*Pant*... Being thrust into by your cock feels incredible... I'm addicted! Mmmmnn... \""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk467.opus",
+            "en": "\"Nnng... Haahhh... Aah! Your pounding is putting me into heat!\""
+          }
+        ],
+        "breath": "/sugarmommyfox-audio/voice/Voice18.opus",
+        "box": [
+          1124,
+          1662,
+          353,
+          302
+        ],
+        "motion": "act_FuckVagina"
+      },
+      {
+        "id": "TouchBreast",
+        "label": "Fondle Breasts",
+        "kind": "auto",
+        "drag": {
+          "dir": 0,
+          "px": "ParamUpHandBreastX",
+          "py": "ParamUpHandBreastY",
+          "revX": false,
+          "revY": false,
+          "sens": 0.5,
+          "cx": 30.0,
+          "cy": 30.0
+        },
+        "auto": {
+          "pat": 1,
+          "spd": 4.0,
+          "ax": 30.0,
+          "ay": 30.0
+        },
+        "loop": null,
+        "prep": [
+          [
+            "ParamUpHandBreastLOn",
+            1.2
+          ],
+          [
+            "ParamUpHandBreastROn",
+            1.2
+          ]
+        ],
+        "requires": [],
+        "sfx": [],
+        "voices": [
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk439.opus",
+            "en": "\"Mmmhh... It's still not enough... Make me even more satisfied... \""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk441.opus",
+            "en": "\"Ooh... *MOANNN*...\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk442.opus",
+            "en": "\"Haa... Aahh... I want you so badly... \""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk443.opus",
+            "en": "\"Nnng... I can feel it... So amazing... \""
+          }
+        ],
+        "breath": "/sugarmommyfox-audio/voice/Voice4.opus",
+        "box": [
+          785,
+          939,
+          941,
+          483
+        ],
+        "motion": "act_TouchBreast"
+      },
+      {
+        "id": "Kiss",
+        "label": "Kiss",
+        "kind": "auto",
+        "drag": {
+          "dir": 0,
+          "px": "ParamToungueX",
+          "py": "ParamToungueY",
+          "revX": false,
+          "revY": false,
+          "sens": 0.5,
+          "cx": 10.0,
+          "cy": 10.0
+        },
+        "auto": {
+          "pat": 1,
+          "spd": 6.0,
+          "ax": 10.0,
+          "ay": 10.0
+        },
+        "loop": null,
+        "prep": [
+          [
+            "ParamMouthOpenY",
+            1
+          ],
+          [
+            "ParamTongueOn",
+            1
+          ],
+          [
+            "ParamToungueOn",
+            1
+          ]
+        ],
+        "requires": [],
+        "sfx": [],
+        "voices": [
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk429.opus",
+            "en": "\"*Squelch*... Ooohh... *slurppp*... I'm so happy... \""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk430.opus",
+            "en": "\"Mmnn... Kissing like this with our lips and tongues intertwined... It feels like we're madly in love...♥\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk431.opus",
+            "en": "\"Mmnhhh... Ooh... I love you, I love you so much I want to devour you.. Hhmmh...♥\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk432.opus",
+            "en": "\"*Squelch*... Mmmgh... Let's do a little more foreplay. I want to savor it... \""
+          }
+        ],
+        "breath": "/sugarmommyfox-audio/voice/Voice53.opus",
+        "box": [
+          1169,
+          708,
+          142,
+          134
+        ],
+        "motion": "act_Kiss"
+      },
+      {
+        "id": "TouchNipple",
+        "label": "Pinch Nipples",
+        "kind": "auto",
+        "drag": {
+          "dir": 0,
+          "px": "ParamNippleLX",
+          "py": "ParamNippleLY",
+          "revX": false,
+          "revY": false,
+          "sens": 0.5,
+          "cx": 30.0,
+          "cy": 30.0
+        },
+        "auto": {
+          "pat": 1,
+          "spd": 4.0,
+          "ax": 30.0,
+          "ay": 30.0
+        },
+        "loop": null,
+        "prep": [
+          [
+            "ParamNippleHandLOn",
+            1
+          ],
+          [
+            "ParamNippleHandROn",
+            1
+          ]
+        ],
+        "requires": [
+          [
+            "ParamWeddingDressOff",
+            1
+          ],
+          [
+            "ParamBraOff",
+            1
+          ]
+        ],
+        "sfx": [],
+        "voices": [
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk444.opus",
+            "en": "\"Hhnng... That feels so good and tingly.\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk445.opus",
+            "en": "\"Mmmn... Yessss...Hnghhhh...♥\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk446.opus",
+            "en": "\"*Pant*... *GASP*...\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk447.opus",
+            "en": "\"Hhnng~~ Aaah~ My whole body is burning up... Even my breasts are swelling... \""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk448.opus",
+            "en": "\"Mmmnn... Hhnnng...♥\""
+          }
+        ],
+        "breath": "/sugarmommyfox-audio/voice/Voice4.opus",
+        "box": [
+          821,
+          1008,
+          202,
+          138
+        ],
+        "motion": "act_TouchNipple"
+      }
+    ],
+    "toggles": [
+      {
+        "id": "TakeOffBar",
+        "label": "Bra Off",
+        "group": "clothes",
+        "params": [
+          [
+            "ParamBraOff",
+            1,
+            0
+          ]
+        ],
+        "sfx": "/sugarmommyfox-audio/sfx/SFX_HScene_ClothesOff.opus",
+        "voices": [
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk433.opus",
+            "en": "\"This isn't the first time you've undressed me, but this time feels completely different... \""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk434.opus",
+            "en": "\"Strip me completely naked.\""
+          },
+          {
+            "url": "/sugarmommyfox-audio/voice/Dirtytalk435.opus",
+            "en": "\"Aah... \""
+          }
+        ],
+        "box": [
+          1502,
+          1008,
+          202,
+          138
+        ]
+      },
+      {
+        "id": "Mask",
+        "label": "Mask / Blindfold",
+        "group": "view",
+        "params": [
+          [
+            "ParamMaskOn",
+            1,
+            0
+          ]
+        ],
+        "sfx": "",
+        "voices": [],
+        "box": null
+      },
+      {
+        "id": "AllCloth",
+        "label": "Dress Off",
+        "group": "clothes",
+        "params": [
+          [
+            "ParamWeddingDressOff",
+            1,
+            0
+          ]
+        ],
+        "sfx": "/sugarmommyfox-audio/sfx/SFX_HScene_ClothesOff.opus",
+        "voices": [],
+        "box": null
+      },
+      {
+        "id": "HeadSemen",
+        "label": "Face Cum",
+        "group": "semen",
+        "params": [
+          [
+            "ParamZamenFace",
+            1,
+            0
+          ]
+        ],
+        "sfx": "",
+        "voices": [],
+        "box": null
+      },
+      {
+        "id": "BellySemen",
+        "label": "Belly Cum",
+        "group": "semen",
+        "params": [
+          [
+            "ParamZamenBelly",
+            1,
+            0
+          ],
+          [
+            "ParamZamenBelly2",
+            1,
+            0
+          ],
+          [
+            "ParamZamenBreastR",
+            1,
+            0
+          ],
+          [
+            "ParamZamenBreastL",
+            1,
+            0
+          ]
+        ],
+        "sfx": "",
+        "voices": [],
+        "box": null
+      },
+      {
+        "id": "VaginaSemen",
+        "label": "Vagina Cum",
+        "group": "semen",
+        "params": [
+          [
+            "ParamZamenVegina",
+            1,
+            0
+          ],
+          [
+            "ParamCumFull",
+            1,
+            0
+          ]
+        ],
+        "sfx": "",
+        "voices": [],
+        "box": null
+      },
+      {
+        "id": "AnalSemen",
+        "label": "Anal Cum",
+        "group": "semen",
+        "params": [
+          [
+            "ParamZamenAnal",
+            1,
+            0
+          ]
+        ],
+        "sfx": "",
+        "voices": [],
+        "box": null
+      },
+      {
+        "id": "CSview",
+        "label": "X-Ray View",
+        "group": "view",
+        "params": [
+          [
+            "ParamCSviewON",
+            1,
+            0
+          ]
+        ],
+        "sfx": "",
+        "voices": [],
+        "box": null
+      }
+    ],
+    "sliders": [
+      {
+        "id": "ParamBraOff",
+        "label": "Bra Off",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamMaskOn",
+        "label": "Mask On",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamWeddingDressOff",
+        "label": "Wedding Dress Off",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamZamenFace",
+        "label": "Zamen Face",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamZamenBelly",
+        "label": "Zamen Belly",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamZamenBelly2",
+        "label": "Zamen Belly2",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamZamenBreastR",
+        "label": "Zamen Breast R",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamZamenBreastL",
+        "label": "Zamen Breast L",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamZamenVegina",
+        "label": "Zamen Vegina",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamCumFull",
+        "label": "Cum Full",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamZamenAnal",
+        "label": "Zamen Anal",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamCSviewON",
+        "label": "CSview ON",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamAnalGGON",
+        "label": "Anal GGON",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamGGOn",
+        "label": "GGOn",
+        "min": 0,
+        "max": 10,
+        "def": 0
+      },
+      {
+        "id": "ParamAnalOnOff",
+        "label": "Anal On Off",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamGGFuck",
+        "label": "GGFuck",
+        "min": -10,
+        "max": 10,
+        "def": 0
+      },
+      {
+        "id": "ParamVeginaOnOff",
+        "label": "Vegina On Off",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamMouthOpenY",
+        "label": "Mouth Open Y",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamTongueOn",
+        "label": "Tongue On",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamToungueOn",
+        "label": "Toungue On",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamToungueX",
+        "label": "Toungue X",
+        "min": -10,
+        "max": 10,
+        "def": 0
+      },
+      {
+        "id": "ParamToungueY",
+        "label": "Toungue Y",
+        "min": -10,
+        "max": 10,
+        "def": 0
+      },
+      {
+        "id": "ParamUpHandBreastLOn",
+        "label": "Up Hand Breast LOn",
+        "min": 0,
+        "max": 1.2,
+        "def": 0
+      },
+      {
+        "id": "ParamUpHandBreastROn",
+        "label": "Up Hand Breast ROn",
+        "min": 0,
+        "max": 1.2,
+        "def": 0
+      },
+      {
+        "id": "ParamUpHandBreastX",
+        "label": "Up Hand Breast X",
+        "min": -30,
+        "max": 30,
+        "def": 0
+      },
+      {
+        "id": "ParamUpHandBreastY",
+        "label": "Up Hand Breast Y",
+        "min": -30,
+        "max": 30,
+        "def": 0
+      },
+      {
+        "id": "ParamNippleHandLOn",
+        "label": "Nipple Hand LOn",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamNippleHandROn",
+        "label": "Nipple Hand ROn",
+        "min": 0,
+        "max": 1,
+        "def": 0
+      },
+      {
+        "id": "ParamNippleLX",
+        "label": "Nipple LX",
+        "min": -30,
+        "max": 30,
+        "def": 0
+      },
+      {
+        "id": "ParamNippleLY",
+        "label": "Nipple LY",
+        "min": -30,
+        "max": 30,
+        "def": 0
+      }
+    ],
+    "expressions": [
+      {
+        "id": "face1_idle",
+        "label": "Idle"
+      },
+      {
+        "id": "face2_toungue",
+        "label": "Tongue Out"
+      },
+      {
+        "id": "face3_close_eye",
+        "label": "Eyes Closed"
+      }
+    ]
+  }
+}

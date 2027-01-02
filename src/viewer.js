@@ -416,6 +416,7 @@ const el = {
 	skBar: $("#sk-bar"),
 	lsBar: $("#ls-bar"),
 	ccBar: $("#cc-bar"),
+	l2dIntBar: $("#l2d-int-bar"),
 	khBar: $("#kh-bar"),
 	khPos: $("#kh-pos"),
 	khAct: $("#kh-act"),
@@ -772,6 +773,7 @@ function poseAt(inst, animName, t) {
 function destroyCurrent({ removeFromStage = true } = {}) {
 	lsDispose();
 	ccDispose();
+	l2dIntDispose();
 	const s = spine;
 	const d = live2dDispose;
 	// Clear both referents FIRST so a re-entrant teardown is a no-op.
@@ -3181,6 +3183,7 @@ function applyTransform() {
 	// stays tabular and the box doesn't resize between "9%" and "100%".
 	el.zoomLabel.textContent = String(Math.round(state.zoom * 100));
 	drawBones();
+	if (L2I.zonesOn) l2dIntDrawZones();
 }
 
 function zoomBy(factor, cx, cy) {
@@ -3910,7 +3913,7 @@ async function loadLive2DModel(model) {
 	// an idle clip (the natural resting motion) rather than whatever sorts first.
 	const anims = model.animations && model.animations.length ? model.animations : ["(diam)"];
 	fillLive2DAnimSelect(anims);
-	const start = anims.find((n) => /^idle/i.test(n)) || anims[0];
+	const start = anims.find((n) => /^(motion1_)?idle/i.test(n)) || anims[0];
 	el.animSelect.value = start;
 	animName = start;
 	duration = 0;
@@ -3943,6 +3946,7 @@ async function loadLive2DModel(model) {
 	skRender(model);
 	lsRender(model);
 	ccRender(model);
+	l2dIntRender(model);
 
 	tl.anim = null;
 	if (!el.timeline.hidden) renderTimeline();
@@ -13562,6 +13566,11 @@ el.animSelect.addEventListener("change", () => {
 	// AnimationState. Cubism models must never reach setAnimation() — they
 	// have no spine.state, so it would throw.
 	if (isLive2D(current)) {
+		if (L2I.activeAction) {
+			L2I.activeAction = null;
+			l2dIntPaintBar();
+			if (L2I.zonesOn) l2dIntDrawZones();
+		}
 		animName = el.animSelect.value;
 		playLive2DMotion(spine, animName);
 		live2dUpdateDuration();
@@ -14497,14 +14506,777 @@ async function ccRender(model) {
 	}
 }
 
+/* ============================================================================
+ * Live2D Interactive Stage Engine (Sugar-Mommied by a Fox Babe: GameCG01–08)
+ *
+ * Drives Cubism parameters directly in `internalModel.on("afterMotionUpdate")`
+ * so Cubism expressions, eye-blink, breath, AND all 41–59 physics chains
+ * (hair, fox ears, tails, breasts) bounce live with every drag, toggle,
+ * slider, and AutoMotion loop.
+ * ============================================================================ */
+const L2I = {
+	active: false,
+	cfg: null,
+	model: null,
+	im: null,
+	hookFn: null,
+	paramMeta: new Map(),   // id -> { idx, min, max, def }
+	curVals: new Map(),     // id -> smoothly-interpolated current value
+	toggles: new Set(),     // active toggle ids
+	sliders: new Map(),     // manual slider overrides id -> value
+	activeAction: null,     // action object currently running Auto-Loop / Loop
+	dragAction: null,       // action object currently being dragged on canvas
+	dragVals: { x: 0, y: 0, accumSfx: 0, lastVoiceAt: 0 },
+	spankPulse: null,       // { params: [[id, peak]], t: 0, dur: 0.45 }
+	speed: 1.0,
+	phase: 0,
+	lastTick: 0,
+	lastAutoSfxCycle: -1,
+	lastAutoVoiceAt: 0,
+	exprId: "",
+	zonesOn: false,
+	paramsOpen: false,
+	sfxOn: true,
+	bgmOn: false,
+	zonesCanvas: null,
+	subEl: null,
+	subTimer: 0,
+	voiceEl: null,
+	sfxEl: null,
+	bgmEl: null,
+	voiceIdx: 0,
+	sfxIdx: 0,
+};
+
+function l2dIntEnsureZonesCanvas() {
+	if (L2I.zonesCanvas && L2I.zonesCanvas.parentNode === el.canvasWrap) return L2I.zonesCanvas;
+	const c = document.createElement("canvas");
+	c.className = "cc-zones-canvas";
+	c.hidden = true;
+	el.canvasWrap.appendChild(c);
+	L2I.zonesCanvas = c;
+	return c;
+}
+
+function l2dIntEnsureSubEl() {
+	if (L2I.subEl && L2I.subEl.parentNode === el.canvasWrap) return L2I.subEl;
+	const d = document.createElement("div");
+	d.className = "l2d-int-sub";
+	d.hidden = true;
+	el.canvasWrap.appendChild(d);
+	L2I.subEl = d;
+	return d;
+}
+
+function l2dIntShowSub(text) {
+	if (!text) return;
+	const box = l2dIntEnsureSubEl();
+	box.innerHTML = "";
+	const sp = document.createElement("strong");
+	sp.textContent = "Himari:";
+	box.appendChild(sp);
+	box.appendChild(document.createTextNode(text));
+	box.hidden = false;
+	if (L2I.subTimer) clearTimeout(L2I.subTimer);
+	L2I.subTimer = setTimeout(() => {
+		if (L2I.subEl) L2I.subEl.hidden = true;
+	}, 4500);
+}
+
+function l2dIntPlaySfx(url) {
+	if (!L2I.sfxOn || !url) return;
+	try {
+		if (!L2I.sfxEl) {
+			L2I.sfxEl = new Audio();
+			L2I.sfxEl.volume = 0.7;
+		}
+		L2I.sfxEl.src = url;
+		L2I.sfxEl.currentTime = 0;
+		L2I.sfxEl.play().catch(() => {});
+	} catch { /* ignore */ }
+}
+
+function l2dIntPlayVoice(voices) {
+	const pool = Array.isArray(voices) && voices.length
+		? voices
+		: (L2I.activeAction?.voices?.length
+			? L2I.activeAction.voices
+			: (L2I.cfg?.actions || []).flatMap((a) => a.voices || []));
+	if (!pool.length) return;
+	const pick = pool[L2I.voiceIdx++ % pool.length];
+	if (!pick?.url) return;
+	try {
+		if (!L2I.voiceEl) {
+			L2I.voiceEl = new Audio();
+			L2I.voiceEl.volume = 0.9;
+		}
+		L2I.voiceEl.src = pick.url;
+		L2I.voiceEl.currentTime = 0;
+		L2I.voiceEl.play().catch(() => {});
+	} catch { /* ignore */ }
+	if (pick.en) l2dIntShowSub(pick.en);
+}
+
+function l2dIntToggleBgm() {
+	if (!L2I.cfg?.bgm) return;
+	L2I.bgmOn = !L2I.bgmOn;
+	try {
+		if (!L2I.bgmEl) {
+			L2I.bgmEl = new Audio();
+			L2I.bgmEl.loop = true;
+			L2I.bgmEl.volume = 0.42;
+		}
+		if (L2I.bgmOn) {
+			if (L2I.bgmEl.src !== new URL(L2I.cfg.bgm, location.origin).href) {
+				L2I.bgmEl.src = L2I.cfg.bgm;
+			}
+			L2I.bgmEl.play().catch(() => {});
+		} else {
+			L2I.bgmEl.pause();
+		}
+	} catch { /* ignore */ }
+	l2dIntPaintBar();
+}
+
+function l2dIntClamp(id, val) {
+	const m = L2I.paramMeta.get(id);
+	if (!m) return val;
+	return Math.max(m.min, Math.min(m.max, val));
+}
+
+function l2dIntMapRange(id, v, amp) {
+	const m = L2I.paramMeta.get(id);
+	if (!m) return v;
+	// One-sided parameter [0, max]: remap [-amp, +amp] -> [0, min(amp, max)]
+	if (m.min >= -1e-4 && amp > 0) {
+		return l2dIntClamp(id, ((v / amp + 1) * 0.5) * Math.min(amp, m.max));
+	}
+	return l2dIntClamp(id, v);
+}
+
+function l2dIntApplyParams() {
+	if (!L2I.active || !spine?.internalModel?.coreModel) return;
+	const core = spine.internalModel.coreModel;
+	const now = performance.now() / 1000;
+	const dt = L2I.lastTick ? Math.min(0.05, Math.max(0.001, now - L2I.lastTick)) : 0.016;
+	L2I.lastTick = now;
+
+	const targets = new Map();
+
+	// 1. Active toggles (clothes / X-Ray / oil / semen)
+	for (const tg of L2I.cfg?.toggles || []) {
+		if (!L2I.toggles.has(tg.id)) continue;
+		for (const [pid, onVal] of tg.params || []) {
+			if (pid && onVal != null) targets.set(pid, onVal);
+		}
+	}
+
+	// 2. Active Auto-Loop action OR live dragged action
+	const act = L2I.dragAction || L2I.activeAction;
+	if (act) {
+		for (const [pid, val] of act.requires || []) targets.set(pid, val);
+		for (const [pid, val] of act.prep || []) targets.set(pid, val);
+
+		const dr = act.drag || {};
+		if (L2I.dragAction) {
+			if (dr.px) targets.set(dr.px, l2dIntClamp(dr.px, L2I.dragVals.x));
+			if (dr.py) targets.set(dr.py, l2dIntClamp(dr.py, L2I.dragVals.y));
+			if (act.loop?.param) {
+				L2I.phase += dt * (act.loop.spd || 1) * L2I.speed;
+				const u = L2I.phase - Math.floor(L2I.phase);
+				targets.set(act.loop.param, act.loop.min + (act.loop.max - act.loop.min) * u);
+			}
+		} else if (L2I.activeAction) {
+			const auto = act.auto;
+			const loop = act.loop;
+			if (auto && auto.pat > 0) {
+				const spd = (auto.spd || 4) * L2I.speed;
+				L2I.phase += dt * spd;
+				const ph = L2I.phase;
+				const ax = auto.ax || dr.cx || 1;
+				const ay = auto.ay || dr.cy || 1;
+				let vx = 0, vy = 0;
+				if (auto.pat === 1) { vx = Math.cos(ph) * ax; vy = Math.sin(ph) * ay; }
+				else if (auto.pat === 5) { vx = Math.cos(-ph) * ax; vy = Math.sin(-ph) * ay; }
+				else if (auto.pat === 2) { vx = Math.sin(ph) * ax; }
+				else if (auto.pat === 3) { vy = Math.sin(ph) * ay; }
+				else if (auto.pat === 4) { vx = Math.sin(ph) * ax; vy = Math.sin(2 * ph) * ay; }
+				if (dr.px) targets.set(dr.px, l2dIntMapRange(dr.px, vx, ax));
+				if (dr.py) targets.set(dr.py, l2dIntMapRange(dr.py, vy, ay));
+
+				// Sync stroke SFX & periodic voiced moan + EN subtitle
+				const cyc = Math.floor(ph / (Math.PI * 2));
+				if (cyc !== L2I.lastAutoSfxCycle) {
+					L2I.lastAutoSfxCycle = cyc;
+					if (act.sfx?.length) l2dIntPlaySfx(act.sfx[L2I.sfxIdx++ % act.sfx.length]);
+				}
+				if (now - L2I.lastAutoVoiceAt > 5.2 && act.voices?.length) {
+					L2I.lastAutoVoiceAt = now;
+					l2dIntPlayVoice(act.voices);
+				}
+			} else if (loop?.param) {
+				L2I.phase += dt * (loop.spd || 1) * L2I.speed;
+				const u = L2I.phase - Math.floor(L2I.phase);
+				targets.set(loop.param, loop.min + (loop.max - loop.min) * u);
+				if (dr.px) {
+					const ax = (dr.cx || 1) * 0.6;
+					targets.set(dr.px, l2dIntMapRange(dr.px, Math.sin(L2I.phase * Math.PI * 2) * ax, ax));
+				}
+				if (dr.py) {
+					const ay = (dr.cy || 1) * 0.6;
+					targets.set(dr.py, l2dIntMapRange(dr.py, Math.cos(L2I.phase * Math.PI * 2) * ay, ay));
+				}
+				if (now - L2I.lastAutoVoiceAt > 5.5 && act.voices?.length) {
+					L2I.lastAutoVoiceAt = now;
+					l2dIntPlayVoice(act.voices);
+				}
+			} else if (dr.px || dr.py) {
+				// Pure drag action in Auto-Loop mode (e.g. WashBack / WashButt / WashTail)
+				L2I.phase += dt * 3.5 * L2I.speed;
+				const ax = (dr.cx || 1) * 0.85;
+				const ay = (dr.cy || 1) * 0.85;
+				if (dr.px) targets.set(dr.px, l2dIntMapRange(dr.px, Math.sin(L2I.phase) * ax, ax));
+				if (dr.py) targets.set(dr.py, l2dIntMapRange(dr.py, Math.cos(L2I.phase) * ay, ay));
+				const cyc = Math.floor(L2I.phase / (Math.PI * 2));
+				if (cyc !== L2I.lastAutoSfxCycle) {
+					L2I.lastAutoSfxCycle = cyc;
+					if (act.sfx?.length) l2dIntPlaySfx(act.sfx[L2I.sfxIdx++ % act.sfx.length]);
+				}
+				if (now - L2I.lastAutoVoiceAt > 5.2 && act.voices?.length) {
+					L2I.lastAutoVoiceAt = now;
+					l2dIntPlayVoice(act.voices);
+				}
+			}
+		}
+	}
+
+	// 3. Spank strike pulse
+	if (L2I.spankPulse) {
+		L2I.spankPulse.t += dt;
+		const u = L2I.spankPulse.t / L2I.spankPulse.dur;
+		if (u >= 1) {
+			L2I.spankPulse = null;
+		} else {
+			const env = Math.sin(u * Math.PI);
+			for (const [pid, peak] of L2I.spankPulse.params) {
+				targets.set(pid, l2dIntClamp(pid, peak * env));
+			}
+		}
+	}
+
+	// 4. Manual parameter slider overrides (highest priority)
+	for (const [pid, val] of L2I.sliders.entries()) {
+		targets.set(pid, val);
+	}
+
+	// 5. Smoothly converge current values toward targets (and ease released params back to default)
+	const alpha = 1 - Math.exp(-14 * dt);
+	for (const [pid, target] of targets.entries()) {
+		const m = L2I.paramMeta.get(pid);
+		if (!m) continue;
+		const prev = L2I.curVals.has(pid) ? L2I.curVals.get(pid) : m.def;
+		const next = Math.abs(target - prev) < 1e-4 ? target : prev + (target - prev) * alpha;
+		L2I.curVals.set(pid, next);
+		core.setParameterValueByIndex(m.idx, next);
+	}
+	for (const [pid, prev] of [...L2I.curVals.entries()]) {
+		if (targets.has(pid)) continue;
+		const m = L2I.paramMeta.get(pid);
+		if (!m) { L2I.curVals.delete(pid); continue; }
+		const next = prev + (m.def - prev) * alpha;
+		if (Math.abs(next - m.def) < 0.005) {
+			L2I.curVals.delete(pid);
+			core.setParameterValueByIndex(m.idx, m.def);
+		} else {
+			L2I.curVals.set(pid, next);
+			core.setParameterValueByIndex(m.idx, next);
+		}
+	}
+}
+
+function l2dIntToggleAction(act) {
+	if (!act) return;
+	if (act.kind === "spank") {
+		L2I.spankPulse = { params: act.prep || [], t: 0, dur: 0.45 };
+		if (act.sfx?.length) l2dIntPlaySfx(act.sfx[0]);
+		if (act.voices?.length) l2dIntPlayVoice(act.voices);
+		return;
+	}
+	if (L2I.activeAction?.id === act.id) {
+		L2I.activeAction = null;
+	} else {
+		// Ensure base motion is gentle idle so L2I action & physics layer cleanly without conflict
+		const idleAnim = (current?.animations || []).find((n) => /^(motion1_)?idle/i.test(n));
+		if (idleAnim && spine && animName !== idleAnim) {
+			animName = idleAnim;
+			if (el.animSelect) el.animSelect.value = idleAnim;
+			playLive2DMotion(spine, idleAnim);
+		}
+		L2I.activeAction = act;
+		L2I.phase = 0;
+		L2I.lastAutoSfxCycle = -1;
+		L2I.lastAutoVoiceAt = performance.now() / 1000;
+		// Also turn on matching clothes toggles visually in the bar
+		for (const [rpid, rval] of act.requires || []) {
+			for (const tg of L2I.cfg?.toggles || []) {
+				if ((tg.params || []).some(([p, v]) => p === rpid && v != null && Math.abs(v - rval) < 0.25)) {
+					L2I.toggles.add(tg.id);
+				}
+			}
+		}
+		if (act.voices?.length) l2dIntPlayVoice(act.voices);
+		else if (act.sfx?.length) l2dIntPlaySfx(act.sfx[0]);
+	}
+	l2dIntPaintBar();
+	if (L2I.zonesOn) l2dIntDrawZones();
+}
+
+function l2dIntToggleState(tg) {
+	if (!tg) return;
+	if (L2I.toggles.has(tg.id)) {
+		L2I.toggles.delete(tg.id);
+	} else {
+		L2I.toggles.add(tg.id);
+		if (tg.sfx) l2dIntPlaySfx(tg.sfx);
+		if (tg.voices?.length) l2dIntPlayVoice(tg.voices);
+	}
+	l2dIntPaintBar();
+	if (L2I.zonesOn) l2dIntDrawZones();
+}
+
+function l2dIntHitAt(clientX, clientY) {
+	if (!L2I.active || !L2I.cfg || !spine) return null;
+	const rect = el.canvasWrap.getBoundingClientRect();
+	const local = spine.toLocal({ x: clientX - rect.left, y: clientY - rect.top });
+	let best = null;
+	let bestArea = Infinity;
+	for (const act of L2I.cfg.actions || []) {
+		const b = act.box;
+		if (!b || b.length < 4) continue;
+		if (local.x >= b[0] && local.x <= b[0] + b[2] && local.y >= b[1] && local.y <= b[1] + b[3]) {
+			const area = b[2] * b[3];
+			if (area < bestArea) {
+				bestArea = area;
+				best = { type: "action", item: act };
+			}
+		}
+	}
+	for (const tg of L2I.cfg.toggles || []) {
+		const b = tg.box;
+		if (!b || b.length < 4) continue;
+		if (local.x >= b[0] && local.x <= b[0] + b[2] && local.y >= b[1] && local.y <= b[1] + b[3]) {
+			const area = b[2] * b[3];
+			if (area < bestArea) {
+				bestArea = area;
+				best = { type: "toggle", item: tg };
+			}
+		}
+	}
+	return best;
+}
+
+function l2dIntBeginDrag(hit) {
+	if (!hit || hit.type !== "action") return;
+	const act = hit.item;
+	if (act.kind === "spank") {
+		l2dIntToggleAction(act);
+		return;
+	}
+	L2I.activeAction = null;
+	L2I.dragAction = act;
+	const dr = act.drag || {};
+	const mx = dr.px ? L2I.paramMeta.get(dr.px) : null;
+	const my = dr.py ? L2I.paramMeta.get(dr.py) : null;
+	L2I.dragVals = {
+		x: mx ? (L2I.curVals.get(dr.px) ?? mx.def) : 0,
+		y: my ? (L2I.curVals.get(dr.py) ?? my.def) : 0,
+		accumSfx: 0,
+		lastVoiceAt: performance.now() / 1000,
+	};
+	if (act.voices?.length) l2dIntPlayVoice(act.voices);
+	l2dIntPaintBar();
+}
+
+function l2dIntMoveDrag(dx, dy) {
+	const act = L2I.dragAction;
+	if (!act) return;
+	const dr = act.drag || {};
+	const scale = Math.max(0.25, state.zoom || 1);
+	const sens = (dr.sens || 0.5) / scale;
+	const dir = dr.dir || 0;
+	let ux = dx, uy = -dy; // screen Y down -> Unity Y up
+	if (dir === 1) uy = 0;       // Horizontal
+	else if (dir === 2) ux = 0;  // Vertical
+	else if (dir === 3) { ux = 0; uy = Math.max(0, uy); }
+	else if (dir === 4) { ux = 0; uy = Math.min(0, uy); }
+	else if (dir === 5) { uy = 0; ux = Math.max(0, ux); }
+	else if (dir === 6) { uy = 0; ux = Math.min(0, ux); }
+
+	if (dr.px) {
+		const m = L2I.paramMeta.get(dr.px);
+		const span = m ? (m.max - m.min) : (dr.cx || 1) * 2;
+		const sign = dr.revX ? -1 : 1;
+		L2I.dragVals.x = l2dIntClamp(dr.px, L2I.dragVals.x + (ux / 180) * span * sens * sign);
+	}
+	if (dr.py) {
+		const m = L2I.paramMeta.get(dr.py);
+		const span = m ? (m.max - m.min) : (dr.cy || 1) * 2;
+		const sign = dr.revY ? -1 : 1;
+		L2I.dragVals.y = l2dIntClamp(dr.py, L2I.dragVals.y + (uy / 180) * span * sens * sign);
+	}
+	L2I.dragVals.accumSfx += Math.hypot(dx, dy);
+	if (L2I.dragVals.accumSfx > 110 && act.sfx?.length) {
+		L2I.dragVals.accumSfx = 0;
+		l2dIntPlaySfx(act.sfx[L2I.sfxIdx++ % act.sfx.length]);
+	}
+	const now = performance.now() / 1000;
+	if (now - L2I.dragVals.lastVoiceAt > 4.5 && act.voices?.length) {
+		L2I.dragVals.lastVoiceAt = now;
+		l2dIntPlayVoice(act.voices);
+	}
+}
+
+function l2dIntEndDrag() {
+	L2I.dragAction = null;
+	l2dIntPaintBar();
+}
+
+function l2dIntClickHit(hit) {
+	if (!hit) return;
+	if (hit.type === "toggle") l2dIntToggleState(hit.item);
+	else if (hit.type === "action") l2dIntToggleAction(hit.item);
+}
+
+function l2dIntDrawZones() {
+	if (!L2I.zonesOn || !L2I.active || !L2I.cfg || !spine) {
+		if (L2I.zonesCanvas) {
+			const ctx0 = L2I.zonesCanvas.getContext("2d");
+			ctx0?.clearRect(0, 0, L2I.zonesCanvas.width, L2I.zonesCanvas.height);
+			L2I.zonesCanvas.hidden = true;
+		}
+		return;
+	}
+	const c = l2dIntEnsureZonesCanvas();
+	const r = el.canvasWrap.getBoundingClientRect();
+	const dpr = Math.min(window.devicePixelRatio || 1, 2);
+	const W = Math.max(1, Math.round(r.width * dpr));
+	const H = Math.max(1, Math.round(r.height * dpr));
+	if (c.width !== W || c.height !== H) { c.width = W; c.height = H; }
+	c.hidden = false;
+	const ctx = c.getContext("2d");
+	ctx.clearRect(0, 0, W, H);
+	ctx.save();
+	ctx.scale(dpr, dpr);
+
+	const drawBox = (b, label, stroke, fill) => {
+		if (!b || b.length < 4) return;
+		const p0 = spine.toGlobal({ x: b[0], y: b[1] });
+		const p1 = spine.toGlobal({ x: b[0] + b[2], y: b[1] + b[3] });
+		const x = Math.min(p0.x, p1.x);
+		const y = Math.min(p0.y, p1.y);
+		const w = Math.abs(p1.x - p0.x);
+		const h = Math.abs(p1.y - p0.y);
+		ctx.fillStyle = fill;
+		ctx.fillRect(x, y, w, h);
+		ctx.lineWidth = 1.8;
+		ctx.strokeStyle = stroke;
+		ctx.strokeRect(x, y, w, h);
+		ctx.font = "600 10px ui-monospace, monospace";
+		const tw = ctx.measureText(label).width;
+		const lx = x + w / 2;
+		const ly = y + h / 2;
+		ctx.fillStyle = "rgba(18, 10, 8, 0.82)";
+		ctx.fillRect(lx - tw / 2 - 4, ly - 7, tw + 8, 14);
+		ctx.fillStyle = stroke;
+		ctx.textAlign = "center";
+		ctx.textBaseline = "middle";
+		ctx.fillText(label, lx, ly);
+	};
+
+	for (const tg of L2I.cfg.toggles || []) {
+		if (!tg.box) continue;
+		const on = L2I.toggles.has(tg.id);
+		drawBox(tg.box, tg.label, on ? "#fbbf24" : "#38bdf8", on ? "rgba(251,191,36,0.20)" : "rgba(56,189,248,0.12)");
+	}
+	for (const act of L2I.cfg.actions || []) {
+		if (!act.box) continue;
+		const on = L2I.activeAction?.id === act.id || L2I.dragAction?.id === act.id;
+		drawBox(act.box, act.label, on ? "#fb7185" : "#fb923c", on ? "rgba(251,113,133,0.26)" : "rgba(251,146,60,0.14)");
+	}
+	ctx.restore();
+}
+
+function l2dIntPaintBar() {
+	const bar = el.l2dIntBar;
+	if (!bar) return;
+	if (!L2I.active || !L2I.cfg) {
+		bar.hidden = true;
+		bar.innerHTML = "";
+		return;
+	}
+	bar.hidden = false;
+	bar.innerHTML = "";
+	const cfg = L2I.cfg;
+
+	// 1. Actions (Auto-Loop / Spank)
+	if (cfg.actions?.length) {
+		const btns = cfg.actions.map((a) =>
+			mtBtn(a.label, {
+				on: L2I.activeAction?.id === a.id || L2I.dragAction?.id === a.id,
+				click: () => l2dIntToggleAction(a),
+			}),
+		);
+		if (L2I.activeAction) {
+			btns.push(
+				mtBtn("Stop", {
+					cls: "l2i-stop",
+					click: () => {
+						L2I.activeAction = null;
+						l2dIntPaintBar();
+						if (L2I.zonesOn) l2dIntDrawZones();
+					},
+				}),
+			);
+		}
+		bar.appendChild(mtGroup("Aksi", btns));
+	}
+
+	// 2. Speed pills
+	if (cfg.actions?.length) {
+		bar.appendChild(mtSep());
+		bar.appendChild(
+			mtGroup(
+				"Speed",
+				[0.5, 1, 1.5, 2].map((sp) =>
+					mtBtn(`${sp}×`, {
+						on: L2I.speed === sp,
+						click: () => {
+							L2I.speed = sp;
+							l2dIntPaintBar();
+						},
+					}),
+				),
+			),
+		);
+	}
+
+	// 3. Toggles grouped (Clothes/View vs Oil/Cum)
+	const clothesTgs = (cfg.toggles || []).filter((t) => t.group === "clothes" || t.group === "view");
+	const fxTgs = (cfg.toggles || []).filter((t) => t.group === "oil" || t.group === "semen");
+	if (clothesTgs.length) {
+		bar.appendChild(mtSep());
+		bar.appendChild(
+			mtGroup(
+				"Pakaian / View",
+				clothesTgs.map((t) => mtBtn(t.label, { on: L2I.toggles.has(t.id), click: () => l2dIntToggleState(t) })),
+			),
+		);
+	}
+	if (fxTgs.length) {
+		bar.appendChild(mtSep());
+		bar.appendChild(
+			mtGroup(
+				"Efek",
+				fxTgs.map((t) => mtBtn(t.label, { on: L2I.toggles.has(t.id), click: () => l2dIntToggleState(t) })),
+			),
+		);
+	}
+
+	// 4. Expressions
+	if (cfg.expressions?.length) {
+		bar.appendChild(mtSep());
+		bar.appendChild(
+			mtGroup(
+				"Ekspresi",
+				cfg.expressions.map((ex) =>
+					mtBtn(ex.label, {
+						on: L2I.exprId === ex.id,
+						click: () => {
+							L2I.exprId = ex.id;
+							if (spine) setLive2DExpression(spine, ex.id);
+							if (el.skinSelect) el.skinSelect.value = ex.id;
+							l2dIntPaintBar();
+						},
+					}),
+				),
+			),
+		);
+	}
+
+	// 5. Tools & Audio (Zones, Params Drawer, Voice, SFX, BGM)
+	bar.appendChild(mtSep());
+	const utilBtns = [
+		mtBtn("Zones", {
+			on: L2I.zonesOn,
+			click: () => {
+				L2I.zonesOn = !L2I.zonesOn;
+				l2dIntDrawZones();
+				l2dIntPaintBar();
+			},
+		}),
+		mtBtn(`Params (${(cfg.sliders || []).length})`, {
+			on: L2I.paramsOpen,
+			click: () => {
+				L2I.paramsOpen = !L2I.paramsOpen;
+				l2dIntPaintBar();
+			},
+		}),
+		mtBtn("Voice", { cls: "mt-act", click: () => l2dIntPlayVoice() }),
+		mtBtn("SFX", {
+			on: L2I.sfxOn,
+			click: () => {
+				L2I.sfxOn = !L2I.sfxOn;
+				l2dIntPaintBar();
+			},
+		}),
+	];
+	if (cfg.bgm) {
+		utilBtns.push(mtBtn("BGM", { on: L2I.bgmOn, click: l2dIntToggleBgm }));
+	}
+	if (L2I.toggles.size || L2I.sliders.size || L2I.activeAction) {
+		utilBtns.push(
+			mtBtn("Reset", {
+				cls: "l2i-stop",
+				click: () => {
+					L2I.activeAction = null;
+					L2I.dragAction = null;
+					L2I.toggles.clear();
+					L2I.sliders.clear();
+					l2dIntPaintBar();
+					if (L2I.zonesOn) l2dIntDrawZones();
+				},
+			}),
+		);
+	}
+	bar.appendChild(mtGroup("Kontrol", utilBtns));
+
+	// 6. Collapsible Live Parameter Sliders Drawer
+	if (L2I.paramsOpen && cfg.sliders?.length) {
+		const drawer = document.createElement("div");
+		drawer.className = "l2d-int-drawer";
+		for (const sl of cfg.sliders) {
+			const wrap = document.createElement("label");
+			wrap.className = "l2d-int-slider";
+			const head = document.createElement("div");
+			head.className = "l2d-int-slider-head";
+			const nm = document.createElement("span");
+			nm.textContent = sl.label;
+			const valEl = document.createElement("span");
+			valEl.className = "l2d-int-slider-val";
+			const curV = L2I.sliders.has(sl.id) ? L2I.sliders.get(sl.id) : (L2I.curVals.get(sl.id) ?? sl.def);
+			valEl.textContent = Number(curV).toFixed(2);
+			head.append(nm, valEl);
+			const inp = document.createElement("input");
+			inp.type = "range";
+			inp.min = String(sl.min);
+			inp.max = String(sl.max);
+			inp.step = String((sl.max - sl.min) > 4 ? 0.1 : 0.02);
+			inp.value = String(curV);
+			inp.addEventListener("input", () => {
+				const v = Number(inp.value);
+				L2I.sliders.set(sl.id, v);
+				valEl.textContent = v.toFixed(2);
+			});
+			wrap.append(head, inp);
+			drawer.appendChild(wrap);
+		}
+		bar.appendChild(drawer);
+	}
+}
+
+function l2dIntDispose() {
+	if (L2I.im && L2I.hookFn) {
+		try { L2I.im.off?.("afterMotionUpdate", L2I.hookFn); } catch { /* ignore */ }
+	}
+	L2I.im = null;
+	L2I.hookFn = null;
+	L2I.active = false;
+	L2I.cfg = null;
+	L2I.model = null;
+	L2I.paramMeta.clear();
+	L2I.curVals.clear();
+	L2I.toggles.clear();
+	L2I.sliders.clear();
+	L2I.activeAction = null;
+	L2I.dragAction = null;
+	L2I.spankPulse = null;
+	L2I.paramsOpen = false;
+	L2I.exprId = "";
+	L2I.bgmOn = false;
+	L2I.voiceEl?.pause();
+	L2I.sfxEl?.pause();
+	L2I.bgmEl?.pause();
+	if (L2I.subTimer) { clearTimeout(L2I.subTimer); L2I.subTimer = 0; }
+	if (L2I.subEl) L2I.subEl.hidden = true;
+	if (L2I.zonesCanvas) {
+		const ctx0 = L2I.zonesCanvas.getContext("2d");
+		ctx0?.clearRect(0, 0, L2I.zonesCanvas.width, L2I.zonesCanvas.height);
+		L2I.zonesCanvas.hidden = true;
+	}
+	if (el.l2dIntBar) {
+		el.l2dIntBar.hidden = true;
+		el.l2dIntBar.innerHTML = "";
+	}
+}
+
+function l2dIntRender(model) {
+	l2dIntDispose();
+	const cfg = model?.l2dInt;
+	if (!cfg || !spine?.internalModel?.coreModel) return;
+	const im = spine.internalModel;
+	const core = im.coreModel;
+	const rawP = core._model?.parameters;
+	const ids = rawP?.ids || core._parameterIds || [];
+	const mins = rawP?.minimumValues || core._parameterMinimumValues || [];
+	const maxs = rawP?.maximumValues || core._parameterMaximumValues || [];
+	const defs = rawP?.defaultValues || core._parameterDefaultValues || [];
+	for (let i = 0; i < ids.length; i++) {
+		L2I.paramMeta.set(ids[i], {
+			idx: i,
+			min: Number(mins[i] ?? 0),
+			max: Number(maxs[i] ?? 1),
+			def: Number(defs[i] ?? 0),
+		});
+	}
+	L2I.active = true;
+	L2I.cfg = cfg;
+	L2I.model = model;
+	L2I.im = im;
+	L2I.lastTick = performance.now() / 1000;
+	L2I.hookFn = l2dIntApplyParams;
+	im.on?.("afterMotionUpdate", L2I.hookFn);
+	l2dIntPaintBar();
+	if (L2I.zonesOn) l2dIntDrawZones();
+}
+window.l2dInt = L2I;
+
 // Active drag state for capture-phase pointer listeners
 let ccPtr = null;
+let l2iPtr = null;
 
 // Vertex mesh: klik mesh untuk memilih, klik titik untuk memilih vertex,
 // lalu tarik untuk memindahkannya.
 el.canvasWrap.addEventListener(
 	"pointerdown",
 	(e) => {
+		if (L2I.active && e.button === 0 && !BONES.on && !VTX.on && !BOUNDS.on && !AB.on && !parts.on) {
+			const hit = l2dIntHitAt(e.clientX, e.clientY);
+			if (hit) {
+				l2iPtr = {
+					id: e.pointerId,
+					hit,
+					started: false,
+					sx: e.clientX,
+					sy: e.clientY,
+					lx: e.clientX,
+					ly: e.clientY,
+				};
+				el.canvasWrap.setPointerCapture?.(e.pointerId);
+				e.stopPropagation();
+				e.preventDefault();
+				return;
+			}
+		}
 		if (CCI.on && e.button === 0 && !BONES.on && !VTX.on && !BOUNDS.on && !AB.on && !parts.on) {
 			const hit = ccHitAt(e.clientX, e.clientY);
 			if (hit) {
@@ -14579,6 +15351,20 @@ el.canvasWrap.addEventListener(
 );
 
 window.addEventListener("pointermove", (e) => {
+	if (l2iPtr && e.pointerId === l2iPtr.id) {
+		const dx = e.clientX - l2iPtr.lx;
+		const dy = e.clientY - l2iPtr.ly;
+		if (!l2iPtr.started && Math.hypot(e.clientX - l2iPtr.sx, e.clientY - l2iPtr.sy) > 4) {
+			l2iPtr.started = true;
+			l2dIntBeginDrag(l2iPtr.hit);
+		}
+		if (l2iPtr.started) {
+			l2dIntMoveDrag(dx, dy);
+		}
+		l2iPtr.lx = e.clientX;
+		l2iPtr.ly = e.clientY;
+		return;
+	}
 	if (ccPtr && ccPtr.isDrag && e.pointerId === ccPtr.id) {
 		if (!ccPtr.started) {
 			if (Math.hypot(e.clientX - ccPtr.sx, e.clientY - ccPtr.sy) > 4) {
@@ -14635,6 +15421,15 @@ function ccEndPtr(e) {
 		else ccTrigger(p.index);
 	}
 }
+function l2iEndPtr(e) {
+	if (!l2iPtr || (e && e.pointerId !== l2iPtr.id)) return;
+	const p = l2iPtr;
+	l2iPtr = null;
+	if (p.started) l2dIntEndDrag();
+	else l2dIntClickHit(p.hit);
+}
+window.addEventListener("pointerup", l2iEndPtr);
+window.addEventListener("pointercancel", l2iEndPtr);
 window.addEventListener("pointerup", ccEndPtr);
 window.addEventListener("pointercancel", ccEndPtr);
 window.addEventListener("pointerup", vtxEndDrag);

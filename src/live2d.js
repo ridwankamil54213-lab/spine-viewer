@@ -348,7 +348,9 @@ export function live2DMotionGroups(model, names) {
 	if (!list.length) return [];
 
 	const CATS = [
-		["idle", "Diam", (n) => /^idle/i.test(n) || /^change_?idle/i.test(n)],
+		["idle", "Diam", (n) => /^(motion1_)?idle/i.test(n) || /^change_?idle/i.test(n)],
+		["action", "Aksi (H-Loop)", (n) => /^act_/i.test(n)],
+		["scene", "Scene / Reaksi", (n) => /^motion/i.test(n)],
 		["touch", "Sentuhan", (n) => /^(touch|tap)/i.test(n)],
 		["drag", "Geser", (n) => /drag/i.test(n)],
 		["main", "Utama", (n) => /^main/i.test(n)],

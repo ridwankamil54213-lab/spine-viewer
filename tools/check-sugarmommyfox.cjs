@@ -82,6 +82,12 @@ function loadCubismCore() {
 	const CJK = /[\u3040-\u30ff\u3400-\u4dbf\u4e00-\u9fff\uac00-\ud7af]/;
 	ok("metadata 0 CJK", !CJK.test(rawMeta));
 
+	const l2iPath = path.join(ROOT, "data", "sugarmommyfox-live2d-interactive.json");
+	const rawL2i = fs.readFileSync(l2iPath, "utf8");
+	const l2iMap = JSON.parse(rawL2i);
+	ok("live2d-interactive 0 CJK & 8 scenes", !CJK.test(rawL2i) && Object.keys(l2iMap).length === 8,
+		String(Object.keys(l2iMap).length));
+
 	// 1. Live2DCubismCore 5.1.0 + Spine 4.3 runtime validation
 	const Core = await loadCubismCore();
 	for (const [mid, rec] of Object.entries(meta.models)) {
@@ -95,10 +101,32 @@ function loadCubismCore() {
 			const model = moc ? Core.Model.fromMoc(moc) : null;
 			if (model) model.update();
 			const dCount = model ? model.drawables.count : 0;
+			const pSet = new Set(model ? model.parameters.ids : []);
 			const mfiles = fs.readdirSync(path.join(dir, "motions")).filter((f) => f.endsWith(".motion3.json"));
+			const actFiles = mfiles.filter((f) => f.startsWith("act_"));
+			let badAct = 0;
+			for (const af of actFiles) {
+				const mj = JSON.parse(fs.readFileSync(path.join(dir, "motions", af), "utf8"));
+				if (!mj.Curves?.length || !(mj.Meta?.Duration > 0)) badAct++;
+			}
 			const hasPhys = fs.existsSync(path.join(dir, `${folder}.physics3.json`));
-			ok(`Live2D runtime ${folder}`, !!moc && ver === 5 && !!model && dCount > 50 && mfiles.length >= 8 && hasPhys,
-				`v${ver} drawables=${dCount} motions=${mfiles.length}`);
+			const cfg = l2iMap[mid];
+			let badRefs = 0;
+			if (cfg) {
+				for (const a of cfg.actions || []) {
+					for (const [pid] of [...(a.prep || []), ...(a.requires || [])]) if (!pSet.has(pid)) badRefs++;
+					if (a.drag?.px && !pSet.has(a.drag.px)) badRefs++;
+					if (a.drag?.py && !pSet.has(a.drag.py)) badRefs++;
+					for (const s of a.sfx || []) if (!fs.existsSync(path.join(ASSETS, s.replace(/^\//, "")))) badRefs++;
+					for (const v of a.voices || []) if (v.url && !fs.existsSync(path.join(ASSETS, v.url.replace(/^\//, "")))) badRefs++;
+				}
+				for (const t of cfg.toggles || []) {
+					for (const [pid] of t.params || []) if (!pSet.has(pid)) badRefs++;
+				}
+			}
+			ok(`Live2D runtime ${folder}`,
+				!!moc && ver === 5 && !!model && dCount > 50 && actFiles.length >= 4 && badAct === 0 && hasPhys && !!cfg && badRefs === 0,
+				`v${ver} drawables=${dCount} motions=${mfiles.length} (act=${actFiles.length}) toggles=${cfg?.toggles?.length || 0} badRefs=${badRefs}`);
 			if (model) model.release();
 			if (moc) moc._release();
 		} else {
@@ -125,6 +153,8 @@ function loadCubismCore() {
 	const cgs = models.filter((m) => m.game === "sugarmommyfox-cg");
 	const vids = models.filter((m) => m.game === "sugarmommyfox-video");
 	ok("API 17 rigs (8 Live2D + 9 Spine)", rigs.length === 17, String(rigs.length));
+	const l2dWithInt = rigs.filter((m) => m.format === "live2d" && m.l2dInt?.actions?.length >= 4 && (m.animations || []).some((a) => a.startsWith("act_")));
+	ok("API 8 Live2D punya l2dInt + act_* motions", l2dWithInt.length === 8, `${l2dWithInt.length}/8`);
 	ok("API 263 CG WebP", cgs.length === 263, String(cgs.length));
 	ok("API 6 videos WebM", vids.length === 6, String(vids.length));
 

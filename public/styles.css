@@ -4661,6 +4661,85 @@ input:focus-visible {
 	opacity: 0.42;
 	cursor: default;
 }
+/* --- Mode interaktif Live2D (Sugar-Mommied by a Fox Babe: Drag/AutoMotion/Toggles/Params) --- */
+.l2d-int-bar {
+	border-color: color-mix(in srgb, #fb923c 44%, var(--line));
+	background: color-mix(in srgb, var(--ink-850) 93%, #2a140c);
+	flex-wrap: wrap;
+	max-height: 220px;
+	overflow-y: auto;
+}
+.l2d-int-bar .mt-label {
+	color: #fdba74;
+}
+.l2d-int-bar .mt-pill:hover {
+	border-color: color-mix(in srgb, #fb923c 65%, var(--line));
+}
+.l2d-int-bar .mt-pill[data-on="true"] {
+	border-color: #fb923c;
+	background: color-mix(in srgb, #fb923c 28%, var(--ink-800));
+	color: #fff7ed;
+}
+.l2d-int-bar .mt-pill.l2i-stop {
+	border-color: color-mix(in srgb, #f87171 50%, var(--line));
+	color: #fecaca;
+}
+.l2d-int-drawer {
+	flex: 1 1 100%;
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+	gap: 6px 12px;
+	padding: 8px 10px 4px;
+	margin-top: 4px;
+	border-top: 1px solid color-mix(in srgb, #fb923c 25%, var(--line));
+}
+.l2d-int-slider {
+	display: flex;
+	flex-direction: column;
+	gap: 2px;
+	font-size: 11px;
+	color: var(--ink-200);
+}
+.l2d-int-slider-head {
+	display: flex;
+	justify-content: space-between;
+	gap: 6px;
+}
+.l2d-int-slider-val {
+	font-family: ui-monospace, monospace;
+	color: #fdba74;
+	font-size: 10px;
+}
+.l2d-int-slider input[type="range"] {
+	width: 100%;
+	accent-color: #fb923c;
+	height: 14px;
+	cursor: pointer;
+}
+.l2d-int-sub {
+	position: absolute;
+	left: 50%;
+	bottom: 14px;
+	transform: translateX(-50%);
+	max-width: min(680px, calc(100% - 32px));
+	padding: 7px 14px;
+	border-radius: 9px;
+	border: 1px solid rgba(251, 146, 60, 0.45);
+	background: rgba(15, 10, 12, 0.84);
+	color: #fff7ed;
+	font-size: 13px;
+	line-height: 1.4;
+	text-align: center;
+	pointer-events: none;
+	z-index: 18;
+	box-shadow: 0 6px 20px rgba(0, 0, 0, 0.45);
+	backdrop-filter: blur(6px);
+}
+.l2d-int-sub[hidden] { display: none; }
+.l2d-int-sub strong {
+	color: #fdba74;
+	margin-right: 6px;
+}
 .cc-asmr-box {
 	display: inline-flex;
 	align-items: center;

@@ -3565,10 +3565,15 @@ function applySugarMommyFoxMeta(models) {
 	} catch {
 		return;
 	}
+	let l2dIntMap = {};
+	try {
+		l2dIntMap = JSON.parse(fs.readFileSync(path.join(DATA, "sugarmommyfox-live2d-interactive.json"), "utf8"));
+	} catch { /* belum dibuat */ }
 	const modMap = data.models || {};
 	const cgMap = data.cgs || {};
 	const vidMap = data.videos || {};
 	let hits = 0;
+	let l2iHits = 0;
 	for (const m of models) {
 		if (m.game === "sugarmommyfox") {
 			const rec = modMap[m.id];
@@ -3589,6 +3594,10 @@ function applySugarMommyFoxMeta(models) {
 			};
 			if (rec.audio?.tracks?.length) m.audio = rec.audio;
 			if (rec.ctScene?.phases?.length) m.ctScene = rec.ctScene;
+			if (l2dIntMap[m.id]) {
+				m.l2dInt = l2dIntMap[m.id];
+				l2iHits++;
+			}
 			hits++;
 		} else if (m.game === "sugarmommyfox-cg") {
 			const rec = cgMap[m.id];
@@ -3616,7 +3625,7 @@ function applySugarMommyFoxMeta(models) {
 			hits++;
 		}
 	}
-	if (hits) console.log(`  fox babe  : ${hits} model/CG/video diberi nama EN, suara JP & timeline`);
+	if (hits) console.log(`  fox babe  : ${hits} model/CG/video diberi nama EN, suara JP & timeline (${l2iHits} Live2D interaktif)`);
 }
 
 function applyPeepingdmScenes(models) {
